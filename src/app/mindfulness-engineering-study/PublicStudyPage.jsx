@@ -122,7 +122,7 @@ function ResponsivePageCSS() {
       }
 
       .mindfulness-public-page {
-        padding-left: calc(var(--study-section-nav-width, 56px) + 12px) !important;
+        padding-left: var(--study-section-nav-width, 56px) !important;
         padding-right: 12px !important;
         transition: padding-left 220ms ease;
       }
@@ -130,7 +130,7 @@ function ResponsivePageCSS() {
 
       @media (max-width: 760px) {
         .mindfulness-public-page {
-          padding-left: calc(var(--study-section-nav-width, 56px) + 12px) !important;
+          padding-left: var(--study-section-nav-width, 56px) !important;
         }
 
         .study-section-nav {
@@ -138,7 +138,7 @@ function ResponsivePageCSS() {
         }
 
         .study-section-nav[data-open="true"] {
-          width: min(238px, 82vw) !important;
+          width: min(216px, 82vw) !important;
         }
       }
 
@@ -544,9 +544,15 @@ function labelFromKey(key) {
   return String(key || "").replaceAll("_", " ");
 }
 
-function StatCard({ label, value, sub }) {
+function StatCard({ label, value, sub, compact = false }) {
   return (
-    <div style={styles.statCard}>
+    <div style={{
+      ...styles.statCard,
+      ...(compact ? {
+        padding: "10px 14px",
+        minHeight: 0,
+      } : {}),
+    }}>
       <div style={styles.statLabel}>{label}</div>
       <div style={styles.statValue}>{value}</div>
       {sub ? <div style={styles.statSub}>{sub}</div> : null}
@@ -2221,45 +2227,467 @@ function KeyConceptsSection() {
   );
 }
 
-function ConceptualModelSection({ data }) {
-  const modelSteps = [
-    {
-      label: "Mindfulness traits",
-      body: "Students differ in their tendency to notice, describe, accept, and respond deliberately to present-moment experience.",
-    },
-    {
-      label: "Emotion regulation",
-      body: "Those traits may shape reappraisal, nonreactivity, reduced rumination, frustration recovery, and emotional clarity.",
-    },
-    {
-      label: "Problem-solving process",
-      body: "Regulation may influence self-talk, persistence, strategy shifts, cognitive flexibility, and willingness to continue through uncertainty.",
-    },
-    {
-      label: "Problem-solving performance",
-      body: "The study then examines how these processes relate to structured engineering performance outcomes.",
-    },
+
+const LITERATURE_RESEARCH_TABS = [
+  {
+    key: "performance",
+    label: "Mindfulness & performance",
+    title: "Research Linking Mindfulness Traits and Problem-Solving Performance",
+  },
+  {
+    key: "regulation",
+    label: "Mindfulness & regulation",
+    title: "Research Linking Mindfulness Traits and Emotion Regulation",
+  },
+  {
+    key: "potential",
+    label: "Regulation & performance",
+    title: "Potential for Emotion Regulation to Improve Problem-Solving Performance",
+  },
+];
+
+function LiteratureResearchDiagram({ activeKey }) {
+  const facets = [
+    { lines: ["Describing"], color: "#fb8c00" },
+    { lines: ["Acting with", "Awareness"], color: "#fdd835" },
+    { lines: ["Observing"], color: "#e53935" },
+    { lines: ["Nonjudging"], color: "#43a047" },
+    { lines: ["Nonreactivity"], color: "#1e88e5" },
   ];
 
+  const performanceNodes = [
+    ["Cognitive", "Reappraisal"],
+    ["Problem-Focused", "Coping"],
+    ["Sustained", "Attention"],
+    ["Intellectual", "Curiosity"],
+    ["Open-Mindedness"],
+    ["Tolerance of Stress", "and Confusion"],
+    ["Persistence"],
+  ];
+
+  const regulationNodes = [
+    ["Top-Down", "Regulation"],
+    ["Bottom-Up", "Regulation"],
+  ];
+
+  const performanceLinks = [
+    [0, 0],
+    [0, 1],
+    [1, 2],
+    [2, 2],
+    [2, 3],
+    [3, 4],
+    [3, 6],
+    [4, 5],
+    [4, 6],
+  ];
+
+  const regulationLinks = [
+    [0, 0],
+    [1, 1],
+    [2, 1],
+    [3, 1],
+    [4, 1],
+  ];
+
+  const principles = [
+    "How emotions are regulated may matter more than the emotion itself.",
+    "Suppression can interfere with problem solving by consuming cognitive resources.",
+    "Cognitive reappraisal can support problem solving by modifying negative emotion early.",
+    "Emotion regulation can help protect working memory during difficult tasks.",
+    "Effective regulation can help prevent frustration from becoming disengagement.",
+    "Regulation affects the use of problem-solving strategies.",
+  ];
+
+  const isPerformance = activeKey === "performance";
+  const isPotential = activeKey === "potential";
+
+  const nodes = isPerformance
+    ? performanceNodes
+    : regulationNodes;
+
+  const links = isPerformance
+    ? performanceLinks
+    : regulationLinks;
+
+  const title = LITERATURE_RESEARCH_TABS.find(
+    item => item.key === activeKey
+  )?.title;
+
+  const gold = "#c9a56a";
+  const ivory = "#eee8dc";
+
+  const facetY = index => 145 + index * 66;
+
+  const nodeY = index =>
+    isPerformance
+      ? 91 + index * 57
+      : 190 + index * 172;
+
+  function Node({
+    x,
+    y,
+    w,
+    h,
+    lines,
+    color = ivory,
+    border = gold,
+    fontSize = 18,
+  }) {
+    return (
+      <g>
+        <rect
+          x={x}
+          y={y}
+          width={w}
+          height={h}
+          rx="5"
+          fill="#10151d"
+          stroke={border}
+          strokeWidth="1.2"
+        />
+
+        <text
+          x={x + w / 2}
+          y={y + h / 2 -
+            (lines.length - 1) * 11 + 6}
+          textAnchor="middle"
+          fontSize={fontSize}
+          fill={color}
+        >
+          {lines.map((line, index) => (
+            <tspan
+              key={index}
+              x={x + w / 2}
+              dy={index === 0 ? 0 : 22}
+            >
+              {line}
+            </tspan>
+          ))}
+        </text>
+      </g>
+    );
+  }
+
+  function Arrow({ d, color = gold, width = 1.5 }) {
+    return (
+      <path
+        d={d}
+        fill="none"
+        stroke={color}
+        strokeWidth={width}
+        markerEnd="url(#literature-research-arrow)"
+        strokeLinejoin="round"
+      />
+    );
+  }
+
+  return (
+    <svg
+      viewBox="0 0 960 540"
+      role="img"
+      aria-label={title}
+      preserveAspectRatio="xMidYMid meet"
+      style={{
+        display: "block",
+        width: "100%",
+        height: "100%",
+        fontFamily: "Times New Roman, Times, serif",
+      }}
+    >
+      <defs>
+        <marker
+          id="literature-research-arrow"
+          viewBox="0 0 10 10"
+          refX="9"
+          refY="5"
+          markerWidth="6"
+          markerHeight="6"
+          orient="auto"
+        >
+          <path d="M0 0 L10 5 L0 10 Z" fill={gold} />
+        </marker>
+      </defs>
+
+      <rect
+        width="960"
+        height="540"
+        rx="10"
+        fill="#080d15"
+      />
+
+      {isPotential ? (
+        <>
+          <text
+            x="480"
+            y="30"
+            fill="#ead7a4"
+            fontSize="23"
+            textAnchor="middle"
+          >
+            Potential for Emotion Regulation to Improve
+          </text>
+
+          <text
+            x="480"
+            y="57"
+            fill="#ead7a4"
+            fontSize="23"
+            textAnchor="middle"
+          >
+            Problem-Solving Performance
+          </text>
+
+          <Node
+            x={30}
+            y={83}
+            w={240}
+            h={58}
+            lines={["Emotions"]}
+          />
+
+          <Node
+            x={360}
+            y={83}
+            w={240}
+            h={58}
+            lines={["Emotion Regulation"]}
+          />
+
+          <Node
+            x={690}
+            y={83}
+            w={240}
+            h={58}
+            lines={["Problem-Solving", "Performance"]}
+          />
+
+          <Arrow d="M270 112 H358" />
+          <Arrow d="M600 112 H688" />
+          <Arrow d="M810 141 V161 H150 V143" />
+
+          {principles.map((principle, index) => {
+            const y = 204 + index * 53;
+
+            return (
+              <g key={principle}>
+                <circle
+                  cx="47"
+                  cy={y - 5}
+                  r="13"
+                  fill="rgba(201,165,106,0.15)"
+                  stroke={gold}
+                />
+
+                <text
+                  x="47"
+                  y={y}
+                  fontSize="14"
+                  textAnchor="middle"
+                  fill="#ead7a4"
+                >
+                  {index + 1}
+                </text>
+
+                <text
+                  x="75"
+                  y={y}
+                  fontSize="19"
+                  fill={ivory}
+                >
+                  {principle}
+                </text>
+
+                {index < principles.length - 1 ? (
+                  <line
+                    x1="75"
+                    x2="925"
+                    y1={y + 22}
+                    y2={y + 22}
+                    stroke="rgba(201,165,106,0.18)"
+                  />
+                ) : null}
+              </g>
+            );
+          })}
+        </>
+      ) : (
+        <>
+          <text
+            x="480"
+            y="35"
+            textAnchor="middle"
+            fontSize="24"
+            fill="#ead7a4"
+          >
+            {title}
+          </text>
+
+          <Node
+            x={18}
+            y={245}
+            w={150}
+            h={60}
+            lines={["Mindfulness"]}
+            fontSize={19}
+          />
+
+          {facets.map((facet, index) => (
+            <Arrow
+              key={`mindfulness-${index}`}
+              d={`M168 275 L231 ${facetY(index)}`}
+              width={1.15}
+            />
+          ))}
+
+          {facets.map((facet, index) => (
+            <Node
+              key={index}
+              x={233}
+              y={facetY(index) - 25}
+              w={176}
+              h={50}
+              lines={facet.lines}
+              color={facet.color}
+              border={facet.color}
+            />
+          ))}
+
+          {links.map(([from, to]) => (
+            <Arrow
+              key={`${from}-${to}`}
+              d={`M409 ${facetY(from)} L493 ${nodeY(to)}`}
+              width={1.15}
+            />
+          ))}
+
+          {nodes.map((lines, index) => (
+            <Node
+              key={index}
+              x={495}
+              y={nodeY(index) - 25}
+              w={214}
+              h={50}
+              lines={lines}
+              border="#9d8a65"
+              fontSize={17}
+            />
+          ))}
+
+          {nodes.map((lines, index) => (
+            <Arrow
+              key={`outcome-${index}`}
+              d={`M709 ${nodeY(index)} L782 275`}
+              width={1.15}
+            />
+          ))}
+
+          <Node
+            x={784}
+            y={241}
+            w={158}
+            h={68}
+            lines={
+              isPerformance
+                ? ["Problem-Solving", "Performance"]
+                : ["Emotion", "Regulation"]
+            }
+            fontSize={17}
+          />
+        </>
+      )}
+    </svg>
+  );
+}
+
+function LiteratureResearchSection() {
+  const [activeKey, setActiveKey] =
+    useState("performance");
+
+  return (
+    <section
+      id="literature-research"
+      style={styles.section}
+    >
+      <div style={styles.sectionIntro}>
+        <div style={styles.sectionKicker}>
+          Research
+        </div>
+
+        <h2 style={styles.h2}>
+          Mindfulness, emotion regulation, and performance
+        </h2>
+      </div>
+
+      <div style={{
+        ...styles.theoryTabsCard,
+        marginTop: 0,
+      }}>
+        <div style={{
+          ...styles.theorySingleFigureFrame,
+          width: "100%",
+          aspectRatio: "16 / 9",
+          boxSizing: "border-box",
+          minWidth: 0,
+          minHeight: 0,
+          display: "grid",
+          gridTemplateColumns: "minmax(0, 1fr)",
+          gridTemplateRows: "minmax(0, 1fr)",
+          overflow: "hidden",
+        }}>
+          <LiteratureResearchDiagram activeKey={activeKey} />
+        </div>
+
+        <div
+          style={styles.theoryTabButtonRow}
+          role="tablist"
+          aria-label="Literature research"
+        >
+          {LITERATURE_RESEARCH_TABS.map(item => (
+            <button
+              key={item.key}
+              type="button"
+              role="tab"
+              aria-selected={activeKey === item.key}
+              onClick={() => setActiveKey(item.key)}
+              style={{
+                ...styles.theoryTabButton,
+                ...studyGlassButton(activeKey === item.key),
+              }}
+            >
+              {item.label}
+            </button>
+          ))}
+        </div>
+      </div>
+
+      <p style={{
+        ...styles.note,
+        marginTop: "12px",
+        textAlign: "center",
+      }}>
+        Relationships proposed in the literature,
+        rather than causal pathways established
+        by the present study.
+      </p>
+    </section>
+  );
+}
+
+function ConceptualModelSection({ data }) {
   return (
     <section id="conceptual-framework" style={styles.section}>
       <div style={styles.sectionIntro}>
         <div style={styles.sectionKicker}>Conceptual framework</div>
-        <h2 style={styles.h2}>Emotion regulation is the proposed bridge</h2>
+
+        <h2 style={styles.h2}>
+          Emotion regulation is the proposed bridge
+        </h2>
+
         <p style={styles.noteLarge}>
           {data.conceptual_model?.description ||
             "Mindfulness traits may support problem solving by shaping how students notice, interpret, and regulate achievement emotions during difficult tasks."}
         </p>
-      </div>
-
-            <div style={styles.conceptualGrid}>
-        {modelSteps.map((step, index) => (
-          <article key={step.label} style={styles.conceptualStep}>
-            <div style={styles.stepNumber}>{index + 1}</div>
-            <h3 style={styles.modelTitle}>{step.label}</h3>
-            <p style={styles.findingBody}>{step.body}</p>
-          </article>
-        ))}
       </div>
 
       <ConceptualModelFigure />
@@ -2371,7 +2799,19 @@ function TheoryFoundationsTabs() {
 
   return (
     <div style={styles.theoryTabsCard}>
-      <div style={styles.theorySingleFigureFrame}>
+      <div style={{
+        ...styles.theorySingleFigureFrame,
+        width: "100%",
+        aspectRatio: "16 / 9",
+        boxSizing: "border-box",
+        minHeight: 0,
+        minWidth: 0,
+        display: "grid",
+        gridTemplateColumns: "minmax(0, 1fr)",
+        gridTemplateRows: "minmax(0, 1fr)",
+        overflow: "hidden",
+        overflowAnchor: "none",
+      }}>
         {activeTheory.key === "process-model" ? (
           <ProcessModelTheoryChart />
         ) : (
@@ -2380,7 +2820,9 @@ function TheoryFoundationsTabs() {
       </div>
 
       <div style={styles.theoryTabButtonRow} role="tablist" aria-label="Theoretical foundations">
-        {THEORY_FOUNDATIONS.map((theory) => {
+        {THEORY_FOUNDATIONS.filter(
+          theory => theory.key !== "cognitive-appraisal"
+        ).map((theory) => {
           const isActive = theory.key === activeKey;
 
           return (
@@ -3159,7 +3601,7 @@ const QUALITATIVE_COLLECTION_METHODS = [
   },
   {
     key: "field-notes",
-    label: "Field observations",
+    label: "Field Notes",
     color: "#d8b475",
     title: "Documenting puzzle-solving performance",
     description:
@@ -3175,16 +3617,10 @@ const QUALITATIVE_COLLECTION_METHODS = [
         body:
           "Requests for assistance were recorded as additional contextual information about the problem-solving activity.",
       },
-      {
-        title: "Video documentation",
-        body:
-          "The activity and subsequent interview were recorded continuously. The camera captured the hands and puzzle workspace rather than participants' faces.",
-      },
     ],
     takeaway:
       "Puzzle performance indicators contextualized emotion regulation during the activity. They were not substitutes for course-based performance or direct measures of RQ3.",
-    reference:
-      "Dissertation, Section 4.1.3.2",
+    reference: null,
   },
   {
     key: "interview",
@@ -3212,8 +3648,7 @@ const QUALITATIVE_COLLECTION_METHODS = [
     ],
     takeaway:
       "The interviews bridge the puzzle-based qualitative investigation and the course-based performance measures used in Phase 1.",
-    reference:
-      "Dissertation, Section 4.1.3.2.2",
+    reference: null,
   },
 ];
 
@@ -3247,20 +3682,6 @@ const QUALITATIVE_ANALYSIS_STAGES = [
     output: "Initial codes and nine preliminary categories",
   },
   {
-    label: "Group comparison",
-    title: "Comparison across mindfulness groups",
-    color: "#d8b475",
-    description:
-      "Cross-case comparison matrices and descriptive code frequencies supported examination of common patterns, group differences, and individual variations.",
-    details: [
-      "Compare participants within each mindfulness group.",
-      "Compare responses across the two groups.",
-      "Retain the contextual meaning of coded responses.",
-      "Examine representative quotations alongside code counts.",
-    ],
-    output: "Cross-case comparison matrices",
-  },
-  {
     label: "Theory",
     title: "Theory-informed interpretation",
     color: "#c8b0df",
@@ -3273,6 +3694,20 @@ const QUALITATIVE_ANALYSIS_STAGES = [
       "Retain meaningful patterns beyond the theoretical categories.",
     ],
     output: "Contextual interpretation of emotional and regulatory patterns",
+  },
+  {
+    label: "Group comparison",
+    title: "Comparison across mindfulness groups",
+    color: "#d8b475",
+    description:
+      "Cross-case comparison matrices and descriptive code frequencies supported examination of common patterns, group differences, and individual variations.",
+    details: [
+      "Compare participants within each mindfulness group.",
+      "Compare responses across the two groups.",
+      "Retain the contextual meaning of coded responses.",
+      "Examine representative quotations alongside code counts.",
+    ],
+    output: "Cross-case comparison matrices",
   },
   {
     label: "Themes",
@@ -3305,7 +3740,6 @@ const QUALITATIVE_ANALYSIS_STAGES = [
 ];
 
 function QualitativeParticipantsSection() {
-  const [selected, setSelected] = useState("all");
 
   const groups = [
     {
@@ -3422,15 +3856,9 @@ function QualitativeParticipantsSection() {
 
           {groups.map((group, index) => {
             const center = index === 0 ? 225 : 675;
-            const visible =
-              selected === "all" ||
-              selected === group.key;
 
             return (
-              <g
-                key={group.key}
-                opacity={visible ? 1 : 0.25}
-              >
+              <g key={group.key}>
                 {Array.from(
                   { length: group.count },
                   (_, i) => {
@@ -3471,50 +3899,185 @@ function QualitativeParticipantsSection() {
           })}
         </svg>
 
+
         <div style={{
-          display: "flex",
-          justifyContent: "center",
-          flexWrap: "wrap",
-          gap: "10px",
-          marginTop: "12px",
+          borderTop: "1px solid rgba(255,255,255,0.12)",
+          paddingTop: "24px",
+          marginTop: "18px",
         }}>
-          {[
-            {
-              key: "all",
-              label: "All participants",
-              color: "#ead7a4",
-            },
-            ...groups,
-          ].map(group => (
-            <button
-              key={group.key}
-              type="button"
-              aria-pressed={selected === group.key}
-              onClick={() => setSelected(group.key)}
-              style={{
-                ...studyGlassButton(
-                  selected === group.key,
-                  group.color
-                ),
-                padding: "9px 14px",
-                fontFamily: "inherit",
-                fontSize: "0.95rem",
-                cursor: "pointer",
-              }}
+          <h3 style={{
+            ...styles.modelTitle,
+            fontSize: "1.25rem",
+            margin: "0 0 16px",
+          }}>
+            Overall mindfulness score of each participant
+          </h3>
+
+          <svg
+            viewBox="0 0 1000 550"
+            role="img"
+            aria-label="Overall mindfulness scores of all ten qualitative participants, ordered from highest to lowest, with the Phase 1 mean of 3.21 marked by a dashed vertical line."
+            style={{
+              display: "block",
+              width: "100%",
+              height: "auto",
+              fontFamily: "Times New Roman, Times, serif",
+            }}
+          >
+            {[0, 1, 2, 3, 4, 5].map(tick => (
+              <g key={tick}>
+                <line
+                  x1={165 + tick * 145}
+                  x2={165 + tick * 145}
+                  y1="42"
+                  y2="508"
+                  stroke="rgba(255,255,255,0.07)"
+                />
+
+                <text
+                  x={165 + tick * 145}
+                  y="533"
+                  fontSize="18"
+                  textAnchor="middle"
+                  fill="#bfb6a5"
+                >
+                  {tick}
+                </text>
+              </g>
+            ))}
+
+            {[
+              ["Patrick", 4.23],
+              ["Jerry", 4.19],
+              ["Oliver", 4.15],
+              ["Ethan", 4.06],
+              ["Hannah", 4.04],
+              ["Mike", 3.92],
+              ["Paul", 3.03],
+              ["Taylor", 2.65],
+              ["Sarah", 2.57],
+              ["Alex", 2.19],
+            ].map(([name, score], index) => {
+              const color = score > 3.21
+                ? "#a8c5a1"
+                : "#d8b475";
+
+              const y = 54 + index * 45;
+
+              return (
+                <g key={name}>
+                  <text
+                    x="12"
+                    y={y + 21}
+                    fontSize="23"
+                    fill="#eee8dc"
+                  >
+                    {name}
+                  </text>
+
+                  <rect
+                    x="165"
+                    y={y}
+                    width={score * 145}
+                    height="28"
+                    rx="4"
+                    fill={color}
+                  />
+
+                  <text
+                    x="980"
+                    y={y + 21}
+                    fontSize="23"
+                    textAnchor="end"
+                    fill={color}
+                  >
+                    {score.toFixed(2)}
+                  </text>
+                </g>
+              );
+            })}
+
+            <line
+              x1={165 + 3.21 * 145}
+              x2={165 + 3.21 * 145}
+              y1="34"
+              y2="508"
+              stroke="#eee8dc"
+              strokeWidth="1.5"
+              strokeDasharray="5 6"
+            />
+
+            <text
+              x={165 + 3.21 * 145}
+              y="22"
+              fontSize="19"
+              textAnchor="middle"
+              fill="#eee8dc"
             >
-              {group.label}
-            </button>
-          ))}
+              Phase 1 mean: 3.21
+            </text>
+          </svg>
+
+          <div style={{
+            display: "grid",
+            gridTemplateColumns: "repeat(2, minmax(0, 1fr))",
+            gap: "20px",
+            borderTop: "1px solid rgba(255,255,255,0.12)",
+            paddingTop: "18px",
+            marginTop: "14px",
+            textAlign: "center",
+          }}>
+            {[
+              {
+                label: "Above mean mindfulness",
+                count: 6,
+                mean: "4.10",
+                color: "#a8c5a1",
+              },
+              {
+                label: "Below mean mindfulness",
+                count: 4,
+                mean: "2.61",
+                color: "#d8b475",
+              },
+            ].map(group => (
+              <div key={group.label}>
+                <div style={{
+                  color: group.color,
+                  fontSize: "1rem",
+                  marginBottom: "8px",
+                }}>
+                  {group.label} · n = {group.count}
+                </div>
+
+                <div style={{
+                  color: group.color,
+                  fontSize: "2rem",
+                  fontVariantNumeric: "tabular-nums",
+                  lineHeight: 1.2,
+                }}>
+                  {group.mean}
+                </div>
+
+                <div style={{
+                  ...styles.note,
+                  marginTop: "6px",
+                }}>
+                  Group mean
+                </div>
+              </div>
+            ))}
+          </div>
+
+          <p style={{
+            ...styles.methodFigureCaption,
+            marginTop: "18px",
+          textAlign: "justify", textAlignLast: "left" }}>
+            Names are pseudonyms. Overall mindfulness
+            scores were measured using FFMQ-39.
+          </p>
         </div>
 
-        <p style={{
-          ...styles.methodFigureCaption,
-          marginTop: "15px",
-        }}>
-          Classification threshold: Phase 1 mean FFMQ score = 3.21.
-          Groups are relative to the study sample, not clinical
-          classifications of mindfulness.
-        </p>
       </div>
 
       <div style={{
@@ -3568,7 +4131,7 @@ function QualitativeCollectionSection() {
 
         <p style={styles.noteLarge}>
           The qualitative phase combined a puzzle-based
-          think-aloud activity, field observations, and
+          think-aloud activity, field notes, and
           a post-activity semi-structured interview.
         </p>
       </div>
@@ -3731,28 +4294,1108 @@ function QualitativeCollectionSection() {
             ))}
           </div>
 
-          <div style={{
-            ...methodologyGoldPanel,
-            borderLeft: `3px solid ${active.color}`,
-          }}>
-            <div style={styles.sectionKicker}>
-              Methodological significance
+
+
+          {active.reference ? (
+            <div style={{
+              color: "#a99d8d",
+              fontSize: "0.82rem",
+            }}>
+              {active.reference}
             </div>
-
-            <p style={styles.findingBody}>
-              {active.takeaway}
-            </p>
-          </div>
-
-          <div style={{
-            color: "#a99d8d",
-            fontSize: "0.82rem",
-          }}>
-            {active.reference}
-          </div>
+          ) : null}
         </div>
       </div>
+
+      <div style={{
+        borderTop: "1px solid rgba(255,255,255,0.12)",
+        marginTop: "22px",
+        paddingTop: "18px",
+      }}>
+        <h3 style={{
+          ...styles.modelTitle,
+          color: "#ead7a4",
+          margin: "0 0 12px",
+        }}>
+          Video documentation
+        </h3>
+
+        <p style={{
+          ...styles.noteLarge,
+          textAlign: "justify",
+          textAlignLast: "left",
+          marginBottom: 0,
+        }}>
+          Video documentation supported all three data
+          collection methods. The puzzle activity and
+          subsequent interview were recorded continuously.
+          The camera captured participants' hands and
+          the puzzle workspace rather than their faces.
+        </p>
+      </div>
     </section>
+  );
+}
+
+
+const INITIAL_CODE_FREQUENCIES = [
+  ["Self-reflection", 33],
+  ["Returning to the same solution", 27],
+  ["Frustrated", 17],
+  ["Negative evaluation of progress", 12],
+  ["Confusion", 12],
+  ["Annoyance", 11],
+  ["Ask for help", 9],
+  ["Identifying the problem", 9],
+  ["Excited", 8],
+  ["Doubt", 8],
+  ["Shape evaluation", 7],
+  ["Feeling stuck", 7],
+  ["Attentional regulation", 6],
+  ["Distraction", 5],
+  ["Discomfort asking for help", 2],
+];
+
+const INITIAL_CODE_DEFINITIONS = [
+  {
+    title: "Returning to the same solution",
+    count: 27,
+    definition:
+      "Repeatedly returning to a previously considered or attempted solution, even when unsuccessful.",
+    application:
+      "Participants recognize they are repeating an earlier approach or repeat the same arrangement or reasoning.",
+  },
+  {
+    title: "Self-reflection",
+    count: 33,
+    definition:
+      "Examining or reflecting on one's own thoughts, behaviors, decisions, strategies, or experiences during problem solving.",
+    application:
+      "Participants recognize thinking patterns, evaluate their own behavior, or explain how their actions influenced progress.",
+  },
+  {
+    title: "Frustrated",
+    count: 17,
+    definition:
+      "Frustration, irritation, or emotional tension arising from difficulties, unsuccessful attempts, or obstacles.",
+    application:
+      "Participants explicitly describe feeling frustrated, or show frustration at repeated mistakes, ineffective approaches, or lack of progress.",
+  },
+  {
+    title: "Attentional regulation",
+    count: 6,
+    definition:
+      "Deliberate attempts to direct, maintain, shift, or regain attention during problem solving.",
+    application:
+      "Participants intentionally redirect focus, concentrate on one aspect, ignore distractions, or move attention away from an unproductive approach.",
+  },
+];
+
+const INITIAL_CODE_CATEGORIES = [
+  {
+    title:
+      "Perceptions of Emotions, Wellbeing, and Problem Solving",
+    codes: [
+      "Emotions in the background",
+      "Low direct impact of emotions on problem solving",
+      "Emotions affect wellbeing",
+      "Wellbeing affects problem solving",
+      "Wellbeing as a middle factor",
+      "Relationship between emotion regulation and problem solving",
+    ],
+  },
+  {
+    title: "Mindfulness Experience",
+    codes: [
+      "How mindfulness helps",
+      "Mindfulness practice",
+      "Never done it",
+      "How they started to practice mindfulness",
+    ],
+  },
+  {
+    title: "Regulation Strategy",
+    codes: [
+      "Attentional regulation",
+      "Stress regulation",
+      "Emotion regulation",
+    ],
+  },
+  {
+    title: "Help-Seeking Behaviors",
+    codes: [
+      "Ask for help",
+      "Discomfort asking for help",
+      "Refuse help",
+    ],
+  },
+  {
+    title: "Motivation and Engagement",
+    codes: [
+      "Desire to finish",
+      "Humor",
+      "Curiosity",
+    ],
+  },
+  {
+    title: "Emotional and Cognitive Appraisals",
+    codes: [
+      "Acceptance of difficulty",
+      "Task difficulty (easy, hard)",
+      "Negative evaluation of progress",
+      "Positive evaluation of progress",
+      "Doubt",
+      "Confident",
+    ],
+  },
+  {
+    title: "Awareness and Reflection",
+    codes: [
+      "Feeling stuck",
+      "Self-reflection",
+      "Noticing of internal state",
+      "Patience",
+      "Tiredness",
+    ],
+  },
+  {
+    title: "Problem-Solving Process",
+    codes: [
+      "Distraction",
+      "Too focused",
+      "Shape evaluation",
+      "Identifying the problem",
+      "Returning to the same solution",
+      "Thinking about breaking the rules",
+      "Problem-solving strategy",
+    ],
+  },
+  {
+    title: "Emotional Experiences",
+    codes: [
+      "Physical discomfort",
+      "Excited",
+      "Frustrated",
+      "Satisfaction",
+      "Confusion",
+      "Annoyance",
+      "Embarrassment",
+      "Anxiety",
+    ],
+  },
+];
+
+function InitialCodingHeading({ children }) {
+  return (
+    <h3 style={{
+      ...styles.theoryFeatureTitle,
+      margin: "0 0 18px",
+      fontSize: "1.25rem",
+    }}>
+      {children}
+    </h3>
+  );
+}
+
+function InitialCodingDivider() {
+  return (
+    <div aria-hidden="true" style={{
+      height: "1px",
+      background: "rgba(255,255,255,0.12)",
+      margin: "12px 0",
+    }} />
+  );
+}
+
+function InitialCodeMap() {
+  const [expanded, setExpanded] = useState(false);
+
+  const mapPath =
+    "/images/mindfulness-study/initial-code-map.png";
+
+  const procedures = [
+    "Each transcript was coded individually, focusing on emotional experiences, responses to challenges, and problem-solving strategies.",
+    "Codes were developed inductively, without predefined theoretical categories.",
+    "Strategy changes were coded as emotion regulation only when an emotional regulatory purpose was evident.",
+    "Each code included a definition and application criteria to ensure coding consistency.",
+  ];
+
+  return (
+    <div>
+      <InitialCodingHeading>
+        Initial coding and the code map
+      </InitialCodingHeading>
+
+      <div style={{
+        display: "grid",
+        gridTemplateColumns:
+          "repeat(auto-fit, minmax(min(100%, 320px), 1fr))",
+        alignItems: "start",
+        gap: "22px",
+      }}>
+        <div>
+          <div style={{
+            display: "grid",
+            gap: "14px",
+          }}>
+            {procedures.map(item => (
+              <div key={item} style={{
+                display: "grid",
+                gridTemplateColumns:
+                  "10px minmax(0, 1fr)",
+                alignItems: "start",
+                gap: "10px",
+              }}>
+                <span style={{
+                  color: "#a9bfe1",
+                }}>
+                  •
+                </span>
+
+                <p style={{
+                  ...styles.findingBody,
+                  textAlign: "left",
+                  margin: 0,
+                }}>
+                  {item}
+                </p>
+              </div>
+            ))}
+          </div>
+
+          <div style={{
+            ...methodologyPanel,
+            marginTop: "22px",
+            padding: "18px",
+          }}>
+            <h3 style={{
+              ...styles.modelTitle,
+              color: "#a9bfe1",
+              margin: "0 0 14px",
+            }}>
+              Reading the map
+            </h3>
+
+            <div style={{
+              display: "grid",
+              gap: "12px",
+            }}>
+              {[
+                [
+                  "Circle size",
+                  "Frequency of code use.",
+                ],
+                [
+                  "Line thickness",
+                  "Frequency of code co-occurrence.",
+                ],
+                [
+                  "Spatial proximity",
+                  "Similarity in co-occurrence patterns.",
+                ],
+                [
+                  "Colors",
+                  "Clusters of related codes.",
+                ],
+              ].map(([label, description]) => (
+                <div key={label} style={{
+                  display: "grid",
+                  gridTemplateColumns:
+                    "minmax(90px, 34%) minmax(0, 1fr)",
+                  alignItems: "start",
+                  gap: "12px",
+                }}>
+                  <div style={{
+                    color: "#a9bfe1",
+                  }}>
+                    {label}
+                  </div>
+
+                  <div style={{
+                    ...styles.findingBody,
+                    textAlign: "left",
+                    margin: 0,
+                  }}>
+                    {description}
+                  </div>
+                </div>
+              ))}
+            </div>
+
+            <div style={{
+              marginTop: "18px",
+              borderTop:
+                "1px solid rgba(255,255,255,0.12)",
+              paddingTop: "16px",
+            }}>
+              <p style={{
+                ...styles.findingBody,
+                textAlign: "left",
+                margin: 0,
+              }}>
+                Frustration, feeling stuck, and returning
+                to the same solution cluster together.
+                Self-reflection connects to numerous codes.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <figure style={{
+          margin: 0,
+          minWidth: 0,
+        }}>
+          <button
+            type="button"
+            onClick={() => setExpanded(value => !value)}
+            aria-expanded={expanded}
+            aria-label={
+              expanded
+                ? "Return code map to its original size"
+                : "Enlarge the initial code map"
+            }
+            style={{
+              display: "block",
+              width: "100%",
+              padding: "8px",
+              boxSizing: "border-box",
+              background: "#ffffff",
+              border: "1px solid #656565",
+              borderRadius: "8px",
+              cursor: "zoom-in",
+            }}
+          >
+            <img
+              src={mapPath}
+              alt="Initial MAXQDA code map displaying relationships and co-occurrence patterns among qualitative codes"
+              style={{
+                display: "block",
+                width: "100%",
+                height: "auto",
+              }}
+            />
+          </button>
+
+          <figcaption style={{
+            ...styles.methodFigureCaption,
+            textAlign: "center",
+            marginTop: "12px",
+          }}>
+            Initial code map generated in MAXQDA 24.
+            Select the figure to enlarge it.
+          </figcaption>
+        </figure>
+      </div>
+
+      {expanded ? (
+        <div style={{
+          marginTop: "22px",
+        }}>
+          <div style={{
+            display: "flex",
+            justifyContent: "flex-end",
+            marginBottom: "12px",
+          }}>
+            <button
+              type="button"
+              onClick={() => setExpanded(false)}
+              style={{
+                ...styles.theoryTabButton,
+                ...studyGlassButton(true, "#a9bfe1"),
+              }}
+            >
+              Close enlarged figure
+            </button>
+          </div>
+
+          <img
+            src={mapPath}
+            alt="Enlarged original MAXQDA initial code map"
+            style={{
+              display: "block",
+              width: "100%",
+              height: "auto",
+              background: "#ffffff",
+              borderRadius: "8px",
+            }}
+          />
+        </div>
+      ) : null}
+    </div>
+  );
+}
+
+function InitialCodeFrequencyChart() {
+  return (
+    <div>
+      <InitialCodingHeading>
+        Example initial codes and their frequencies
+      </InitialCodingHeading>
+
+      <div style={{
+        display: "grid",
+        gridTemplateColumns:
+          "repeat(auto-fit, minmax(min(100%, 290px), 1fr))",
+        gap: "22px 36px",
+      }}>
+        {[
+          INITIAL_CODE_FREQUENCIES.slice(0, 8),
+          INITIAL_CODE_FREQUENCIES.slice(8),
+        ].map((group, groupIndex) => (
+          <div
+            key={groupIndex}
+            style={{
+              display: "grid",
+              alignContent: "start",
+              gap: "14px",
+            }}
+          >
+            {group.map(([label, count]) => (
+              <div key={label} style={{
+                display: "grid",
+                gap: "7px",
+              }}>
+                <div style={{
+                  display: "flex",
+                  alignItems: "baseline",
+                  justifyContent: "space-between",
+                  gap: "12px",
+                }}>
+                  <span style={{
+                    ...styles.findingBody,
+                    textAlign: "left",
+                    margin: 0,
+                  }}>
+                    {label}
+                  </span>
+
+                  <span style={{
+                    color: "#a9bfe1",
+                    fontVariantNumeric: "tabular-nums",
+                    fontWeight: 600,
+                    flexShrink: 0,
+                  }}>
+                    {count}
+                  </span>
+                </div>
+
+                <div style={{
+                  width: "100%",
+                  height: "12px",
+                  borderRadius: "3px",
+                  background:
+                    "rgba(255,255,255,0.065)",
+                  overflow: "hidden",
+                }}>
+                  <div style={{
+                    width: `${count / 33 * 100}%`,
+                    height: "100%",
+                    borderRadius: "3px",
+                    background:
+                      "linear-gradient(90deg, #718daf, #a9bfe1)",
+                  }} />
+                </div>
+              </div>
+            ))}
+          </div>
+        ))}
+      </div>
+
+      <p style={{
+        ...styles.methodFigureCaption,
+        textAlign: "left",
+        margin: "20px 0 0",
+      }}>
+        Frequencies are numbers of coded segments
+        for the 15 codes shown in the dissertation's
+        codebook examples, not numbers of participants.
+      </p>
+    </div>
+  );
+}
+
+function InitialCodeDefinitions() {
+  return (
+    <div>
+      <InitialCodingHeading>
+        How codes were defined
+      </InitialCodingHeading>
+
+      <div style={{
+        display: "grid",
+        gridTemplateColumns:
+          "repeat(auto-fit, minmax(min(100%, 300px), 1fr))",
+        gap: "16px",
+      }}>
+        {INITIAL_CODE_DEFINITIONS.map(item => (
+          <article
+            key={item.title}
+            style={{
+              ...styles.conceptualStep,
+              borderTop: "2px solid #a9bfe1",
+              padding: "20px",
+              minWidth: 0,
+            }}
+          >
+            <div style={{
+              display: "flex",
+              alignItems: "flex-start",
+              justifyContent: "space-between",
+              gap: "16px",
+              marginBottom: "16px",
+            }}>
+              <h3 style={{
+                ...styles.modelTitle,
+                color: "#a9bfe1",
+                margin: 0,
+                lineHeight: 1.3,
+              }}>
+                {item.title}
+              </h3>
+
+              <span
+                title="Number of coded segments"
+                style={{
+                  color: "#a9bfe1",
+                  background:
+                    "rgba(169,191,225,0.10)",
+                  borderRadius: "5px",
+                  padding: "4px 10px",
+                  flexShrink: 0,
+                  fontSize: "1.15rem",
+                  fontVariantNumeric: "tabular-nums",
+                }}
+              >
+                {item.count}
+              </span>
+            </div>
+
+            <p style={{
+              ...styles.findingBody,
+              textAlign: "left",
+              margin: "0 0 14px",
+            }}>
+              <strong>Definition:</strong>
+              {" "}{item.definition}
+            </p>
+
+            <p style={{
+              ...styles.findingBody,
+              textAlign: "left",
+              margin: 0,
+              color: "#bfb6a5",
+            }}>
+              <strong>Apply when:</strong>
+              {" "}{item.application}
+            </p>
+          </article>
+        ))}
+      </div>
+    </div>
+  );
+}
+
+function InitialCodeCategories() {
+  return (
+    <div>
+      <InitialCodingHeading>
+        Nine preliminary categories built from the codes
+      </InitialCodingHeading>
+
+      <div style={{
+        display: "grid",
+        gridTemplateColumns:
+          "repeat(auto-fit, minmax(min(100%, 240px), 1fr))",
+        gap: "14px",
+      }}>
+        {INITIAL_CODE_CATEGORIES.map(item => (
+          <article
+            key={item.title}
+            style={{
+              ...methodologyPanel,
+              padding: "18px",
+              minWidth: 0,
+            }}
+          >
+            <h3 style={{
+              ...styles.modelTitle,
+              color: "#a9bfe1",
+              margin: "0 0 14px",
+              fontSize: "1.02rem",
+              lineHeight: 1.35,
+            }}>
+              {item.title}
+            </h3>
+
+            <div style={{
+              display: "grid",
+              gap: "7px",
+            }}>
+              {item.codes.map(code => (
+                <div
+                  key={code}
+                  style={{
+                    display: "grid",
+                    gridTemplateColumns:
+                      "7px minmax(0, 1fr)",
+                    alignItems: "start",
+                    gap: "9px",
+                  }}
+                >
+                  <span style={{
+                    color: "#a9bfe1",
+                  }}>
+                    ·
+                  </span>
+
+                  <span style={{
+                    ...styles.findingBody,
+                    textAlign: "left",
+                    margin: 0,
+                  }}>
+                    {code}
+                  </span>
+                </div>
+              ))}
+            </div>
+          </article>
+        ))}
+      </div>
+
+      <p style={{
+        ...styles.methodFigureCaption,
+        textAlign: "left",
+        margin: "18px 0 0",
+      }}>
+        These are preliminary inductive categories,
+        developed before theory-informed interpretation
+        and final theme development.
+      </p>
+    </div>
+  );
+}
+
+function InitialCodingEvidence() {
+  return (
+    <div style={{
+      display: "grid",
+      gap: "22px",
+      marginTop: "8px",
+    }}>
+      <InitialCodeMap />
+
+      <InitialCodingDivider />
+
+      <InitialCodeFrequencyChart />
+
+      <InitialCodingDivider />
+
+      <InitialCodeDefinitions />
+
+      <InitialCodingDivider />
+
+      <InitialCodeCategories />
+    </div>
+  );
+}
+
+
+function TheoryCodeCountsTable() {
+  const groups = [
+    {
+      label: "Higher",
+      color: "#a8c5a1",
+      rows: [
+        ["Ethan",   1, 0, 0, 1,  2],
+        ["Oliver",  5, 3, 2, 1, 17],
+        ["Hannah",  7, 6, 2, 1, 12],
+        ["Mike",    5, 1, 1, 2, 26],
+        ["Patrick", 2, 2, 1, 2, 25],
+        ["Jerry",   5, 4, 1, 0, 12],
+      ],
+    },
+    {
+      label: "Lower",
+      color: "#d8b475",
+      rows: [
+        ["Paul",    3, 0, 0, 2, 47],
+        ["Sarah",   6, 0, 2, 1, 42],
+        ["Taylor", 11, 2, 1, 1, 55],
+        ["Alex",   10, 9, 6, 8, 92],
+      ],
+    },
+  ];
+
+  const headings = [
+    ["Group"],
+    ["Participant"],
+    ["Emotion", "Experiences"],
+    ["Attentional", "Deployment"],
+    ["Cognitive", "Change"],
+    ["Response", "Modulation"],
+    ["Time taken", "(minutes)"],
+  ];
+
+  return (
+    <div style={{ marginTop: "8px" }}>
+      <h3 style={{
+        ...styles.theoryFeatureTitle,
+        fontSize: "1.25rem",
+        margin: "0 0 18px",
+      }}>
+        Code counts by strategy
+      </h3>
+
+      <div style={{
+        ...styles.tableWrap,
+        border: "1px solid rgba(255,255,255,0.14)",
+        borderRadius: "8px",
+        overflowX: "auto",
+      }}>
+        <table style={{
+          width: "100%",
+          minWidth: "690px",
+          borderCollapse: "collapse",
+          fontVariantNumeric: "tabular-nums",
+        }}>
+          <thead>
+            <tr style={{
+              background: "rgba(255,255,255,0.065)",
+            }}>
+              {headings.map((lines, index) => (
+                <th
+                  key={lines.join(" ")}
+                  scope="col"
+                  style={{
+                    ...styles.th,
+                    color: "#ead7a4",
+                    padding: "14px 10px",
+                    textAlign: index < 2
+                      ? "left"
+                      : "center",
+                    verticalAlign: "middle",
+                    lineHeight: 1.3,
+                  }}
+                >
+                  {lines.map(line => (
+                    <div key={line}>{line}</div>
+                  ))}
+                </th>
+              ))}
+            </tr>
+          </thead>
+
+          {groups.map((group, groupIndex) => (
+            <tbody key={group.label}>
+              {group.rows.map((row, index) => (
+                <tr
+                  key={row[0]}
+                  style={{
+                    background: index % 2 === 0
+                      ? "rgba(255,255,255,0.025)"
+                      : "transparent",
+                    borderTop:
+                      groupIndex > 0 && index === 0
+                        ? "2px solid rgba(201,165,106,0.45)"
+                        : "1px solid rgba(255,255,255,0.09)",
+                  }}
+                >
+                  {index === 0 ? (
+                    <th
+                      scope="rowgroup"
+                      rowSpan={group.rows.length}
+                      style={{
+                        ...styles.td,
+                        color: group.color,
+                        background: `${group.color}0c`,
+                        fontWeight: 600,
+                        textAlign: "left",
+                        verticalAlign: "top",
+                        padding: "14px 10px",
+                        borderRight:
+                          `1px solid ${group.color}30`,
+                      }}
+                    >
+                      {group.label}
+                    </th>
+                  ) : null}
+
+                  <th
+                    scope="row"
+                    style={{
+                      ...styles.tdStrong,
+                      color: group.color,
+                      textAlign: "left",
+                      fontWeight: 500,
+                      padding: "12px 10px",
+                    }}
+                  >
+                    {row[0]}
+                  </th>
+
+                  {row.slice(1).map((value, col) => (
+                    <td
+                      key={col}
+                      style={{
+                        ...styles.td,
+                        textAlign: "center",
+                        padding: "12px 10px",
+                        color: "#eee8dc",
+                      }}
+                    >
+                      {value}
+                    </td>
+                  ))}
+                </tr>
+              ))}
+            </tbody>
+          ))}
+        </table>
+      </div>
+
+      <p style={{
+        ...styles.methodFigureCaption,
+        textAlign: "left",
+        margin: "14px 0 0",
+      }}>
+        Code counts represent coded segments, not
+        standardized measures of regulatory frequency
+        or effectiveness.
+      </p>
+    </div>
+  );
+}
+
+
+function GroupComparisonExampleTable() {
+  const groups = [
+    {
+      label: "Higher mindfulness",
+      color: "#a8c5a1",
+      participants: [
+        {
+          name: "Oliver",
+          emotions:
+            "Frustration, anger, confusion, excitement; confidence followed by doubt.",
+          regulation:
+            "Redirecting attention, switching assignments, and possible acceptance of difficulty.",
+          characteristics:
+            "Temporarily disengaging from a frustrating problem and returning later.",
+          quotes: [
+            "I’m feeling a little bit frustrated.",
+            "When I get frustrated with my homework, I will often just switch which class I’m working on. And then I’ll come back to the other class.",
+            "I can get frustrated and retry as many times as I needed, but I knew I could figure it out.",
+          ],
+        },
+        {
+          name: "Patrick",
+          emotions:
+            "Frustration associated with difficulty and excessive focus.",
+          regulation:
+            "Reappraising difficulty, breathing, and temporarily disengaging.",
+          characteristics:
+            "Combining cognitive change and response modulation.",
+          quotes: [
+            "It’s also frustrating when I know what a square looks like.",
+            "Just sitting there and taking that breath and then letting the frustration go so that you can enter the program again with a clear mind.",
+            "This problem is not going to be the life or death of me.",
+          ],
+        },
+      ],
+    },
+    {
+      label: "Lower mindfulness",
+      color: "#d8b475",
+      participants: [
+        {
+          name: "Sarah",
+          emotions:
+            "Frustration, annoyance, confusion, and negative self-evaluation.",
+          regulation:
+            "Humor as a possible emotion regulation strategy.",
+          characteristics:
+            "Distraction, repetitive thinking, and unnecessary changes in approach.",
+          quotes: [
+            "I sucked",
+            "Squares aren’t my style. It’s too normal, too boring.",
+            "I just keep trying the same thing over and over again",
+          ],
+        },
+        {
+          name: "Taylor",
+          emotions:
+            "Frustration, annoyance, confusion, doubt, and physical discomfort.",
+          regulation:
+            "Possible acceptance of imperfection, breathing, and prayer.",
+          characteristics:
+            "Belief in emotional control.",
+          quotes: [
+            "I’m still determined to get this to finish, but this is annoying.",
+            "I just stop and breath.",
+            "You have a brain, too, but you also have so much control over how you respond and how you feel and think in any given moment.",
+          ],
+        },
+      ],
+    },
+  ];
+
+  const headings = [
+    "Participant",
+    "Emotional experiences and appraisals",
+    "Main regulation approaches",
+    "Distinctive characteristics",
+  ];
+
+  return (
+    <div style={{ marginTop: "8px" }}>
+      <h3 style={{
+        ...styles.theoryFeatureTitle,
+        fontSize: "1.25rem",
+        margin: "0 0 18px",
+      }}>
+        Emotional experiences and emotion regulation
+        strategies across groups
+      </h3>
+
+      <div style={{
+        ...styles.tableWrap,
+        border: "1px solid rgba(255,255,255,0.14)",
+        borderRadius: "8px",
+        overflowX: "auto",
+      }}>
+        <table style={{
+          width: "100%",
+          minWidth: "680px",
+          borderCollapse: "collapse",
+          tableLayout: "fixed",
+        }}>
+          <colgroup>
+            <col style={{ width: "12%" }} />
+            <col style={{ width: "28%" }} />
+            <col style={{ width: "32%" }} />
+            <col style={{ width: "28%" }} />
+          </colgroup>
+
+          <thead>
+            <tr style={{
+              background: "rgba(255,255,255,0.065)",
+            }}>
+              {headings.map(label => (
+                <th
+                  key={label}
+                  scope="col"
+                  style={{
+                    ...styles.th,
+                    color: "#ead7a4",
+                    padding: "14px 12px",
+                    textAlign: "left",
+                    verticalAlign: "middle",
+                    whiteSpace: "normal",
+                    lineHeight: 1.35,
+                  }}
+                >
+                  {label}
+                </th>
+              ))}
+            </tr>
+          </thead>
+
+          {groups.map(group => (
+            <tbody key={group.label}>
+              <tr>
+                <th
+                  colSpan={4}
+                  scope="rowgroup"
+                  style={{
+                    padding: "12px 14px",
+                    color: group.color,
+                    background: `${group.color}12`,
+                    borderTop: `1px solid ${group.color}50`,
+                    borderBottom: `1px solid ${group.color}30`,
+                    textAlign: "left",
+                    fontWeight: 600,
+                  }}
+                >
+                  {group.label}
+                </th>
+              </tr>
+
+              {group.participants.map((person, index) => (
+                <tr
+                  key={person.name}
+                  style={{
+                    background: index % 2 === 0
+                      ? "rgba(255,255,255,0.025)"
+                      : "transparent",
+                    borderBottom:
+                      "1px solid rgba(255,255,255,0.09)",
+                  }}
+                >
+                  <th
+                    scope="row"
+                    style={{
+                      ...styles.tdStrong,
+                      color: group.color,
+                      padding: "16px 12px",
+                      textAlign: "left",
+                      verticalAlign: "top",
+                      fontWeight: 600,
+                    }}
+                  >
+                    {person.name}
+                  </th>
+
+                  {[
+                    person.emotions,
+                    person.regulation,
+                    person.characteristics,
+                  ].map((summary, column) => (
+                    <td
+                      key={column}
+                      style={{
+                        ...styles.td,
+                        color: "#eee8dc",
+                        padding: "16px 12px",
+                        textAlign: "left",
+                        verticalAlign: "top",
+                        whiteSpace: "normal",
+                        overflowWrap: "break-word",
+                        lineHeight: 1.45,
+                      }}
+                    >
+                      <div>{summary}</div>
+
+                      <blockquote style={{
+                        margin: "14px 0 0",
+                        paddingLeft: "10px",
+                        borderLeft:
+                          `2px solid ${group.color}80`,
+                        color: "#bfb6a5",
+                        fontSize: "0.9em",
+                        fontStyle: "italic",
+                        lineHeight: 1.45,
+                        textAlign: "left",
+                      }}>
+                        “{person.quotes[column]}”
+                      </blockquote>
+                    </td>
+                  ))}
+                </tr>
+              ))}
+            </tbody>
+          ))}
+        </table>
+      </div>
+
+      <p style={{
+        ...styles.methodFigureCaption,
+        textAlign: "left",
+        margin: "14px 0 0",
+      }}>
+        Four illustrative cases selected from the
+        ten qualitative participants.
+      </p>
+    </div>
   );
 }
 
@@ -3789,7 +5432,7 @@ function QualitativeAnalysisSection() {
           padding: "18px",
           display: "grid",
           gridTemplateColumns:
-            "repeat(auto-fit, minmax(min(100%, 135px), 1fr))",
+            "repeat(6, minmax(0, 1fr))",
           gap: "8px",
         }}>
           {QUALITATIVE_ANALYSIS_STAGES.map(
@@ -3804,7 +5447,8 @@ function QualitativeAnalysisSection() {
                     activeIndex === index,
                     stage.color
                   ),
-                  padding: "12px 8px",
+                  padding: "9px 4px",
+                  minWidth: 0,
                   fontFamily: "inherit",
                   cursor: "pointer",
                   display: "grid",
@@ -3876,12 +5520,27 @@ function QualitativeAnalysisSection() {
                   {index + 1}.
                 </span>
 
-                <span style={styles.findingBody}>
+                <span style={{
+                  ...styles.findingBody,
+                  textAlign: "left",
+                }}>
                   {detail}
                 </span>
               </div>
             ))}
           </div>
+
+          {activeIndex === 1 ? (
+            <InitialCodingEvidence />
+          ) : null}
+
+          {active.label === "Theory" ? (
+            <TheoryCodeCountsTable />
+          ) : null}
+
+          {active.label === "Group comparison" ? (
+            <GroupComparisonExampleTable />
+          ) : null}
 
           <div style={{
             ...methodologyGoldPanel,
@@ -3969,33 +5628,7 @@ function QualitativePhaseSection({ data }) {
           </p>
         </div>
 
-        <div style={styles.qualGrid}>
-          {observed.map(item => (
-            <span
-              key={item}
-              style={styles.qualPill}
-            >
-              {item}
-            </span>
-          ))}
-        </div>
 
-        <div style={{
-          ...methodologyGoldPanel,
-          marginTop: "20px",
-        }}>
-          <div style={styles.sectionKicker}>
-            Purpose of Phase 2
-          </div>
-
-          <p style={styles.findingBody}>
-            Explore differences in emotion regulation
-            across mindfulness groups (RQ2) and
-            investigate how these differences may
-            help explain the quantitative relationship
-            identified in Phase 1 (RQ3).
-          </p>
-        </div>
       </section>
 
       <QualitativeParticipantsSection />
@@ -5510,7 +7143,7 @@ const STUDY_CHAPTERS = [
   },
   {
     key: "chapter-1",
-    label: "Chapter 1: Introduction",
+    label: "Introduction",
     target: "why-it-matters",
     children: [
       {
@@ -5532,7 +7165,8 @@ const STUDY_CHAPTERS = [
   },
   {
     key: "chapter-2",
-    label: "Chapter 2: Literature review",
+    label: "Literature review",
+    target: "literature-research",
     children: [
       {
         key: "literature-research",
@@ -5548,12 +7182,12 @@ const STUDY_CHAPTERS = [
   },
   {
     key: "chapter-3",
-    label: "Chapter 3: Pilot Study",
+    label: "Pilot Study",
     target: "pilot-study",
   },
   {
     key: "chapter-4",
-    label: "Chapter 4: Research Methods",
+    label: "Research Methods",
     children: [
       {
         key: "methodology",
@@ -5614,11 +7248,6 @@ const STUDY_CHAPTERS = [
         target: "research-quality",
       },
       {
-        key: "positionality",
-        label: "Positionality",
-        target: "positionality",
-      },
-      {
         key: "ethical-consideration",
         label: "Ethical Consideration",
         target: "ethical-consideration",
@@ -5637,7 +7266,7 @@ const STUDY_CHAPTERS = [
   },
   {
     key: "chapter-5",
-    label: "Chapter 5: Findings",
+    label: "Findings",
     children: [
       {
         key: "rq1",
@@ -5680,12 +7309,12 @@ const STUDY_CHAPTERS = [
   },
   {
     key: "chapter-6",
-    label: "Chapter 6: Discussions",
+    label: "Discussions",
     target: "discussion",
   },
   {
     key: "chapter-7",
-    label: "Chapter 7: Conclusions",
+    label: "Conclusions",
     children: [
       {
         key: "conclusions",
@@ -5775,6 +7404,7 @@ function StudyLotusIcon({ isOpen }) {
 
 
 function StudySectionMenu() {
+
   const [isOpen, setIsOpen] = useState(true);
 
   const [expanded, setExpanded] = useState(
@@ -5792,13 +7422,15 @@ function StudySectionMenu() {
   useEffect(() => {
     document.documentElement.style.setProperty(
       "--study-section-nav-width",
-      isOpen ? "238px" : "56px"
+      isOpen ? "216px" : "56px"
     );
+
 
     return () => {
       document.documentElement.style.removeProperty(
         "--study-section-nav-width"
       );
+
     };
   }, [isOpen]);
 
@@ -6179,7 +7811,7 @@ function StudySectionMenu() {
       data-open={isOpen ? "true" : "false"}
       style={{
         ...styles.sectionNavShell,
-        width: isOpen ? "238px" : "56px",
+        width: isOpen ? "216px" : "56px",
         boxSizing: "border-box",
         gridTemplateRows:
           "auto minmax(0, 1fr)",
@@ -6972,20 +8604,26 @@ function RQ1DissertationFindings({ data }) {
           similar mindfulness scores.
         </p>
 
-        <div style={methodologyGrid}>
+        <div style={{
+          ...methodologyGrid,
+          marginTop: "20px",
+        }}>
           <StatCard
+            compact
             label="Participants"
             value="128"
             sub="Complete paired observations"
           />
 
           <StatCard
+            compact
             label="Pearson correlation"
             value="0.37"
             sub="p < .001"
           />
 
           <StatCard
+            compact
             label="Spearman correlation"
             value="0.32"
             sub="p < .001"
@@ -7855,6 +9493,5999 @@ function DissertationCover() {
 }
 
 
+
+function ResearchIntegrityRows({ rows }) {
+  return (
+    <div style={{
+      display: "grid",
+      gap: "0",
+    }}>
+      {rows.map(([label, description], index) => (
+        <div
+          key={label}
+          style={{
+            display: "grid",
+            gridTemplateColumns:
+              "minmax(140px, 28%) minmax(0, 1fr)",
+            alignItems: "start",
+            gap: "22px",
+            padding: "14px 0",
+            borderTop: index === 0
+              ? "none"
+              : "1px solid rgba(255,255,255,0.09)",
+          }}
+        >
+          <h3 style={{
+            ...styles.modelTitle,
+            margin: 0,
+            color: "#ead7a4",
+            lineHeight: 1.3,
+          }}>
+            {label}
+          </h3>
+
+          <p style={{
+            ...styles.findingBody,
+            textAlign: "left",
+            margin: 0,
+          }}>
+            {description}
+          </p>
+        </div>
+      ))}
+    </div>
+  );
+}
+
+function ResearchIntegrityHeading({ children }) {
+  return (
+    <h3 style={{
+      ...styles.modelTitle,
+      color: "#ead7a4",
+      fontSize: "1.12rem",
+      margin: "0 0 12px",
+      fontWeight: 600,
+    }}>
+      {children}
+    </h3>
+  );
+}
+
+function ResearchIntegrityDivider() {
+  return (
+    <div aria-hidden="true" style={{
+      height: "1px",
+      background: "rgba(255,255,255,0.12)",
+      margin: "22px 0",
+    }} />
+  );
+}
+
+function ResearchQualitySection() {
+  const criteria = [
+    {
+      title: "Reliability and validity",
+      description:
+        "Established FFMQ-39 instrument, data screening, and comparison of Pearson and Spearman correlations.",
+    },
+    {
+      title: "Credibility and analytical rigor",
+      description:
+        "Multiple data collection methods, systematic coding, additional analysis by a PhD researcher, and examination of exceptions.",
+    },
+    {
+      title: "Transparency and dependability",
+      description:
+        "Documented coding and theme development, supported by original participant quotations.",
+    },
+    {
+      title: "Resonance",
+      description:
+        "Participants’ own words and connections between puzzle solving and engineering coursework.",
+    },
+    {
+      title: "Originality and usefulness",
+      description:
+        "Exploring emotion regulation as a potential explanatory mechanism, with implications for engineering instruction.",
+    },
+    {
+      title: "Mixed-methods integration",
+      description:
+        "Connected sampling, participant-level comparisons, and joint displays. No causal mediation claimed.",
+    },
+  ];
+
+  return (
+    <section
+      id="research-quality"
+      style={styles.section}
+    >
+      <div style={styles.sectionIntro}>
+        <h2 style={styles.h2}>
+          Research Quality
+        </h2>
+      </div>
+
+      <div style={{
+        ...styles.theoryTabsCard,
+        padding: "18px",
+      }}>
+        <div style={{
+          display: "grid",
+          gridTemplateColumns:
+            "repeat(auto-fit, minmax(min(100%, 320px), 1fr))",
+          gap: "14px",
+        }}>
+          {criteria.map((item, index) => (
+            <article
+              key={item.title}
+              style={{
+                ...methodologyPanel,
+                padding: "18px",
+                minWidth: 0,
+                textAlign: "left",
+              }}
+            >
+              <div style={{
+                display: "flex",
+                alignItems: "baseline",
+                gap: "12px",
+                marginBottom: "12px",
+              }}>
+                <span style={{
+                  color: "#d8b475",
+                  fontVariantNumeric: "tabular-nums",
+                  fontSize: "1.05rem",
+                }}>
+                  {String(index + 1).padStart(2, "0")}
+                </span>
+
+                <h3 style={{
+                  ...styles.modelTitle,
+                  color: "#d8b475",
+                  margin: 0,
+                  fontSize: "1.05rem",
+                  textAlign: "left",
+                }}>
+                  {item.title}
+                </h3>
+              </div>
+
+              {index === 0 ? (
+                <div style={{
+                  display: "grid",
+                  gridTemplateColumns: "1fr 1fr",
+                  gap: "12px",
+                  marginBottom: "16px",
+                }}>
+                  {[
+                    ["0.88", "Cronbach’s α"],
+                    ["0.89", "McDonald’s ω"],
+                  ].map(([value, label]) => (
+                    <div
+                      key={label}
+                      style={{
+                        background: "rgba(168,197,161,0.06)",
+                        border: "1px solid rgba(168,197,161,0.18)",
+                        borderRadius: "6px",
+                        padding: "12px",
+                      }}
+                    >
+                      <div style={{
+                        color: "#a8c5a1",
+                        fontSize: "2rem",
+                        fontVariantNumeric: "tabular-nums",
+                        lineHeight: 1.1,
+                        marginBottom: "6px",
+                      }}>
+                        {value}
+                      </div>
+
+                      <div style={{
+                        color: "#bfb6a5",
+                        fontSize: "0.9rem",
+                      }}>
+                        {label}
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              ) : null}
+
+              <p style={{
+                ...styles.findingBody,
+                textAlign: "left",
+                lineHeight: 1.5,
+                margin: 0,
+              }}>
+                {item.description}
+              </p>
+            </article>
+          ))}
+        </div>
+
+        <p style={{
+          ...styles.methodFigureCaption,
+          textAlign: "left",
+          margin: "16px 0 0",
+        }}>
+          Research quality frameworks: Tracy (2010);
+          Fetters et al. (2013).
+        </p>
+      </div>
+    </section>
+  );
+}
+
+
+
+function ResearchEthicsSection() {
+  const items = [
+    [
+      "Informed consent",
+      "Voluntary participation, informed consent, and the right to withdraw without penalty.",
+    ],
+    [
+      "Confidentiality",
+      "Pseudonyms, restricted data access, and no recording of participants’ faces.",
+    ],
+    [
+      "Participant well-being",
+      "Participants could stop the activity, request hints, or limit personal disclosures.",
+    ],
+    [
+      "Compensation",
+      "Phase 1: raffle for six $10 gift cards. Phase 2: $30 gift card. Compensation was independent of performance.",
+    ],
+    [
+      "Ethical reporting",
+      "Nonjudgmental group classifications and context-sensitive interpretations.",
+    ],
+  ];
+
+  return (
+    <section
+      id="ethical-consideration"
+      style={styles.section}
+    >
+      <div style={styles.sectionIntro}>
+        <h2 style={styles.h2}>
+          Ethical Consideration
+        </h2>
+      </div>
+
+      <div style={{
+        ...styles.theoryTabsCard,
+        padding: "18px",
+        display: "grid",
+        gap: "16px",
+      }}>
+        <div style={{
+          ...methodologyGoldPanel,
+          padding: "18px",
+          textAlign: "left",
+        }}>
+          <div style={{
+            ...styles.sectionKicker,
+            color: "#d8b475",
+          }}>
+            Utah State University — IRB Approval
+          </div>
+
+          <div style={{
+            color: "#ead7a4",
+            fontSize: "2rem",
+            fontVariantNumeric: "tabular-nums",
+            marginTop: "8px",
+          }}>
+            #15967
+          </div>
+        </div>
+
+        <div style={{
+          ...methodologyPanel,
+          padding: "6px 18px",
+        }}>
+          {items.map(([title, description], index) => (
+            <div
+              key={title}
+              style={{
+                display: "grid",
+                gridTemplateColumns:
+                  "30px minmax(0, 1fr)",
+                gap: "12px",
+                padding: "14px 0",
+                borderBottom:
+                  index < items.length - 1
+                    ? "1px solid rgba(255,255,255,0.10)"
+                    : "none",
+              }}
+            >
+              <span style={{
+                color: "#d8b475",
+                fontVariantNumeric: "tabular-nums",
+              }}>
+                {String(index + 1).padStart(2, "0")}
+              </span>
+
+              <div>
+                <h3 style={{
+                  ...styles.modelTitle,
+                  color: "#ead7a4",
+                  fontSize: "1.05rem",
+                  margin: "0 0 6px",
+                  textAlign: "left",
+                }}>
+                  {title}
+                </h3>
+
+                <p style={{
+                  ...styles.findingBody,
+                  margin: 0,
+                  textAlign: "left",
+                  lineHeight: 1.45,
+                }}>
+                  {description}
+                </p>
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
+
+function ResearchBiasSection() {
+  const items = [
+    [
+      "Selection bias",
+      "Voluntary participation and purposive sampling; limited generalizability.",
+    ],
+    [
+      "Response bias",
+      "Self-report and observation effects; multiple qualitative data sources.",
+    ],
+    [
+      "Researcher bias",
+      "Inductive coding, examination of exceptions, and additional researcher analysis.",
+    ],
+    [
+      "Measurement bias",
+      "Course grades are indirect performance indicators; code frequencies are context-dependent.",
+    ],
+    [
+      "Interpretation bias",
+      "Correlation does not establish causation; conclusions remain within the available evidence.",
+    ],
+  ];
+
+  return (
+    <section
+      id="research-bias"
+      style={styles.section}
+    >
+      <div style={styles.sectionIntro}>
+        <h2 style={styles.h2}>
+          Research Bias
+        </h2>
+      </div>
+
+      <div style={{
+        ...styles.theoryTabsCard,
+        padding: "18px",
+      }}>
+        <div style={{
+          ...styles.tableWrap,
+          border: "1px solid rgba(255,255,255,0.14)",
+          borderRadius: "8px",
+          overflow: "hidden",
+        }}>
+          <table style={{
+            width: "100%",
+            borderCollapse: "collapse",
+            tableLayout: "fixed",
+          }}>
+            <colgroup>
+              <col style={{ width: "28%" }} />
+              <col style={{ width: "72%" }} />
+            </colgroup>
+
+            <thead>
+              <tr style={{
+                background: "rgba(255,255,255,0.065)",
+              }}>
+                {[
+                  "Potential bias",
+                  "Consideration and mitigation",
+                ].map(label => (
+                  <th
+                    key={label}
+                    scope="col"
+                    style={{
+                      ...styles.th,
+                      color: "#ead7a4",
+                      textAlign: "left",
+                      whiteSpace: "normal",
+                      padding: "14px 16px",
+                    }}
+                  >
+                    {label}
+                  </th>
+                ))}
+              </tr>
+            </thead>
+
+            <tbody>
+              {items.map(([title, description], index) => (
+                <tr
+                  key={title}
+                  style={{
+                    background:
+                      index % 2 === 0
+                        ? "rgba(255,255,255,0.025)"
+                        : "transparent",
+                    borderTop:
+                      "1px solid rgba(255,255,255,0.10)",
+                  }}
+                >
+                  <th scope="row" style={{
+                    ...styles.tdStrong,
+                    color: "#d8b475",
+                    textAlign: "left",
+                    verticalAlign: "top",
+                    whiteSpace: "normal",
+                    padding: "16px",
+                  }}>
+                    {title}
+                  </th>
+
+                  <td style={{
+                    ...styles.td,
+                    color: "#eee8dc",
+                    textAlign: "left",
+                    verticalAlign: "top",
+                    whiteSpace: "normal",
+                    lineHeight: 1.45,
+                    padding: "16px",
+                  }}>
+                    {description}
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+
+
+const RQ2_THEME_OVERVIEW = [
+  {
+    number: 1,
+    title: "Emotional experiences and appraisals",
+    question: "What students experience",
+  },
+  {
+    number: 2,
+    title: "Emotional and metacognitive awareness",
+    question: "What students recognize",
+  },
+  {
+    number: 3,
+    title: "Emotion regulation strategies",
+    question: "How students respond",
+  },
+  {
+    number: 4,
+    title: "Maintaining engagement and adapting approaches",
+    question: "How students continue solving problems",
+  },
+];
+
+function RQ2Introduction() {
+  return (
+    <section id="rq2" style={styles.section}>
+      <div style={styles.sectionIntro}>
+        <div style={styles.sectionKicker}>
+          RQ2 — Qualitative findings
+        </div>
+
+        <h2 style={styles.h2}>
+          Emotion regulation during problem solving
+        </h2>
+
+        <p style={styles.noteLarge}>
+          How do undergraduate engineering students with
+          differing mindfulness traits regulate their
+          emotions during problem-solving activities?
+        </p>
+      </div>
+
+      <div style={{
+        display: "grid",
+        gridTemplateColumns:
+          "repeat(auto-fit, minmax(min(100%, 180px), 1fr))",
+        gap: "24px",
+        margin: "26px 0",
+      }}>
+        {RQ2_THEME_OVERVIEW.map(theme => (
+          <div key={theme.number} style={{
+            borderTop: "1px solid rgba(201,165,106,0.4)",
+            paddingTop: "14px",
+          }}>
+            <div style={{
+              fontSize: "1.8rem",
+              color: "#c9a56a",
+              marginBottom: "8px",
+            }}>
+              {theme.number}
+            </div>
+
+            <h3 style={{
+              ...styles.modelTitle,
+              margin: "0 0 8px",
+              lineHeight: 1.3,
+            }}>
+              {theme.title}
+            </h3>
+
+            <p style={{
+              ...styles.findingBody,
+              textAlign: "left",
+            }}>
+              {theme.question}
+            </p>
+          </div>
+        ))}
+      </div>
+
+      <div style={{
+        borderTop: "1px solid rgba(255,255,255,0.12)",
+        paddingTop: "20px",
+      }}>
+        <p style={{
+          ...styles.noteLarge,
+          color: "#ead7a4",
+          fontSize: "1.15rem",
+          lineHeight: 1.5,
+        }}>
+          Students with higher and lower mindfulness traits
+          experienced similar emotions during problem solving
+          but differed in how they responded to these experiences.
+        </p>
+
+        <p style={styles.noteLarge}>
+          Participants in both groups demonstrated emotional
+          and metacognitive awareness. Those in the higher
+          mindfulness group generally applied regulation
+          strategies more deliberately and adjusted their
+          problem-solving approaches more readily when
+          encountering difficulties.
+        </p>
+      </div>
+    </section>
+  );
+}
+
+const RQ2_EMOTIONAL_QUOTES = [
+  {
+    group: "higher",
+    participant: "Ethan",
+    emotion: "Excitement",
+    quote: "It was exciting.",
+  },
+  {
+    group: "higher",
+    participant: "Oliver",
+    emotion: "Anger",
+    quote:
+      "I don’t like this one. This piece specifically is making me angry.",
+  },
+  {
+    group: "lower",
+    participant: "Paul",
+    emotion: "Frustration",
+    quote: "I’m starting to feel frustrated.",
+  },
+  {
+    group: "lower",
+    participant: "Taylor",
+    emotion: "Annoyance",
+    quote:
+      "I’m still determined to get this to finish, but this is annoying.",
+  },
+];
+
+function RQ2EmotionMatrix({ group }) {
+  const gold = "#c9a56a";
+  const boxStroke = "rgba(201,165,106,0.42)";
+  const boxFill = "rgba(201,165,106,0.06)";
+  const primaryText = "#eadfbe";
+  const secondaryText = "#b9b0a2";
+
+  const cells = [
+    {
+      x: 110,
+      y: 55,
+      lines: group === "higher"
+        ? ["Frustration", "Anger", "Anxiety"]
+        : ["Frustration", "Annoyance"],
+    },
+    {
+      x: 490,
+      y: 55,
+      lines: group === "lower"
+        ? ["Excitement"]
+        : ["Excitement", "Enjoyment"],
+    },
+    {
+      x: 110,
+      y: 190,
+      lines: [
+        "No clear evidence",
+        "e.g. boredom or hopelessness",
+      ],
+    },
+    {
+      x: 490,
+      y: 190,
+      lines: group === "lower"
+        ? ["Not identified"]
+        : ["Satisfaction", "Potentially deactivating"],
+    },
+  ];
+
+  return (
+    <svg
+      viewBox="0 0 900 330"
+      role="img"
+      aria-label="Achievement emotion matrix classified by valence and activation"
+      style={{
+        display: "block",
+        width: "100%",
+        height: "auto",
+        fontFamily: "Times New Roman, Times, serif",
+      }}
+    >
+      <text
+        x="295"
+        y="30"
+        fill="#d8d0c0"
+        fontSize="25"
+        textAnchor="middle"
+      >
+        Negative valence
+      </text>
+
+      <text
+        x="675"
+        y="30"
+        fill="#d8d0c0"
+        fontSize="25"
+        textAnchor="middle"
+      >
+        Positive valence
+      </text>
+
+      <text
+        x="57"
+        y="115"
+        transform="rotate(-90 57 115)"
+        fill={gold}
+        fontSize="25"
+        textAnchor="middle"
+      >
+        Activating
+      </text>
+
+      <text
+        x="57"
+        y="250"
+        transform="rotate(-90 57 250)"
+        fill={gold}
+        fontSize="25"
+        textAnchor="middle"
+      >
+        Deactivating
+      </text>
+
+      {cells.map(cell => {
+        const lineCount = cell.lines.length;
+        const lineStep = 28;
+        const centerY = cell.y + 60;
+
+        return (
+          <g key={`${cell.x}-${cell.y}`}>
+            <rect
+              x={cell.x}
+              y={cell.y}
+              width="365"
+              height="120"
+              rx="6"
+              fill={boxFill}
+              stroke={boxStroke}
+            />
+
+            {cell.lines.map((line, index) => {
+              const muted =
+                line === "No clear evidence" ||
+                line === "Not identified" ||
+                line.startsWith("e.g.") ||
+                line === "Potentially deactivating";
+
+              const fontSize = muted
+                ? 19
+                : 23;
+
+              return (
+                <text
+                  key={line}
+                  x={cell.x + 182.5}
+                  y={
+                    centerY +
+                    (index - (lineCount - 1) / 2) * lineStep
+                  }
+                  fill={muted ? secondaryText : primaryText}
+                  fontSize={fontSize}
+                  fontWeight={400}
+                  dominantBaseline="middle"
+                  textAnchor="middle"
+                >
+                  {line}
+                </text>
+              );
+            })}
+          </g>
+        );
+      })}
+    </svg>
+  );
+}
+
+function RQ2EmotionalExperiences() {
+  const quotes = RQ2_EMOTIONAL_QUOTES;
+
+  return (
+    <div style={{
+      ...styles.theoryTabsCard,
+      marginTop: "20px",
+    }}>
+      <div style={{
+        display: "grid",
+        gridTemplateColumns:
+          "repeat(auto-fit, minmax(min(100%, 380px), 1fr))",
+        gap: "16px",
+        padding: "16px",
+        alignItems: "stretch",
+      }}>
+        {[
+          ["higher", "Higher mindfulness", "#8fbca0"],
+          ["lower", "Lower mindfulness", "#c9a56a"],
+        ].map(([key, label, color]) => (
+          <div
+            key={key}
+            style={{
+              ...styles.theorySingleFigureFrame,
+              border: `1px solid ${color}55`,
+              borderRadius: "8px",
+              padding: "14px 6px 8px",
+              minWidth: 0,
+            }}
+          >
+            <h3 style={{
+              ...styles.modelTitle,
+              color,
+              fontSize: "1.15rem",
+              textAlign: "center",
+              margin: "4px 0 16px",
+            }}>
+              {label}
+            </h3>
+
+            <RQ2EmotionMatrix group={key} />
+          </div>
+        ))}
+      </div>
+
+      <div style={{
+        padding: "22px",
+        borderTop: "1px solid rgba(255,255,255,0.10)",
+        display: "grid",
+        gridTemplateColumns:
+          "repeat(auto-fit, minmax(min(100%, 260px), 1fr))",
+        gap: "22px 30px",
+      }}>
+        {quotes.map(item => (
+          <div key={item.participant}>
+            <div style={{
+              color: item.group === "higher"
+                ? "#8fbca0"
+                : "#c9a56a",
+              fontSize: "0.85rem",
+              marginBottom: "7px",
+            }}>
+              {item.emotion} ·
+              {" "}
+              {item.group === "higher"
+                ? "Higher mindfulness"
+                : "Lower mindfulness"}
+            </div>
+
+            <blockquote style={{
+              margin: "0 0 8px",
+              color: "#eee8dc",
+              fontSize: "1.05rem",
+              lineHeight: 1.4,
+              fontStyle: "italic",
+              textAlign: "left",
+            }}>
+              “{item.quote}”
+            </blockquote>
+
+            <div style={{
+              ...styles.note,
+              textAlign: "right",
+            }}>
+              — {item.participant}
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+}
+
+function RQ2EmotionCodeComparison() {
+  return (
+    <div style={{ margin: "24px 0" }}>
+      <h3 style={{
+        ...styles.modelTitle,
+        marginBottom: "18px",
+      }}>
+        Emotional experience codes
+      </h3>
+
+      {[
+        {
+          label: "Higher mindfulness",
+          value: 4.17,
+          color: "#63ab83",
+        },
+        {
+          label: "Lower mindfulness",
+          value: 7.50,
+          color: "#c9a56a",
+        },
+      ].map(item => (
+        <div key={item.label} style={{
+          display: "grid",
+          gridTemplateColumns:
+            "minmax(120px, 24%) minmax(0, 1fr) 58px",
+          alignItems: "center",
+          gap: "18px",
+          marginBottom: "14px",
+        }}>
+          <span style={{
+            color: "#eee8dc",
+          }}>
+            {item.label}
+          </span>
+
+          <div style={{
+            height: "22px",
+            background: "rgba(255,255,255,0.06)",
+            borderRadius: "4px",
+            overflow: "hidden",
+          }}>
+            <div style={{
+              height: "100%",
+              width: `${item.value / 7.5 * 100}%`,
+              background: item.color,
+              borderRadius: "4px",
+            }} />
+          </div>
+
+          <strong style={{
+            color: item.color,
+            textAlign: "right",
+            fontVariantNumeric: "tabular-nums",
+          }}>
+            {item.value.toFixed(2)}
+          </strong>
+        </div>
+      ))}
+
+      <p style={{
+        ...styles.methodFigureCaption,
+        margin: "8px 0 14px",
+      }}>
+        Mean emotional experience code count per participant
+      </p>
+
+      <p style={styles.noteLarge}>
+        The lower-mindfulness group had a higher mean
+        emotional experience code count, but participants
+        in this group also spent longer on the puzzle.
+        Code counts cannot establish differences in
+        emotional frequency or intensity.
+      </p>
+    </div>
+  );
+}
+
+const RQ2_APPRAISAL_EVIDENCE = {
+  control: [
+    {
+      participant: "Oliver",
+      group: "higher",
+      quote: "Now that I’m actually doing it, I don’t think I can.",
+      interpretation:
+        "Initial confidence was challenged by unexpected difficulty.",
+    },
+    {
+      participant: "Mike",
+      group: "higher",
+      quote: "My confidence started going down a little bit.",
+      interpretation:
+        "Perceived control decreased during problem solving.",
+    },
+    {
+      participant: "Alex",
+      group: "lower",
+      quote: "I’m not good at the square.",
+      interpretation:
+        "Difficulty accompanied a negative evaluation of personal ability.",
+    },
+    {
+      participant: "Taylor",
+      group: "lower",
+      quote:
+        "I feel like there’s not enough surface area here for a perfect square.",
+      interpretation:
+        "Uncertainty about whether the task could be completed.",
+    },
+  ],
+  value: [
+    {
+      participant: "Hannah",
+      group: "higher",
+      quote:
+        "I mean, when I finished it, I was like, oh, that was fun. I enjoyed doing that.",
+      interpretation:
+        "Enjoyment of the activity itself reflects intrinsic value.",
+    },
+    {
+      participant: "Alex",
+      group: "lower",
+      quote:
+        "I feel a little bit more confused. I was so close at one time, and I was hoping to beat the record.",
+      interpretation:
+        "Successful performance was connected to a personal time goal.",
+    },
+    {
+      participant: "Taylor",
+      group: "lower",
+      quote:
+        "I’m a perfectionist. And something I am trying to take control over is allowing myself to not get something right.",
+      interpretation:
+        "Importance of correct performance and reconsideration of personal expectations.",
+    },
+  ],
+};
+
+function RQ2AppraisalViewer() {
+  const [active, setActive] = useState("control");
+
+  const evidence = RQ2_APPRAISAL_EVIDENCE[active];
+
+  return (
+    <div style={{ marginTop: "24px" }}>
+      <h3 style={{
+        ...styles.modelTitle,
+        marginBottom: "14px",
+      }}>
+        Control and value appraisals
+      </h3>
+
+      <div style={{
+        display: "flex",
+        gap: "10px",
+        flexWrap: "wrap",
+        marginBottom: "18px",
+      }}>
+        {[
+          ["control", "Perceived control"],
+          ["value", "Task value"],
+        ].map(([key, label]) => (
+          <button
+            key={key}
+            type="button"
+            aria-pressed={active === key}
+            onClick={() => setActive(key)}
+            style={{
+              ...styles.theoryTabButton,
+              ...studyGlassButton(active === key),
+            }}
+          >
+            {label}
+          </button>
+        ))}
+      </div>
+
+      <p style={styles.noteLarge}>
+        {active === "control"
+          ? "Perceived control concerns students’ beliefs about their ability to influence the activity and achieve the desired outcome."
+          : "Subjective value concerns the importance, desirability, or enjoyment students assign to an activity or its outcome."}
+      </p>
+
+      <div style={{
+        display: "grid",
+        gridTemplateColumns:
+          "repeat(auto-fit, minmax(min(100%, 280px), 1fr))",
+        gap: "20px 30px",
+        marginTop: "20px",
+      }}>
+        {evidence.map(item => (
+          <div key={item.participant} style={{
+            borderTop: "1px solid rgba(255,255,255,0.12)",
+            paddingTop: "14px",
+          }}>
+            <div style={{
+              color: item.group === "higher"
+                ? "#8fbca0"
+                : "#c9a56a",
+              marginBottom: "10px",
+              fontSize: "0.9rem",
+            }}>
+              {item.participant} —
+              {" "}
+              {item.group === "higher"
+                ? "Higher mindfulness"
+                : "Lower mindfulness"}
+            </div>
+
+            <blockquote style={{
+              color: "#eee8dc",
+              margin: "0 0 12px",
+              lineHeight: 1.45,
+              fontStyle: "italic",
+              textAlign: "left",
+            }}>
+              “{item.quote}”
+            </blockquote>
+
+            <p style={{
+              ...styles.findingBody,
+              textAlign: "left",
+              color: "#bfb6a5",
+              fontSize: "0.9rem",
+            }}>
+              {item.interpretation}
+            </p>
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+}
+
+function RQ2ThemeOne() {
+  return (
+    <section id="rq2-theme-1" style={styles.section}>
+      <div style={styles.sectionIntro}>
+        <div style={styles.sectionKicker}>
+          Theme 1
+        </div>
+
+        <h2 style={styles.h2}>
+          Emotional experiences and appraisals
+          during problem solving
+        </h2>
+
+        <p style={styles.noteLarge}>
+          Participants in both mindfulness groups
+          experienced positive and negative emotions.
+          Their experiences were associated with perceived
+          task difficulty, personal ability, progress,
+          and the value assigned to successful performance.
+        </p>
+      </div>
+
+      <h3 style={styles.modelTitle}>
+        Emotional experiences across mindfulness groups
+      </h3>
+
+      <p style={styles.noteLarge}>
+        Control-Value Theory classifies achievement
+        emotions according to valence, activation,
+        and object focus.
+      </p>
+
+      <RQ2EmotionalExperiences />
+
+      <RQ2EmotionCodeComparison />
+
+      <ResearchIntegrityDivider />
+
+      <RQ2AppraisalViewer />
+
+      <ResearchIntegrityDivider />
+
+      <div style={{
+        display: "grid",
+        gridTemplateColumns:
+          "repeat(auto-fit, minmax(min(100%, 260px), 1fr))",
+        gap: "28px",
+      }}>
+        <div>
+          <ResearchIntegrityHeading>
+            Activity-related emotions
+          </ResearchIntegrityHeading>
+
+          <p style={{
+            ...styles.findingBody,
+            textAlign: "left",
+          }}>
+            Emotions associated with the ongoing
+            problem-solving activity, such as enjoyment
+            of the puzzle or frustration with an
+            unsuccessful attempt.
+          </p>
+        </div>
+
+        <div>
+          <ResearchIntegrityHeading>
+            Outcome-related emotions
+          </ResearchIntegrityHeading>
+
+          <p style={{
+            ...styles.findingBody,
+            textAlign: "left",
+          }}>
+            Emotions associated with anticipated or
+            experienced success and failure, such as
+            excitement upon completion or concerns
+            about achieving a desired outcome.
+          </p>
+        </div>
+      </div>
+
+      <ResearchIntegrityDivider />
+
+      <ResearchIntegrityHeading>
+        Confusion and other cognitive states
+      </ResearchIntegrityHeading>
+
+      <p style={styles.noteLarge}>
+        Confusion, doubt, distraction, mental tiredness,
+        and physical discomfort were also identified.
+        These were examined separately from achievement
+        emotions. Confusion may function as an epistemic
+        emotion arising from difficulty understanding
+        or resolving a problem.
+      </p>
+
+      <div style={{
+        borderTop: "1px solid rgba(201,165,106,0.35)",
+        paddingTop: "18px",
+        marginTop: "22px",
+      }}>
+        <div style={{
+          ...styles.sectionKicker,
+          marginBottom: "10px",
+        }}>
+          Key finding
+        </div>
+
+        <p style={{
+          ...styles.noteLarge,
+          color: "#ead7a4",
+          fontSize: "1.1rem",
+          marginBottom: 0,
+        }}>
+          The distinction between the mindfulness groups
+          became more apparent in how participants responded
+          to and regulated their emotional experiences,
+          rather than simply whether they experienced
+          positive or negative emotions.
+        </p>
+      </div>
+    </section>
+  );
+}
+
+
+
+const RQ2_AWARENESS_PARTICIPANTS = [
+  {
+    name: "Ethan",
+    group: "higher",
+    awareness:
+      "Recognition of emotions and their underlying reasons.",
+    response:
+      "Talking about feelings with trusted individuals.",
+    quote:
+      "it’s easy for me to just list all the things I’m feeling and why.",
+  },
+  {
+    name: "Oliver",
+    group: "higher",
+    awareness:
+      "Recognition of frustration associated with a particular puzzle piece.",
+    response:
+      "Redirecting attention to other pieces and returning later.",
+    quote:
+      "When I got frustrated with a specific piece, I would just put it to the side and play around with the other pieces and then come back to the other piece again to see if I could fit it back in.",
+  },
+  {
+    name: "Hannah",
+    group: "higher",
+    awareness:
+      "Recognition of excessive focus, distraction, and difficulties maintaining a train of thought.",
+    response:
+      "Redirecting attention and temporarily skipping difficult examination questions.",
+    quote:
+      "My brain is trying to take me back to the old triangle.",
+  },
+  {
+    name: "Mike",
+    group: "higher",
+    awareness:
+      "Recognition of decreasing confidence, stress, and the influence of academic workload.",
+    response:
+      "Pausing, breathing, and reconsidering difficulty.",
+    quote:
+      "So whenever I get stressed, I just pause for a second and take a breath.",
+  },
+  {
+    name: "Patrick",
+    group: "higher",
+    awareness:
+      "Recognition of frustration and difficulties associated with excessive focus.",
+    response:
+      "Breathing, temporarily disengaging, and reconsidering the importance of the problem.",
+    quote:
+      "I think it’s important to take a step back and take a breath and be like, this problem is not going to be the life or death of me.",
+  },
+  {
+    name: "Jerry",
+    group: "higher",
+    awareness:
+      "Recognition of distracting academic concerns and the influence of emotional well-being.",
+    response:
+      "Redirecting attention and reconsidering the immediate relevance of concerns.",
+    quote:
+      "I’m worried about statics but that’s not important right now. I’ll be able to shut that off.",
+  },
+  {
+    name: "Paul",
+    group: "lower",
+    awareness:
+      "Recognition of frustration, mental tiredness, and difficulty generating new approaches.",
+    response:
+      "Attempting to prevent emotions from interfering while continuing to work.",
+    quote:
+      "I guess my brain is struggling to think of new things. It’s getting a little tired.",
+  },
+  {
+    name: "Sarah",
+    group: "lower",
+    awareness:
+      "Recognition of distraction, repetitive thinking, and unnecessary changes in approach.",
+    response:
+      "Continued attempts; humor as a possible regulatory response.",
+    quote:
+      "I just keep trying the same thing over and over again.",
+  },
+  {
+    name: "Taylor",
+    group: "lower",
+    awareness:
+      "Recognition of mental effort, physical discomfort, repetitive thinking, and perfectionism.",
+    response:
+      "Attempting to accept imperfection; breathing and prayer.",
+    quote:
+      "I’m a perfectionist. And something I am trying to take control over is allowing myself to not get something right.",
+  },
+  {
+    name: "Alex",
+    group: "lower",
+    awareness:
+      "Recognition of excessive focus, repetitive thinking, and difficulties making progress.",
+    response:
+      "Humor and possible attentional or cognitive regulation.",
+    quote:
+      "I get a little bit too focused on a task that I don’t sit back and see the whole picture together.",
+  },
+];
+
+function rq2GroupColor(group) {
+  return group === "higher"
+    ? "#8fbca0"
+    : "#c9a56a";
+}
+
+function rq2GroupLabel(group) {
+  return group === "higher"
+    ? "Higher mindfulness"
+    : "Lower mindfulness";
+}
+
+function RQ2ParticipantQuote({
+  name,
+  group,
+  quote,
+  description,
+}) {
+  return (
+    <div style={{
+      borderTop: "1px solid rgba(255,255,255,0.12)",
+      paddingTop: "14px",
+      minWidth: 0,
+    }}>
+      <div style={{
+        color: rq2GroupColor(group),
+        fontSize: "0.9rem",
+        marginBottom: "10px",
+      }}>
+        {name} — {rq2GroupLabel(group)}
+      </div>
+
+      <blockquote style={{
+        color: "#eee8dc",
+        margin: "0 0 12px",
+        fontSize: "1.05rem",
+        fontStyle: "italic",
+        lineHeight: 1.45,
+        textAlign: "left",
+      }}>
+        “{quote}”
+      </blockquote>
+
+      {description ? (
+        <p style={{
+          ...styles.findingBody,
+          textAlign: "left",
+          color: "#bfb6a5",
+          fontSize: "0.9rem",
+          marginBottom: 0,
+        }}>
+          {description}
+        </p>
+      ) : null}
+    </div>
+  );
+}
+
+function RQ2KeyFinding({ children }) {
+  return (
+    <div style={{
+      borderTop: "1px solid rgba(201,165,106,0.35)",
+      paddingTop: "18px",
+      marginTop: "24px",
+    }}>
+      <div style={{
+        ...styles.sectionKicker,
+        marginBottom: "10px",
+      }}>
+        Key finding
+      </div>
+
+      <p style={{
+        ...styles.noteLarge,
+        color: "#ead7a4",
+        fontSize: "1.1rem",
+        marginBottom: 0,
+      }}>
+        {children}
+      </p>
+    </div>
+  );
+}
+
+function RQ2AwarenessViewer() {
+  const groups = [
+    {
+      label: "Higher mindfulness",
+      color: "#8fbca0",
+      participants: [
+        [
+          "Ethan",
+          "Emotions and their underlying reasons.",
+          "Talking about feelings with trusted individuals.",
+        ],
+        [
+          "Oliver",
+          "Frustration with a particular puzzle piece.",
+          "Redirecting attention and returning to the piece later.",
+        ],
+        [
+          "Hannah",
+          "Excessive focus, distraction, and losing a train of thought.",
+          "Redirecting attention and temporarily skipping difficult questions.",
+        ],
+        [
+          "Mike",
+          "Decreasing confidence, stress, and academic workload.",
+          "Pausing, breathing, and reconsidering difficulty.",
+        ],
+        [
+          "Patrick",
+          "Frustration and difficulties associated with excessive focus.",
+          "Breathing, disengaging temporarily, and reconsidering the importance of the problem.",
+        ],
+        [
+          "Jerry",
+          "Distracting academic concerns and emotional well-being.",
+          "Redirecting attention and reconsidering the relevance of concerns.",
+        ],
+      ],
+      quotes: [
+        {
+          name: "Mike",
+          text:
+            "So whenever I get stressed, I just pause for a second and take a breath.",
+        },
+        {
+          name: "Hannah",
+          text:
+            "That is why I’m confusing myself, because I’m focusing too much on that.",
+        },
+      ],
+    },
+    {
+      label: "Lower mindfulness",
+      color: "#c9a56a",
+      participants: [
+        [
+          "Paul",
+          "Frustration, mental tiredness, and difficulty generating new approaches.",
+          "Attempting to prevent emotions from interfering while continuing to work.",
+        ],
+        [
+          "Sarah",
+          "Distraction, repetitive thinking, and unnecessary strategy changes.",
+          "Continued attempts; humor as a possible regulatory response.",
+        ],
+        [
+          "Taylor",
+          "Mental effort, physical discomfort, repetitive thinking, and perfectionism.",
+          "Attempting to accept imperfection; breathing and prayer.",
+        ],
+        [
+          "Alex",
+          "Excessive focus, repetitive thinking, and difficulty making progress.",
+          "Humor and possible attentional or cognitive regulation.",
+        ],
+      ],
+      quotes: [
+        {
+          name: "Sarah",
+          text:
+            "I just keep trying the same thing over and over again",
+        },
+        {
+          name: "Taylor",
+          text:
+            "I just stop and breath.",
+        },
+      ],
+    },
+  ];
+
+  return (
+    <div style={{
+      ...styles.theoryTabsCard,
+      padding: "18px",
+      marginTop: "20px",
+    }}>
+      <h3 style={{
+        ...styles.theoryFeatureTitle,
+        margin: "0 0 22px",
+      }}>
+        From awareness to regulatory action
+      </h3>
+
+      <div style={{
+        display: "grid",
+        gridTemplateColumns:
+          "repeat(auto-fit, minmax(min(100%, 390px), 1fr))",
+        gap: "18px",
+        alignItems: "start",
+      }}>
+        {groups.map(group => (
+          <div
+            key={group.label}
+            style={{
+              minWidth: 0,
+            }}
+          >
+            <h3 style={{
+              ...styles.modelTitle,
+              color: group.color,
+              textAlign: "center",
+              fontSize: "1.15rem",
+              margin: "0 0 14px",
+            }}>
+              {group.label}
+            </h3>
+
+            <div style={{
+              border: `1px solid ${group.color}45`,
+              borderRadius: "8px",
+              overflow: "hidden",
+            }}>
+              <table style={{
+                width: "100%",
+                tableLayout: "fixed",
+                borderCollapse: "collapse",
+              }}>
+                <colgroup>
+                  <col style={{ width: "19%" }} />
+                  <col style={{ width: "39%" }} />
+                  <col style={{ width: "42%" }} />
+                </colgroup>
+
+                <thead>
+                  <tr style={{
+                    background: `${group.color}12`,
+                  }}>
+                    {[
+                      "Participant",
+                      "Awareness identified",
+                      "Regulatory response",
+                    ].map(label => (
+                      <th
+                        key={label}
+                        scope="col"
+                        style={{
+                          color: "#ead7a4",
+                          fontWeight: 500,
+                          fontSize: "0.88rem",
+                          textAlign: "left",
+                          verticalAlign: "top",
+                          padding: "12px 8px",
+                          overflowWrap: "break-word",
+                          lineHeight: 1.35,
+                        }}
+                      >
+                        {label}
+                      </th>
+                    ))}
+                  </tr>
+                </thead>
+
+                <tbody>
+                  {group.participants.map(
+                    ([name, awareness, response], index) => (
+                      <tr
+                        key={name}
+                        style={{
+                          background: index % 2 === 0
+                            ? "rgba(255,255,255,0.025)"
+                            : "transparent",
+                          borderTop:
+                            "1px solid rgba(255,255,255,0.10)",
+                        }}
+                      >
+                        <th
+                          scope="row"
+                          style={{
+                            color: group.color,
+                            fontSize: "0.92rem",
+                            fontWeight: 500,
+                            textAlign: "left",
+                            verticalAlign: "top",
+                            padding: "14px 8px",
+                            overflowWrap: "break-word",
+                          }}
+                        >
+                          {name}
+                        </th>
+
+                        {[awareness, response].map(
+                          (content, column) => (
+                            <td
+                              key={column}
+                              style={{
+                                ...styles.findingBody,
+                                fontSize: "0.88rem",
+                                textAlign: "left",
+                                verticalAlign: "top",
+                                whiteSpace: "normal",
+                                overflowWrap: "break-word",
+                                lineHeight: 1.45,
+                                padding: "14px 8px",
+                              }}
+                            >
+                              {content}
+                            </td>
+                          )
+                        )}
+                      </tr>
+                    )
+                  )}
+                </tbody>
+              </table>
+            </div>
+          </div>
+        ))}
+      </div>
+
+      <div style={{
+        marginTop: "24px",
+        paddingTop: "20px",
+        borderTop:
+          "1px solid rgba(255,255,255,0.12)",
+      }}>
+        <h3 style={{
+          ...styles.modelTitle,
+          color: "#ead7a4",
+          margin: "0 0 16px",
+          fontSize: "1.05rem",
+        }}>
+          Representative participant quotations
+        </h3>
+
+        <div style={{
+          display: "grid",
+          gridTemplateColumns:
+            "repeat(auto-fit, minmax(min(100%, 300px), 1fr))",
+          gap: "18px",
+          alignItems: "stretch",
+        }}>
+          {groups.map(group => (
+            <div
+              key={group.label}
+              style={{
+                ...methodologyPanel,
+                padding: "16px",
+                borderTop: `2px solid ${group.color}`,
+                display: "grid",
+                alignContent: "start",
+                gap: "18px",
+              }}
+            >
+              <div style={{
+                color: group.color,
+                fontSize: "1rem",
+              }}>
+                {group.label}
+              </div>
+
+              {group.quotes.map(item => (
+                <div key={item.name}>
+                  <blockquote style={{
+                    margin: "0 0 8px",
+                    paddingLeft: "12px",
+                    borderLeft:
+                      `2px solid ${group.color}80`,
+                    color: "#eee8dc",
+                    fontSize: "0.95rem",
+                    fontStyle: "italic",
+                    lineHeight: 1.45,
+                    textAlign: "left",
+                  }}>
+                    “{item.text}”
+                  </blockquote>
+
+                  <div style={{
+                    color: group.color,
+                    fontSize: "0.85rem",
+                    textAlign: "right",
+                  }}>
+                    — {item.name}
+                  </div>
+                </div>
+              ))}
+            </div>
+          ))}
+        </div>
+      </div>
+
+      <div style={{
+        ...methodologyGoldPanel,
+        padding: "14px 18px",
+        marginTop: "20px",
+      }}>
+        <p style={{
+          ...styles.findingBody,
+          textAlign: "left",
+          margin: 0,
+        }}>
+          Both groups demonstrated emotional and
+          metacognitive awareness. Differences emerged
+          in how participants translated that awareness
+          into regulatory action.
+        </p>
+      </div>
+    </div>
+  );
+}
+
+function RQ2ThemeTwo() {
+  return (
+    <section id="rq2-theme-2" style={styles.section}>
+      <div style={styles.sectionIntro}>
+        <div style={styles.sectionKicker}>
+          Theme 2
+        </div>
+
+        <h2 style={styles.h2}>
+          Emotional and metacognitive awareness
+          as a basis for emotion regulation
+        </h2>
+
+        <p style={styles.noteLarge}>
+          Participants in both mindfulness groups
+          recognized their emotional and cognitive states,
+          changes in confidence, difficulties maintaining
+          attention, and repetitive thinking patterns.
+          Differences emerged in how participants interpreted
+          these experiences and used their awareness
+          to guide subsequent actions.
+        </p>
+      </div>
+
+      <div style={{
+        display: "grid",
+        gridTemplateColumns:
+          "repeat(auto-fit, minmax(min(100%, 260px), 1fr))",
+        gap: "28px",
+      }}>
+        <div>
+          <ResearchIntegrityHeading>
+            Emotional awareness
+          </ResearchIntegrityHeading>
+
+          <p style={{
+            ...styles.findingBody,
+            textAlign: "left",
+          }}>
+            Recognizing emotional experiences,
+            their possible sources, and their
+            influence on problem solving.
+          </p>
+        </div>
+
+        <div>
+          <ResearchIntegrityHeading>
+            Metacognitive awareness
+          </ResearchIntegrityHeading>
+
+          <p style={{
+            ...styles.findingBody,
+            textAlign: "left",
+          }}>
+            Recognizing and reflecting on thinking
+            processes, attentional difficulties,
+            and potentially unproductive strategies.
+          </p>
+        </div>
+      </div>
+
+      <RQ2AwarenessViewer />
+
+      <ResearchIntegrityDivider />
+
+      <ResearchIntegrityHeading>
+        Awareness, acceptance, and self-judgment
+      </ResearchIntegrityHeading>
+
+      <p style={styles.noteLarge}>
+        Recognizing a difficulty does not necessarily
+        require negatively judging the experience or
+        one's own ability. Some participants considered
+        contextual explanations and alternative responses,
+        while others expressed awareness through negative
+        evaluations of personal performance.
+      </p>
+
+      <div style={{
+        display: "grid",
+        gridTemplateColumns:
+          "repeat(auto-fit, minmax(min(100%, 260px), 1fr))",
+        gap: "24px 32px",
+        marginTop: "20px",
+      }}>
+        <RQ2ParticipantQuote
+          name="Mike"
+          group="higher"
+          quote="I feel like I’ve been working so hard on finals that this is a lot harder than it would normally be."
+          description="Considering temporary circumstances as a possible explanation for difficulty."
+        />
+
+        <RQ2ParticipantQuote
+          name="Sarah"
+          group="lower"
+          quote="I sucked."
+          description="Evaluating overall performance rather than identifying a specific source of difficulty."
+        />
+
+        <RQ2ParticipantQuote
+          name="Oliver"
+          group="higher"
+          quote="Now that I’m actually doing it, I don’t think I can."
+          description="Negative evaluations of personal ability were also present among participants with higher mindfulness traits."
+        />
+
+        <RQ2ParticipantQuote
+          name="Taylor"
+          group="lower"
+          quote="I’m a perfectionist. And something I am trying to take control over is allowing myself to not get something right."
+          description="An attempt to reconsider self-judgment and accept imperfect performance."
+        />
+      </div>
+
+      <RQ2KeyFinding>
+        Emotional and metacognitive awareness were
+        present in both groups. The more noticeable
+        distinction concerned how participants acted
+        upon that awareness, rather than awareness itself.
+      </RQ2KeyFinding>
+    </section>
+  );
+}
+
+const RQ2_REGULATION_STRATEGIES = [
+  {
+    key: "attention",
+    title: "Attentional deployment",
+    shortTitle: "Attention",
+    definition:
+      "Directing attention toward or away from aspects of a situation to influence emotional experiences.",
+    higher:
+      "Temporarily shifting attention away from frustrating problems or puzzle pieces; prioritizing manageable examination questions; disengaging from distracting thoughts.",
+    lower:
+      "Recognizing the need to change attentional focus and attempting to explore alternative approaches, with difficulties disengaging from repetitive thinking in several cases.",
+    evidence: [
+      {
+        name: "Oliver",
+        group: "higher",
+        quote:
+          "When I get frustrated with my homework, I will often just switch which class I’m working on. And then I’ll come back to the other class.",
+        description:
+          "Redirecting attention while maintaining engagement with academic work.",
+      },
+      {
+        name: "Hannah",
+        group: "higher",
+        quote:
+          "it just gives me peace of mind knowing that I’m not wasting all my time.",
+        description:
+          "Temporarily skipping difficult examination questions to manage time-related concerns.",
+      },
+      {
+        name: "Taylor",
+        group: "lower",
+        quote:
+          "That’s one thing you don’t want to get stuck is on the same train of thought the whole way around.",
+        description:
+          "Recognizing the importance of attentional flexibility.",
+      },
+      {
+        name: "Sarah",
+        group: "lower",
+        quote:
+          "I just keep trying the same thing over and over again.",
+        description:
+          "Awareness of repetitive thinking without an immediate change in attentional focus.",
+      },
+    ],
+    caution:
+      "Attentional fixation was also identified among higher-mindfulness participants. The distinction concerned how explicitly participants described strategies for disengaging from it.",
+  },
+  {
+    key: "cognitive",
+    title: "Cognitive change",
+    shortTitle: "Cognitive change",
+    definition:
+      "Modifying the interpretation of a situation to influence its emotional significance.",
+    higher:
+      "Reconsidering the significance of a problem; considering alternative explanations for difficulty; reevaluating the relevance of distracting concerns.",
+    lower:
+      "Attempts to accept mistakes and imperfect performance, alongside negative evaluations of progress and personal ability.",
+    evidence: [
+      {
+        name: "Patrick",
+        group: "higher",
+        quote:
+          "I think it’s important to take a step back and take a breath and be like, this problem is not going to be the life or death of me.",
+        description:
+          "Reconsidering the emotional significance and consequences of a difficult problem.",
+      },
+      {
+        name: "Mike",
+        group: "higher",
+        quote:
+          "I feel like I’ve been working so hard on finals that this is a lot harder than it would normally be.",
+        description:
+          "Contextual interpretation of difficulty that may provide a basis for cognitive change.",
+      },
+      {
+        name: "Taylor",
+        group: "lower",
+        quote:
+          "I’m a perfectionist. And something I am trying to take control over is allowing myself to not get something right.",
+        description:
+          "Reconsidering the meaning of mistakes and imperfect performance.",
+      },
+      {
+        name: "Alex",
+        group: "lower",
+        quote:
+          "I’m not good at square.",
+        description:
+          "An example of interpreting difficulty through a negative evaluation of personal ability.",
+      },
+    ],
+    caution:
+      "Cognitive change was present across both mindfulness groups. A contextual interpretation is not automatically evidence of deliberate emotional reappraisal.",
+  },
+  {
+    key: "response",
+    title: "Response modulation",
+    shortTitle: "Response",
+    definition:
+      "Influencing experiential, physiological, or behavioral components of an emotional response after it has emerged.",
+    higher:
+      "Controlled breathing, calming practices, and emotional expression through interpersonal support.",
+    lower:
+      "Controlled breathing, calming practices, humor as a possible regulatory response, and attempts to continue working despite emotional discomfort.",
+    evidence: [
+      {
+        name: "Mike",
+        group: "higher",
+        quote:
+          "Whenever I get stressed, I just pause for a second and take a breath.",
+        description:
+          "Controlled breathing as a reported approach to managing stress.",
+      },
+      {
+        name: "Patrick",
+        group: "higher",
+        quote:
+          "just sitting there and taking that breath and then letting the frustration go. And you can enter the program again with a clear mind.",
+        description:
+          "Breathing combined with temporary disengagement and returning to the problem.",
+      },
+      {
+        name: "Ethan",
+        group: "higher",
+        quote:
+          "I will talk to my wife, or I used to talk to my mom before I got married. And that helps a lot.",
+        description:
+          "Emotional expression through interpersonal support; the specific regulatory mechanism was not established.",
+      },
+      {
+        name: "Taylor",
+        group: "lower",
+        quote: null,
+        description:
+          "Reported using breathing and prayer to manage emotional experiences in academic contexts.",
+      },
+    ],
+    caution:
+      "Humor alone does not establish a regulatory function. Continuing to work despite frustration is not sufficient evidence of emotional suppression.",
+  },
+];
+
+function RQ2RegulationProcessDiagram({ selected }) {
+  const stages = [
+    {
+      key: "selection",
+      lines: ["Situation", "selection"],
+    },
+    {
+      key: "modification",
+      lines: ["Situation", "modification"],
+    },
+    {
+      key: "attention",
+      lines: ["Attentional", "deployment"],
+    },
+    {
+      key: "cognitive",
+      lines: ["Cognitive", "change"],
+    },
+    {
+      key: "response",
+      lines: ["Response", "modulation"],
+    },
+  ];
+
+  return (
+    <svg
+      viewBox="0 0 1000 185"
+      role="img"
+      aria-label="Gross process model, highlighting the three principal strategy families examined in the qualitative analysis"
+      style={{
+        display: "block",
+        width: "100%",
+        height: "auto",
+        fontFamily: "Times New Roman, Times, serif",
+      }}
+    >
+      <defs>
+        <marker
+          id="rq2-strategy-arrow"
+          viewBox="0 0 10 10"
+          refX="9"
+          refY="5"
+          markerWidth="6"
+          markerHeight="6"
+          orient="auto"
+        >
+          <path
+            d="M0 0 L10 5 L0 10 Z"
+            fill="#a79573"
+          />
+        </marker>
+      </defs>
+
+      {stages.map((stage, index) => {
+        const x = 10 + index * 200;
+        const limited = index < 2;
+        const active = stage.key === selected;
+
+        return (
+          <g key={stage.key}>
+            <rect
+              x={x}
+              y="25"
+              width="180"
+              height="96"
+              rx="6"
+              fill={active
+                ? "rgba(201,165,106,0.20)"
+                : "rgba(255,255,255,0.035)"}
+              stroke={active
+                ? "#ead7a4"
+                : limited
+                  ? "#505050"
+                  : "#887550"}
+              strokeWidth={active ? 2 : 1}
+            />
+
+            {stage.lines.map((line, row) => (
+              <text
+                key={line}
+                x={x + 90}
+                y={65 + row * 27}
+                fontSize="21"
+                fill={limited
+                  ? "#96928a"
+                  : "#eee8dc"}
+                textAnchor="middle"
+              >
+                {line}
+              </text>
+            ))}
+
+            {index < 4 ? (
+              <path
+                d={`M${x + 182} 73 H${x + 198}`}
+                stroke="#a79573"
+                strokeWidth="1.5"
+                markerEnd="url(#rq2-strategy-arrow)"
+              />
+            ) : null}
+          </g>
+        );
+      })}
+
+      <path
+        d="M10 139 V147 H390 V139"
+        fill="none"
+        stroke="#6d6961"
+      />
+
+      <path
+        d="M410 139 V147 H990 V139"
+        fill="none"
+        stroke="#c9a56a"
+      />
+
+      <text
+        x="200"
+        y="171"
+        fill="#a9a49a"
+        fontSize="17"
+        textAnchor="middle"
+      >
+        Limited by task design
+      </text>
+
+      <text
+        x="700"
+        y="171"
+        fill="#ead7a4"
+        fontSize="17"
+        textAnchor="middle"
+      >
+        Principal analytical focus
+      </text>
+    </svg>
+  );
+}
+
+function RQ2RegulationViewer() {
+  const [selected, setSelected] = useState("attention");
+
+  const strategy =
+    RQ2_REGULATION_STRATEGIES.find(
+      item => item.key === selected
+    );
+
+  return (
+    <div style={{
+      ...styles.theoryTabsCard,
+      padding: "22px",
+      marginTop: "20px",
+    }}>
+      <RQ2RegulationProcessDiagram
+        selected={selected}
+      />
+
+      <div style={{
+        display: "flex",
+        justifyContent: "center",
+        flexWrap: "wrap",
+        gap: "8px",
+        margin: "18px 0 22px",
+      }}>
+        {RQ2_REGULATION_STRATEGIES.map(item => (
+          <button
+            key={item.key}
+            type="button"
+            aria-pressed={selected === item.key}
+            onClick={() => setSelected(item.key)}
+            style={{
+              ...styles.theoryTabButton,
+              ...studyGlassButton(
+                selected === item.key
+              ),
+            }}
+          >
+            {item.title}
+          </button>
+        ))}
+      </div>
+
+      <div style={{
+        borderTop: "1px solid rgba(255,255,255,0.12)",
+        paddingTop: "20px",
+      }}>
+        <h3 style={{
+          ...styles.modelTitle,
+          color: "#ead7a4",
+          margin: "0 0 10px",
+        }}>
+          {strategy.title}
+        </h3>
+
+        <p style={styles.noteLarge}>
+          {strategy.definition}
+        </p>
+
+        <div style={{
+          display: "grid",
+          gridTemplateColumns:
+            "repeat(auto-fit, minmax(min(100%, 260px), 1fr))",
+          gap: "24px 36px",
+          margin: "20px 0 24px",
+        }}>
+          {["higher", "lower"].map(group => (
+            <div key={group}>
+              <h3 style={{
+                ...styles.modelTitle,
+                color: rq2GroupColor(group),
+                margin: "0 0 10px",
+              }}>
+                {rq2GroupLabel(group)}
+              </h3>
+
+              <p style={{
+                ...styles.findingBody,
+                textAlign: "left",
+                marginBottom: 0,
+              }}>
+                {strategy[group]}
+              </p>
+            </div>
+          ))}
+        </div>
+
+        <div style={{
+          display: "grid",
+          gridTemplateColumns:
+            "repeat(auto-fit, minmax(min(100%, 280px), 1fr))",
+          gap: "24px 32px",
+        }}>
+          {strategy.evidence.map(item =>
+            item.quote ? (
+              <RQ2ParticipantQuote
+                key={item.name}
+                {...item}
+              />
+            ) : (
+              <div
+                key={item.name}
+                style={{
+                  borderTop:
+                    "1px solid rgba(255,255,255,0.12)",
+                  paddingTop: "14px",
+                }}
+              >
+                <div style={{
+                  color: rq2GroupColor(item.group),
+                  marginBottom: "10px",
+                  fontSize: "0.9rem",
+                }}>
+                  {item.name} — {rq2GroupLabel(item.group)}
+                </div>
+
+                <p style={{
+                  ...styles.findingBody,
+                  textAlign: "left",
+                }}>
+                  {item.description}
+                </p>
+              </div>
+            )
+          )}
+        </div>
+
+        <p style={{
+          ...styles.noteLarge,
+          borderTop:
+            "1px solid rgba(255,255,255,0.12)",
+          paddingTop: "18px",
+          marginTop: "24px",
+          marginBottom: 0,
+          fontStyle: "italic",
+          color: "#bfb6a5",
+        }}>
+          {strategy.caution}
+        </p>
+
+        <p style={{
+          ...styles.methodFigureCaption,
+          marginTop: "14px",
+          textAlign: "right",
+        }}>
+          Adapted from dissertation Table 15
+          and associated participant accounts.
+        </p>
+      </div>
+    </div>
+  );
+}
+
+function RQ2CombinedStrategies() {
+  const stages = [
+    {
+      title: "Recognize frustration",
+      description:
+        "Identify the emotional and cognitive difficulty.",
+      color: "#c9a56a",
+    },
+    {
+      title: "Pause and breathe",
+      description:
+        "Address the immediate emotional response.",
+      color: "#8cb6c8",
+    },
+    {
+      title: "Reconsider difficulty",
+      description:
+        "Reevaluate the significance of the problem.",
+      color: "#b1a1c9",
+    },
+    {
+      title: "Return with renewed attention",
+      description:
+        "Reengage with the problem from a different perspective.",
+      color: "#8fbca0",
+    },
+  ];
+
+  return (
+    <div style={{ marginTop: "22px" }}>
+      <ResearchIntegrityHeading>
+        Combining regulatory strategies
+      </ResearchIntegrityHeading>
+
+      <div style={{
+        display: "grid",
+        gridTemplateColumns:
+          "repeat(auto-fit, minmax(min(100%, 170px), 1fr))",
+        gap: "18px",
+        margin: "20px 0",
+      }}>
+        {stages.map((stage, index) => (
+          <div key={stage.title} style={{
+            borderTop: `2px solid ${stage.color}`,
+            paddingTop: "12px",
+            minWidth: 0,
+          }}>
+            <div style={{
+              color: stage.color,
+              fontSize: "1.5rem",
+              marginBottom: "10px",
+            }}>
+              {index + 1}
+            </div>
+
+            <h3 style={{
+              ...styles.modelTitle,
+              margin: "0 0 10px",
+            }}>
+              {stage.title}
+            </h3>
+
+            <p style={{
+              ...styles.findingBody,
+              textAlign: "left",
+              margin: 0,
+            }}>
+              {stage.description}
+            </p>
+          </div>
+        ))}
+      </div>
+
+      <p style={styles.noteLarge}>
+        Patrick's account illustrates how response
+        modulation, attentional deployment, and cognitive
+        change may operate together within a single
+        problem-solving experience.
+      </p>
+
+      <p style={styles.noteLarge}>
+        Participants with lower mindfulness traits
+        also described deliberate regulatory efforts,
+        although combined strategies were less
+        explicitly described in their accounts.
+      </p>
+
+      <p style={{
+        ...styles.methodFigureCaption,
+        textAlign: "right",
+      }}>
+        Illustrative synthesis of Patrick's reported
+        strategy, not an experimentally established sequence.
+      </p>
+    </div>
+  );
+}
+
+function RQ2ThemeThree() {
+  return (
+    <section id="rq2-theme-3" style={styles.section}>
+      <div style={styles.sectionIntro}>
+        <div style={styles.sectionKicker}>
+          Theme 3
+        </div>
+
+        <h2 style={styles.h2}>
+          Differences in emotion regulation strategies
+          during problem solving
+        </h2>
+
+        <p style={styles.noteLarge}>
+          Participants in both mindfulness groups
+          described ways of managing emotional difficulties.
+          Gross's Process Model of Emotion Regulation
+          provided an analytical framework for examining
+          differences in the selection, application,
+          and combination of regulatory strategies.
+        </p>
+      </div>
+
+      <p style={styles.noteLarge}>
+        The predetermined puzzle environment limited
+        opportunities for situation selection and
+        modification. Consequently, the analysis focused
+        primarily on attentional deployment, cognitive
+        change, and response modulation.
+      </p>
+
+      <RQ2RegulationViewer />
+
+      <ResearchIntegrityDivider />
+
+      <RQ2CombinedStrategies />
+
+      <RQ2KeyFinding>
+        The distinction between mindfulness groups
+        concerned how participants incorporated
+        emotion regulation into problem solving,
+        rather than the exclusive presence or absence
+        of particular regulatory strategies.
+      </RQ2KeyFinding>
+    </section>
+  );
+}
+
+function RQ2FlexibilityDiagram() {
+  const nodes = [
+    {
+      x: 325, y: 12, w: 350, h: 62,
+      lines: ["Problem-solving difficulty"],
+      color: "#c9a56a",
+      fill: "#252628",
+    },
+    {
+      x: 30, y: 128, w: 430, h: 64,
+      lines: ["Repeated unsuccessful effort"],
+      color: "#b48470",
+      fill: "#302927",
+    },
+    {
+      x: 540, y: 128, w: 430, h: 64,
+      lines: ["Evaluate the current approach"],
+      color: "#8fbca0",
+      fill: "#27312b",
+    },
+    {
+      x: 30, y: 241, w: 430, h: 84,
+      lines: [
+        "Cognitive fixation",
+        "Difficulty moving beyond repetition",
+      ],
+      color: "#b48470",
+      fill: "#252628",
+    },
+    {
+      x: 540, y: 241, w: 430, h: 84,
+      lines: [
+        "Maintain or adapt the strategy",
+        "Including temporary disengagement",
+      ],
+      color: "#8fbca0",
+      fill: "#252628",
+    },
+    {
+      x: 540, y: 377, w: 430, h: 62,
+      lines: ["Continue toward the goal"],
+      color: "#8fbca0",
+      fill: "#27312b",
+    },
+  ];
+
+  return (
+    <svg
+      viewBox="0 0 1000 460"
+      role="img"
+      aria-label="Conceptual comparison of persistent repetition and flexible evaluation of a problem-solving approach"
+      style={{
+        display: "block",
+        width: "100%",
+        height: "auto",
+        fontFamily: "Times New Roman, Times, serif",
+      }}
+    >
+      <defs>
+        {[
+          ["gold", "#c9a56a"],
+          ["red", "#b48470"],
+          ["green", "#8fbca0"],
+        ].map(([key, color]) => (
+          <marker
+            key={key}
+            id={`rq2-flex-${key}`}
+            viewBox="0 0 10 10"
+            refX="9"
+            refY="5"
+            markerWidth="6"
+            markerHeight="6"
+            orient="auto"
+          >
+            <path d="M0 0 L10 5 L0 10 Z" fill={color} />
+          </marker>
+        ))}
+      </defs>
+
+      <g fill="none" strokeWidth="1.8">
+        <path
+          d="M500 74 V100 H245 V126"
+          stroke="#c9a56a"
+          markerEnd="url(#rq2-flex-gold)"
+        />
+
+        <path
+          d="M500 100 H755 V126"
+          stroke="#c9a56a"
+          markerEnd="url(#rq2-flex-gold)"
+        />
+
+        <path
+          d="M245 192 V239"
+          stroke="#b48470"
+          markerEnd="url(#rq2-flex-red)"
+        />
+
+        <path
+          d="M30 283 H8 V160 H28"
+          stroke="#b48470"
+          markerEnd="url(#rq2-flex-red)"
+        />
+
+        <path
+          d="M755 192 V239"
+          stroke="#8fbca0"
+          markerEnd="url(#rq2-flex-green)"
+        />
+
+        <path
+          d="M755 325 V375"
+          stroke="#8fbca0"
+          markerEnd="url(#rq2-flex-green)"
+        />
+
+        <path
+          d="M460 283 H538"
+          stroke="#c9a56a"
+          strokeDasharray="5 5"
+          markerEnd="url(#rq2-flex-gold)"
+        />
+      </g>
+
+      {nodes.map(node => (
+        <g key={node.lines[0]}>
+          <rect
+            x={node.x}
+            y={node.y}
+            width={node.w}
+            height={node.h}
+            rx="6"
+            fill={node.fill}
+            stroke={node.color}
+            strokeWidth="1.2"
+          />
+
+          {node.lines.map((line, index) => (
+            <text
+              key={line}
+              x={node.x + node.w / 2}
+              y={
+                node.y +
+                node.h / 2 +
+                (node.lines.length === 1
+                  ? 7
+                  : index === 0
+                    ? -5
+                    : 21)
+              }
+              textAnchor="middle"
+              fontSize={index === 0 ? 23 : 17}
+              fill={index === 0
+                ? "#eee8dc"
+                : "#bfb6a5"}
+            >
+              {line}
+            </text>
+          ))}
+        </g>
+      ))}
+    </svg>
+  );
+}
+
+const RQ2_ENGAGEMENT_TOPICS = [
+  {
+    key: "persistence",
+    label: "Persistence",
+    definition:
+      "Continued effort despite frustration, confusion, uncertainty, and declining confidence was identified in both mindfulness groups.",
+    evidence: [
+      {
+        name: "Mike",
+        group: "higher",
+        quote:
+          "if I’m given a puzzle, I’m going to keep working on it.",
+        description:
+          "Persistence remained present despite declining confidence.",
+      },
+      {
+        name: "Oliver",
+        group: "higher",
+        quote:
+          "I can get frustrated and retry as many times as I needed, but I knew I could figure it out.",
+        description:
+          "Frustration coexisted with confidence in the possibility of solving the problem.",
+      },
+      {
+        name: "Taylor",
+        group: "lower",
+        quote:
+          "I’m still determined to get this to finish, but this is annoying.",
+        description:
+          "Determination to complete the task despite emotional discomfort.",
+      },
+    ],
+    conclusion:
+      "Persistence alone did not clearly distinguish the mindfulness groups.",
+  },
+  {
+    key: "flexibility",
+    label: "Flexibility",
+    definition:
+      "Flexibility involves evaluating when to maintain an existing approach and when to explore a different one.",
+    evidence: [
+      {
+        name: "Patrick",
+        group: "higher",
+        quote:
+          "take a step back and then try to rework in a different way.",
+        description:
+          "Temporarily disengaging to reconsider the problem-solving approach.",
+      },
+      {
+        name: "Mike",
+        group: "higher",
+        quote:
+          "Trying the same things over and over again.",
+        description:
+          "Repetitive thinking was also present among higher-mindfulness participants.",
+      },
+      {
+        name: "Taylor",
+        group: "lower",
+        quote:
+          "I feel like I’m just going in circles here.",
+        description:
+          "Recognition of continued effort without meaningful progress.",
+      },
+      {
+        name: "Alex",
+        group: "lower",
+        quote:
+          "I could have done that same shape 20 times.",
+        description:
+          "Repeated attempts associated with difficulty exploring alternatives.",
+      },
+      {
+        name: "Sarah",
+        group: "lower",
+        quote:
+          "I think I get distracted halfway through, and then I just start trying things when I didn’t need to.",
+        description:
+          "Changing an approach unnecessarily may also interfere with progress.",
+      },
+    ],
+    conclusion:
+      "Flexibility is not simply changing strategies frequently. It involves evaluating whether a strategy remains useful and adapting it when appropriate.",
+  },
+  {
+    key: "help",
+    label: "Help-seeking",
+    definition:
+      "Participants in both mindfulness groups requested assistance when their independent efforts did not lead to a solution.",
+    evidence: [
+      {
+        name: "Mike",
+        group: "higher",
+        quote:
+          "So asking for hints and help is always been hard for me.",
+        description:
+          "A preference for independence coexisted with eventual help-seeking.",
+      },
+      {
+        name: "Patrick",
+        group: "higher",
+        quote:
+          "Can you give me a hint of which pieces should go together?",
+        description:
+          "Seeking specific information to support further problem solving.",
+      },
+      {
+        name: "Sarah",
+        group: "lower",
+        quote:
+          "I’ll take a hint.",
+        description:
+          "Reconsidering an initial decision to decline assistance.",
+      },
+      {
+        name: "Alex",
+        group: "lower",
+        quote:
+          "I’ll take a little hint.",
+        description:
+          "Seeking assistance while continuing to work toward the solution.",
+      },
+    ],
+    conclusion:
+      "Help-seeking was present in both groups. Requesting a hint is primarily a problem-solving behavior unless contextual evidence supports an emotion regulation function.",
+  },
+];
+
+function RQ2EngagementViewer() {
+  const [selected, setSelected] = useState("flexibility");
+
+  const topic =
+    RQ2_ENGAGEMENT_TOPICS.find(
+      item => item.key === selected
+    );
+
+  return (
+    <div style={{
+      ...styles.theoryTabsCard,
+      padding: "22px",
+      marginTop: "24px",
+    }}>
+      <div style={{
+        display: "flex",
+        flexWrap: "wrap",
+        justifyContent: "center",
+        gap: "8px",
+        marginBottom: "20px",
+      }}>
+        {RQ2_ENGAGEMENT_TOPICS.map(item => (
+          <button
+            key={item.key}
+            type="button"
+            aria-pressed={selected === item.key}
+            onClick={() => setSelected(item.key)}
+            style={{
+              ...styles.theoryTabButton,
+              ...studyGlassButton(selected === item.key),
+            }}
+          >
+            {item.label}
+          </button>
+        ))}
+      </div>
+
+      <ResearchIntegrityHeading>
+        {topic.label}
+      </ResearchIntegrityHeading>
+
+      <p style={styles.noteLarge}>
+        {topic.definition}
+      </p>
+
+      <div style={{
+        display: "grid",
+        gridTemplateColumns:
+          "repeat(auto-fit, minmax(min(100%, 270px), 1fr))",
+        gap: "24px 32px",
+        marginTop: "20px",
+      }}>
+        {topic.evidence.map(item => (
+          <RQ2ParticipantQuote
+            key={item.name}
+            {...item}
+          />
+        ))}
+      </div>
+
+      <p style={{
+        ...styles.noteLarge,
+        color: "#bfb6a5",
+        fontStyle: "italic",
+        borderTop:
+          "1px solid rgba(255,255,255,0.12)",
+        paddingTop: "18px",
+        marginTop: "24px",
+        marginBottom: 0,
+      }}>
+        {topic.conclusion}
+      </p>
+    </div>
+  );
+}
+
+function RQ2FindingsSummary() {
+  const rows = [
+    [
+      "Emotional experiences",
+      "Positive and negative emotions were identified in both groups.",
+      "The groups differed more clearly in their responses to emotions than in the types of emotions experienced.",
+    ],
+    [
+      "Emotional and metacognitive awareness",
+      "Both groups recognized emotional states and thinking patterns.",
+      "Higher-mindfulness participants more explicitly connected awareness with deliberate regulatory actions.",
+    ],
+    [
+      "Emotion regulation strategies",
+      "Both groups used regulatory strategies.",
+      "Higher-mindfulness participants more explicitly described selecting and combining strategies to manage difficulties and restore concentration.",
+    ],
+    [
+      "Engagement and flexibility",
+      "Both groups persisted and sought assistance.",
+      "Higher-mindfulness participants more explicitly described temporary disengagement and adjustment of approaches; repetitive thinking occurred in both groups.",
+    ],
+  ];
+
+  return (
+    <div style={{ marginTop: "24px" }}>
+      <div style={{
+        ...styles.sectionKicker,
+        marginBottom: "10px",
+      }}>
+        RQ2 — Summary of findings
+      </div>
+
+      <h3 style={{
+        ...styles.modelTitle,
+        marginBottom: "20px",
+      }}>
+        Shared experiences and emerging distinctions
+      </h3>
+
+      <div style={{
+        overflowX: "auto",
+        border: "1px solid rgba(255,255,255,0.13)",
+        borderRadius: "8px",
+      }}>
+        <table style={{
+          width: "100%",
+          borderCollapse: "collapse",
+          textAlign: "left",
+          minWidth: "480px",
+        }}>
+          <thead>
+            <tr style={{
+              background: "rgba(201,165,106,0.08)",
+            }}>
+              {[
+                "Theme",
+                "Shared across both groups",
+                "Emerging distinctions",
+              ].map((label, index) => (
+                <th
+                  key={label}
+                  scope="col"
+                  style={{
+                    width: index === 0 ? "22%" : "39%",
+                    padding: "14px 16px",
+                    color: "#ead7a4",
+                    fontWeight: 600,
+                    textAlign: "left",
+                    verticalAlign: "top",
+                  }}
+                >
+                  {label}
+                </th>
+              ))}
+            </tr>
+          </thead>
+
+          <tbody>
+            {rows.map(([label, shared, distinction], index) => (
+              <tr
+                key={label}
+                style={{
+                  background: index % 2 === 0
+                    ? "rgba(0,0,0,0.12)"
+                    : "transparent",
+                  borderTop:
+                    "1px solid rgba(255,255,255,0.09)",
+                }}
+              >
+                <th scope="row" style={{
+                  padding: "16px",
+                  color: "#eee8dc",
+                  fontWeight: 500,
+                  verticalAlign: "top",
+                  lineHeight: 1.4,
+                  textAlign: "left",
+                }}>
+                  {label}
+                </th>
+
+                {[shared, distinction].map((value, i) => (
+                  <td
+                    key={i}
+                    style={{
+                      ...styles.findingBody,
+                      padding: "16px",
+                      verticalAlign: "top",
+                      textAlign: "left",
+                    }}
+                  >
+                    {value}
+                  </td>
+                ))}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <p style={{
+        ...styles.noteLarge,
+        marginTop: "18px",
+      }}>
+        Differences in mindfulness traits were associated
+        with how participants translated awareness into
+        regulatory actions and incorporated those actions
+        into their problem-solving processes. These
+        patterns include individual variation and
+        exceptions within both groups.
+      </p>
+
+      <p style={{
+        ...styles.noteLarge,
+        color: "#ead7a4",
+        marginBottom: 0,
+      }}>
+        These qualitative findings provide a basis
+        for examining how emotion regulation may help
+        explain the quantitative relationship between
+        mindfulness traits and problem-solving performance
+        in Research Question 3.
+      </p>
+    </div>
+  );
+}
+
+function RQ2ThemeFour() {
+  return (
+    <section id="rq2-theme-4" style={styles.section}>
+      <div style={styles.sectionIntro}>
+        <div style={styles.sectionKicker}>
+          Theme 4
+        </div>
+
+        <h2 style={styles.h2}>
+          Maintaining engagement and adapting
+          problem-solving approaches during
+          emotional difficulties
+        </h2>
+
+        <p style={styles.noteLarge}>
+          Participants across both mindfulness groups
+          remained engaged despite frustration, confusion,
+          and uncertainty. Differences emerged in how
+          participants managed emotional difficulties
+          while evaluating and adapting their approaches.
+        </p>
+      </div>
+
+      <div style={{
+        ...styles.theoryTabsCard,
+        padding: "22px",
+        marginTop: "20px",
+      }}>
+        <ResearchIntegrityHeading>
+          Persistence and problem-solving flexibility
+        </ResearchIntegrityHeading>
+
+        <RQ2FlexibilityDiagram />
+
+        <p style={{
+          ...styles.noteLarge,
+          marginBottom: 0,
+        }}>
+          Persistence can involve changing the direction
+          of effort rather than continuously applying
+          the same approach. Both patterns were
+          identified across mindfulness groups.
+        </p>
+
+        <p style={{
+          ...styles.methodFigureCaption,
+          marginTop: "14px",
+          textAlign: "right",
+        }}>
+          Conceptual synthesis of qualitative findings,
+          not a tested causal model.
+        </p>
+      </div>
+
+      <RQ2EngagementViewer />
+
+      <RQ2KeyFinding>
+        Persistence alone was insufficient to explain
+        differences between the groups. How participants
+        coordinated emotional regulation with decisions
+        about maintaining or changing their problem-solving
+        approaches provided additional insight.
+      </RQ2KeyFinding>
+
+      <ResearchIntegrityDivider />
+
+      <RQ2FindingsSummary />
+    </section>
+  );
+}
+
+
+
+const RQ3_PARTICIPANTS = [
+  {
+    name: "Ethan",
+    group: "higher",
+    mindfulness: 4.06,
+    time: 2,
+    grade: 4.00,
+  },
+  {
+    name: "Oliver",
+    group: "higher",
+    mindfulness: 4.15,
+    time: 17,
+    grade: 4.00,
+  },
+  {
+    name: "Hannah",
+    group: "higher",
+    mindfulness: 4.04,
+    time: 12,
+    grade: 3.50,
+  },
+  {
+    name: "Mike",
+    group: "higher",
+    mindfulness: 3.92,
+    time: 26,
+    grade: 3.70,
+  },
+  {
+    name: "Patrick",
+    group: "higher",
+    mindfulness: 4.23,
+    time: 25,
+    grade: 4.00,
+  },
+  {
+    name: "Jerry",
+    group: "higher",
+    mindfulness: 4.19,
+    time: 12,
+    grade: 3.70,
+  },
+  {
+    name: "Paul",
+    group: "lower",
+    mindfulness: 3.03,
+    time: 47,
+    grade: 4.00,
+  },
+  {
+    name: "Sarah",
+    group: "lower",
+    mindfulness: 2.57,
+    time: 42,
+    grade: 3.50,
+  },
+  {
+    name: "Taylor",
+    group: "lower",
+    mindfulness: 2.65,
+    time: 55,
+    grade: 3.70,
+  },
+  {
+    name: "Alex",
+    group: "lower",
+    mindfulness: 2.19,
+    time: 92,
+    grade: 3.50,
+  },
+];
+
+const RQ3_FACET_CONNECTIONS = [
+  {
+    key: "observe",
+    label: "Observing",
+    color: "#e53935",
+    strategy: "attention",
+    regulation:
+      "Recognition of emotional and cognitive experiences.",
+    relevance:
+      "Identifying difficulties that interfere with progress.",
+  },
+  {
+    key: "describe",
+    label: "Describing",
+    color: "#fb8c00",
+    strategy: "attention",
+    regulation:
+      "Understanding emotional experiences and their perceived sources.",
+    relevance:
+      "Identifying conditions that require a response.",
+  },
+  {
+    key: "act-aware",
+    label: "Acting with Awareness",
+    color: "#fdd835",
+    strategy: "attention",
+    regulation:
+      "Deliberate monitoring and direction of attention.",
+    relevance:
+      "Maintaining concentration and adjusting attentional focus.",
+  },
+  {
+    key: "nonjudge",
+    label: "Nonjudging",
+    color: "#43a047",
+    strategy: "cognitive",
+    regulation:
+      "Acceptance of internal experiences without additional negative evaluation.",
+    relevance:
+      "Responding to difficulty without reinforcing negative self-evaluations.",
+  },
+  {
+    key: "nonreact",
+    label: "Nonreactivity",
+    color: "#1e88e5",
+    strategy: "response",
+    regulation:
+      "Reduced automatic reactions to thoughts and emotions.",
+    relevance:
+      "Creating opportunities to reconsider unsuccessful approaches.",
+  },
+];
+
+function RQ3Tabs({
+  options,
+  selected,
+  onSelect,
+}) {
+  return (
+    <div style={{
+      display: "flex",
+      flexWrap: "wrap",
+      gap: "8px",
+      justifyContent: "center",
+      margin: "14px 0 20px",
+    }}>
+      {options.map(option => (
+        <button
+          key={option.key}
+          type="button"
+          aria-pressed={selected === option.key}
+          onClick={() => onSelect(option.key)}
+          style={{
+            ...styles.theoryTabButton,
+            ...studyGlassButton(
+              selected === option.key,
+              option.color || "#ead7a4"
+            ),
+          }}
+        >
+          {option.label}
+        </button>
+      ))}
+    </div>
+  );
+}
+
+function RQ3SourceNote({ children }) {
+  return (
+    <p style={{
+      ...styles.methodFigureCaption,
+      textAlign: "right",
+      margin: "16px 0 0",
+    }}>
+      {children}
+    </p>
+  );
+}
+
+function RQ3Subheading({
+  number,
+  children,
+}) {
+  return (
+    <div style={{
+      margin: "0 0 16px",
+    }}>
+      <div style={{
+        ...styles.sectionKicker,
+        marginBottom: "8px",
+      }}>
+        {number}
+      </div>
+
+      <h3 style={{
+        ...styles.modelTitle,
+        fontSize: "1.35rem",
+        fontWeight: 500,
+        margin: 0,
+      }}>
+        {children}
+      </h3>
+    </div>
+  );
+}
+
+function RQ3ParticipantIntegration() {
+  return (
+    <div style={{
+      ...styles.theoryTabsCard,
+      padding: "22px",
+      marginTop: "20px",
+    }}>
+
+      <div style={{
+        marginTop: 0,
+        marginBottom: "14px",
+      }}>
+        <h3 style={{
+          ...styles.modelTitle,
+          color: "#ead7a4",
+          margin: 0,
+        }}>
+          Participant-level comparison
+        </h3>
+      </div>
+
+        <div style={{
+          ...styles.tableWrap,
+          marginTop: "18px",
+        }}>
+          <table style={styles.table}>
+            <thead>
+              <tr>
+                {[
+                  "Participant",
+                  "Mindfulness score",
+                  "Completion time (min)",
+                  "Average course grade (4.0)",
+                ].map(label => (
+                  <th key={label} style={styles.th}>
+                    {label}
+                  </th>
+                ))}
+              </tr>
+            </thead>
+
+            <tbody>
+              {["higher", "lower"].map(group => (
+                <RQ3ParticipantTableGroup
+                  key={group}
+                  group={group}
+                />
+              ))}
+            </tbody>
+          </table>
+        </div>
+
+
+    </div>
+  );
+}
+
+function RQ3ParticipantTableGroup({ group }) {
+  const items = RQ3_PARTICIPANTS.filter(
+    item => item.group === group
+  );
+
+  const means = group === "higher"
+    ? ["4.10", "15.67", "3.82"]
+    : ["2.61", "59.00", "3.68"];
+
+  return (
+    <>
+      <tr>
+        <th
+          colSpan={4}
+          style={{
+            ...styles.th,
+            color: rq2GroupColor(group),
+            textAlign: "left",
+            background:
+              "rgba(255,255,255,0.035)",
+          }}
+        >
+          {rq2GroupLabel(group)}
+        </th>
+      </tr>
+
+      {items.map(item => (
+        <tr key={item.name}>
+          <td style={styles.tdStrong}>
+            {item.name}
+          </td>
+
+          <td style={styles.td}>
+            {item.mindfulness.toFixed(2)}
+          </td>
+
+          <td style={styles.td}>
+            {item.time}
+          </td>
+
+          <td style={styles.td}>
+            {item.grade.toFixed(2)}
+          </td>
+        </tr>
+      ))}
+
+      <tr>
+        <td style={{
+          ...styles.tdStrong,
+          color: rq2GroupColor(group),
+        }}>
+          Group mean
+        </td>
+
+        {means.map((value, index) => (
+          <td
+            key={index}
+            style={{
+              ...styles.tdStrong,
+              color: rq2GroupColor(group),
+            }}
+          >
+            {value}
+          </td>
+        ))}
+      </tr>
+    </>
+  );
+}
+
+function RQ3MeanComparison({
+  title,
+  higher,
+  lower,
+  suffix = "",
+}) {
+  const maximum = Math.max(higher, lower);
+
+  return (
+    <div style={{ marginBottom: "22px" }}>
+      <h4 style={{
+        ...styles.modelTitle,
+        fontSize: "1.02rem",
+        margin: "0 0 12px",
+      }}>
+        {title}
+      </h4>
+
+      {[
+        ["higher", higher],
+        ["lower", lower],
+      ].map(([group, value]) => (
+        <div key={group} style={{
+          display: "grid",
+          gridTemplateColumns:
+            "minmax(0, 1fr) 90px",
+          alignItems: "center",
+          gap: "15px",
+          marginBottom: "9px",
+        }}>
+          <div style={{
+            height: "22px",
+            borderRadius: "4px",
+            background:
+              "rgba(255,255,255,0.05)",
+            overflow: "hidden",
+          }}>
+            <div style={{
+              height: "100%",
+              width: `${value / maximum * 100}%`,
+              background: rq2GroupColor(group),
+              borderRadius: "4px",
+            }} />
+          </div>
+
+          <div style={{
+            color: rq2GroupColor(group),
+            textAlign: "right",
+            fontVariantNumeric: "tabular-nums",
+          }}>
+            {value.toFixed(2)}{suffix}
+          </div>
+        </div>
+      ))}
+    </div>
+  );
+}
+
+function RQ3RegulatoryDemand() {
+  return (
+    <div style={{
+      ...styles.theoryTabsCard,
+      padding: "22px",
+      marginTop: "20px",
+    }}>
+      <div style={{
+        display: "flex",
+        flexWrap: "wrap",
+        gap: "14px 26px",
+        marginBottom: "24px",
+      }}>
+        {["higher", "lower"].map(group => (
+          <div key={group} style={{
+            display: "flex",
+            alignItems: "center",
+            gap: "9px",
+          }}>
+            <span style={{
+              width: "12px",
+              height: "12px",
+              borderRadius: "3px",
+              background: rq2GroupColor(group),
+            }} />
+
+            <span style={styles.note}>
+              {rq2GroupLabel(group)}
+            </span>
+          </div>
+        ))}
+      </div>
+
+      <RQ3MeanComparison
+        title="Puzzle completion time"
+        higher={15.67}
+        lower={59.00}
+        suffix=" min"
+      />
+
+      <RQ3MeanComparison
+        title="Emotional experience codes"
+        higher={4.17}
+        lower={7.50}
+      />
+
+      <RQ3MeanComparison
+        title="Regulatory response codes"
+        higher={5.00}
+        lower={8.00}
+      />
+
+      <p style={styles.note}>
+        Each pair uses its own scale, beginning at zero.
+        Values represent descriptive group means.
+      </p>
+
+      <ResearchIntegrityDivider />
+
+      <ResearchIntegrityHeading>
+        Contrasting participant cases
+      </ResearchIntegrityHeading>
+
+      <div style={styles.tableWrap}>
+        <table style={styles.table}>
+          <thead>
+            <tr>
+              <th style={styles.th}>
+                Measure
+              </th>
+
+              <th style={{
+                ...styles.th,
+                color: rq2GroupColor("higher"),
+              }}>
+                Ethan
+              </th>
+
+              <th style={{
+                ...styles.th,
+                color: rq2GroupColor("lower"),
+              }}>
+                Alex
+              </th>
+            </tr>
+          </thead>
+
+          <tbody>
+            {[
+              ["Puzzle completion time", "2 min", "92 min"],
+              ["Emotional experience codes", "1", "10"],
+              ["Regulatory response codes", "1", "23"],
+            ].map(([label, a, b]) => (
+              <tr key={label}>
+                <td style={styles.tdStrong}>
+                  {label}
+                </td>
+
+                <td style={styles.td}>{a}</td>
+
+                <td style={styles.td}>{b}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <ResearchIntegrityDivider />
+
+      <div style={{
+        display: "grid",
+        gridTemplateColumns:
+          "repeat(auto-fit, minmax(min(100%, 260px), 1fr))",
+        gap: "24px 36px",
+      }}>
+        <div>
+          <ResearchIntegrityHeading>
+            Regulatory demand
+          </ResearchIntegrityHeading>
+
+          <p style={{
+            ...styles.findingBody,
+            textAlign: "left",
+          }}>
+            The need to manage emotional experiences
+            arising from problem-solving difficulties.
+          </p>
+        </div>
+
+        <div>
+          <ResearchIntegrityHeading>
+            Regulatory effectiveness
+          </ResearchIntegrityHeading>
+
+          <p style={{
+            ...styles.findingBody,
+            textAlign: "left",
+          }}>
+            The extent to which a regulatory response
+            addresses emotional difficulties and supports
+            the individual's goals.
+          </p>
+        </div>
+      </div>
+
+      <p style={styles.noteLarge}>
+        Ethan and Alex illustrate how longer periods of
+        problem-solving difficulty can create additional
+        opportunities for emotional experiences and
+        regulatory responses. More coded regulatory efforts
+        do not necessarily indicate greater effectiveness.
+      </p>
+
+      <p style={{
+        ...styles.noteLarge,
+        color: "#bfb6a5",
+        fontStyle: "italic",
+      }}>
+        Code counts are influenced by task duration,
+        verbalization, and interview responses. They are
+        not standardized measures of regulatory frequency,
+        demand, or effectiveness.
+      </p>
+
+      <RQ3SourceNote>
+        Source: Dissertation Sections 5.2.1.1 and 5.3.5.
+      </RQ3SourceNote>
+    </div>
+  );
+}
+
+const RQ3_FACET_EVIDENCE = {
+  "observe": [
+    [
+      "Oliver",
+      "I’m feeling a little bit frustrated."
+    ],
+    [
+      "Paul",
+      "I guess my brain is struggling to think of new things. It’s getting a little tired."
+    ]
+  ],
+  "describe": [
+    [
+      "Ethan",
+      "It’s easy for me to just to the list of all the things I’m feeling and why."
+    ],
+    [
+      "Hannah",
+      "That is why I’m confusing myself, because I’m focusing too much on that."
+    ]
+  ],
+  "act-aware": [
+    [
+      "Jerry",
+      "being able to return your attention to a task again and again"
+    ],
+    [
+      "Hannah",
+      "Skip it and then go on to what I can finish and then come back at the end because it just gives me peace of mind knowing that I’m not wasting all my time."
+    ]
+  ],
+  "nonjudge": [
+    [
+      "Taylor",
+      "I’m a perfectionist. And something I am trying to take control over is allowing myself to not get something right."
+    ],
+    [
+      "Mike",
+      "I’m not just supposed to understand it immediately. That’s why we do the homework and we do the assessments and things like that."
+    ]
+  ],
+  "nonreact": [
+    [
+      "Mike",
+      "So whenever I get stressed, I just pause for a second and take a breath."
+    ],
+    [
+      "Oliver",
+      "When I got frustrated with a specific piece, I would just put it to the side and play around with the other pieces and then come back to the other piece again to see if I could fit it back in."
+    ]
+  ]
+};
+
+function RQ3FacetViewer() {
+  const [selected, setSelected] = useState("observe");
+
+  const facet = RQ3_FACET_CONNECTIONS.find(
+    item => item.key === selected
+  );
+
+  const evidence = RQ3_FACET_EVIDENCE[facet.key];
+
+  return (
+    <div style={{
+      ...styles.theoryTabsCard,
+      padding: "22px",
+      marginTop: "20px",
+    }}>
+      <RQ3Tabs
+        options={RQ3_FACET_CONNECTIONS}
+        selected={selected}
+        onSelect={setSelected}
+      />
+
+      <div style={{
+        maxWidth: "900px",
+        margin: "0 auto",
+      }}>
+        <div style={{
+          padding: "20px",
+          border: `1px solid ${facet.color}`,
+          borderRadius: "6px",
+          background: "rgba(255,255,255,0.025)",
+          textAlign: "center",
+        }}>
+          <div style={{
+            fontSize: "1.4rem",
+            color: facet.color,
+          }}>
+            {facet.label}
+          </div>
+        </div>
+
+        <div
+          aria-hidden="true"
+          style={{
+            textAlign: "center",
+            fontSize: "1.5rem",
+            color: "#c9a56a",
+            padding: "6px",
+          }}
+        >
+          ↓
+        </div>
+
+        {[
+          [
+            "Contribution to emotion regulation",
+            facet.regulation,
+          ],
+          [
+            "Relevance to problem solving",
+            facet.relevance,
+          ],
+        ].map(([label, description], index) => (
+          <div key={label}>
+            {index === 1 ? (
+              <div
+                aria-hidden="true"
+                style={{
+                  color: "#c9a56a",
+                  fontSize: "1.5rem",
+                  padding: "6px",
+                  textAlign: "center",
+                }}
+              >
+                ↓
+              </div>
+            ) : null}
+
+            <div style={{
+              padding: "18px 22px",
+              border:
+                "1px solid rgba(201,165,106,0.4)",
+              borderRadius: "6px",
+              background:
+                "rgba(201,165,106,0.045)",
+              textAlign: "center",
+            }}>
+              <div style={{
+                color: "#c9a56a",
+                fontSize: "0.9rem",
+                marginBottom: "10px",
+              }}>
+                {label}
+              </div>
+
+              <div style={{
+                color: "#eee8dc",
+                fontSize: "1.08rem",
+                lineHeight: 1.45,
+              }}>
+                {description}
+              </div>
+
+              <div style={{
+                marginTop: "16px",
+                paddingTop: "14px",
+                borderTop: "1px solid rgba(255,255,255,0.10)",
+                textAlign: "left",
+              }}>
+                <blockquote style={{
+                  margin: 0,
+                  paddingLeft: "14px",
+                  borderLeft: `2px solid ${facet.color}`,
+                  color: "#d8d0c0",
+                  fontSize: "0.95rem",
+                  fontStyle: "italic",
+                  lineHeight: 1.5,
+                  textAlign: "left",
+                }}>
+                  “{evidence[index][1]}”
+                </blockquote>
+
+                <div style={{
+                  color: facet.color,
+                  fontSize: "0.85rem",
+                  textAlign: "right",
+                  marginTop: "8px",
+                }}>
+                  — {evidence[index][0]}
+                </div>
+              </div>
+            </div>
+          </div>
+        ))}
+      </div>
+
+      <RQ3SourceNote>
+        Participant quotations illustrate the proposed
+        theoretical connections; facet-level pathways
+        were not independently tested.
+      </RQ3SourceNote>
+    </div>
+  );
+}
+
+function RQ3RegulatoryCycle() {
+  const [enabled, setEnabled] = useState("on");
+  const regulation = enabled === "on";
+
+  const stages = [
+    "Unsuccessful attempt",
+    "Reduced perceived control",
+    "Frustration, anxiety, doubt",
+    "Restricted attention or fixation",
+  ];
+
+  return (
+    <div style={{
+      ...styles.theoryTabsCard,
+      padding: "22px",
+      marginTop: "20px",
+    }}>
+      <RQ3Tabs
+        options={[
+          {
+            key: "off",
+            label: "Unproductive cycle",
+          },
+          {
+            key: "on",
+            label: "Regulatory interruption",
+          },
+        ]}
+        selected={enabled}
+        onSelect={setEnabled}
+      />
+
+      <svg
+        viewBox="0 0 1000 460"
+        role="img"
+        aria-label={
+          regulation
+            ? "Proposed regulatory interruption of an unproductive emotional and cognitive cycle"
+            : "Potential unproductive emotional and cognitive cycle"
+        }
+        style={{
+          display: "block",
+          width: "100%",
+          height: "auto",
+          fontFamily: "Times New Roman, Times, serif",
+        }}
+      >
+        <defs>
+          {[
+            ["red", "#b48470"],
+            ["gold", "#c9a56a"],
+            ["green", "#8fbca0"],
+          ].map(([key, color]) => (
+            <marker
+              key={key}
+              id={`rq3-cycle-${key}`}
+              viewBox="0 0 10 10"
+              refX="9"
+              refY="5"
+              markerWidth="6"
+              markerHeight="6"
+              orient="auto"
+            >
+              <path
+                d="M0 0 L10 5 L0 10 Z"
+                fill={color}
+              />
+            </marker>
+          ))}
+        </defs>
+
+        {stages.map((label, index) => {
+          const y = 20 + index * 112;
+
+          return (
+            <g key={label}>
+              <rect
+                x="30"
+                y={y}
+                width="430"
+                height="70"
+                rx="6"
+                fill="#302927"
+                stroke="#a97b67"
+              />
+
+              <text
+                x="245"
+                y={y + 43}
+                textAnchor="middle"
+                fill="#eee8dc"
+                fontSize="23"
+              >
+                {label}
+              </text>
+
+              {index < 3 ? (
+                <path
+                  d={`M245 ${y + 70} V${y + 110}`}
+                  stroke="#b48470"
+                  strokeWidth="1.7"
+                  markerEnd="url(#rq3-cycle-red)"
+                />
+              ) : null}
+            </g>
+          );
+        })}
+
+        <path
+          d="M30 391 H8 V55 H28"
+          stroke="#b48470"
+          strokeWidth="1.8"
+          fill="none"
+          strokeDasharray={regulation
+            ? "5 5"
+            : undefined}
+          opacity={regulation ? 0.5 : 1}
+          markerEnd="url(#rq3-cycle-red)"
+        />
+
+        {regulation ? (
+          <>
+            <path
+              d="M460 279 H538"
+              stroke="#c9a56a"
+              strokeWidth="2"
+              markerEnd="url(#rq3-cycle-gold)"
+            />
+
+            <rect
+              x="540"
+              y="132"
+              width="430"
+              height="182"
+              rx="6"
+              fill="#302c23"
+              stroke="#c9a56a"
+            />
+
+            <text
+              x="755"
+              y="169"
+              textAnchor="middle"
+              fill="#ead7a4"
+              fontSize="25"
+            >
+              Emotion regulation
+            </text>
+
+            {[
+              "Attentional deployment",
+              "Cognitive change",
+              "Response modulation",
+            ].map((label, index) => (
+              <text
+                key={label}
+                x="755"
+                y={208 + index * 35}
+                textAnchor="middle"
+                fontSize="22"
+                fill="#eee8dc"
+              >
+                {label}
+              </text>
+            ))}
+
+            <path
+              d="M755 314 V354"
+              stroke="#8fbca0"
+              strokeWidth="1.8"
+              markerEnd="url(#rq3-cycle-green)"
+            />
+
+            <rect
+              x="540"
+              y="356"
+              width="430"
+              height="70"
+              rx="6"
+              fill="#27312b"
+              stroke="#8fbca0"
+            />
+
+            <text
+              x="755"
+              y="384"
+              textAnchor="middle"
+              fontSize="22"
+              fill="#9ac5aa"
+            >
+              Restore task-directed attention
+            </text>
+
+            <text
+              x="755"
+              y="411"
+              textAnchor="middle"
+              fontSize="20"
+              fill="#eee8dc"
+            >
+              Evaluate and adjust approach
+            </text>
+          </>
+        ) : (
+          <>
+            <text
+              x="755"
+              y="217"
+              fontSize="23"
+              textAnchor="middle"
+              fill="#bfb6a5"
+            >
+              Potential continuing cycle
+            </text>
+
+            <text
+              x="755"
+              y="250"
+              fontSize="18"
+              textAnchor="middle"
+              fill="#a9a49a"
+            >
+              Difficulty generates further regulatory demands
+            </text>
+          </>
+        )}
+      </svg>
+
+      <p style={{
+        ...styles.noteLarge,
+        marginTop: "18px",
+      }}>
+        {regulation
+          ? "Regulatory responses can create opportunities to reconsider emotional appraisals, disengage from restrictive assumptions, and redirect attention toward the task."
+          : "Repeated unsuccessful attempts may undermine perceived control. Emotional responses and restricted attention may contribute to further difficulty and additional demands for regulation."}
+      </p>
+
+      <RQ3SourceNote>
+        Conceptual illustration of dissertation Section
+        5.3.3. Not a simulation or a measured causal sequence.
+      </RQ3SourceNote>
+    </div>
+  );
+}
+
+function RQ3SharedVariance() {
+  return (
+    <div style={{
+      ...styles.theoryTabsCard,
+      padding: "22px",
+      marginTop: "20px",
+    }}>
+      <div style={{
+        display: "grid",
+        gridTemplateColumns:
+          "repeat(auto-fit, minmax(min(100%, 210px), 1fr))",
+        gap: "22px",
+      }}>
+        {[
+          ["Pearson correlation", "r = .37"],
+          ["Statistical significance", "p < .001"],
+          ["Shared variance", "13.69%"],
+        ].map(([label, value]) => (
+          <div key={label}>
+            <div style={styles.note}>
+              {label}
+            </div>
+
+            <div style={{
+              fontSize: "1.9rem",
+              color: "#ead7a4",
+              marginTop: "8px",
+              fontVariantNumeric: "tabular-nums",
+            }}>
+              {value}
+            </div>
+          </div>
+        ))}
+      </div>
+
+      <div style={{
+        display: "flex",
+        width: "100%",
+        height: "34px",
+        borderRadius: "5px",
+        overflow: "hidden",
+        margin: "24px 0 14px",
+        border:
+          "1px solid rgba(255,255,255,0.12)",
+      }}>
+        <div
+          title="13.69% shared variance"
+          style={{
+            width: "13.69%",
+            background: "#c9a56a",
+          }}
+        />
+
+        <div
+          title="86.31% not shared in this bivariate relationship"
+          style={{
+            width: "86.31%",
+            background:
+              "rgba(255,255,255,0.10)",
+          }}
+        />
+      </div>
+
+      <div style={{
+        display: "flex",
+        justifyContent: "space-between",
+        flexWrap: "wrap",
+        gap: "12px",
+      }}>
+        <span style={{ color: "#ead7a4" }}>
+          13.69% shared variance
+        </span>
+
+        <span style={styles.note}>
+          86.31% remaining variance
+        </span>
+      </div>
+
+      <p style={{
+        ...styles.noteLarge,
+        marginTop: "20px",
+      }}>
+        Mindfulness traits represent one factor associated
+        with academic performance. The moderate correlation
+        leaves substantial variation unexplained by this
+        bivariate relationship. It does not quantify the
+        causal contribution of mindfulness or emotion
+        regulation to academic achievement.
+      </p>
+    </div>
+  );
+}
+
+function RQ3IntegratedModel() {
+  const [selected, setSelected] = useState("all");
+
+  const facet = RQ3_FACET_CONNECTIONS.find(
+    item => item.key === selected
+  );
+
+  const stages = [
+    {
+      key: "attention",
+      title: "Attentional deployment",
+      lines: [
+        "Redirecting and",
+        "allocating attention",
+      ],
+      y: 84,
+    },
+    {
+      key: "cognitive",
+      title: "Cognitive change",
+      lines: [
+        "Reframing the meaning",
+        "of difficulty",
+      ],
+      y: 218,
+    },
+    {
+      key: "response",
+      title: "Response modulation",
+      lines: [
+        "Managing emotional",
+        "reactions",
+      ],
+      y: 352,
+    },
+  ];
+
+  const activeStrategy =
+    facet ? facet.strategy : null;
+
+  const processLines = [
+    ["Recover from emotional", "disruptions"],
+    ["Restore task-directed", "attention"],
+    ["Reconsider and adjust", "approaches"],
+    ["Sustain productive", "persistence"],
+  ];
+
+  return (
+    <div style={{
+      ...styles.theoryTabsCard,
+      padding: "18px",
+      marginTop: "22px",
+    }}>
+      <RQ3Tabs
+        options={[
+          {
+            key: "all",
+            label: "Complete model",
+          },
+          ...RQ3_FACET_CONNECTIONS,
+        ]}
+        selected={selected}
+        onSelect={setSelected}
+      />
+
+      <div style={{
+        overflowX: "auto",
+      }}>
+        <svg
+          viewBox="0 0 1400 560"
+          role="img"
+          aria-label="Integrated explanatory model connecting mindfulness traits, emotion regulation, problem-solving processes, and performance, with a separate quantitative association"
+          style={{
+            display: "block",
+            width: "100%",
+            minWidth: "730px",
+            height: "auto",
+            fontFamily: "Times New Roman, Times, serif",
+          }}
+        >
+          <defs>
+            <marker
+              id="rq3-model-arrow"
+              viewBox="0 0 10 10"
+              refX="9"
+              refY="5"
+              markerWidth="6"
+              markerHeight="6"
+              orient="auto"
+            >
+              <path
+                d="M0 0 L10 5 L0 10 Z"
+                fill="#c9a56a"
+              />
+            </marker>
+          </defs>
+
+          {[
+            {
+              x: 10,
+              w: 285,
+              title: "Mindfulness traits",
+              subtitle: "FFMQ-39",
+            },
+            {
+              x: 350,
+              w: 310,
+              title: "Emotion regulation",
+              subtitle: "Gross (2015)",
+            },
+            {
+              x: 715,
+              w: 310,
+              title: "Problem-solving processes",
+            },
+            {
+              x: 1080,
+              w: 310,
+              title: "Performance",
+            },
+          ].map(column => (
+            <g key={column.title}>
+              <rect
+                x={column.x}
+                y="12"
+                width={column.w}
+                height="446"
+                rx="7"
+                fill="#222325"
+                stroke="#55534e"
+              />
+
+              <path
+                d={`M${column.x + 7} 12
+                    H${column.x + column.w - 7}
+                    Q${column.x + column.w} 12
+                    ${column.x + column.w} 19
+                    V64 H${column.x} V19
+                    Q${column.x} 12 ${column.x + 7} 12 Z`}
+                fill="#3e3526"
+              />
+
+              <text
+                x={column.x + column.w / 2}
+                y={column.subtitle ? 33 : 43}
+                fontSize={
+                  column.title === "Problem-solving processes"
+                    ? 20
+                    : 23
+                }
+                textAnchor="middle"
+                fill="#ead7a4"
+              >
+                {column.title}
+              </text>
+
+              {column.subtitle ? (
+                <text
+                  x={column.x + column.w / 2}
+                  y="53"
+                  fontSize="16"
+                  textAnchor="middle"
+                  fill="#bfb6a5"
+                >
+                  {column.subtitle}
+                </text>
+              ) : null}
+            </g>
+          ))}
+
+          {RQ3_FACET_CONNECTIONS.map((item, index) => {
+            const stage = stages.find(
+              value => value.key === item.strategy
+            );
+
+            const y = 84 + index * 74;
+            const startY = y + 27;
+            const endY = stage.y + 48;
+            const middleX = 308 + index * 7;
+            const active =
+              selected === "all" ||
+              selected === item.key;
+
+            return (
+              <path
+                key={item.key}
+                d={`M282 ${startY}
+                    H${middleX}
+                    V${endY}
+                    H360`}
+                stroke={selected === item.key
+                  ? item.color
+                  : "#c9a56a"}
+                strokeWidth={
+                  selected === item.key ? 2.6 : 1.4
+                }
+                opacity={active ? 1 : 0.20}
+                fill="none"
+                markerEnd="url(#rq3-model-arrow)"
+              />
+            );
+          })}
+
+          {RQ3_FACET_CONNECTIONS.map((item, index) => {
+            const y = 84 + index * 74;
+            const active =
+              selected === "all" ||
+              selected === item.key;
+
+            return (
+              <g
+                key={item.key}
+                opacity={active ? 1 : 0.35}
+                onClick={() => setSelected(item.key)}
+                role="button"
+                tabIndex={0}
+                aria-label={`Select ${item.label}`}
+                onKeyDown={event => {
+                  if (
+                    event.key === "Enter" ||
+                    event.key === " "
+                  ) {
+                    event.preventDefault();
+                    setSelected(item.key);
+                  }
+                }}
+                style={{ cursor: "pointer" }}
+              >
+                <rect
+                  x="22"
+                  y={y}
+                  width="260"
+                  height="54"
+                  rx="5"
+                  fill={selected === item.key
+                    ? `${item.color}22`
+                    : "#191a1c"}
+                  stroke={item.color}
+                  strokeWidth={
+                    selected === item.key ? 2 : 1
+                  }
+                />
+
+                <text
+                  x="152"
+                  y={y + 34}
+                  textAnchor="middle"
+                  fill={item.color}
+                  fontSize={
+                    item.key === "act-aware" ? 19 : 22
+                  }
+                >
+                  {item.label}
+                </text>
+              </g>
+            );
+          })}
+
+          {stages.map(stage => {
+            const active =
+              !activeStrategy ||
+              activeStrategy === stage.key;
+
+            return (
+              <g
+                key={stage.key}
+                opacity={active ? 1 : 0.35}
+              >
+                <rect
+                  x="362"
+                  y={stage.y}
+                  width="286"
+                  height="96"
+                  rx="5"
+                  fill={
+                    activeStrategy === stage.key
+                      ? "#383225"
+                      : "#292a28"
+                  }
+                  stroke="#a38a59"
+                  strokeWidth={
+                    activeStrategy === stage.key ? 2 : 1
+                  }
+                />
+
+                <text
+                  x="505"
+                  y={stage.y + 26}
+                  textAnchor="middle"
+                  fontSize="21"
+                  fill="#eee8dc"
+                >
+                  {stage.title}
+                </text>
+
+                {stage.lines.map((line, index) => (
+                  <text
+                    key={line}
+                    x="505"
+                    y={stage.y + 53 + index * 22}
+                    fontSize="18"
+                    textAnchor="middle"
+                    fill="#bfb6a5"
+                  >
+                    {line}
+                  </text>
+                ))}
+              </g>
+            );
+          })}
+
+          <path
+            d="M660 268 H713"
+            stroke="#c9a56a"
+            strokeWidth="1.8"
+            markerEnd="url(#rq3-model-arrow)"
+          />
+
+          {processLines.map((lines, index) => (
+            <g key={lines[0]}>
+              {index > 0 ? (
+                <line
+                  x1="738"
+                  x2="1002"
+                  y1={84 + index * 91 - 9}
+                  y2={84 + index * 91 - 9}
+                  stroke="rgba(255,255,255,0.10)"
+                />
+              ) : null}
+
+              {lines.map((line, row) => (
+                <text
+                  key={line}
+                  x="870"
+                  y={108 + index * 91 + row * 25}
+                  textAnchor="middle"
+                  fontSize="22"
+                  fill="#eee8dc"
+                >
+                  {line}
+                </text>
+              ))}
+            </g>
+          ))}
+
+          <path
+            d="M1025 268 H1078"
+            stroke="#c9a56a"
+            strokeWidth="1.8"
+            markerEnd="url(#rq3-model-arrow)"
+          />
+
+          {[
+            {
+              y: 84,
+              title: "Puzzle efficiency",
+              subtitle: "Completion time",
+              higher: "15.67 min",
+              lower: "59.00 min",
+            },
+            {
+              y: 271,
+              title: "Academic performance",
+              subtitle: "Average grade (4.0 scale)",
+              higher: "3.82",
+              lower: "3.68",
+            },
+          ].map(item => (
+            <g key={item.title}>
+              <rect
+                x="1092"
+                y={item.y}
+                width="286"
+                height="177"
+                rx="5"
+                fill="#191a1c"
+                stroke="#796747"
+              />
+
+              <text
+                x="1235"
+                y={item.y + 31}
+                fontSize="22"
+                textAnchor="middle"
+                fill="#eee8dc"
+              >
+                {item.title}
+              </text>
+
+              <text
+                x="1235"
+                y={item.y + 57}
+                fontSize="16"
+                textAnchor="middle"
+                fill="#bfb6a5"
+              >
+                {item.subtitle}
+              </text>
+
+              <text
+                x="1235"
+                y={item.y + 105}
+                fontSize="22"
+                textAnchor="middle"
+                fill={rq2GroupColor("higher")}
+              >
+                Higher: {item.higher}
+              </text>
+
+              <text
+                x="1235"
+                y={item.y + 145}
+                fontSize="22"
+                textAnchor="middle"
+                fill={rq2GroupColor("lower")}
+              >
+                Lower: {item.lower}
+              </text>
+            </g>
+          ))}
+
+          <path
+            d="M152 458 V500 H1235 V458"
+            stroke="#ead7a4"
+            strokeWidth="2"
+            fill="none"
+          />
+
+          <rect
+            x="380"
+            y="478"
+            width="640"
+            height="44"
+            rx="5"
+            fill="#252320"
+            stroke="#c9a56a"
+          />
+
+          <text
+            x="700"
+            y="506"
+            fontSize="22"
+            textAnchor="middle"
+            fill="#ead7a4"
+          >
+            Direct association (Phase 1):
+            {" "}r = .37, p &lt; .001
+          </text>
+
+          <text
+            x="700"
+            y="550"
+            fontSize="18"
+            textAnchor="middle"
+            fill="#bfb6a5"
+          >
+            Proposed explanatory mechanism,
+            not a statistically established mediator
+          </text>
+        </svg>
+      </div>
+
+      <div style={{
+        marginTop: "20px",
+        paddingTop: "18px",
+        borderTop:
+          "1px solid rgba(255,255,255,0.12)",
+      }}>
+        {facet ? (
+          <>
+            <h3 style={{
+              ...styles.modelTitle,
+              color: facet.color,
+              marginTop: 0,
+            }}>
+              {facet.label}
+            </h3>
+
+            <div style={{
+              display: "grid",
+              gridTemplateColumns:
+                "repeat(auto-fit, minmax(min(100%, 260px), 1fr))",
+              gap: "20px 30px",
+            }}>
+              <div>
+                <ResearchIntegrityHeading>
+                  Contribution to regulation
+                </ResearchIntegrityHeading>
+
+                <p style={{
+                  ...styles.findingBody,
+                  textAlign: "left",
+                }}>
+                  {facet.regulation}
+                </p>
+              </div>
+
+              <div>
+                <ResearchIntegrityHeading>
+                  Relevance to problem solving
+                </ResearchIntegrityHeading>
+
+                <p style={{
+                  ...styles.findingBody,
+                  textAlign: "left",
+                }}>
+                  {facet.relevance}
+                </p>
+              </div>
+            </div>
+          </>
+        ) : (
+          <p style={{
+            ...styles.noteLarge,
+            marginBottom: 0,
+          }}>
+            Mindfulness-related characteristics provide
+            a foundation for recognizing and accepting
+            difficulties. Regulatory strategies offer
+            opportunities to restore task-directed attention,
+            recover from emotional disruptions, and adjust
+            problem-solving approaches.
+          </p>
+        )}
+      </div>
+
+      <RQ3SourceNote>
+        Interactive adaptation of dissertation Figure 13
+        and Table 17. The highlighted connections represent
+        proposed pathways rather than independently tested
+        facet-to-strategy relationships.
+      </RQ3SourceNote>
+    </div>
+  );
+}
+
+
+function RQ3AwarenessEvidence() {
+  const participants = [
+    {
+      name: "Oliver",
+      group: "higher",
+      awareness:
+        "Recognized frustration with a particular puzzle piece.",
+      response:
+        "Set the piece aside, explored other arrangements, and returned later.",
+      quote:
+        "When I got frustrated with a specific piece, I would just put it to the side and play around with the other pieces and then come back to the other piece again to see if I could fit it back in.",
+    },
+    {
+      name: "Sarah",
+      group: "lower",
+      awareness:
+        "Recognized distraction and repetitive thinking.",
+      response:
+        "Continued repetitive approaches and unnecessary strategy changes.",
+      quote:
+        "I just keep trying the same thing over and over again",
+    },
+    {
+      name: "Alex",
+      group: "lower",
+      awareness:
+        "Recognized excessive focus and repetitive thinking.",
+      response:
+        "Experienced difficulty disengaging from unsuccessful approaches.",
+      quote:
+        "I get a little bit too focused on a task that I don’t sit back and see the whole picture",
+    },
+  ];
+
+  return (
+    <div style={{
+      ...styles.theoryTabsCard,
+      padding: "18px",
+      marginTop: "20px",
+      marginBottom: "22px",
+    }}>
+      <h3 style={{
+        ...styles.theoryFeatureTitle,
+        margin: "0 0 20px",
+      }}>
+        From awareness to regulatory action
+      </h3>
+
+      <div style={{
+        display: "grid",
+        gridTemplateColumns:
+          "repeat(auto-fit, minmax(min(100%, 250px), 1fr))",
+        gap: "14px",
+        alignItems: "stretch",
+      }}>
+        {participants.map(item => {
+          const person = RQ3_PARTICIPANTS.find(
+            row => row.name === item.name
+          );
+
+          const color = rq2GroupColor(item.group);
+
+          return (
+            <article
+              key={item.name}
+              style={{
+                ...methodologyPanel,
+                padding: "18px",
+                borderTop: `2px solid ${color}`,
+                display: "flex",
+                flexDirection: "column",
+                minWidth: 0,
+              }}
+            >
+              <h3 style={{
+                ...styles.modelTitle,
+                color,
+                fontSize: "1.25rem",
+                margin: "0 0 6px",
+              }}>
+                {item.name}
+              </h3>
+
+              <div style={{
+                color,
+                fontSize: "0.85rem",
+                marginBottom: "16px",
+              }}>
+                {rq2GroupLabel(item.group)}
+              </div>
+
+              <div style={{
+                display: "grid",
+                gridTemplateColumns: "1fr 1fr",
+                gap: "10px",
+                marginBottom: "18px",
+              }}>
+                {[
+                  [
+                    "Mindfulness",
+                    person.mindfulness.toFixed(2),
+                  ],
+                  [
+                    "Completion time",
+                    `${person.time} min`,
+                  ],
+                ].map(([label, value]) => (
+                  <div key={label} style={{
+                    background: `${color}09`,
+                    border: `1px solid ${color}30`,
+                    borderRadius: "6px",
+                    padding: "10px",
+                    textAlign: "center",
+                  }}>
+                    <div style={{
+                      color,
+                      fontSize: "1.4rem",
+                      fontVariantNumeric: "tabular-nums",
+                      marginBottom: "6px",
+                    }}>
+                      {value}
+                    </div>
+
+                    <div style={{
+                      ...styles.note,
+                      fontSize: "0.78rem",
+                      textAlign: "center",
+                    }}>
+                      {label}
+                    </div>
+                  </div>
+                ))}
+              </div>
+
+              <div style={{
+                color: "#ead7a4",
+                fontSize: "1rem",
+                marginBottom: "8px",
+              }}>
+                Awareness identified
+              </div>
+
+              <p style={{
+                ...styles.findingBody,
+                textAlign: "left",
+                margin: 0,
+                lineHeight: 1.45,
+              }}>
+                {item.awareness}
+              </p>
+
+              <div
+                aria-hidden="true"
+                style={{
+                  color: "#c9a56a",
+                  textAlign: "center",
+                  fontSize: "1.65rem",
+                  padding: "10px 0",
+                }}
+              >
+                ↓
+              </div>
+
+              <div style={{
+                color: "#ead7a4",
+                fontSize: "1rem",
+                marginBottom: "8px",
+              }}>
+                Regulatory response
+              </div>
+
+              <p style={{
+                ...styles.findingBody,
+                textAlign: "left",
+                margin: "0 0 18px",
+                lineHeight: 1.45,
+              }}>
+                {item.response}
+              </p>
+
+              <div style={{ flex: 1 }} />
+
+              <blockquote style={{
+                margin: 0,
+                padding: "12px 0 0 12px",
+                borderLeft: `2px solid ${color}`,
+                color: "#d8d0c0",
+                fontSize: "0.9rem",
+                fontStyle: "italic",
+                lineHeight: 1.45,
+                textAlign: "left",
+              }}>
+                “{item.quote}”
+              </blockquote>
+            </article>
+          );
+        })}
+      </div>
+
+      <div style={{
+        ...methodologyGoldPanel,
+        padding: "14px 18px",
+        marginTop: "18px",
+      }}>
+        <p style={{
+          ...styles.findingBody,
+          textAlign: "left",
+          margin: 0,
+        }}>
+          All three participants demonstrated awareness,
+          but differed in how they translated that awareness
+          into adjustments to their problem-solving approaches.
+        </p>
+      </div>
+    </div>
+  );
+}
+
+function RQ3IntegratedFindings() {
+  return (
+    <section id="rq3" style={styles.section}>
+      <div style={styles.sectionIntro}>
+        <div style={styles.sectionKicker}>
+          RQ3 — Integrated findings
+        </div>
+
+        <h2 style={styles.h2}>
+          Emotion regulation as an explanatory mechanism
+        </h2>
+
+        <p style={styles.noteLarge}>
+          How do differences in emotion regulation help
+          explain the relationship between mindfulness
+          traits and problem-solving performance among
+          undergraduate engineering students?
+        </p>
+      </div>
+
+      <p style={styles.noteLarge}>
+        The quantitative phase identified a moderate
+        positive relationship between overall mindfulness
+        traits and average course grades. The qualitative
+        phase provided insight into how students manage
+        emotional difficulties, recover from disruptions,
+        and adjust their approaches during problem solving.
+      </p>
+
+      <ResearchIntegrityDivider />
+
+      <RQ3Subheading number="5.3.1">
+        Integration of mindfulness traits and
+        problem-solving performance
+      </RQ3Subheading>
+
+      <RQ3ParticipantIntegration />
+
+      <div style={{
+        display: "grid",
+        gridTemplateColumns:
+          "repeat(auto-fit, minmax(min(100%, 250px), 1fr))",
+        gap: "24px",
+        marginTop: "24px",
+      }}>
+        <div>
+          <ResearchIntegrityHeading>
+            Puzzle performance
+          </ResearchIntegrityHeading>
+
+          <p style={{
+            ...styles.findingBody,
+            textAlign: "left",
+          }}>
+            All six higher-mindfulness participants
+            completed the puzzle within 26 minutes.
+            Lower-mindfulness participants required
+            between 42 and 92 minutes. Completion times
+            did not overlap in this qualitative sample.
+          </p>
+        </div>
+
+        <div>
+          <ResearchIntegrityHeading>
+            Academic performance
+          </ResearchIntegrityHeading>
+
+          <p style={{
+            ...styles.findingBody,
+            textAlign: "left",
+          }}>
+            Average course grades were slightly higher
+            in the higher-mindfulness group, but grades
+            overlapped substantially. Paul achieved an
+            average grade of 4.00 despite belonging
+            to the lower-mindfulness group.
+          </p>
+        </div>
+      </div>
+
+      <ResearchIntegrityDivider />
+
+      <RQ3Subheading number="5.3.2">
+        Emotion regulation as a link between mindfulness
+        traits and problem-solving performance
+      </RQ3Subheading>
+
+      <p style={styles.noteLarge}>
+        Participants in both mindfulness groups
+          demonstrated emotional and metacognitive awareness.
+          However, they differed in how they translated that
+          awareness into regulatory action. These findings
+          suggest that the contribution of mindfulness to
+          problem-solving performance may involve the
+          coordination of awareness, acceptance,
+          nonreactivity, and deliberate attention.
+      </p>
+
+      <RQ3AwarenessEvidence />
+
+        <RQ3FacetViewer />
+
+      <ResearchIntegrityDivider />
+
+      <RQ3Subheading number="5.3.3">
+        Interrupting unproductive emotional
+        and cognitive cycles
+      </RQ3Subheading>
+
+      <p style={styles.noteLarge}>
+        Control-Value Theory explains how perceived control
+        and subjective value contribute to achievement
+        emotions. Repeated unsuccessful attempts may
+        undermine confidence and contribute to frustration,
+        which can interfere with concentration and the
+        consideration of alternative approaches.
+      </p>
+
+      <RQ3RegulatoryCycle />
+
+      <ResearchIntegrityDivider />
+
+      <RQ3Subheading number="5.3.4">
+        Managing cognitive resources and supporting
+        productive persistence
+      </RQ3Subheading>
+
+      <p style={styles.noteLarge}>
+        Cognitive Load Theory provides a complementary
+        interpretation of the findings. Emotional concerns,
+        distracting thoughts, and repetitive thinking may
+        compete with the limited cognitive resources
+        available for problem solving.
+      </p>
+
+      <div style={{
+        display: "grid",
+        gridTemplateColumns:
+          "repeat(auto-fit, minmax(min(100%, 250px), 1fr))",
+        gap: "26px",
+        margin: "24px 0",
+      }}>
+        {[
+          [
+            "Persistence",
+            "Continuing effort toward a goal.",
+            "#c9a56a",
+          ],
+          [
+            "Productive persistence",
+            "Monitoring progress, evaluating the current approach, and adjusting effort when necessary.",
+            "#8fbca0",
+          ],
+        ].map(([title, description, color]) => (
+          <div key={title} style={{
+            borderTop: `2px solid ${color}`,
+            paddingTop: "16px",
+          }}>
+            <h3 style={{
+              ...styles.modelTitle,
+              color,
+              margin: "0 0 12px",
+            }}>
+              {title}
+            </h3>
+
+            <p style={{
+              ...styles.findingBody,
+              textAlign: "left",
+            }}>
+              {description}
+            </p>
+          </div>
+        ))}
+      </div>
+
+      <p style={styles.noteLarge}>
+        Emotion regulation may support the redirection of
+        cognitive resources toward task-relevant information,
+        allowing students to reconsider assumptions and
+        evaluate alternative approaches.
+      </p>
+
+      <p style={{
+        ...styles.noteLarge,
+        color: "#bfb6a5",
+        fontStyle: "italic",
+      }}>
+        Working memory capacity and cognitive load were
+        not directly measured in this study.
+      </p>
+
+      <ResearchIntegrityDivider />
+
+      <RQ3Subheading number="5.3.5">
+        Regulatory demand and its relationship with
+        problem-solving efficiency
+      </RQ3Subheading>
+
+      <p style={styles.noteLarge}>
+        A greater number of coded regulatory responses
+        did not consistently correspond to more efficient
+        problem solving.
+      </p>
+
+      <RQ3RegulatoryDemand />
+
+      <ResearchIntegrityDivider />
+
+      <RQ3Subheading number="5.3.6">
+        Explaining the moderate positive relationship
+      </RQ3Subheading>
+
+      <RQ3SharedVariance />
+
+      <div style={{ marginTop: "24px" }}>
+        <ResearchIntegrityHeading>
+          Why the relationship is not stronger
+        </ResearchIntegrityHeading>
+
+        <ResearchIntegrityRows rows={[
+          [
+            "Awareness",
+            "Emotional and metacognitive awareness were identified in both mindfulness groups.",
+          ],
+          [
+            "Regulatory strategies",
+            "Deliberate emotion regulation was not exclusive to participants with higher mindfulness traits.",
+          ],
+          [
+            "Regulatory demand",
+            "More coded regulatory responses did not consistently correspond to better performance.",
+          ],
+          [
+            "Individual variation",
+            "Course grades overlapped substantially. Strong academic achievement was possible among participants with lower mindfulness traits.",
+          ],
+        ]} />
+      </div>
+
+      <ResearchIntegrityDivider />
+
+      <RQ3Subheading number="5.3.7">
+        Integrated explanatory model
+      </RQ3Subheading>
+
+      <p style={styles.noteLarge}>
+        The model brings together the empirical association
+        identified in RQ1, the regulatory processes examined
+        in RQ2, and the integrated explanation developed
+        in RQ3.
+      </p>
+
+      <RQ3IntegratedModel />
+
+      <ResearchIntegrityDivider />
+
+      <RQ3Subheading number="5.3.8">
+        Summary of findings for RQ3
+      </RQ3Subheading>
+
+      <p style={styles.noteLarge}>
+        Emotion regulation may help explain the relationship
+        between mindfulness traits and problem-solving
+        performance through its role in managing emotional
+        disruptions and supporting recovery from difficulties.
+      </p>
+
+      <p style={styles.noteLarge}>
+        The participant-level findings indicate that the
+        contribution of regulation depends on how responses
+        address the demands of the problem, rather than
+        simply how frequently regulatory responses occur.
+        Participants' accounts of engineering coursework
+        connect these processes with the management of
+        attention, time, and effort in academic contexts.
+      </p>
+
+      <RQ2KeyFinding>
+        Emotion regulation provides a proposed partial
+        explanation of how mindfulness-related characteristics
+        become relevant to problem-solving performance.
+        The explanatory model integrates quantitative and
+        qualitative evidence but does not establish causal
+        relationships or statistical mediation.
+      </RQ2KeyFinding>
+    </section>
+  );
+}
+
+
+
+function FinalChapterNumberedRows({ rows }) {
+  return (
+    <div style={{
+      display: "grid",
+      gap: 0,
+    }}>
+      {rows.map((row, index) => (
+        <div
+          key={row.title}
+          style={{
+            display: "grid",
+            gridTemplateColumns: "48px minmax(0, 1fr)",
+            alignItems: "start",
+            gap: "18px",
+            padding: "22px 0",
+            borderTop: index === 0
+              ? "none"
+              : "1px solid rgba(255,255,255,0.12)",
+          }}
+        >
+          <div style={{
+            color: "#c9a56a",
+            fontSize: "1.7rem",
+            fontWeight: 400,
+            lineHeight: 1.2,
+            fontVariantNumeric: "tabular-nums",
+          }}>
+            {String(index + 1).padStart(2, "0")}
+          </div>
+
+          <div>
+            <h3 style={{
+              ...styles.modelTitle,
+              color: "#eee8dc",
+              margin: "0 0 12px",
+              fontSize: "1.17rem",
+              lineHeight: 1.3,
+            }}>
+              {row.title}
+            </h3>
+
+            <p style={{
+              ...styles.noteLarge,
+              margin: 0,
+            }}>
+              {row.description}
+            </p>
+
+            {row.detail ? (
+              <p style={{
+                ...styles.noteLarge,
+                margin: "12px 0 0",
+              }}>
+                {row.detail}
+              </p>
+            ) : null}
+          </div>
+        </div>
+      ))}
+    </div>
+  );
+}
+
+const DISCUSSION_THEORIES = [
+  {
+    key: "control-value",
+    title: [
+      "Control-Value Theory",
+    ],
+    question: "Why emotions arise",
+    detail: [
+      "Perceived control",
+      "Subjective value",
+      "Achievement emotions",
+    ],
+    citation: "Pekrun (2006)",
+  },
+  {
+    key: "process-model",
+    title: [
+      "Process Model of",
+      "Emotion Regulation",
+    ],
+    question: "How emotions are regulated",
+    detail: [
+      "Attentional deployment",
+      "Cognitive change",
+      "Response modulation",
+    ],
+    citation: "Gross (2002, 2015)",
+  },
+  {
+    key: "cognitive-load",
+    title: [
+      "Cognitive Load Theory",
+    ],
+    question: "Why regulation matters",
+    detail: [
+      "Limited working memory",
+      "Competing cognitive demands",
+      "Task-directed attention",
+    ],
+    citation: "Sweller (2011)",
+  },
+];
+
+function DiscussionTheoryIntegration() {
+  return (
+    <div style={{
+      ...styles.theoryTabsCard,
+      padding: "22px",
+      marginTop: "22px",
+    }}>
+      <ResearchIntegrityHeading>
+        Complementary theoretical perspectives
+      </ResearchIntegrityHeading>
+
+      <div style={{
+        overflowX: "auto",
+      }}>
+        <svg
+          viewBox="0 0 1100 380"
+          role="img"
+          aria-label="Control-Value Theory, the Process Model of Emotion Regulation, and Cognitive Load Theory provide complementary interpretations of emotional and cognitive engagement during problem solving."
+          style={{
+            display: "block",
+            width: "100%",
+            height: "auto",
+            minWidth: "560px",
+            fontFamily: "Times New Roman, Times, serif",
+          }}
+        >
+          <defs>
+            <marker
+              id="discussion-theory-arrow"
+              viewBox="0 0 10 10"
+              refX="9"
+              refY="5"
+              markerWidth="6"
+              markerHeight="6"
+              orient="auto"
+            >
+              <path
+                d="M0 0 L10 5 L0 10 Z"
+                fill="#c9a56a"
+              />
+            </marker>
+          </defs>
+
+          {DISCUSSION_THEORIES.map((theory, index) => {
+            const x = 10 + index * 367;
+            const center = x + 173;
+
+            return (
+              <g key={theory.key}>
+                <rect
+                  x={x}
+                  y="12"
+                  width="346"
+                  height="254"
+                  rx="6"
+                  fill="#252628"
+                  stroke="#887550"
+                />
+
+                {theory.title.map((line, row) => (
+                  <text
+                    key={line}
+                    x={center}
+                    y={
+                      theory.title.length === 1
+                        ? 57
+                        : 43 + row * 26
+                    }
+                    fontSize="24"
+                    fill="#ead7a4"
+                    textAnchor="middle"
+                  >
+                    {line}
+                  </text>
+                ))}
+
+                <line
+                  x1={x + 22}
+                  x2={x + 324}
+                  y1="89"
+                  y2="89"
+                  stroke="rgba(201,165,106,0.25)"
+                />
+
+                <text
+                  x={center}
+                  y="120"
+                  textAnchor="middle"
+                  fill="#eee8dc"
+                  fontSize="21"
+                >
+                  {theory.question}
+                </text>
+
+                {theory.detail.map((line, row) => (
+                  <text
+                    key={line}
+                    x={center}
+                    y={157 + row * 28}
+                    textAnchor="middle"
+                    fontSize="19"
+                    fill="#d8d0c0"
+                  >
+                    {line}
+                  </text>
+                ))}
+
+                <text
+                  x={center}
+                  y="247"
+                  textAnchor="middle"
+                  fontSize="16"
+                  fill="#a99f8d"
+                >
+                  {theory.citation}
+                </text>
+              </g>
+            );
+          })}
+
+          <path
+            d="M183 266 V292 H917 V266"
+            stroke="#c9a56a"
+            strokeWidth="1.5"
+            fill="none"
+          />
+
+          <path
+            d="M550 266 V311"
+            stroke="#c9a56a"
+            strokeWidth="1.7"
+            fill="none"
+            markerEnd="url(#discussion-theory-arrow)"
+          />
+
+          <rect
+            x="145"
+            y="313"
+            width="810"
+            height="54"
+            rx="6"
+            fill="rgba(201,165,106,0.08)"
+            stroke="#887550"
+          />
+
+          <text
+            x="550"
+            y="347"
+            fill="#ead7a4"
+            fontSize="23"
+            textAnchor="middle"
+          >
+            Emotional and cognitive engagement in problem solving
+          </text>
+        </svg>
+      </div>
+
+      <p style={{
+        ...styles.noteLarge,
+        marginTop: "18px",
+      }}>
+        Control-Value Theory explains how interpretations
+        of difficulty contribute to achievement emotions.
+        Gross's process model identifies ways of regulating
+        those emotions, while Cognitive Load Theory explains
+        why regulation may be relevant to the cognitive
+        resources required for problem solving.
+      </p>
+
+      <p style={{
+        ...styles.noteLarge,
+        color: "#bfb6a5",
+        fontStyle: "italic",
+        marginBottom: 0,
+      }}>
+        These frameworks provide complementary
+        theoretical interpretations. Working memory
+        capacity and cognitive load were not directly
+        measured in this study.
+      </p>
+    </div>
+  );
+}
+
+function DiscussionInstructionalScaffolding() {
+  const supports = [
+    {
+      title: "Technical scaffolding",
+      subtitle: "Addressing gaps in knowledge",
+      description:
+        "Supporting students' understanding of engineering principles, mathematical procedures, assumptions, and appropriate problem-solving strategies.",
+      items: [
+        "Identify relevant information",
+        "Formulate and apply equations",
+        "Evaluate reasoning and solutions",
+      ],
+    },
+    {
+      title: "Emotional scaffolding",
+      subtitle: "Supporting the application of knowledge",
+      description:
+        "Supporting students in recognizing and managing emotional and cognitive difficulties that may interfere with the application of their existing knowledge.",
+      items: [
+        "Recognize frustration and confusion",
+        "Reconsider difficulty and redirect attention",
+        "Evaluate when to maintain or adapt an approach",
+      ],
+    },
+  ];
+
+  return (
+    <div style={{
+      ...styles.theoryTabsCard,
+      padding: "22px",
+      marginTop: "20px",
+    }}>
+      <h3 style={{
+        ...styles.modelTitle,
+        margin: "0 0 20px",
+      }}>
+        Supporting engineering problem-solving competence
+      </h3>
+
+      <div style={{
+        display: "grid",
+        gridTemplateColumns:
+          "repeat(auto-fit, minmax(min(100%, 260px), 1fr))",
+        gap: "20px",
+      }}>
+        {supports.map(item => (
+          <div
+            key={item.title}
+            style={{
+              border:
+                "1px solid rgba(255,255,255,0.15)",
+              background:
+                "rgba(255,255,255,0.025)",
+              borderRadius: "6px",
+              padding: "20px",
+            }}
+          >
+            <h3 style={{
+              ...styles.modelTitle,
+              color: "#ead7a4",
+              margin: "0 0 8px",
+              fontSize: "1.2rem",
+            }}>
+              {item.title}
+            </h3>
+
+            <div style={{
+              ...styles.note,
+              color: "#c9a56a",
+              marginBottom: "16px",
+            }}>
+              {item.subtitle}
+            </div>
+
+            <p style={{
+              ...styles.findingBody,
+              textAlign: "left",
+              margin: "0 0 18px",
+            }}>
+              {item.description}
+            </p>
+
+            <div style={{
+              display: "grid",
+              gap: "10px",
+            }}>
+              {item.items.map(label => (
+                <div
+                  key={label}
+                  style={{
+                    ...styles.findingBody,
+                    display: "grid",
+                    gridTemplateColumns:
+                      "12px minmax(0, 1fr)",
+                    alignItems: "start",
+                    gap: "8px",
+                    textAlign: "left",
+                    margin: 0,
+                  }}
+                >
+                  <span style={{
+                    color: "#c9a56a",
+                  }}>
+                    •
+                  </span>
+
+                  <span>{label}</span>
+                </div>
+              ))}
+            </div>
+          </div>
+        ))}
+      </div>
+
+      <svg
+        viewBox="0 0 600 55"
+        aria-hidden="true"
+        style={{
+          display: "block",
+          width: "100%",
+          height: "55px",
+        }}
+      >
+        <path
+          d="M150 0 V18 H450 V0
+             M300 18 V48
+             M292 40 L300 48 L308 40"
+          stroke="#c9a56a"
+          strokeWidth="1.5"
+          strokeLinejoin="round"
+          strokeLinecap="round"
+          fill="none"
+        />
+      </svg>
+
+      <div style={{
+        border:
+          "1px solid rgba(201,165,106,0.55)",
+        borderRadius: "6px",
+        background:
+          "rgba(201,165,106,0.06)",
+        padding: "20px",
+        textAlign: "center",
+      }}>
+        <h3 style={{
+          ...styles.modelTitle,
+          color: "#ead7a4",
+          fontSize: "1.25rem",
+          margin: "0 0 12px",
+        }}>
+          Engineering problem-solving competence
+        </h3>
+
+        <p style={{
+          ...styles.findingBody,
+          textAlign: "center",
+          margin: 0,
+        }}>
+          Technical knowledge, emotion regulation,
+          and productive persistence
+        </p>
+      </div>
+
+      <RQ3SourceNote>
+        Conceptual synthesis of dissertation Section 6.5.
+        Instructional implications, not tested intervention effects.
+      </RQ3SourceNote>
+    </div>
+  );
+}
+
+function DissertationDiscussion() {
+  const discussionRows = [
+    {
+      title:
+        "The relationship between mindfulness traits and engineering problem-solving performance",
+      description:
+        "The moderate positive relationship extends research on mindfulness and academic performance into foundational engineering mechanics courses, where students primarily solve well-structured technical problems.",
+      detail:
+        "Mindfulness does not replace domain-specific knowledge, mathematical skills, or appropriate problem-solving strategies. Its relevance concerns the conditions under which students access and apply these competencies.",
+    },
+    {
+      title:
+        "From emotional awareness to regulatory action",
+      description:
+        "Students across both mindfulness groups recognized emotional and cognitive difficulties. The more noticeable distinction concerned how students interpreted these experiences and translated awareness into regulatory responses.",
+      detail:
+        "The concept of meta-affect helps explain why recognizing frustration as information about an unsuccessful approach provides a different basis for action than interpreting it as evidence of personal inability.",
+    },
+    {
+      title:
+        "Emotion regulation as an explanatory mechanism",
+      description:
+        "Attentional deployment, cognitive change, and response modulation provide ways of addressing emotional disruptions that may interfere with problem solving. Their contribution lies in supporting the application of technical knowledge when students encounter difficulties.",
+      detail:
+        "The integrated findings position emotion regulation as a proposed explanatory mechanism, rather than a statistically established mediator of the mindfulness–performance relationship.",
+    },
+    {
+      title:
+        "Regulatory effort, flexibility, and productive persistence",
+      description:
+        "The presence or number of regulatory responses does not establish their effectiveness. Their contribution depends on the purpose, timing, and appropriateness of the response to the demands of the problem.",
+      detail:
+        "Productive persistence involves evaluating progress and adapting effort when necessary. Temporarily disengaging, reconsidering assumptions, or redirecting attention may support continued problem solving without abandoning the overall goal.",
+    },
+  ];
+
+  return (
+    <section id="discussion" style={styles.section}>
+      <div style={styles.sectionIntro}>
+        <div style={styles.sectionKicker}>
+          Discussions
+        </div>
+
+        <h2 style={styles.h2}>
+          Understanding the emotional dimension
+          of engineering problem solving
+        </h2>
+
+        <p style={styles.noteLarge}>
+          The integrated findings contribute to
+          understanding how emotional and regulatory
+          processes become relevant to engineering
+          problem-solving performance, particularly
+          when students encounter uncertainty,
+          unsuccessful attempts, and cognitive difficulties.
+        </p>
+      </div>
+
+      <FinalChapterNumberedRows
+        rows={discussionRows}
+      />
+
+      <ResearchIntegrityDivider />
+
+      <RQ3Subheading number="Theoretical interpretation">
+        Connecting emotional experiences,
+        regulation, and cognitive resources
+      </RQ3Subheading>
+
+      <DiscussionTheoryIntegration />
+
+      <ResearchIntegrityDivider />
+
+      <RQ3Subheading number="Individual variation">
+        Understanding the moderate relationship
+      </RQ3Subheading>
+
+      <p style={styles.noteLarge}>
+        Mindfulness traits do not determine regulatory
+        behavior in every situation. Participants with
+        higher mindfulness traits also experienced
+        frustration and attentional fixation, while
+        participants with lower mindfulness traits
+        demonstrated deliberate regulatory strategies.
+      </p>
+
+      <p style={styles.noteLarge}>
+        The proposed explanation therefore emphasizes
+        the interaction between dispositional mindfulness
+        characteristics, situational regulatory responses,
+        task demands, and existing technical competencies.
+        Differences in puzzle completion times cannot
+        be attributed exclusively to emotion regulation.
+      </p>
+
+      <ResearchIntegrityDivider />
+
+      <RQ3Subheading number="6.5">
+        Implications for engineering education
+      </RQ3Subheading>
+
+      <DiscussionInstructionalScaffolding />
+
+      <div style={{ marginTop: "22px" }}>
+        <ResearchIntegrityRows rows={[
+          [
+            "Emotion regulation as a component of competence",
+            "Recognize that difficulties may arise not only from gaps in technical knowledge but also from challenges applying existing knowledge while experiencing frustration, anxiety, or repetitive thinking.",
+          ],
+          [
+            "Moving beyond emotional awareness",
+            "Normalize emotional difficulties while helping students develop specific responses to obstacles, including reconsidering assumptions and redirecting attention.",
+          ],
+          [
+            "Developing productive persistence",
+            "Help students distinguish situations requiring continued effort from those requiring a change in strategy, temporary disengagement, or assistance.",
+          ],
+        ]} />
+      </div>
+
+      <RQ2KeyFinding>
+        The instructional goal is to help students
+        continue working through difficulties while
+        remaining flexible in how they approach them.
+        Emotion regulation can be incorporated into
+        existing engineering problem-solving instruction
+        rather than treated as an isolated subject.
+      </RQ2KeyFinding>
+    </section>
+  );
+}
+
+function DissertationConclusions() {
+  const conclusions = [
+    {
+      question: "RQ1",
+      title: "The relationship",
+      description:
+        "Overall mindfulness traits were moderately and positively associated with average course grades in Statics, Dynamics, and Mechanics of Materials.",
+      evidence:
+        "Pearson r = .37; p < .001; quantitative sample n = 128.",
+    },
+    {
+      question: "RQ2",
+      title: "The distinction",
+      description:
+        "Students in both mindfulness groups experienced similar emotional difficulties. Differences were more apparent in how participants translated awareness into regulatory actions, selected strategies, and adapted their problem-solving approaches.",
+      evidence:
+        "Four qualitative themes developed from the experiences of ten participants.",
+    },
+    {
+      question: "RQ3",
+      title: "The explanation",
+      description:
+        "Emotion regulation offers a proposed partial explanation of how mindfulness-related characteristics become relevant to performance through recovery from emotional disruptions, task-directed attention, strategy adjustment, and productive persistence.",
+      evidence:
+        "Integrated quantitative and qualitative findings; causal relationships and statistical mediation were not established.",
+    },
+  ];
+
+  return (
+    <section id="conclusions" style={styles.section}>
+      <div style={styles.sectionIntro}>
+        <div style={styles.sectionKicker}>
+          Conclusions
+        </div>
+
+        <h2 style={styles.h2}>
+          Mindfulness, emotion regulation,
+          and engineering problem solving
+        </h2>
+
+        <p style={styles.noteLarge}>
+          This explanatory sequential mixed-methods
+          study examined the relationship between
+          mindfulness traits and problem-solving
+          performance and explored the role of
+          emotion regulation in explaining that relationship.
+        </p>
+      </div>
+
+      <div style={{
+        display: "grid",
+        gap: 0,
+        margin: "16px 0",
+      }}>
+        {conclusions.map((item, index) => (
+          <div
+            key={item.question}
+            style={{
+              display: "grid",
+              gridTemplateColumns:
+                "64px minmax(0, 1fr)",
+              alignItems: "start",
+              gap: "22px",
+              padding: "22px 0",
+              borderTop: index === 0
+                ? "none"
+                : "1px solid rgba(255,255,255,0.12)",
+            }}
+          >
+            <div style={{
+              color: "#c9a56a",
+              fontSize: "1.6rem",
+              fontWeight: 400,
+              lineHeight: 1.25,
+            }}>
+              {item.question}
+            </div>
+
+            <div>
+              <h3 style={{
+                ...styles.modelTitle,
+                fontSize: "1.2rem",
+                margin: "0 0 12px",
+              }}>
+                {item.title}
+              </h3>
+
+              <p style={{
+                ...styles.noteLarge,
+                margin: "0 0 12px",
+              }}>
+                {item.description}
+              </p>
+
+              <div style={{
+                ...styles.note,
+                color: "#c9a56a",
+              }}>
+                {item.evidence}
+              </div>
+            </div>
+          </div>
+        ))}
+      </div>
+
+      <ResearchIntegrityDivider />
+
+      <ResearchIntegrityHeading>
+        Beyond the performance outcome
+      </ResearchIntegrityHeading>
+
+      <p style={styles.noteLarge}>
+        Students who achieve similar academic outcomes
+        may experience different emotional challenges
+        throughout the problem-solving process. The
+        consequences of these experiences could extend
+        beyond immediate performance to emotional
+        well-being and motivation to learn.
+      </p>
+
+      <p style={styles.noteLarge}>
+        This study contributes to engineering education
+        by bringing attention to the emotional dimension
+        of well-structured problem solving and providing
+        a foundation for future research and instructional
+        practices that integrate mindfulness and emotion
+        regulation.
+      </p>
+
+      <div style={{
+        margin: "30px 0 6px",
+        borderTop:
+          "1px solid rgba(201,165,106,0.45)",
+        borderBottom:
+          "1px solid rgba(201,165,106,0.45)",
+        padding: "30px 16px",
+        textAlign: "center",
+      }}>
+        <p style={{
+          color: "#ead7a4",
+          fontSize: "clamp(1.15rem, 2vw, 1.65rem)",
+          lineHeight: 1.5,
+          fontWeight: 400,
+          maxWidth: "940px",
+          margin: "0 auto",
+          textWrap: "balance",
+        }}>
+          Engineering education should consider both
+          the outcomes of problem solving and the
+          experiences students undergo in achieving
+          those outcomes.
+        </p>
+      </div>
+    </section>
+  );
+}
+
+function DissertationFutureResearch() {
+  const directions = [
+    {
+      title:
+        "Examining the individual contributions of mindfulness facets",
+      description:
+        "Investigate how Observing, Describing, Acting with Awareness, Nonjudging, and Nonreactivity individually relate to engineering problem-solving performance and the selection and application of emotion regulation strategies.",
+      detail:
+        "Longitudinal research and statistical mediation analysis could provide further evidence concerning the explanatory role of emotion regulation.",
+    },
+    {
+      title:
+        "Extending research beyond academic performance",
+      description:
+        "Examine students' emotional experiences during and after problem solving, including differences in frustration, anxiety, satisfaction, and emotional exhaustion that may not be reflected in course grades.",
+      detail:
+        "Investigate how mindfulness and emotion regulation relate to emotional well-being, sustained motivation to learn, and continued engagement in engineering education.",
+    },
+    {
+      title:
+        "Developing and evaluating instructional approaches",
+      description:
+        "Investigate how brief mindfulness practices, emotional reflection activities, and explicit instruction in emotion regulation can be incorporated into existing engineering curricula.",
+      detail:
+        "Evaluate these interventions through problem-solving performance, emotional well-being, motivation, attitudes toward challenging problems, and the transfer of regulatory skills across learning contexts.",
+    },
+  ];
+
+  return (
+    <section id="future-research" style={styles.section}>
+      <div style={styles.sectionIntro}>
+        <div style={styles.sectionKicker}>
+          Recommendations for Future Research
+        </div>
+
+        <h2 style={styles.h2}>
+          Extending the research
+        </h2>
+
+        <p style={styles.noteLarge}>
+          The findings identify three directions
+          for further investigating mindfulness,
+          emotion regulation, and engineering education.
+        </p>
+      </div>
+
+      <FinalChapterNumberedRows
+        rows={directions}
+      />
+
+      <ResearchIntegrityDivider />
+
+      <ResearchIntegrityHeading>
+        Evaluating more than academic achievement
+      </ResearchIntegrityHeading>
+
+      <p style={styles.noteLarge}>
+        Future research should consider not only whether
+        students become more effective problem solvers,
+        but also whether they maintain their well-being,
+        motivation to learn, and ability to independently
+        regulate their emotional responses across
+        different learning contexts.
+      </p>
+
+      <div style={{
+        padding: "35px 16px 18px",
+        textAlign: "center",
+        marginTop: "22px",
+      }}>
+        <h2 style={{
+          ...styles.h2,
+          fontWeight: 400,
+          color: "#ead7a4",
+          fontSize: "2rem",
+          margin: "0 0 12px",
+        }}>
+          Thank you
+        </h2>
+
+        <div style={{
+          color: "#eee8dc",
+          fontSize: "1.15rem",
+          marginBottom: "7px",
+        }}>
+          Vanessa Tran
+        </div>
+
+        <div style={styles.note}>
+          Questions and discussion
+        </div>
+      </div>
+    </section>
+  );
+}
+
+
 export default function PublicStudyPage({ data }) {
   if (!data) {
     return (
@@ -7887,6 +15518,8 @@ export default function PublicStudyPage({ data }) {
 
       <ResearchQuestionsSection data={data} />
 
+      <LiteratureResearchSection />
+
       <ConceptualModelSection data={data} />
 
       <PilotStudySection />
@@ -7910,33 +15543,15 @@ export default function PublicStudyPage({ data }) {
 
         <QuantitativeAnalysisWorkflow />
 
-        <div style={{
-          ...methodologyGoldPanel,
-          marginBottom: "16px",
-        }}>
-          <div style={styles.sectionKicker}>
-            Supplementary exploratory analyses
-          </div>
-
-          <p style={styles.findingBody}>
-            The following facet-level correlations,
-            course-specific relationships, and regression
-            models provide additional opportunities for
-            exploration. They are distinct from the
-            dissertation's primary overall-mindfulness
-            correlation analysis.
-          </p>
-        </div>
-
-        <div style={styles.detailStack}>
-          <FacetBarChart rows={data.overall_facet_bars || []} />
-          <CourseCorrelationMatrix rows={data.course_correlation_matrix || []} />
-          <RegressionSummary rows={data.regression_summary || []} />
-          <ReliabilityTable rows={data.reliability_summary || []} />
-        </div>
       </section>
 
       <QualitativePhaseSection data={data} />
+
+      <ResearchQualitySection />
+
+      <ResearchEthicsSection />
+
+      <ResearchBiasSection />
 
       <section id="limitations" style={styles.closing}>
         <div style={styles.sectionKicker}>Interpretation boundaries</div>
@@ -8032,6 +15647,26 @@ export default function PublicStudyPage({ data }) {
 
 
 
+
+
+      <RQ2Introduction />
+
+      <RQ2ThemeOne />
+
+      <RQ2ThemeTwo />
+
+      <RQ2ThemeThree />
+
+      <RQ2ThemeFour />
+
+      <RQ3IntegratedFindings />
+
+      <DissertationDiscussion />
+
+      <DissertationConclusions />
+
+      <DissertationFutureResearch />
+
     </main>
   );
 }
@@ -8063,9 +15698,20 @@ const styles = {
   theoryImageFigure: {
     margin: 0,
     width: "100%",
+    height: "100%",
+    minWidth: 0,
+    minHeight: 0,
+    display: "flex",
+    justifyContent: "center",
+    alignItems: "center",
   },
   theoryImage: {
-    width: "100%",
+    width: "auto",
+    height: "auto",
+    maxWidth: "100%",
+    maxHeight: "100%",
+    boxSizing: "border-box",
+    objectFit: "contain",
     display: "block",
     borderRadius: "14px",
     border: "1px solid rgba(234,215,164,0.18)",
