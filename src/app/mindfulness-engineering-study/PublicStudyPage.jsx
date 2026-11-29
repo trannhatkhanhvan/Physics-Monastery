@@ -7311,6 +7311,13 @@ const STUDY_CHAPTERS = [
     key: "chapter-6",
     label: "Discussions",
     target: "discussion",
+    children: [
+      {
+        key: "implications",
+        label: "Implications",
+        target: "implications",
+      },
+    ],
   },
   {
     key: "chapter-7",
@@ -12682,12 +12689,14 @@ function RQ3Subheading({
     <div style={{
       margin: "0 0 16px",
     }}>
-      <div style={{
-        ...styles.sectionKicker,
-        marginBottom: "8px",
-      }}>
-        {number}
-      </div>
+      {number ? (
+        <div style={{
+          ...styles.sectionKicker,
+          marginBottom: "8px",
+        }}>
+          {number}
+        </div>
+      ) : null}
 
       <h3 style={{
         ...styles.modelTitle,
@@ -14054,76 +14063,7 @@ function RQ3IntegratedModel() {
         </svg>
       </div>
 
-      <div style={{
-        marginTop: "20px",
-        paddingTop: "18px",
-        borderTop:
-          "1px solid rgba(255,255,255,0.12)",
-      }}>
-        {facet ? (
-          <>
-            <h3 style={{
-              ...styles.modelTitle,
-              color: facet.color,
-              marginTop: 0,
-            }}>
-              {facet.label}
-            </h3>
 
-            <div style={{
-              display: "grid",
-              gridTemplateColumns:
-                "repeat(auto-fit, minmax(min(100%, 260px), 1fr))",
-              gap: "20px 30px",
-            }}>
-              <div>
-                <ResearchIntegrityHeading>
-                  Contribution to regulation
-                </ResearchIntegrityHeading>
-
-                <p style={{
-                  ...styles.findingBody,
-                  textAlign: "left",
-                }}>
-                  {facet.regulation}
-                </p>
-              </div>
-
-              <div>
-                <ResearchIntegrityHeading>
-                  Relevance to problem solving
-                </ResearchIntegrityHeading>
-
-                <p style={{
-                  ...styles.findingBody,
-                  textAlign: "left",
-                }}>
-                  {facet.relevance}
-                </p>
-              </div>
-            </div>
-          </>
-        ) : (
-          <p style={{
-            ...styles.noteLarge,
-            marginBottom: 0,
-          }}>
-            Mindfulness-related characteristics provide
-            a foundation for recognizing and accepting
-            difficulties. Regulatory strategies offer
-            opportunities to restore task-directed attention,
-            recover from emotional disruptions, and adjust
-            problem-solving approaches.
-          </p>
-        )}
-      </div>
-
-      <RQ3SourceNote>
-        Interactive adaptation of dissertation Figure 13
-        and Table 17. The highlighted connections represent
-        proposed pathways rather than independently tested
-        facet-to-strategy relationships.
-      </RQ3SourceNote>
     </div>
   );
 }
@@ -14378,7 +14318,7 @@ function RQ3IntegratedFindings() {
 
       <ResearchIntegrityDivider />
 
-      <RQ3Subheading number="5.3.1">
+      <RQ3Subheading>
         Integration of mindfulness traits and
         problem-solving performance
       </RQ3Subheading>
@@ -14429,7 +14369,7 @@ function RQ3IntegratedFindings() {
 
       <ResearchIntegrityDivider />
 
-      <RQ3Subheading number="5.3.2">
+      <RQ3Subheading>
         Emotion regulation as a link between mindfulness
         traits and problem-solving performance
       </RQ3Subheading>
@@ -14451,7 +14391,7 @@ function RQ3IntegratedFindings() {
 
       <ResearchIntegrityDivider />
 
-      <RQ3Subheading number="5.3.3">
+      <RQ3Subheading>
         Interrupting unproductive emotional
         and cognitive cycles
       </RQ3Subheading>
@@ -14469,7 +14409,7 @@ function RQ3IntegratedFindings() {
 
       <ResearchIntegrityDivider />
 
-      <RQ3Subheading number="5.3.4">
+      <RQ3Subheading>
         Managing cognitive resources and supporting
         productive persistence
       </RQ3Subheading>
@@ -14541,7 +14481,7 @@ function RQ3IntegratedFindings() {
 
       <ResearchIntegrityDivider />
 
-      <RQ3Subheading number="5.3.5">
+      <RQ3Subheading>
         Regulatory demand and its relationship with
         problem-solving efficiency
       </RQ3Subheading>
@@ -14556,7 +14496,7 @@ function RQ3IntegratedFindings() {
 
       <ResearchIntegrityDivider />
 
-      <RQ3Subheading number="5.3.6">
+      <RQ3Subheading>
         Explaining the moderate positive relationship
       </RQ3Subheading>
 
@@ -14589,7 +14529,7 @@ function RQ3IntegratedFindings() {
 
       <ResearchIntegrityDivider />
 
-      <RQ3Subheading number="5.3.7">
+      <RQ3Subheading>
         Integrated explanatory model
       </RQ3Subheading>
 
@@ -14604,7 +14544,7 @@ function RQ3IntegratedFindings() {
 
       <ResearchIntegrityDivider />
 
-      <RQ3Subheading number="5.3.8">
+      <RQ3Subheading>
         Summary of findings for RQ3
       </RQ3Subheading>
 
@@ -14745,212 +14685,26 @@ const DISCUSSION_THEORIES = [
   },
 ];
 
-function DiscussionTheoryIntegration() {
-  return (
-    <div style={{
-      ...styles.theoryTabsCard,
-      padding: "22px",
-      marginTop: "22px",
-    }}>
-      <ResearchIntegrityHeading>
-        Complementary theoretical perspectives
-      </ResearchIntegrityHeading>
 
-      <div style={{
-        overflowX: "auto",
-      }}>
-        <svg
-          viewBox="0 0 1100 380"
-          role="img"
-          aria-label="Control-Value Theory, the Process Model of Emotion Regulation, and Cognitive Load Theory provide complementary interpretations of emotional and cognitive engagement during problem solving."
-          style={{
-            display: "block",
-            width: "100%",
-            height: "auto",
-            minWidth: "560px",
-            fontFamily: "Times New Roman, Times, serif",
-          }}
-        >
-          <defs>
-            <marker
-              id="discussion-theory-arrow"
-              viewBox="0 0 10 10"
-              refX="9"
-              refY="5"
-              markerWidth="6"
-              markerHeight="6"
-              orient="auto"
-            >
-              <path
-                d="M0 0 L10 5 L0 10 Z"
-                fill="#c9a56a"
-              />
-            </marker>
-          </defs>
-
-          {DISCUSSION_THEORIES.map((theory, index) => {
-            const x = 10 + index * 367;
-            const center = x + 173;
-
-            return (
-              <g key={theory.key}>
-                <rect
-                  x={x}
-                  y="12"
-                  width="346"
-                  height="254"
-                  rx="6"
-                  fill="#252628"
-                  stroke="#887550"
-                />
-
-                {theory.title.map((line, row) => (
-                  <text
-                    key={line}
-                    x={center}
-                    y={
-                      theory.title.length === 1
-                        ? 57
-                        : 43 + row * 26
-                    }
-                    fontSize="24"
-                    fill="#ead7a4"
-                    textAnchor="middle"
-                  >
-                    {line}
-                  </text>
-                ))}
-
-                <line
-                  x1={x + 22}
-                  x2={x + 324}
-                  y1="89"
-                  y2="89"
-                  stroke="rgba(201,165,106,0.25)"
-                />
-
-                <text
-                  x={center}
-                  y="120"
-                  textAnchor="middle"
-                  fill="#eee8dc"
-                  fontSize="21"
-                >
-                  {theory.question}
-                </text>
-
-                {theory.detail.map((line, row) => (
-                  <text
-                    key={line}
-                    x={center}
-                    y={157 + row * 28}
-                    textAnchor="middle"
-                    fontSize="19"
-                    fill="#d8d0c0"
-                  >
-                    {line}
-                  </text>
-                ))}
-
-                <text
-                  x={center}
-                  y="247"
-                  textAnchor="middle"
-                  fontSize="16"
-                  fill="#a99f8d"
-                >
-                  {theory.citation}
-                </text>
-              </g>
-            );
-          })}
-
-          <path
-            d="M183 266 V292 H917 V266"
-            stroke="#c9a56a"
-            strokeWidth="1.5"
-            fill="none"
-          />
-
-          <path
-            d="M550 266 V311"
-            stroke="#c9a56a"
-            strokeWidth="1.7"
-            fill="none"
-            markerEnd="url(#discussion-theory-arrow)"
-          />
-
-          <rect
-            x="145"
-            y="313"
-            width="810"
-            height="54"
-            rx="6"
-            fill="rgba(201,165,106,0.08)"
-            stroke="#887550"
-          />
-
-          <text
-            x="550"
-            y="347"
-            fill="#ead7a4"
-            fontSize="23"
-            textAnchor="middle"
-          >
-            Emotional and cognitive engagement in problem solving
-          </text>
-        </svg>
-      </div>
-
-      <p style={{
-        ...styles.noteLarge,
-        marginTop: "18px",
-      }}>
-        Control-Value Theory explains how interpretations
-        of difficulty contribute to achievement emotions.
-        Gross's process model identifies ways of regulating
-        those emotions, while Cognitive Load Theory explains
-        why regulation may be relevant to the cognitive
-        resources required for problem solving.
-      </p>
-
-      <p style={{
-        ...styles.noteLarge,
-        color: "#bfb6a5",
-        fontStyle: "italic",
-        marginBottom: 0,
-      }}>
-        These frameworks provide complementary
-        theoretical interpretations. Working memory
-        capacity and cognitive load were not directly
-        measured in this study.
-      </p>
-    </div>
-  );
-}
 
 function DiscussionInstructionalScaffolding() {
-  const supports = [
+  const cards = [
     {
       title: "Technical scaffolding",
-      subtitle: "Addressing gaps in knowledge",
-      description:
-        "Supporting students' understanding of engineering principles, mathematical procedures, assumptions, and appropriate problem-solving strategies.",
-      items: [
-        "Identify relevant information",
-        "Formulate and apply equations",
-        "Evaluate reasoning and solutions",
+      subtitle: "Developing knowledge",
+      points: [
+        "Identify relevant information.",
+        "Formulate and apply equations.",
+        "Evaluate reasoning and solutions.",
       ],
     },
     {
       title: "Emotional scaffolding",
-      subtitle: "Supporting the application of knowledge",
-      description:
-        "Supporting students in recognizing and managing emotional and cognitive difficulties that may interfere with the application of their existing knowledge.",
-      items: [
-        "Recognize frustration and confusion",
-        "Reconsider difficulty and redirect attention",
-        "Evaluate when to maintain or adapt an approach",
+      subtitle: "Supporting knowledge application",
+      points: [
+        "Recognize emotional difficulties.",
+        "Reappraise difficulty and redirect attention.",
+        "Decide when to persist or adapt.",
       ],
     },
   ];
@@ -14958,126 +14712,105 @@ function DiscussionInstructionalScaffolding() {
   return (
     <div style={{
       ...styles.theoryTabsCard,
-      padding: "22px",
-      marginTop: "20px",
+      padding: "18px",
     }}>
-      <h3 style={{
-        ...styles.modelTitle,
-        margin: "0 0 20px",
-      }}>
-        Supporting engineering problem-solving competence
-      </h3>
-
       <div style={{
         display: "grid",
-        gridTemplateColumns:
-          "repeat(auto-fit, minmax(min(100%, 260px), 1fr))",
-        gap: "20px",
+        gridTemplateColumns: "repeat(2, minmax(0, 1fr))",
+        gap: "16px",
       }}>
-        {supports.map(item => (
-          <div
-            key={item.title}
+        {cards.map(card => (
+          <article
+            key={card.title}
             style={{
-              border:
-                "1px solid rgba(255,255,255,0.15)",
-              background:
-                "rgba(255,255,255,0.025)",
-              borderRadius: "6px",
-              padding: "20px",
+              ...methodologyPanel,
+              padding: "16px",
+              minWidth: 0,
+              textAlign: "left",
             }}
           >
             <h3 style={{
               ...styles.modelTitle,
               color: "#ead7a4",
               margin: "0 0 8px",
-              fontSize: "1.2rem",
             }}>
-              {item.title}
+              {card.title}
             </h3>
 
             <div style={{
-              ...styles.note,
               color: "#c9a56a",
               marginBottom: "16px",
             }}>
-              {item.subtitle}
+              {card.subtitle}
             </div>
-
-            <p style={{
-              ...styles.findingBody,
-              textAlign: "left",
-              margin: "0 0 18px",
-            }}>
-              {item.description}
-            </p>
 
             <div style={{
               display: "grid",
               gap: "10px",
             }}>
-              {item.items.map(label => (
-                <div
-                  key={label}
-                  style={{
-                    ...styles.findingBody,
-                    display: "grid",
-                    gridTemplateColumns:
-                      "12px minmax(0, 1fr)",
-                    alignItems: "start",
-                    gap: "8px",
-                    textAlign: "left",
-                    margin: 0,
-                  }}
-                >
-                  <span style={{
-                    color: "#c9a56a",
-                  }}>
+              {card.points.map(point => (
+                <div key={point} style={{
+                  display: "grid",
+                  gridTemplateColumns: "8px minmax(0, 1fr)",
+                  gap: "10px",
+                  alignItems: "start",
+                }}>
+                  <span style={{ color: "#c9a56a" }}>
                     •
                   </span>
 
-                  <span>{label}</span>
+                  <span style={{
+                    ...styles.findingBody,
+                    textAlign: "left",
+                    margin: 0,
+                    lineHeight: 1.4,
+                  }}>
+                    {point}
+                  </span>
                 </div>
               ))}
             </div>
-          </div>
+          </article>
         ))}
       </div>
 
       <svg
-        viewBox="0 0 600 55"
+        viewBox="0 0 1000 38"
+        preserveAspectRatio="none"
         aria-hidden="true"
         style={{
           display: "block",
           width: "100%",
-          height: "55px",
+          height: "38px",
         }}
       >
         <path
-          d="M150 0 V18 H450 V0
-             M300 18 V48
-             M292 40 L300 48 L308 40"
+          d="M250 0 V13 H750 V0 M500 13 V33"
+          fill="none"
           stroke="#c9a56a"
           strokeWidth="1.5"
-          strokeLinejoin="round"
-          strokeLinecap="round"
+          vectorEffect="non-scaling-stroke"
+        />
+
+        <path
+          d="M493 26 L500 33 L507 26"
           fill="none"
+          stroke="#c9a56a"
+          strokeWidth="1.5"
+          vectorEffect="non-scaling-stroke"
         />
       </svg>
 
       <div style={{
-        border:
-          "1px solid rgba(201,165,106,0.55)",
-        borderRadius: "6px",
-        background:
-          "rgba(201,165,106,0.06)",
-        padding: "20px",
+        ...methodologyGoldPanel,
+        padding: "16px",
         textAlign: "center",
       }}>
         <h3 style={{
           ...styles.modelTitle,
           color: "#ead7a4",
-          fontSize: "1.25rem",
-          margin: "0 0 12px",
+          margin: "0 0 10px",
+          textAlign: "center",
         }}>
           Engineering problem-solving competence
         </h3>
@@ -15087,15 +14820,10 @@ function DiscussionInstructionalScaffolding() {
           textAlign: "center",
           margin: 0,
         }}>
-          Technical knowledge, emotion regulation,
-          and productive persistence
+          Technical knowledge · Emotion regulation ·
+          Productive persistence
         </p>
       </div>
-
-      <RQ3SourceNote>
-        Conceptual synthesis of dissertation Section 6.5.
-        Instructional implications, not tested intervention effects.
-      </RQ3SourceNote>
     </div>
   );
 }
@@ -15164,15 +14892,6 @@ function DissertationDiscussion() {
 
       <ResearchIntegrityDivider />
 
-      <RQ3Subheading number="Theoretical interpretation">
-        Connecting emotional experiences,
-        regulation, and cognitive resources
-      </RQ3Subheading>
-
-      <DiscussionTheoryIntegration />
-
-      <ResearchIntegrityDivider />
-
       <RQ3Subheading number="Individual variation">
         Understanding the moderate relationship
       </RQ3Subheading>
@@ -15197,37 +14916,40 @@ function DissertationDiscussion() {
 
       <ResearchIntegrityDivider />
 
-      <RQ3Subheading number="6.5">
-        Implications for engineering education
-      </RQ3Subheading>
+      <div id="implications">
+        <RQ3Subheading>
+          Implications for engineering education
+        </RQ3Subheading>
+      </div>
 
       <DiscussionInstructionalScaffolding />
 
       <div style={{ marginTop: "22px" }}>
         <ResearchIntegrityRows rows={[
           [
-            "Emotion regulation as a component of competence",
-            "Recognize that difficulties may arise not only from gaps in technical knowledge but also from challenges applying existing knowledge while experiencing frustration, anxiety, or repetitive thinking.",
+            "Integrate emotion regulation",
+            "Incorporate emotion regulation into existing engineering problem-solving instruction.",
           ],
           [
-            "Moving beyond emotional awareness",
-            "Normalize emotional difficulties while helping students develop specific responses to obstacles, including reconsidering assumptions and redirecting attention.",
+            "Move beyond awareness",
+            "Normalize frustration and confusion while teaching practical regulatory strategies.",
           ],
           [
-            "Developing productive persistence",
-            "Help students distinguish situations requiring continued effort from those requiring a change in strategy, temporary disengagement, or assistance.",
+            "Encourage productive persistence",
+            "Encourage reflection and strategic adjustment rather than repeated unsuccessful effort.",
           ],
         ]} />
       </div>
 
-      <RQ2KeyFinding>
-        The instructional goal is to help students
-        continue working through difficulties while
-        remaining flexible in how they approach them.
-        Emotion regulation can be incorporated into
-        existing engineering problem-solving instruction
-        rather than treated as an isolated subject.
-      </RQ2KeyFinding>
+      <p style={{
+        ...styles.note,
+        textAlign: "left",
+        marginTop: "16px",
+        fontStyle: "italic",
+      }}>
+        Proposed instructional implications, not tested
+        intervention effects.
+      </p>
     </section>
   );
 }
