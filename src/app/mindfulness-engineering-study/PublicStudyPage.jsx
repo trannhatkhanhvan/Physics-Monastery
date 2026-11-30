@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import FiveBlockPuzzleViewer from "./FiveBlockPuzzleViewer";
 
 
 // Glass-button material derived from FunctionGeometryExplorer
@@ -4310,6 +4311,8 @@ function QualitativeCollectionSection() {
               <h3 style={styles.theoryFeatureTitle}>
                 Madagascar Madness
               </h3>
+
+              <FiveBlockPuzzleViewer />
 
               <p style={styles.findingBody}>
                 Also known as the Pythagorean-Square Puzzle.
