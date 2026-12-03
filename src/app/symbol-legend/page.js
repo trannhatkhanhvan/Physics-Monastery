@@ -185,8 +185,8 @@ export default function SymbolLegend() {
                 src="/equations/box_symbol.svg"
                 alt="box"
                 style={{
-                  height: '14.5px',           // Set preferred height
-                  width: 'auto',            // Maintain aspect ratio
+                             // Set preferred height
+                  width: '0.879003em',            // Maintain aspect ratio
                   verticalAlign: '-0.05em',
                   display: 'inline',
                 }}
@@ -280,8 +280,8 @@ export default function SymbolLegend() {
                 src="/equations/zhe_1.svg"
                 alt="zhe_1"
                 style={{
-                  height: '13.5px',           // Set preferred height
-                  width: 'auto',            // Maintain aspect ratio
+                             // Set preferred height
+                  width: '1.133978em',            // Maintain aspect ratio
                   verticalAlign: '-0.25em',
                   display: 'inline',
                 }}
@@ -310,8 +310,8 @@ export default function SymbolLegend() {
                 src="/equations/zhe_2.svg"
                 alt="zhe_2"
                 style={{
-                  height: '13.5px',           // Set preferred height
-                  width: 'auto',            // Maintain aspect ratio
+                             // Set preferred height
+                  width: '1.156428em',            // Maintain aspect ratio
                   verticalAlign: '-0.25em',
                   display: 'inline',
                 }}
@@ -340,8 +340,8 @@ export default function SymbolLegend() {
                 src="/equations/zhe_3.svg"
                 alt="zhe_3"
                 style={{
-                  height: '13.5px',
-                  width: 'auto',
+
+                  width: '1.156428em',
                   verticalAlign: '-0.25em',
                   display: 'inline',
                 }}
@@ -381,8 +381,8 @@ export default function SymbolLegend() {
                 src="/equations/zhe_4.svg"
                 alt="zhe_4"
                 style={{
-                  height: '13.5px',
-                  width: 'auto',
+
+                  width: '1.156428em',
                   verticalAlign: '-0.25em',
                   display: 'inline',
                 }}
@@ -422,8 +422,8 @@ export default function SymbolLegend() {
                 src="/equations/zhe_r.svg"
                 alt="zhe_r"
                 style={{
-                  height: '13.5px',           // Set preferred height
-                  width: 'auto',            // Maintain aspect ratio
+                             // Set preferred height
+                  width: '1.144105em',            // Maintain aspect ratio
                   verticalAlign: '-0.25em',
                   display: 'inline',
                 }}
@@ -452,8 +452,8 @@ export default function SymbolLegend() {
                 src="/equations/zhe_theta.svg"
                 alt="zhe_theta"
                 style={{
-                  height: '13.5px',           // Set preferred height
-                  width: 'auto',            // Maintain aspect ratio
+                             // Set preferred height
+                  width: '1.215973em',            // Maintain aspect ratio
                   verticalAlign: '-0.25em',
                   display: 'inline',
                 }}
@@ -489,8 +489,8 @@ export default function SymbolLegend() {
                 src="/equations/g_gi.svg"
                 alt="G_Gi"
                 style={{
-                  height: '16px',           // Set preferred height
-                  width: 'auto',            // Maintain aspect ratio
+                             // Set preferred height
+                  width: '1.089624em',            // Maintain aspect ratio
                   verticalAlign: '-0.25em',
                   display: 'inline',
                 }}
@@ -519,8 +519,8 @@ export default function SymbolLegend() {
                 src="/equations/v_fe.svg"
                 alt="V_fe"
                 style={{
-                  height: '16px',           // Set preferred height
-                  width: 'auto',            // Maintain aspect ratio
+                             // Set preferred height
+                  width: '1.10498em',            // Maintain aspect ratio
                   verticalAlign: '-0.25em',
                   display: 'inline',
                 }}
@@ -549,8 +549,8 @@ export default function SymbolLegend() {
                 src="/equations/catalan_s_constant.svg"
                 alt="K"
                 style={{
-                  height: '12px',           // Set preferred height
-                  width: 'auto',            // Maintain aspect ratio
+                             // Set preferred height
+                  width: '0.700295em',            // Maintain aspect ratio
                   verticalAlign: '-0.0em',
                   display: 'inline',
                 }}
@@ -579,8 +579,8 @@ export default function SymbolLegend() {
                 src="/equations/domino_tiling_constant.svg"
                 alt="C_d"
                 style={{
-                  height: '16px',           // Set preferred height
-                  width: 'auto',            // Maintain aspect ratio
+                             // Set preferred height
+                  width: '0.988435em',            // Maintain aspect ratio
                   verticalAlign: '-0.2em',
                   display: 'inline',
                 }}
@@ -609,8 +609,8 @@ export default function SymbolLegend() {
                 src="/equations/d_d.svg"
                 alt="D_d"
                 style={{
-                  height: '16px',           // Set preferred height
-                  width: 'auto',            // Maintain aspect ratio
+                             // Set preferred height
+                  width: '1.122233em',            // Maintain aspect ratio
                   verticalAlign: '-0.25em',
                   display: 'inline',
                 }}
@@ -639,13 +639,13 @@ export default function SymbolLegend() {
                 src="/equations/omega_1_constant.svg"
                 alt="omega_1"
                 style={{
-                  height: '13px',
-                  width: 'auto',
+
+                  width: '1.107611em',
                   verticalAlign: '-0.25em',
                   display: 'inline',
                 }}
             />
-            {' = 0.764977018528596 ... + 1.32497062714087 ... '}
+            {' = 0.764977018528596 ... + 1.324979062714087 ... '}
             <img
                 src="/equations/i.svg"
                 alt="i"
@@ -680,8 +680,8 @@ export default function SymbolLegend() {
                 src="/equations/omega_2_constant.svg"
                 alt="omega_2"
                 style={{
-                  height: '13px',           // Set preferred height
-                  width: 'auto',            // Maintain aspect ratio
+                             // Set preferred height
+                  width: '1.130062em',            // Maintain aspect ratio
                   verticalAlign: '-0.2em',
                   display: 'inline',
                 }}
@@ -715,8 +715,8 @@ export default function SymbolLegend() {
                 src="/equations/power_tower_of_i.svg"
                 alt="power tower of i"
                 style={{
-                  height: '19px',
-                  width: 'auto',
+
+                  width: '1.260929em',
                   verticalAlign: '-0.2em',
                   display: 'inline',
                 }}
@@ -766,8 +766,8 @@ export default function SymbolLegend() {
                 src="/equations/i_symbol_legend.svg"
                 alt="i=(-1)^1/2"
                 style={{
-                  height: '20px',           // Set preferred height
-                  width: 'auto',            // Maintain aspect ratio
+                             // Set preferred height
+                  width: '5.292134em',            // Maintain aspect ratio
                   verticalAlign: '-0.25em',
                   display: 'inline',
                 }}
@@ -796,8 +796,8 @@ export default function SymbolLegend() {
                 src="/equations/igr_symbol_legend.svg"
                 alt="phi_i=(-1)^1/3"
                 style={{
-                  height: '21px',           // Set preferred height
-                  width: 'auto',            // Maintain aspect ratio
+                             // Set preferred height
+                  width: '5.956247em',            // Maintain aspect ratio
                   verticalAlign: '-0.25em',
                   display: 'inline',
                 }}
@@ -825,8 +825,8 @@ export default function SymbolLegend() {
                 src="/equations/golden_ratio.svg"
                 alt="golden ratio"
                 style={{
-                  height: '12px',           // Set preferred height
-                  width: 'auto',            // Maintain aspect ratio
+                             // Set preferred height
+                  width: '0.582031em',            // Maintain aspect ratio
                   verticalAlign: '-0.2em',
                   display: 'inline',
                 }}
@@ -855,8 +855,8 @@ export default function SymbolLegend() {
                 src="/equations/pi.svg"
                 alt="pi"
                 style={{
-                  height: '8.5px',           // Set preferred height
-                  width: 'auto',            // Maintain aspect ratio
+                             // Set preferred height
+                  width: '0.596788em',            // Maintain aspect ratio
                   verticalAlign: '-0.0em',
                   display: 'inline',
                 }}
@@ -885,8 +885,8 @@ export default function SymbolLegend() {
                 src="/equations/universal_parabolic_constant.svg"
                 alt="P_up"
                 style={{
-                  height: '16px',           // Set preferred height
-                  width: 'auto',            // Maintain aspect ratio
+                             // Set preferred height
+                  width: '1.352363em',            // Maintain aspect ratio
                   verticalAlign: '-0.2em',
                   display: 'inline',
                 }}
@@ -915,8 +915,8 @@ export default function SymbolLegend() {
                 src="/equations/s_symbol.svg"
                 alt="s"
                 style={{
-                  height: '8.5px',           // Set preferred height
-                  width: 'auto',            // Maintain aspect ratio
+                             // Set preferred height
+                  width: '0.458115em',            // Maintain aspect ratio
                   verticalAlign: '-0.0em',
                   display: 'inline',
                 }}
@@ -945,8 +945,8 @@ export default function SymbolLegend() {
                 src="/equations/l_constant.svg"
                 alt="L"
                 style={{
-                  height: '12px',           // Set preferred height
-                  width: 'auto',            // Maintain aspect ratio
+                             // Set preferred height
+                  width: '0.523825em',            // Maintain aspect ratio
                   verticalAlign: '-0.0em',
                   display: 'inline',
                 }}
@@ -975,8 +975,8 @@ export default function SymbolLegend() {
                 src="/equations/l_1_constant.svg"
                 alt="L_1"
                 style={{
-                  height: '16px',           // Set preferred height
-                  width: 'auto',            // Maintain aspect ratio
+                             // Set preferred height
+                  width: '0.932322em',            // Maintain aspect ratio
                   verticalAlign: '-0.2em',
                   display: 'inline',
                 }}
@@ -1005,8 +1005,8 @@ export default function SymbolLegend() {
                 src="/equations/l_2.svg"
                 alt="L_2"
                 style={{
-                  height: '16px',           // Set preferred height
-                  width: 'auto',            // Maintain aspect ratio
+                             // Set preferred height
+                  width: '0.954772em',            // Maintain aspect ratio
                   verticalAlign: '-0.2em',
                   display: 'inline',
                 }}
@@ -1035,8 +1035,8 @@ export default function SymbolLegend() {
                 src="/equations/c_u.svg"
                 alt="C_U"
                 style={{
-                  height: '16px',           // Set preferred height
-                  width: 'auto',            // Maintain aspect ratio
+                             // Set preferred height
+                  width: '1.043523em',            // Maintain aspect ratio
                   verticalAlign: '-0.2em',
                   display: 'inline',
                 }}
@@ -1065,8 +1065,8 @@ export default function SymbolLegend() {
                 src="/equations/g_ga.svg"
                 alt="G_Ga"
                 style={{
-                  height: '16px',           // Set preferred height
-                  width: 'auto',            // Maintain aspect ratio
+                             // Set preferred height
+                  width: '1.498358em',            // Maintain aspect ratio
                   verticalAlign: '-0.2em',
                   display: 'inline',
                 }}
@@ -1095,8 +1095,8 @@ export default function SymbolLegend() {
                 src="/equations/w_we.svg"
                 alt="W_We"
                 style={{
-                  height: '14px',           // Set preferred height
-                  width: 'auto',            // Maintain aspect ratio
+                             // Set preferred height
+                  width: '1.8396em',            // Maintain aspect ratio
                   verticalAlign: '-0.25em',
                   display: 'inline',
                 }}
@@ -1132,8 +1132,8 @@ export default function SymbolLegend() {
                 src="/equations/c_r1.svg"
                 alt="C_R1"
                 style={{
-                  height: '16px',           // Set preferred height
-                  width: 'auto',            // Maintain aspect ratio
+                             // Set preferred height
+                  width: '1.312256em',            // Maintain aspect ratio
                   verticalAlign: '-0.2em',
                   display: 'inline',
                 }}
@@ -1162,8 +1162,8 @@ export default function SymbolLegend() {
                 src="/equations/liouville_s_constant.svg"
                 alt="L_Li"
                 style={{
-                  height: '17px',           // Set preferred height
-                  width: 'auto',            // Maintain aspect ratio
+                             // Set preferred height
+                  width: '1.226807em',            // Maintain aspect ratio
                   verticalAlign: '-0.2em',
                   display: 'inline',
                 }}
@@ -1192,8 +1192,8 @@ export default function SymbolLegend() {
                 src="/equations/madelung_constant.svg"
                 alt="M"
                 style={{
-                  height: '13px',           // Set preferred height
-                  width: 'auto',            // Maintain aspect ratio
+                             // Set preferred height
+                  width: '0.848238em',            // Maintain aspect ratio
                   verticalAlign: '-0.0em',
                   display: 'inline',
                 }}
@@ -1222,8 +1222,8 @@ export default function SymbolLegend() {
                 src="/equations/prime_constant.svg"
                 alt="P*"
                 style={{
-                  height: '13.5px',           // Set preferred height
-                  width: 'auto',            // Maintain aspect ratio
+                             // Set preferred height
+                  width: '0.688477em',            // Maintain aspect ratio
                   verticalAlign: '-0.0em',
                   display: 'inline',
                 }}
@@ -1259,8 +1259,8 @@ export default function SymbolLegend() {
                 src="/equations/e_symbol.svg"
                 alt="e"
                 style={{
-                  height: '9.5px',           // Set preferred height
-                  width: 'auto',            // Maintain aspect ratio
+                             // Set preferred height
+                  width: '0.466413em',            // Maintain aspect ratio
                   verticalAlign: '-0.0em',
                   display: 'inline',
                 }}
@@ -1289,8 +1289,8 @@ export default function SymbolLegend() {
                 src="/equations/1st_foias_constant.svg"
                 alt="x_infinity"
                 style={{
-                  height: '12px',           // Set preferred height
-                  width: 'auto',            // Maintain aspect ratio
+                             // Set preferred height
+                  width: '1.098633em',            // Maintain aspect ratio
                   verticalAlign: '-0.2em',
                   display: 'inline',
                 }}
@@ -1319,8 +1319,8 @@ export default function SymbolLegend() {
                 src="/equations/euler-mascheroni_constant.svg"
                 alt="y"
                 style={{
-                  height: '12px',           // Set preferred height
-                  width: 'auto',            // Maintain aspect ratio
+                             // Set preferred height
+                  width: '0.544528em',            // Maintain aspect ratio
                   verticalAlign: '-0.2em',
                   display: 'inline',
                 }}
@@ -1349,8 +1349,8 @@ export default function SymbolLegend() {
                 src="/equations/sierpinski_constant.svg"
                 alt="S"
                 style={{
-                  height: '14px',           // Set preferred height
-                  width: 'auto',            // Maintain aspect ratio
+                             // Set preferred height
+                  width: '0.541119em',            // Maintain aspect ratio
                   verticalAlign: '-0.0em',
                   display: 'inline',
                 }}
@@ -1379,8 +1379,8 @@ export default function SymbolLegend() {
                 src="/equations/d_do.svg"
                 alt="D_Do"
                 style={{
-                  height: '16px',           // Set preferred height
-                  width: 'auto',            // Maintain aspect ratio
+                             // Set preferred height
+                  width: '1.500244em',            // Maintain aspect ratio
                   verticalAlign: '-0.2em',
                   display: 'inline',
                 }}
@@ -1411,8 +1411,8 @@ export default function SymbolLegend() {
                 src="/equations/l_ll.svg"
                 alt="L_LL"
                 style={{
-                  height: '16px',           // Set preferred height
-                  width: 'auto',            // Maintain aspect ratio
+                             // Set preferred height
+                  width: '1.317627em',            // Maintain aspect ratio
                   verticalAlign: '-0.2em',
                   display: 'inline',
                 }}
@@ -1443,8 +1443,8 @@ export default function SymbolLegend() {
                 src="/equations/c_cfp.svg"
                 alt="C_CFP"
                 style={{
-                  height: '16px',           // Set preferred height
-                  width: 'auto',            // Maintain aspect ratio
+                             // Set preferred height
+                  width: '1.744873em',            // Maintain aspect ratio
                   verticalAlign: '-0.2em',
                   display: 'inline',
                 }}
@@ -1474,8 +1474,8 @@ export default function SymbolLegend() {
                 src="/equations/j_0-1.svg"
                 alt="j_0,1"
                 style={{
-                  height: '17px',           // Set preferred height
-                  width: 'auto',            // Maintain aspect ratio
+                             // Set preferred height
+                  width: '1.409834em',            // Maintain aspect ratio
                   verticalAlign: '-0.2em',
                   display: 'inline',
                 }}
@@ -1512,8 +1512,8 @@ export default function SymbolLegend() {
                 src="/equations/alpha_f.svg"
                 alt="alpha_F"
                 style={{
-                  height: '13px',           // Set preferred height
-                  width: 'auto',            // Maintain aspect ratio
+                             // Set preferred height
+                  width: '1.056899em',            // Maintain aspect ratio
                   verticalAlign: '-0.2em',
                   display: 'inline',
                 }}
@@ -1542,8 +1542,8 @@ export default function SymbolLegend() {
                 src="/equations/del_f.svg"
                 alt="del_F"
                 style={{
-                  height: '16px',           // Set preferred height
-                  width: 'auto',            // Maintain aspect ratio
+                             // Set preferred height
+                  width: '0.968534em',            // Maintain aspect ratio
                   verticalAlign: '-0.2em',
                   display: 'inline',
                 }}
@@ -1572,8 +1572,8 @@ export default function SymbolLegend() {
                 src="/equations/silver_constant.svg"
                 alt="S"
                 style={{
-                  height: '13px',           // Set preferred height
-                  width: 'auto',            // Maintain aspect ratio
+                             // Set preferred height
+                  width: '0.547852em',            // Maintain aspect ratio
                   verticalAlign: '-0.0em',
                   display: 'inline',
                 }}
@@ -1602,8 +1602,8 @@ export default function SymbolLegend() {
                 src="/equations/plastic_constant.svg"
                 alt="P"
                 style={{
-                  height: '13px',           // Set preferred height
-                  width: 'auto',            // Maintain aspect ratio
+                             // Set preferred height
+                  width: '0.616323em',            // Maintain aspect ratio
                   verticalAlign: '-0.0em',
                   display: 'inline',
                 }}
@@ -1634,8 +1634,8 @@ export default function SymbolLegend() {
                 src="/equations/c_q.svg"
                 alt="C_Q"
                 style={{
-                  height: '18px',           // Set preferred height
-                  width: 'auto',            // Maintain aspect ratio
+                             // Set preferred height
+                  width: '0.978516em',            // Maintain aspect ratio
                   verticalAlign: '-0.2em',
                   display: 'inline',
                 }}
@@ -1665,8 +1665,8 @@ export default function SymbolLegend() {
                 src="/equations/khinchin_mean_of_order_-6.svg"
                 alt="K_-6"
                 style={{
-                  height: '16px',           // Set preferred height
-                  width: 'auto',            // Maintain aspect ratio
+                             // Set preferred height
+                  width: '1.471436em',            // Maintain aspect ratio
                   verticalAlign: '-0.25em',
                   display: 'inline',
                 }}
@@ -1871,8 +1871,8 @@ export default function SymbolLegend() {
                 src="/equations/lambda_peak.svg"
                 alt="lambda_peak"
                 style={{
-                  height: '18px',
-                  width: 'auto',
+
+                  width: '2.193915em',
                   verticalAlign: '-0.25em',
                   display: 'inline',
                 }}
@@ -1910,8 +1910,8 @@ export default function SymbolLegend() {
                 src="/equations/nu_peak.svg"
                 alt="nu_peak"
                 style={{
-                  height: '15px',           // Set preferred height
-                  width: 'auto',            // Maintain aspect ratio
+                             // Set preferred height
+                  width: '2.166572em',            // Maintain aspect ratio
                   verticalAlign: '-0.25em',
                   display: 'inline',
                 }}
