@@ -16940,7 +16940,7 @@ A<sub>mdm</sub>{" "}
           display: "inline",
       }}
   />{" "}
-      = 1.22088572754077... &times; 10<sup>19</sup> GeV
+      = 1.22088626410128... &times; 10<sup>19</sup> GeV
 </span>
 
                     <span>prediction</span>
@@ -16980,7 +16980,7 @@ A<sub>mdm</sub>{" "}
   CODATA 2022
 </a>
 
-                        {", σ = − 0.31"}
+                        {", σ = − 0.27"}
   </span>
                 </div>
 
@@ -17007,7 +17007,7 @@ A<sub>mdm</sub>{" "}
 
   </span>
                     <span>
-    CODATA 2018, σ = − 0.31
+    CODATA 2018, σ = − 0.27
   </span>
                 </div>
 
@@ -17185,7 +17185,7 @@ A<sub>mdm</sub>{" "}
                 >
   <span>
   <i>R<sub>K</sub></i>{" "}
-      = 2.58128074493918... &times; 10<sup>4</sup> Ω
+      = 2.58128074493917... &times; 10<sup>4</sup> Ω
 </span>
 
                     <span>prediction</span>
@@ -17217,7 +17217,7 @@ A<sub>mdm</sub>{" "}
   CODATA 2022
 </a>
 
-                        {", 10.63-digit match"}
+                        {", 9.99-digit match"}
   </span>
                 </div>
 
@@ -17235,7 +17235,7 @@ A<sub>mdm</sub>{" "}
       = 2.581280745 &times; 10<sup>4</sup> Ω
   </span>
                     <span>
-    CODATA 2018, 10.63-digit match
+    CODATA 2018, 9.99-digit match
   </span>
                 </div>
 
@@ -17626,7 +17626,7 @@ A<sub>mdm</sub>{" "}
                 >
   <span>
   <i>Z<sub>p</sub></i>{" "}
-      = 2.99792458199153... &times; 10<sup>1</sup> Ω
+      = 2.99792458199152... &times; 10<sup>1</sup> Ω
 </span>
 
                     <span>prediction</span>
@@ -17643,7 +17643,7 @@ A<sub>mdm</sub>{" "}
                 >
   <span>
 <i>Z<sub>p</sub></i>{" "}
-      = 2.99792458 &times; 10<sup>1</sup> Ω
+      = 2.99792458(45) &times; 10<sup>1</sup> Ω
 </span>
                     <span>
     <a
@@ -17673,10 +17673,10 @@ A<sub>mdm</sub>{" "}
                 >
   <span>
  <i>Z<sub>p</sub></i>{" "}
-      = 2.99792458 &times; 10<sup>1</sup> Ω
+      = 2.99792458164(45) &times; 10<sup>1</sup> Ω
   </span>
                     <span>
-    WolframAlpha 2018, σ = + 0.00
+    WolframAlpha 2018, σ = + 0.78
   </span>
                 </div>
 
@@ -17821,7 +17821,7 @@ A<sub>mdm</sub>{" "}
                 >
   <span>
   Hz ⋮ 1/m{" "}
-      = 3.33564095322875... &times; 10<sup>&minus;9</sup> cycles/m
+      = 3.33564095322874... &times; 10<sup>&minus;9</sup> cycles/m
 </span>
 
                     <span>prediction</span>
@@ -17853,7 +17853,7 @@ Hz ⋮ 1/m{" "}
   CODATA 2022
 </a>
 
-                        {", 9.18-digit match"}
+                        {", 9.78-digit match"}
   </span>
                 </div>
 
@@ -17871,7 +17871,7 @@ Hz ⋮ 1/m{" "}
       = 3.335640951 &times; 10<sup>&minus;9</sup> cycles/m
   </span>
                     <span>
-    CODATA 2018, 9.18-digit match
+    CODATA 2018, 9.78-digit match
   </span>
                 </div>
 
@@ -17957,37 +17957,37 @@ Hz ⋮ 1/m{" "}
                     = the meter,{" "}
 
                     <img
-                        src="/equations/g_gi.svg"
-                        alt="G_Gi"
+                        src="/equations/i.svg"
+                        alt="i"
                         style={{
-                            height: "0.9em",
-                            verticalAlign: "-0.2em",
+                            height: "0.7em",
+                            verticalAlign: "-0.0em",
                             display: "inline",
                         }}
                     />{" "}
-                    = Gieseking&apos;s constant,{" "}
+                    = the imaginary unit,{" "}
 
                     <img
-                        src="/equations/zhe_1.svg"
-                        alt="zhe_1"
+                        src="/equations/zhe_3.svg"
+                        alt="zhe_3"
                         style={{
                             height: "0.75em",
                             verticalAlign: "-0.2em",
                             display: "inline",
                         }}
                     />{" "}
-                    = the 1<sup>st</sup> hyperbolic partition constant,{" "}
+                    = the 3<sup>rd</sup> hyperbolic partition constant,{" "}
 
                     <img
-                        src="/equations/zhe_2.svg"
-                        alt="zhe_2"
+                        src="/equations/zhe_4.svg"
+                        alt="zhe_4"
                         style={{
                             height: "0.75em",
                             verticalAlign: "-0.2em",
                             display: "inline",
                         }}
                     />{" "}
-                    = the 2<sup>nd</sup> hyperbolic partition constant, and{" "}
+                    = the 4<sup>th</sup> hyperbolic partition constant, and{" "}
 
                     <img
                         src="/equations/hyperbolic_inversion_boundary.svg"
@@ -18016,7 +18016,7 @@ Hz ⋮ 1/m{" "}
                 >
   <span>
   1/m ⋮ Hz{" "}
-      = 2.99792458097898... &times; 10<sup>8</sup> Hz
+      = 2.99792457887866... &times; 10<sup>8</sup> Hz
 </span>
 
                     <span>prediction</span>
@@ -18049,7 +18049,7 @@ Hz ⋮ 1/m{" "}
   CODATA 2022
 </a>
 
-                        {", 9-digit match"}
+                        {", 8.99-digit match"}
   </span>
                 </div>
 
@@ -18068,7 +18068,7 @@ Hz ⋮ 1/m{" "}
 
   </span>
                     <span>
-    CODATA 2018, 9-digit match
+    CODATA 2018, 8.99-digit match
   </span>
                 </div>
 
@@ -18224,7 +18224,7 @@ Hz ⋮ 1/m{" "}
                 >
   <span>
   A<sub>mom</sub>{" "}
-      = 1.99285191623658... &times; 10<sup>&minus;24</sup> m kg/s
+      = 1.99285191623659... &times; 10<sup>&minus;24</sup> m kg/s
 </span>
 
                     <span>prediction</span>
@@ -18545,8 +18545,6 @@ A<sub>mom</sub>{" "}
                 >
                     Where{" "}
 
-                    MeV = the megaelectron-volt,{" "}
-
                     <img
                         src="/equations/second.svg"
                         alt="s"
@@ -18557,6 +18555,8 @@ A<sub>mom</sub>{" "}
                         }}
                     />{" "}
                     = the second,{" "}
+
+                    MeV = the megaelectron-volt,{" "}
 
                     <img
                         src="/equations/planck_length.svg"
@@ -18958,7 +18958,7 @@ A<sub>mom</sub>{" "}
       = 9.3149410242(28) &times; 10<sup>2</sup> MeV
   </span>
                     <span>
-    CODATA 2018, σ = − 0.25
+    CODATA 2018, σ = + 0.28
   </span>
                 </div>
 
@@ -19353,7 +19353,7 @@ A<sub>mom</sub>{" "}
           display: "inline",
       }}
   />{" "}
-      = 1.05658374731846... &times; 10<sup>2</sup> MeV
+      = 1.05658380579707... &times; 10<sup>2</sup> MeV
 </span>
 
                     <span>prediction</span>
@@ -19394,7 +19394,7 @@ A<sub>mom</sub>{" "}
   CODATA 2022
 </a>
 
-                        {", σ = − 0.33"}
+                        {", σ = + 2.21"}
   </span>
                 </div>
 
@@ -19420,7 +19420,7 @@ A<sub>mom</sub>{" "}
       = 1.056583755(23) &times; 10<sup>2</sup> MeV
   </span>
                     <span>
-    CODATA 2018, σ = − 0.33
+    CODATA 2018, σ = + 2.21
   </span>
                 </div>
 
@@ -19575,7 +19575,7 @@ A<sub>mom</sub>{" "}
           display: "inline",
       }}
   />{" "}
-      = 9.38272088205557... &times; 10<sup>2</sup> MeV
+      = 9.38272088205555... &times; 10<sup>2</sup> MeV
 </span>
 
                     <span>prediction</span>
@@ -19797,7 +19797,7 @@ A<sub>mom</sub>{" "}
           display: "inline",
       }}
   />{" "}
-      = 9.39565420158796... &times; 10<sup>2</sup> MeV
+      = 9.39565420158800... &times; 10<sup>2</sup> MeV
 </span>
 
                     <span>prediction</span>
@@ -19864,7 +19864,7 @@ A<sub>mom</sub>{" "}
       = 9.3956542052(54) &times; 10<sup>2</sup> MeV
   </span>
                     <span>
-    CODATA 2018, σ = + 0.67
+    CODATA 2018, σ = − 0.67
   </span>
                 </div>
 
@@ -20030,7 +20030,7 @@ A<sub>mom</sub>{" "}
           display: "inline",
       }}
   />{" "}
-      = 1.29333195323950... MeV
+      = 1.29333195324567... MeV
 </span>
 
                     <span>prediction</span>
@@ -20170,7 +20170,7 @@ A<sub>mom</sub>{" "}
                             display: "inline",
                         }}
                     />{" "}
-                    = the muon mass,{" "}
+                    = the tau mass,{" "}
 
                     <img
                         src="/equations/planck_time.svg"
@@ -20251,7 +20251,7 @@ A<sub>mom</sub>{" "}
           display: "inline",
       }}
   />{" "}
-      = 1.77686269362378... &times; 10<sup>3</sup> MeV
+      = 1.77686811084878... &times; 10<sup>3</sup> MeV
 </span>
 
                     <span>prediction</span>
@@ -20292,7 +20292,7 @@ A<sub>mom</sub>{" "}
   CODATA 2022
 </a>
 
-                        {", σ = + 0.02"}
+                        {", σ = + 0.07"}
   </span>
                 </div>
 
@@ -20318,7 +20318,7 @@ A<sub>mom</sub>{" "}
       = 1.77686(12) &times; 10<sup>3</sup> MeV
   </span>
                     <span>
-    CODATA 2018, σ = + 0.02
+    CODATA 2018, σ = + 0.07
   </span>
                 </div>
 
@@ -20473,7 +20473,7 @@ A<sub>mom</sub>{" "}
           display: "inline",
       }}
   />{" "}
-      = 1.87561294257595... &times; 10<sup>3</sup> MeV
+      = 1.87561294250998... &times; 10<sup>3</sup> MeV
 </span>
 
                     <span>prediction</span>
@@ -20514,7 +20514,7 @@ A<sub>mom</sub>{" "}
   CODATA 2022
 </a>
 
-                        {", σ = − 4.18"}
+                        {", σ = − 4.29"}
   </span>
                 </div>
 
@@ -20540,7 +20540,7 @@ A<sub>mom</sub>{" "}
       = 1.87561294257(57) &times; 10<sup>3</sup> MeV
   </span>
                     <span>
-    CODATA 2018, σ = + 0.01
+    CODATA 2018, σ = − 0.11
   </span>
                 </div>
 
@@ -20695,7 +20695,7 @@ A<sub>mom</sub>{" "}
           display: "inline",
       }}
   />{" "}
-      = 2.80839160744450... &times; 10<sup>3</sup> MeV
+      = 2.80839160744447... &times; 10<sup>3</sup> MeV
 </span>
 
                     <span>prediction</span>
@@ -20917,7 +20917,7 @@ A<sub>mom</sub>{" "}
           display: "inline",
       }}
   />{" "}
-      = 2.80892113277064... &times; 10<sup>3</sup> MeV
+      = 2.80892113277062... &times; 10<sup>3</sup> MeV
 </span>
 
                     <span>prediction</span>
@@ -21139,7 +21139,7 @@ A<sub>mom</sub>{" "}
           display: "inline",
       }}
   />{" "}
-      = 3.72737940696477... &times; 10<sup>3</sup> MeV
+      = 3.72737940709954... &times; 10<sup>3</sup> MeV
 </span>
 
                     <span>prediction</span>
@@ -21180,7 +21180,7 @@ A<sub>mom</sub>{" "}
   CODATA 2022
 </a>
 
-                        {", σ = − 4.03"}
+                        {", σ = − 3.92"}
   </span>
                 </div>
 
@@ -21206,7 +21206,7 @@ A<sub>mom</sub>{" "}
       = 3.7273794066(11) &times; 10<sup>3</sup> MeV
   </span>
                     <span>
-    CODATA 2018, σ = + 0.33
+    CODATA 2018, σ = + 0.45
   </span>
                 </div>
 
@@ -21353,7 +21353,7 @@ A<sub>mom</sub>{" "}
                 >
   <span>
   kg ⋮ eV{" "}
-      = 5.60958859883646... &times; 10<sup>35</sup> eV
+      = 5.60958860147994... &times; 10<sup>35</sup> eV
 </span>
 
                     <span>prediction</span>
@@ -21385,7 +21385,7 @@ A<sub>mom</sub>{" "}
   CODATA 2022
 </a>
 
-                        {", 9.13-digit match"}
+                        {", 9.85-digit match"}
   </span>
                 </div>
 
@@ -21403,7 +21403,7 @@ A<sub>mom</sub>{" "}
       = 5.609588603 &times; 10<sup>35</sup> eV
   </span>
                     <span>
-    CODATA 2018, 9.13-digit match
+    CODATA 2018, 9.85-digit match
   </span>
                 </div>
 
@@ -21539,7 +21539,7 @@ A<sub>mom</sub>{" "}
                 >
   <span>
   eV ⋮ kg{" "}
-      = 1.78266192320573... &times; 10<sup>&minus;36</sup> kg
+      = 1.78266192236567... &times; 10<sup>&minus;36</sup> kg
 </span>
 
                     <span>prediction</span>
@@ -21571,7 +21571,7 @@ A<sub>mom</sub>{" "}
   CODATA 2022
 </a>
 
-                        {", 9.91-digit match"}
+                        {", 9.86-digit match"}
   </span>
                 </div>
 
@@ -21589,7 +21589,7 @@ A<sub>mom</sub>{" "}
       = 1.782661921 &times; 10<sup>&minus;36</sup> kg
   </span>
                     <span>
-    CODATA 2018, 9.91-digit match
+    CODATA 2018, 9.86-digit match
   </span>
                 </div>
 
@@ -21640,6 +21640,8 @@ A<sub>mom</sub>{" "}
                     }}
                 >
                     Where{" "}
+
+                    joule{" "} = the joule,{" "}
 
                     <img
                         src="/equations/planck_time.svg"
@@ -21755,7 +21757,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", 10-digit match"}
+                        {", 9.91-digit match"}
   </span>
                 </div>
 
@@ -21773,7 +21775,7 @@ J ⋮ kg{" "}
       = 1.112650056 &times; 10<sup>&minus;17</sup> kg
   </span>
                     <span>
-    CODATA 2018, 10-digit match
+    CODATA 2018, 9.91-digit match
   </span>
                 </div>
 
@@ -21825,6 +21827,8 @@ J ⋮ kg{" "}
                 >
                     Where{" "}
 
+
+                    joule{" "} = the joule,{" "}
 
                     <img
                         src="/equations/planck_time.svg"
@@ -21927,7 +21931,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 6.70053525499264... &times; 10<sup>9</sup> u
+      = 6.70053525499261... &times; 10<sup>9</sup> u
 </span>
 
                     <span>prediction</span>
@@ -21967,7 +21971,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = + 3.77"}
+                        {", σ = + 3.76"}
   </span>
                 </div>
 
@@ -22138,7 +22142,7 @@ J ⋮ kg{" "}
                 >
   <span>
   kg ⋮ J{" "}
-      = 8.98755178064359... &times; 10<sup>16</sup> J
+      = 8.98755178064363... &times; 10<sup>16</sup> J
 </span>
 
                     <span>prediction</span>
@@ -22170,7 +22174,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", 9.15-digit match"}
+                        {", 9.36-digit match"}
   </span>
                 </div>
 
@@ -22188,7 +22192,7 @@ J ⋮ kg{" "}
       = 8.987551787 &times; 10<sup>16</sup> J
   </span>
                     <span>
-    CODATA 2018, 9.15-digit match
+    CODATA 2018, 9.36-digit match
   </span>
                 </div>
 
@@ -22341,7 +22345,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "} ⋮ J{" "}
-      = 1.49241808593480... &times; 10<sup>&minus;10</sup> J
+      = 1.49241808593481... &times; 10<sup>&minus;10</sup> J
 </span>
 
                     <span>prediction</span>
@@ -22578,7 +22582,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 8.18710577846019... &times; 10<sup>&minus;14</sup> J
+      = 8.18710577846023... &times; 10<sup>&minus;14</sup> J
 </span>
 
                     <span>prediction</span>
@@ -22816,7 +22820,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 1.69283379205041... &times; 10<sup>&minus;11</sup> J
+      = 1.69283388574348... &times; 10<sup>&minus;11</sup> J
 </span>
 
                     <span>prediction</span>
@@ -22857,7 +22861,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = − 0.31"}
+                        {", σ = + 2.15"}
   </span>
                 </div>
 
@@ -22883,7 +22887,7 @@ J ⋮ kg{" "}
       = 1.692833804(38) &times; 10<sup>&minus;11</sup> J
   </span>
                     <span>
-    CODATA 2018, σ = − 0.31
+    CODATA 2018, σ = + 2.15
   </span>
                 </div>
 
@@ -23257,7 +23261,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 1.50534976249967... &times; 10<sup>&minus;10</sup> J
+      = 1.50534976249968... &times; 10<sup>&minus;10</sup> J
 </span>
 
                     <span>prediction</span>
@@ -23488,7 +23492,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 2.07214623577065... &times; 10<sup>&minus;13</sup> J
+      = 2.07214623578054... &times; 10<sup>&minus;13</sup> J
 </span>
 
                     <span>prediction</span>
@@ -23708,7 +23712,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 2.84684788994152... &times; 10<sup>&minus;10</sup> J
+      = 2.84685656929284... &times; 10<sup>&minus;10</sup> J
 </span>
 
                     <span>prediction</span>
@@ -23749,7 +23753,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = + 0.04"}
+                        {", σ = + 0.09"}
   </span>
                 </div>
 
@@ -23775,7 +23779,7 @@ J ⋮ kg{" "}
       = 2.84684(19) &times; 10<sup>&minus;10</sup> J
   </span>
                     <span>
-    CODATA 2018, σ = + 0.04
+    CODATA 2018, σ = + 0.09
   </span>
                 </div>
 
@@ -23928,7 +23932,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 3.00506323143612... &times; 10<sup>&minus;10</sup> J
+      = 3.00506323133042... &times; 10<sup>&minus;10</sup> J
 </span>
 
                     <span>prediction</span>
@@ -23969,7 +23973,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = − 3.70"}
+                        {", σ = − 3.81"}
   </span>
                 </div>
 
@@ -23995,7 +23999,7 @@ J ⋮ kg{" "}
       = 3.00506323102(91) &times; 10<sup>&minus;10</sup> J
   </span>
                     <span>
-    CODATA 2018, σ = + 0.46
+    CODATA 2018, σ = + 0.34
   </span>
                 </div>
 
@@ -24148,7 +24152,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 4.49953941318757... &times; 10<sup>&minus;10</sup> J
+      = 4.49953941318755... &times; 10<sup>&minus;10</sup> J
 </span>
 
                     <span>prediction</span>
@@ -24368,7 +24372,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 4.50038780629234... &times; 10<sup>&minus;10</sup> J
+      = 4.50038780629233... &times; 10<sup>&minus;10</sup> J
 </span>
 
                     <span>prediction</span>
@@ -24588,7 +24592,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 5.97192019271236... &times; 10<sup>&minus;10</sup> J
+      = 5.97192019292830... &times; 10<sup>&minus;10</sup> J
 </span>
 
                     <span>prediction</span>
@@ -24629,7 +24633,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = − 3.68"}
+                        {", σ = − 3.56"}
   </span>
                 </div>
 
@@ -24655,7 +24659,7 @@ J ⋮ kg{" "}
       = 5.9719201914(18) &times; 10<sup>&minus;10</sup> J
   </span>
                     <span>
-    CODATA 2018, σ = + 0.73
+    CODATA 2018, σ = + 0.85
   </span>
                 </div>
 
@@ -24810,7 +24814,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 8.57438235960775... &times; 10<sup>&minus;1</sup>
+      = 8.57438235960776... &times; 10<sup>&minus;1</sup>
 </span>
 
                     <span>prediction</span>
@@ -25037,7 +25041,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 8.57438235960775... &times; 10<sup>&minus;1</sup>
+      = 8.57438235960776... &times; 10<sup>&minus;1</sup>
 </span>
 
                     <span>prediction</span>
@@ -25302,7 +25306,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 4.66975458182757... &times; 10<sup>&minus;4</sup>
+      = 4.66975458182758... &times; 10<sup>&minus;4</sup>
 </span>
 
                     <span>prediction</span>
@@ -25548,7 +25552,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 1.15965218025405... &times; 10<sup>&minus;3</sup>
+      = 1.15965218025155... &times; 10<sup>&minus;3</sup>
 </span>
 
                     <span>prediction</span>
@@ -25589,7 +25593,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = − 1.14"}
+                        {", σ = − 1.16"}
   </span>
                 </div>
 
@@ -25616,7 +25620,7 @@ J ⋮ kg{" "}
 
   </span>
                     <span>
-    CODATA 2018, σ = − 5.70
+    CODATA 2018, σ = − 5.71
   </span>
                 </div>
 
@@ -25701,38 +25705,9 @@ J ⋮ kg{" "}
                     />{" "}
                     = the universal parabolic constant,{" "}
 
-                    <img
-                        src="/equations/derangement_symbol.svg"
-                        alt="!n"
-                        style={{
-                            height: "0.81em",
-                            verticalAlign: "-0.0em",
-                            display: "inline",
-                        }}
-                    />{" "}
-                    = the derangement function,{" "}
+                    <img src="/equations/plastic_constant.svg" alt="P" style={{height: "0.7em", verticalAlign: "-0.0em", display: "inline"}}/>{" "} = the plastic constant,{" "}
 
-                    <img
-                        src="/equations/liouville_s_constant.svg"
-                        alt="L_Li"
-                        style={{
-                            height: "1.00em",
-                            verticalAlign: "-0.27em",
-                            display: "inline",
-                        }}
-                    />{" "}
-                    = Liouville&apos;s constant,{" "}
-
-                    <img
-                        src="/equations/catalan_s_constant.svg"
-                        alt="K"
-                        style={{
-                            height: "0.7em",
-                            verticalAlign: "-0.0em",
-                            display: "inline",
-                        }}
-                    />{" "}
-                    = Catalan&apos;s constant,{" "}
+                    <img src="/equations/c_u.svg" alt="C_U" style={{height: "0.95em", verticalAlign: "-0.2em", display: "inline"}}/>{" "} = the ubiquitous constant,{" "}
 
                     <img
                         src="/equations/zhe_3.svg"
@@ -25791,7 +25766,7 @@ J ⋮ kg{" "}
          display: "inline",
      }}
  />{" "}
-      = 1.16592060110720... &times; 10<sup>&minus;3</sup>
+      = 1.16592158620905... &times; 10<sup>&minus;3</sup>
 </span>
 
                     <span>prediction</span>
@@ -25832,7 +25807,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = − 0.05"}
+                        {", σ = + 2.36"}
   </span>
                 </div>
 
@@ -25859,7 +25834,7 @@ J ⋮ kg{" "}
 
   </span>
                     <span>
-    CODATA 2018, σ = − 0.46
+    CODATA 2018, σ = + 1.11
   </span>
                 </div>
 
@@ -26000,26 +25975,15 @@ J ⋮ kg{" "}
                     = the muon mass,{" "}
 
                     <img
-                        src="/equations/liouville_s_constant.svg"
-                        alt="L_Li"
+                        src="/equations/domino_tiling_constant.svg"
+                        alt="C_d"
                         style={{
-                            height: "1.00em",
-                            verticalAlign: "-0.27em",
+                            height: "0.95em",
+                            verticalAlign: "-0.3em",
                             display: "inline",
                         }}
                     />{" "}
-                    = Liouville&apos;s constant,{" "}
-
-                    <img
-                        src="/equations/g_gi.svg"
-                        alt="G_Gi"
-                        style={{
-                            height: "0.9em",
-                            verticalAlign: "-0.2em",
-                            display: "inline",
-                        }}
-                    />{" "}
-                    = Gieseking&apos;s constant,{" "}
+                    = the domino tiling constant,{" "}
 
                     <img
                         src="/equations/zhe_3.svg"
@@ -26078,7 +26042,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = – 4.49044833035195... &times; 10<sup>&minus;26</sup> J/T
+      = – 4.49044858929245... &times; 10<sup>&minus;26</sup> J/T
 </span>
 
                     <span>prediction</span>
@@ -26118,7 +26082,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = − 0.30"}
+                        {", σ = − 2.89"}
   </span>
                 </div>
 
@@ -26144,7 +26108,7 @@ J ⋮ kg{" "}
       = – 4.49044830(10) &times; 10<sup>&minus;26</sup> J/T
   </span>
                     <span>
-    CODATA 2018, σ = − 0.30
+    CODATA 2018, σ = − 2.89
   </span>
                 </div>
 
@@ -26338,7 +26302,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = – 4.84197050791187... &times; 10<sup>&minus;3</sup>
+      = – 4.84197023992395... &times; 10<sup>&minus;3</sup>
 </span>
 
                     <span>prediction</span>
@@ -26387,7 +26351,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = − 0.25"}
+                        {", σ = + 2.18"}
   </span>
                 </div>
 
@@ -26422,7 +26386,7 @@ J ⋮ kg{" "}
 
   </span>
                     <span>
-    CODATA 2018, σ = − 0.34
+    CODATA 2018, σ = + 2.09
   </span>
                 </div>
 
@@ -26616,7 +26580,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = – 8.89059709269183...
+      = – 8.89059660062507...
 </span>
 
                     <span>prediction</span>
@@ -26665,7 +26629,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = − 0.26"}
+                        {", σ = + 2.20"}
   </span>
                 </div>
 
@@ -26700,7 +26664,7 @@ J ⋮ kg{" "}
 
   </span>
                     <span>
-    CODATA 2018, σ = − 0.31
+    CODATA 2018, σ = + 2.15
   </span>
                 </div>
 
@@ -26932,7 +26896,7 @@ J ⋮ kg{" "}
 
   </span>
                     <span>
-    CODATA 2018, σ = − 0.06
+    CODATA 2018, σ = + 0.06
   </span>
                 </div>
 
@@ -26993,7 +26957,7 @@ J ⋮ kg{" "}
                             display: "inline",
                         }}
                     />{" "}
-                    = the Euler&apos;s number,{" "}
+                    = Euler&apos;s number,{" "}
 
                     <img
                         src="/equations/euler-mascheroni_constant.svg"
@@ -27039,6 +27003,8 @@ J ⋮ kg{" "}
                     />{" "}
                     = the coulomb,{" "}
 
+                    <img src="/equations/kilogram.svg" alt="kg" style={{height: "0.9em", verticalAlign: "-0.2em", display: "inline"}}/>{" "} = the kilogram,{" "}
+
                     <img
                         src="/equations/planck_time.svg"
                         alt="t_p"
@@ -27049,17 +27015,6 @@ J ⋮ kg{" "}
                         }}
                     />{" "}
                     = the Planck time,{" "}
-
-                    <img
-                        src="/equations/meter.svg"
-                        alt="m"
-                        style={{
-                            height: "0.50em",
-                            verticalAlign: "-0.0em",
-                            display: "inline",
-                        }}
-                    />{" "}
-                    = the meter,{" "}
 
                     <img
                         src="/equations/planck_charge.svg"
@@ -27143,7 +27098,7 @@ J ⋮ kg{" "}
                 >
   <span>
    <i>R</i>{" "}
-      = 8.31446261978165... J/mol K
+      = 8.31446261978168... J/mol K
 </span>
 
                     <span>prediction</span>
@@ -27176,7 +27131,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", 9.67-digit match"}
+                        {", 9.82-digit match"}
   </span>
                 </div>
 
@@ -27194,7 +27149,7 @@ J ⋮ kg{" "}
       = 8.314462618 J/mol K
   </span>
                     <span>
-    CODATA 2018, 9.67-digit match
+    CODATA 2018, 9.82-digit match
   </span>
                 </div>
 
@@ -27255,7 +27210,7 @@ J ⋮ kg{" "}
                             display: "inline",
                         }}
                     />{" "}
-                    = the Euler&apos;s number,{" "}
+                    = Euler&apos;s number,{" "}
 
                     <img
                         src="/equations/euler-mascheroni_constant.svg"
@@ -27281,7 +27236,7 @@ J ⋮ kg{" "}
 
                     <img
                         src="/equations/t_0.svg"
-                        alt="p_0"
+                        alt="T_0"
                         style={{
                             height: "0.7em",
                             verticalAlign: "-0.2em",
@@ -27323,6 +27278,8 @@ J ⋮ kg{" "}
                     />{" "}
                     = the coulomb,{" "}
 
+                    <img src="/equations/kilogram.svg" alt="kg" style={{height: "0.9em", verticalAlign: "-0.2em", display: "inline"}}/>{" "} = the kilogram,{" "}
+
                     <img
                         src="/equations/planck_time.svg"
                         alt="t_p"
@@ -27333,17 +27290,6 @@ J ⋮ kg{" "}
                         }}
                     />{" "}
                     = the Planck time,{" "}
-
-                    <img
-                        src="/equations/meter.svg"
-                        alt="m"
-                        style={{
-                            height: "0.50em",
-                            verticalAlign: "-0.0em",
-                            display: "inline",
-                        }}
-                    />{" "}
-                    = the meter,{" "}
 
                     <img
                         src="/equations/planck_charge.svg"
@@ -27435,7 +27381,7 @@ J ⋮ kg{" "}
            display: "inline",
        }}
    />{" "}
-      = 2.27109546459336... &times; 10<sup>&minus;2</sup> m<sup>3</sup>/mol
+      = 2.27109546459337... &times; 10<sup>&minus;2</sup> m<sup>3</sup>/mol
 </span>
 
                     <span>prediction</span>
@@ -27476,7 +27422,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", 10-digit match"}
+                        {", 9.94-digit match"}
   </span>
                 </div>
 
@@ -27502,7 +27448,7 @@ J ⋮ kg{" "}
       = 2.271095464 &times; 10<sup>&minus;2</sup> m<sup>3</sup>/mol
   </span>
                     <span>
-    CODATA 2018, 10-digit match
+    CODATA 2018, 9.94-digit match
   </span>
                 </div>
 
@@ -27563,7 +27509,7 @@ J ⋮ kg{" "}
                             display: "inline",
                         }}
                     />{" "}
-                    = the Euler&apos;s number,{" "}
+                    = Euler&apos;s number,{" "}
 
                     <img
                         src="/equations/euler-mascheroni_constant.svg"
@@ -27589,7 +27535,7 @@ J ⋮ kg{" "}
 
                     <img
                         src="/equations/t_0.svg"
-                        alt="p_0"
+                        alt="T_0"
                         style={{
                             height: "0.7em",
                             verticalAlign: "-0.2em",
@@ -27600,14 +27546,14 @@ J ⋮ kg{" "}
 
                     <img
                         src="/equations/p_1.svg"
-                        alt="p_0"
+                        alt="p_1"
                         style={{
                             height: "0.7em",
                             verticalAlign: "-0.2em",
                             display: "inline",
                         }}
                     />{" "}
-                    = 101.325003754773... kPa,{" "}
+                    = 101.325000000000... kPa,{" "}
 
                     <img
                         src="/equations/planck_length.svg"
@@ -27631,6 +27577,8 @@ J ⋮ kg{" "}
                     />{" "}
                     = the coulomb,{" "}
 
+                    <img src="/equations/kilogram.svg" alt="kg" style={{height: "0.9em", verticalAlign: "-0.2em", display: "inline"}}/>{" "} = the kilogram,{" "}
+
                     <img
                         src="/equations/planck_time.svg"
                         alt="t_p"
@@ -27641,17 +27589,6 @@ J ⋮ kg{" "}
                         }}
                     />{" "}
                     = the Planck time,{" "}
-
-                    <img
-                        src="/equations/meter.svg"
-                        alt="m"
-                        style={{
-                            height: "0.50em",
-                            verticalAlign: "-0.0em",
-                            display: "inline",
-                        }}
-                    />{" "}
-                    = the meter,{" "}
 
                     <img
                         src="/equations/planck_charge.svg"
@@ -27743,7 +27680,7 @@ J ⋮ kg{" "}
            display: "inline",
        }}
    />{" "}
-      = 2.24139695494040... &times; 10<sup>&minus;2</sup> m<sup>3</sup>/mol
+      = 2.24139695494041... &times; 10<sup>&minus;2</sup> m<sup>3</sup>/mol
 </span>
 
                     <span>prediction</span>
@@ -27784,7 +27721,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", 10-digit match"}
+                        {", 9.91-digit match"}
   </span>
                 </div>
 
@@ -27810,7 +27747,7 @@ J ⋮ kg{" "}
       = 2.241396954 &times; 10<sup>&minus;2</sup> m<sup>3</sup>/mol
   </span>
                     <span>
-    CODATA 2018, 10-digit match
+    CODATA 2018, 9.91-digit match
   </span>
                 </div>
 
@@ -27904,7 +27841,7 @@ J ⋮ kg{" "}
                             display: "inline",
                         }}
                     />{" "}
-                    = the fixed point of the hyperbolic cotangent,{" "}
+                    = the real fixed point of the hyperbolic cotangent,{" "}
 
                     <img
                         src="/equations/d_d.svg"
@@ -27982,7 +27919,7 @@ J ⋮ kg{" "}
             verticalAlign: "-0.1em",
             display: "inline",
         }}
-    />{" "} = – 1.00115965218033...
+    />{" "} = – 1.00115965218032...
 </span>
 
                     <span>prediction</span>
@@ -28030,7 +27967,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = + 0.74"}
+                        {", σ = + 0.75"}
   </span>
                 </div>
 
@@ -28064,7 +28001,7 @@ J ⋮ kg{" "}
     />{" "} = – 1.00115965218128(18)
 </span>
                     <span>
-    CODATA 2018, σ = − 5.28
+    CODATA 2018, σ = + 5.31
   </span>
                 </div>
 
@@ -28180,7 +28117,7 @@ J ⋮ kg{" "}
                             display: "inline",
                         }}
                     />{" "}
-                    = the fixed point of the hyperbolic cotangent,{" "}
+                    = the real fixed point of the hyperbolic cotangent,{" "}
 
                     <img
                         src="/equations/d_d.svg"
@@ -28258,7 +28195,7 @@ J ⋮ kg{" "}
             verticalAlign: "-0.1em",
             display: "inline",
         }}
-    />{" "} = – 1.83828197186466... &times; 10<sup>3</sup>
+    />{" "} = – 1.83828197186465... &times; 10<sup>3</sup>
 </span>
 
                     <span>prediction</span>
@@ -28340,7 +28277,7 @@ J ⋮ kg{" "}
     />{" "} = – 1.83828197188(11) &times; 10<sup>3</sup>
 </span>
                     <span>
-    CODATA 2018, σ = − 0.14
+    CODATA 2018, σ = + 0.14
   </span>
                 </div>
 
@@ -28434,7 +28371,7 @@ J ⋮ kg{" "}
                             display: "inline",
                         }}
                     />{" "}
-                    = the fixed point of the hyperbolic cotangent,{" "}
+                    = the real fixed point of the hyperbolic cotangent,{" "}
 
                     <img
                         src="/equations/d_d.svg"
@@ -28542,7 +28479,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = + 0.74"}
+                        {", σ = + 0.75"}
   </span>
                 </div>
 
@@ -28567,7 +28504,7 @@ J ⋮ kg{" "}
   />{" "} = – 2.00231930436256(35)
 </span>
                     <span>
-    CODATA 2018, σ = − 5.46
+    CODATA 2018, σ = + 5.46
   </span>
                 </div>
 
@@ -28786,7 +28723,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = – 9.28476469207109... &times; 10<sup>&minus;24</sup> J/T
+      = – 9.28476469207113... &times; 10<sup>&minus;24</sup> J/T
 </span>
 
                     <span>prediction</span>
@@ -28852,7 +28789,7 @@ J ⋮ kg{" "}
       = – 9.2847647043(28) &times; 10<sup>&minus;24</sup> J/T
   </span>
                     <span>
-    CODATA 2018, σ = − 4.37
+    CODATA 2018, σ = + 4.37
   </span>
                 </div>
 
@@ -29105,7 +29042,7 @@ J ⋮ kg{" "}
       = 1.76085963023(53) &times; 10<sup>11</sup> 1/s T
   </span>
                     <span>
-    CODATA 2018, σ = − 2.17
+    CODATA 2018, σ = − 2.18
   </span>
                 </div>
 
@@ -29201,7 +29138,7 @@ J ⋮ kg{" "}
                     />{" "}
                     = the universal parabolic constant,{" "}
 
-                    MHz = the mega hertz,{" "}
+                    MHz = the megahertz,{" "}
 
                     <img
                         src="/equations/planck_charge.svg"
@@ -29213,6 +29150,17 @@ J ⋮ kg{" "}
                         }}
                     />{" "}
                     = the Planck charge,{" "}
+
+                    <img
+                        src="/equations/second.svg"
+                        alt="s"
+                        style={{
+                            height: "0.55em",
+                            verticalAlign: "-0.0em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the second,{" "}
 
                     <img
                         src="/equations/electron_mass_symbol.svg"
@@ -29450,17 +29398,6 @@ J ⋮ kg{" "}
                     MHz = the megahertz,{" "}
 
                     <img
-                        src="/equations/second.svg"
-                        alt="s"
-                        style={{
-                            height: "0.55em",
-                            verticalAlign: "-0.0em",
-                            display: "inline",
-                        }}
-                    />{" "}
-                    = the second,{" "}
-
-                    <img
                         src="/equations/planck_charge.svg"
                         alt="q_p"
                         style={{
@@ -29470,6 +29407,17 @@ J ⋮ kg{" "}
                         }}
                     />{" "}
                     = the Planck charge,{" "}
+
+                    <img
+                        src="/equations/second.svg"
+                        alt="s"
+                        style={{
+                            height: "0.55em",
+                            verticalAlign: "-0.0em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the second,{" "}
 
                     <img
                         src="/equations/proton_mass_symbol.svg"
@@ -29550,7 +29498,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 4.25763852810155... &times; 10<sup>1</sup> MHz/T
+      = 4.25763852810158... &times; 10<sup>1</sup> MHz/T
 </span>
 
                     <span>prediction</span>
@@ -29784,7 +29732,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 2.67515318430494... &times; 10<sup>8</sup> 1/s T
+      = 2.67515318430496... &times; 10<sup>8</sup> 1/s T
 </span>
 
                     <span>prediction</span>
@@ -29852,7 +29800,7 @@ J ⋮ kg{" "}
 
   </span>
                     <span>
-    CODATA 2018, σ = − 0.33
+    CODATA 2018, σ = + 1.15
   </span>
                 </div>
 
@@ -29982,17 +29930,17 @@ J ⋮ kg{" "}
                         }}
                     />{" "}
                     = the proton mass,{" "}
-                    
+
                     <img
-                        src="/equations/madelung_constant.svg"
-                        alt="M"
+                        src="/equations/pi.svg"
+                        alt="pi"
                         style={{
-                            height: "0.75em",
-                            verticalAlign: "-0.1em",
+                            height: "0.56em",
+                            verticalAlign: "-0.0em",
                             display: "inline",
                         }}
                     />{" "}
-                    = the Madelung constant,{" "}
+                    = Archimedes&apos; constant,{" "}
 
                     <img
                         src="/equations/s_symbol.svg"
@@ -30062,7 +30010,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 1.41057057939798... &times; 10<sup>&minus;26</sup> J/T
+      = 1.41057058598472... &times; 10<sup>&minus;26</sup> J/T
 </span>
 
                     <span>prediction</span>
@@ -30102,7 +30050,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = − 0.62"}
+                        {", σ = + 0.51"}
   </span>
                 </div>
 
@@ -30128,7 +30076,7 @@ J ⋮ kg{" "}
       = 1.410570560(15) &times; 10<sup>&minus;26</sup> J/T
   </span>
                     <span>
-    CODATA 2018, σ = + 1.29
+    CODATA 2018, σ = + 1.73
   </span>
                 </div>
 
@@ -30560,7 +30508,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 2.79284734506470...
+      = 2.79284734506471...
 </span>
 
                     <span>prediction</span>
@@ -31041,7 +30989,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = – 6.58227587029051... &times; 10<sup>2</sup>
+      = – 6.58227587029047... &times; 10<sup>2</sup>
 </span>
 
                     <span>prediction</span>
@@ -31125,7 +31073,7 @@ J ⋮ kg{" "}
 
   </span>
                     <span>
-    CODATA 2018, σ = − 1.40
+    CODATA 2018, σ = + 1.40
   </span>
                 </div>
 
@@ -31310,7 +31258,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = – 3.18334511221316...
+      = – 3.18334493602496...
 </span>
 
                     <span>prediction</span>
@@ -31359,7 +31307,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = + 0.48"}
+                        {", σ = + 2.96"}
   </span>
                 </div>
 
@@ -31393,7 +31341,7 @@ J ⋮ kg{" "}
       = – 3.183345142(71)
   </span>
                     <span>
-    CODATA 2018, σ = − 0.42
+    CODATA 2018, σ = + 2.90
   </span>
                 </div>
 
@@ -31468,28 +31416,8 @@ J ⋮ kg{" "}
                     = the 2<sup>nd</sup> hyperbolic partition constant,{" "}
 
                     <i>S</i> = the Sierpi&#324;ski constant,{" "}
-                    
-                    <img
-                        src="/equations/euler_s_number.svg"
-                        alt="e"
-                        style={{
-                            height: "0.55em",
-                            verticalAlign: "-0.0em",
-                            display: "inline",
-                        }}
-                    />{" "}
-                    = the Euler&apos;s number,{" "}
 
-                    <img
-                        src="/equations/euler-mascheroni_constant.svg"
-                        alt="y"
-                        style={{
-                            height: "0.65em",
-                            verticalAlign: "-0.0em",
-                            display: "inline",
-                        }}
-                    />{" "}
-                    = the Euler-Mascheroni constant,{" "}
+                    <img src="/equations/derangement_symbol.svg" alt="!n" style={{height: "0.75em", verticalAlign: "-0.0em", display: "inline"}}/>{" "} = the derangement function,{" "}
 
                     <img
                         src="/equations/pi.svg"
@@ -31512,17 +31440,6 @@ J ⋮ kg{" "}
                         }}
                     />{" "}
                     = Catalan&apos;s constant,{" "}
-
-                    <img
-                        src="/equations/zhe_2.svg"
-                        alt="zhe_2"
-                        style={{
-                            height: "0.75em",
-                            verticalAlign: "-0.2em",
-                            display: "inline",
-                        }}
-                    />{" "}
-                    = the 2<sup>nd</sup> hyperbolic partition constant,{" "}
 
                     <img
                         src="/equations/zhe_3.svg"
@@ -31589,7 +31506,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 2.79277562234849...
+      = 2.79277562164638...
 </span>
 
                     <span>prediction</span>
@@ -31638,7 +31555,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = − 2.33"}
+                        {", σ = − 2.40"}
   </span>
                 </div>
 
@@ -31672,7 +31589,7 @@ J ⋮ kg{" "}
       = 2.792775599(30)
   </span>
                     <span>
-    CODATA 2018, σ = + 0.78
+    CODATA 2018, σ = + 0.75
   </span>
                 </div>
 
@@ -31770,27 +31687,7 @@ J ⋮ kg{" "}
                     />{" "}
                     = the proton mass,{" "}
 
-                    <img
-                        src="/equations/euler_s_number.svg"
-                        alt="e"
-                        style={{
-                            height: "0.55em",
-                            verticalAlign: "-0.0em",
-                            display: "inline",
-                        }}
-                    />{" "}
-                    = the Euler&apos;s number,{" "}
-
-                    <img
-                        src="/equations/euler-mascheroni_constant.svg"
-                        alt="y"
-                        style={{
-                            height: "0.65em",
-                            verticalAlign: "-0.0em",
-                            display: "inline",
-                        }}
-                    />{" "}
-                    = the Euler-Mascheroni constant,{" "}
+                    <img src="/equations/derangement_symbol.svg" alt="!n" style={{height: "0.75em", verticalAlign: "-0.0em", display: "inline"}}/>{" "} = the derangement function,{" "}
 
                     <img
                         src="/equations/pi.svg"
@@ -31879,7 +31776,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 1.52099314114035... &times; 10<sup>&minus;3</sup>
+      = 1.52099314075797... &times; 10<sup>&minus;3</sup>
 </span>
 
                     <span>prediction</span>
@@ -31912,7 +31809,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 1.5209931551(62)... &times; 10<sup>&minus;3</sup>
+      = 1.5209931551(62) &times; 10<sup>&minus;3</sup>
 
 </span>
                     <span>
@@ -31928,7 +31825,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = − 2.25"}
+                        {", σ = − 2.31"}
   </span>
                 </div>
 
@@ -31959,10 +31856,10 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 1.520993128(17)... &times; 10<sup>&minus;3</sup>
+      = 1.520993128(17) &times; 10<sup>&minus;3</sup>
   </span>
                     <span>
-    CODATA 2018, σ = + 0.78
+    CODATA 2018, σ = + 0.75
   </span>
                 </div>
 
@@ -32025,7 +31922,7 @@ J ⋮ kg{" "}
                             display: "inline",
                         }}
                     />{" "}
-                    = the fixed point of the hyperbolic cotangent,{" "}
+                    = the real fixed point of the hyperbolic cotangent,{" "}
 
                     <img
                         src="/equations/proton_mass_symbol.svg"
@@ -32050,6 +31947,17 @@ J ⋮ kg{" "}
                     = the neutron mass,{" "}
 
                     <img
+                        src="/equations/s_symbol.svg"
+                        alt="s"
+                        style={{
+                            height: "0.5em",
+                            verticalAlign: "-0.0em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the arc length of the unit lemniscate,{" "}
+
+                    <img
                         src="/equations/pi.svg"
                         alt="pi"
                         style={{
@@ -32061,15 +31969,15 @@ J ⋮ kg{" "}
                     = Archimedes&apos; constant,{" "}
 
                     <img
-                        src="/equations/v_fe.svg"
-                        alt="V_fe"
+                        src="/equations/zhe_2.svg"
+                        alt="zhe_2"
                         style={{
-                            height: "0.9em",
-                            verticalAlign: "-0.3em",
+                            height: "0.75em",
+                            verticalAlign: "-0.2em",
                             display: "inline",
                         }}
                     />{" "}
-                    = the figure eight knot hyperbolic volume,{" "}
+                    = the 2<sup>nd</sup> hyperbolic partition constant,{" "}
 
                     <img
                         src="/equations/zhe_3.svg"
@@ -32136,7 +32044,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = – 6.84997004903262... &times; 10<sup>&minus;1</sup>
+      = – 6.84996636725083... &times; 10<sup>&minus;1</sup>
 </span>
 
                     <span>prediction</span>
@@ -32185,7 +32093,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = − 0.41"}
+                        {", σ = + 1.90"}
   </span>
                 </div>
 
@@ -32219,7 +32127,7 @@ J ⋮ kg{" "}
       = – 6.8499694(16) &times; 10<sup>&minus;1</sup>
   </span>
                     <span>
-    CODATA 2018, σ = − 0.41
+    CODATA 2018, σ = + 1.90
   </span>
                 </div>
 
@@ -32307,26 +32215,37 @@ J ⋮ kg{" "}
                     = the electron mass,{" "}
 
                     <img
-                        src="/equations/1st_foias_constant.svg"
-                        alt="x_infinity"
+                        src="/equations/euler_s_number.svg"
+                        alt="e"
                         style={{
-                            height: "0.75em",
-                            verticalAlign: "-0.2em",
-                            display: "inline",
-                        }}
-                    />{" "}
-                    = the 1<sup>st</sup> Foias constant,{" "}
-
-                    <img
-                        src="/equations/catalan_s_constant.svg"
-                        alt="K"
-                        style={{
-                            height: "0.7em",
+                            height: "0.55em",
                             verticalAlign: "-0.0em",
                             display: "inline",
                         }}
                     />{" "}
-                    = Catalan&apos;s constant,{" "}
+                    = Euler&apos;s number,{" "}
+
+                    <img
+                        src="/equations/pi.svg"
+                        alt="pi"
+                        style={{
+                            height: "0.56em",
+                            verticalAlign: "-0.0em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = Archimedes&apos; constant,{" "}
+
+                    <img
+                        src="/equations/s_symbol.svg"
+                        alt="s"
+                        style={{
+                            height: "0.5em",
+                            verticalAlign: "-0.0em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the arc length of the unit lemniscate,{" "}
 
                     <img
                         src="/equations/zhe_2.svg"
@@ -32404,7 +32323,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = – 6.58210687490440... &times; 10<sup>2</sup>
+      = – 6.58210688620251... &times; 10<sup>2</sup>
 </span>
 
                     <span>prediction</span>
@@ -32453,7 +32372,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = + 2.10"}
+                        {", σ = − 3.84"}
   </span>
                 </div>
 
@@ -32488,7 +32407,7 @@ J ⋮ kg{" "}
 
   </span>
                     <span>
-    CODATA 2018, σ = − 2.00
+    CODATA 2018, σ = − 3.65
   </span>
                 </div>
 
@@ -32574,6 +32493,19 @@ J ⋮ kg{" "}
                     = the 1<sup>st</sup> hyperbolic partition constant,{" "}
 
                     <img
+                        src="/equations/coulomb.svg"
+                        alt="C"
+                        style={{
+                            height: "0.80em",
+                            verticalAlign: "-0.05em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the coulomb,{" "}
+
+                    <img src="/equations/kilogram.svg" alt="kg" style={{height: "0.9em", verticalAlign: "-0.2em", display: "inline"}}/>{" "} = the kilogram,{" "}
+
+                    <img
                         src="/equations/planck_mass.svg"
                         alt="m_p"
                         style={{
@@ -32655,7 +32587,7 @@ J ⋮ kg{" "}
                 >
   <span>
   <i>F</i>{" "}
-      = 9.64853322042857... &times; 10<sup>4</sup> C/mol
+      = 9.64853322042859... &times; 10<sup>4</sup> C/mol
 </span>
 
                     <span>prediction</span>
@@ -32687,7 +32619,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", 9.06-digit match"}
+                        {", 8.92-digit match"}
   </span>
                 </div>
 
@@ -32705,7 +32637,7 @@ J ⋮ kg{" "}
       = 9.648533212 &times; 10<sup>4</sup> C/mol
   </span>
                     <span>
-    CODATA 2018, 9.06-digit match
+    CODATA 2018, 8.92-digit match
   </span>
                 </div>
 
@@ -32802,6 +32734,19 @@ J ⋮ kg{" "}
                     = the 1<sup>st</sup> hyperbolic partition constant,{" "}
 
                     <img
+                        src="/equations/coulomb.svg"
+                        alt="C"
+                        style={{
+                            height: "0.80em",
+                            verticalAlign: "-0.05em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the coulomb,{" "}
+
+                    <img src="/equations/kilogram.svg" alt="kg" style={{height: "0.9em", verticalAlign: "-0.2em", display: "inline"}}/>{" "} = the kilogram,{" "}
+
+                    <img
                         src="/equations/planck_length.svg"
                         alt="l_p"
                         style={{
@@ -32811,17 +32756,6 @@ J ⋮ kg{" "}
                         }}
                     />{" "}
                     = the Planck length,{" "}
-
-                    <img
-                        src="/equations/second.svg"
-                        alt="s"
-                        style={{
-                            height: "0.55em",
-                            verticalAlign: "-0.0em",
-                            display: "inline",
-                        }}
-                    />{" "}
-                    = the second,{" "}
 
                     <img
                         src="/equations/planck_time.svg"
@@ -32845,27 +32779,7 @@ J ⋮ kg{" "}
                     />{" "}
                     = the Planck charge,{" "}
 
-                    <img
-                        src="/equations/catalan_s_constant.svg"
-                        alt="K"
-                        style={{
-                            height: "0.7em",
-                            verticalAlign: "-0.0em",
-                            display: "inline",
-                        }}
-                    />{" "}
-                    = Catalan&apos;s constant,{" "}
-                    
-                    <img
-                        src="/equations/s_symbol.svg"
-                        alt="s"
-                        style={{
-                            height: "0.5em",
-                            verticalAlign: "-0.0em",
-                            display: "inline",
-                        }}
-                    />{" "}
-                    = the arc length of the unit lemniscate,{" "}
+                    <img src="/equations/derangement_symbol.svg" alt="!n" style={{height: "0.75em", verticalAlign: "-0.0em", display: "inline"}}/>{" "} = the derangement function,{" "}
 
                     <img
                         src="/equations/zhe_2.svg"
@@ -32877,7 +32791,7 @@ J ⋮ kg{" "}
                         }}
                     />{" "}
                     = the 2<sup>nd</sup> hyperbolic partition constant,{" "}
-                    
+
                     <img
                         src="/equations/zhe_3.svg"
                         alt="zhe_3"
@@ -32927,7 +32841,7 @@ J ⋮ kg{" "}
                 >
   <span>
   M<sub><i>p</i></sub>{" "}
-      = 3.99031271062295... &times; 10<sup>&minus;10</sup> J/Hz mol
+      = 3.99031271545681... &times; 10<sup>&minus;10</sup> J/Hz mol
 </span>
 
                     <span>prediction</span>
@@ -32959,7 +32873,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", 9.46-digit match"}
+                        {", 9.65-digit match"}
   </span>
                 </div>
 
@@ -32977,7 +32891,7 @@ J ⋮ kg{" "}
       = 3.990312712 &times; 10<sup>&minus;10</sup> J/Hz mol
   </span>
                     <span>
-    CODATA 2018, 9.46-digit match
+    CODATA 2018, 9.65-digit match
   </span>
                 </div>
 
@@ -33063,15 +32977,15 @@ J ⋮ kg{" "}
                     = Archimedes&apos; constant,{" "}
 
                     <img
-                        src="/equations/s_symbol.svg"
-                        alt="s"
+                        src="/equations/d_d.svg"
+                        alt="D_d"
                         style={{
-                            height: "0.5em",
-                            verticalAlign: "-0.0em",
+                            height: "0.95em",
+                            verticalAlign: "-0.2em",
                             display: "inline",
                         }}
                     />{" "}
-                    = the arc length of the unit lemniscate,{" "}
+                    = the dimer constant,{" "}
 
                     <img
                         src="/equations/zhe_1.svg"
@@ -33083,6 +32997,19 @@ J ⋮ kg{" "}
                         }}
                     />{" "}
                     = the 1<sup>st</sup> hyperbolic partition constant,{" "}
+
+                    <img
+                        src="/equations/coulomb.svg"
+                        alt="C"
+                        style={{
+                            height: "0.80em",
+                            verticalAlign: "-0.05em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the coulomb,{" "}
+
+                    <img src="/equations/kilogram.svg" alt="kg" style={{height: "0.9em", verticalAlign: "-0.2em", display: "inline"}}/>{" "} = the kilogram,{" "}
 
                     <img
                         src="/equations/planck_length.svg"
@@ -33127,17 +33054,6 @@ J ⋮ kg{" "}
                         }}
                     />{" "}
                     = the electron mass,{" "}
-                    
-                    <img
-                        src="/equations/catalan_s_constant.svg"
-                        alt="K"
-                        style={{
-                            height: "0.7em",
-                            verticalAlign: "-0.0em",
-                            display: "inline",
-                        }}
-                    />{" "}
-                    = Catalan&apos;s constant,{" "}
 
                     <img
                         src="/equations/zhe_2.svg"
@@ -33207,7 +33123,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 1.20588317215772... &times; 10<sup>&minus;5</sup> m<sup>3</sup>/mol
+      = 1.20588305068280... &times; 10<sup>&minus;5</sup> m<sup>3</sup>/mol
 </span>
 
                     <span>prediction</span>
@@ -33247,7 +33163,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = − 0.45"}
+                        {", σ = − 2.47"}
   </span>
                 </div>
 
@@ -33273,7 +33189,7 @@ J ⋮ kg{" "}
       = 1.205883199(60) &times; 10<sup>&minus;5</sup> m<sup>3</sup>/mol
   </span>
                     <span>
-    CODATA 2018, σ = − 0.45
+    CODATA 2018, σ = − 2.47
   </span>
                 </div>
 
@@ -33484,7 +33400,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 1.41060679344096... &times; 10<sup>&minus;26</sup> J/T
+      = 1.41060679344097... &times; 10<sup>&minus;26</sup> J/T
 </span>
 
                     <span>prediction</span>
@@ -33550,7 +33466,7 @@ J ⋮ kg{" "}
       = 1.41060679736(60) &times; 10<sup>&minus;26</sup> J/T
   </span>
                     <span>
-    CODATA 2018, σ = − 6.70
+    CODATA 2018, σ = − 6.53
   </span>
                 </div>
 
@@ -33637,6 +33553,17 @@ J ⋮ kg{" "}
 
                     <i>S</i> = the Sierpi&#324;ski constant,{" "}
 
+                    <img
+                        src="/equations/second.svg"
+                        alt="s"
+                        style={{
+                            height: "0.55em",
+                            verticalAlign: "-0.0em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the second,{" "}
+
                     MHz = the megahertz,{" "}
 
                     <img
@@ -33660,17 +33587,6 @@ J ⋮ kg{" "}
                         }}
                     />{" "}
                     = the proton mass,{" "}
-
-                    <img
-                        src="/equations/pi.svg"
-                        alt="pi"
-                        style={{
-                            height: "0.56em",
-                            verticalAlign: "-0.0em",
-                            display: "inline",
-                        }}
-                    />{" "}
-                    = Archimedes&apos; constant,{" "}
 
                     <img
                         src="/equations/s_symbol.svg"
@@ -33740,7 +33656,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 4.25774784749262... &times; 10<sup>1</sup> MHz/T
+      = 4.25774784749264... &times; 10<sup>1</sup> MHz/T
 </span>
 
                     <span>prediction</span>
@@ -33907,17 +33823,6 @@ J ⋮ kg{" "}
                     = the proton mass,{" "}
 
                     <img
-                        src="/equations/pi.svg"
-                        alt="pi"
-                        style={{
-                            height: "0.56em",
-                            verticalAlign: "-0.0em",
-                            display: "inline",
-                        }}
-                    />{" "}
-                    = Archimedes&apos; constant,{" "}
-
-                    <img
                         src="/equations/s_symbol.svg"
                         alt="s"
                         style={{
@@ -33927,6 +33832,17 @@ J ⋮ kg{" "}
                         }}
                     />{" "}
                     = the arc length of the unit lemniscate,{" "}
+
+                    <img
+                        src="/equations/pi.svg"
+                        alt="pi"
+                        style={{
+                            height: "0.56em",
+                            verticalAlign: "-0.0em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = Archimedes&apos; constant,{" "}
 
                     <img
                         src="/equations/zhe_3.svg"
@@ -33985,7 +33901,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 2.67522187170411... &times; 10<sup>8</sup> 1/s T
+      = 2.67522187170413... &times; 10<sup>8</sup> 1/s T
 </span>
 
                     <span>prediction</span>
@@ -34473,7 +34389,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = + 0.56"}
+                        {", σ = + 1.33"}
   </span>
                 </div>
 
@@ -34499,7 +34415,7 @@ J ⋮ kg{" "}
       = 6.0221407621(18) &times; 10<sup>26</sup> u
   </span>
                     <span>
-    CODATA 2018, σ = − 0.97
+    CODATA 2018, σ = − 3.26
   </span>
                 </div>
 
@@ -34889,7 +34805,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = + 0.41"}
+                        {", σ = + 0.40"}
   </span>
                 </div>
 
@@ -35068,7 +34984,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 1.00866491547289...
+      = 1.00866491547290...
 </span>
 
                     <span>prediction</span>
@@ -35287,7 +35203,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 2.01355321257299...
+      = 2.01355321250217...
 </span>
 
                     <span>prediction</span>
@@ -35327,7 +35243,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = + 1.93"}
+                        {", σ = − 2.79"}
   </span>
                 </div>
 
@@ -35353,7 +35269,7 @@ J ⋮ kg{" "}
       = 2.013553212745(40)
   </span>
                     <span>
-    CODATA 2018, σ = − 4.30
+    CODATA 2018, σ = − 6.07
   </span>
                 </div>
 
@@ -35506,7 +35422,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 3.01493224693074...
+      = 3.01493224693071...
 </span>
 
                     <span>prediction</span>
@@ -35725,7 +35641,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 3.01550071572160...
+      = 3.01550071572158...
 </span>
 
                     <span>prediction</span>
@@ -35944,7 +35860,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 4.00150617912918...
+      = 4.00150617927385...
 </span>
 
                     <span>prediction</span>
@@ -35984,7 +35900,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = + 0.00"}
+                        {", σ = + 2.34"}
   </span>
                 </div>
 
@@ -36010,7 +35926,7 @@ J ⋮ kg{" "}
       = 4.001506179127(63)
   </span>
                     <span>
-    CODATA 2018, σ = + 0.03
+    CODATA 2018, σ = + 2.33
   </span>
                 </div>
 
@@ -36231,7 +36147,7 @@ J ⋮ kg{" "}
       = 5.48579909065(16) &times; 10<sup>&minus;4</sup> u
   </span>
                     <span>
-    CODATA 2018, σ = − 0.96
+    CODATA 2018, σ = − 0.97
   </span>
                 </div>
 
@@ -36403,7 +36319,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 1.38844889062885... &times; 10<sup>&minus;3</sup> u
+      = 1.38844889063547... &times; 10<sup>&minus;3</sup> u
 </span>
 
                     <span>prediction</span>
@@ -36451,7 +36367,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = − 1.40"}
+                        {", σ = − 1.47"}
   </span>
                 </div>
 
@@ -36645,7 +36561,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 1.13428925044824... &times; 10<sup>&minus;1</sup> u
+      = 1.13428931322760... &times; 10<sup>&minus;1</sup> u
 </span>
 
                     <span>prediction</span>
@@ -36693,7 +36609,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = − 0.26"}
+                        {", σ = + 2.25"}
   </span>
                 </div>
 
@@ -36727,7 +36643,7 @@ J ⋮ kg{" "}
       = 1.134289259(25) &times; 10<sup>&minus;1</sup> u
   </span>
                     <span>
-    CODATA 2018, σ = − 0.34
+    CODATA 2018, σ = + 2.17
   </span>
                 </div>
 
@@ -36936,7 +36852,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = + 0.41"}
+                        {", σ = + 0.40"}
   </span>
                 </div>
 
@@ -36967,7 +36883,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 1.00727646621(53) u
+      = 1.007276466621(53) u
   </span>
                     <span>
     CODATA 2018, σ = − 0.73
@@ -37086,7 +37002,7 @@ J ⋮ kg{" "}
                             display: "inline",
                         }}
                     />{" "}
-                    = the 2<sup>nd</sup> hyperbolic partition constant,{" "}
+                    = the 2<sup>nd</sup> hyperbolic partition constant, and{" "}
 
                     <img
                         src="/equations/hyperbolic_inversion_boundary.svg"
@@ -37131,7 +37047,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 1.00866491547289... u
+      = 1.00866491547290... u
 </span>
 
                     <span>prediction</span>
@@ -37374,7 +37290,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 1.90754046521642... u
+      = 1.90754628084636... u
 </span>
 
                     <span>prediction</span>
@@ -37422,7 +37338,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = + 0.00"}
+                        {", σ = + 0.05"}
   </span>
                 </div>
 
@@ -37456,7 +37372,7 @@ J ⋮ kg{" "}
       = 1.90754(13) u
   </span>
                     <span>
-    CODATA 2018, σ = + 0.00
+    CODATA 2018, σ = + 0.05
   </span>
                 </div>
 
@@ -37617,7 +37533,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 2.01355321257299... u
+      = 2.01355321250217... u
 </span>
 
                     <span>prediction</span>
@@ -37665,7 +37581,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = + 1.93"}
+                        {", σ = − 2.79"}
   </span>
                 </div>
 
@@ -37699,7 +37615,7 @@ J ⋮ kg{" "}
       = 2.013553212745(40) u
   </span>
                     <span>
-    CODATA 2018, σ = − 4.30
+    CODATA 2018, σ = − 6.07
   </span>
                 </div>
 
@@ -37860,7 +37776,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 3.01493224693074... u
+      = 3.01493224693071... u
 </span>
 
                     <span>prediction</span>
@@ -38103,7 +38019,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 3.01550071572160... u
+      = 3.01550071572158... u
 </span>
 
                     <span>prediction</span>
@@ -38185,7 +38101,7 @@ J ⋮ kg{" "}
       = 3.01550071621(12) u
   </span>
                     <span>
-    CODATA 2018, σ = − 4.15
+    CODATA 2018, σ = − 4.07
   </span>
                 </div>
 
@@ -38346,7 +38262,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 4.00150617912918... u
+      = 4.00150617927385... u
 </span>
 
                     <span>prediction</span>
@@ -38394,7 +38310,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = + 0.00"}
+                        {", σ = + 2.34"}
   </span>
                 </div>
 
@@ -38428,7 +38344,7 @@ J ⋮ kg{" "}
       = 4.001506179127(63) u
   </span>
                     <span>
-    CODATA 2018, σ = + 0.03
+    CODATA 2018, σ = + 2.33
   </span>
                 </div>
 
@@ -38501,6 +38417,8 @@ J ⋮ kg{" "}
                         }}
                     />{" "}
                     = the universal parabolic constant,{" "}
+
+                    joule{" "} = the joule,{" "}
 
                     <img
                         src="/equations/planck_time.svg"
@@ -38655,7 +38573,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = + 1.75"}
+                        {", σ = + 1.81"}
   </span>
                 </div>
 
@@ -38868,7 +38786,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   /> ⋮ eV{" "}
-      = 9.31494103195445... &times; 10<sup>8</sup> eV
+      = 9.31494103195446... &times; 10<sup>8</sup> eV
 </span>
 
                     <span>prediction</span>
@@ -39111,7 +39029,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 2.72113862459609... &times; 10<sup>1</sup> V
+      = 2.72113862459610... &times; 10<sup>1</sup> V
 </span>
 
                     <span>prediction</span>
@@ -39363,7 +39281,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 1.36056931229804... &times; 10<sup>1</sup> eV
+      = 1.36056931229805... &times; 10<sup>1</sup> eV
 </span>
 
                     <span>prediction</span>
@@ -39403,7 +39321,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = − 0.64"}
+                        {", σ = − 0.63"}
   </span>
                 </div>
 
@@ -39615,7 +39533,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   /> ⋮ eV{" "}
-      = 2.72113862459609... &times; 10<sup>1</sup> eV
+      = 2.72113862459610... &times; 10<sup>1</sup> eV
 </span>
 
                     <span>prediction</span>
@@ -39882,7 +39800,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 3.67493221756773... &times; 10<sup>&minus;2</sup> <img
+      = 3.67493221756771... &times; 10<sup>&minus;2</sup> <img
       src="/equations/hartree_symbol.svg"
       alt="E_h"
       style={{
@@ -39938,7 +39856,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = + 0.31"}
+                        {", σ = + 0.30"}
   </span>
                 </div>
 
@@ -40058,15 +39976,15 @@ J ⋮ kg{" "}
                     = the atomic mass constant,{" "}
 
                     <img
-                        src="/equations/zeta_function.svg"
-                        alt="zeta(x)"
+                        src="/equations/g_gi.svg"
+                        alt="G_Gi"
                         style={{
-                            height: "1em",
-                            verticalAlign: "-0.3em",
+                            height: "0.95em",
+                            verticalAlign: "-0.2em",
                             display: "inline",
                         }}
                     />{" "}
-                    = the Riemann zeta function,{" "}
+                    = Gieseking&apos;s constant,{" "}
 
                     <img
                         src="/equations/zhe_2.svg"
@@ -40106,7 +40024,7 @@ J ⋮ kg{" "}
                 >
   <span>
   <i>E<sub>h</sub></i> ⋮ kg{" "}
-      = 4.85087020954402... &times; 10<sup>&minus;35</sup> kg
+      = 4.85087020955813... &times; 10<sup>&minus;35</sup> kg
 </span>
 
                     <span>prediction</span>
@@ -40138,7 +40056,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = + 0.40"}
+                        {", σ = + 3.06"}
   </span>
                 </div>
 
@@ -40156,7 +40074,7 @@ J ⋮ kg{" "}
       = 4.8508702095432(94) &times; 10<sup>&minus;35</sup> kg
   </span>
                     <span>
-    CODATA 2018, σ = + 0.09
+    CODATA 2018, σ = + 1.59
   </span>
                 </div>
 
@@ -40253,15 +40171,15 @@ J ⋮ kg{" "}
                     = the atomic mass constant,{" "}
 
                     <img
-                        src="/equations/zeta_function.svg"
-                        alt="zeta(x)"
+                        src="/equations/g_gi.svg"
+                        alt="G_Gi"
                         style={{
-                            height: "1em",
-                            verticalAlign: "-0.3em",
+                            height: "0.95em",
+                            verticalAlign: "-0.2em",
                             display: "inline",
                         }}
                     />{" "}
-                    = the Riemann zeta function,{" "}
+                    = Gieseking&apos;s constant,{" "}
 
                     <img
                         src="/equations/zhe_2.svg"
@@ -40301,7 +40219,7 @@ J ⋮ kg{" "}
                 >
   <span>
   kg ⋮ <i>E<sub>h</sub></i>{" "}
-      = 2.06148578874053... &times; 10<sup>34</sup> <i>E<sub>h</sub></i>
+      = 2.06148578873454... &times; 10<sup>34</sup> <i>E<sub>h</sub></i>
 </span>
 
                     <span>prediction</span>
@@ -40333,7 +40251,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = − 0.44"}
+                        {", σ = − 3.16"}
   </span>
                 </div>
 
@@ -40351,7 +40269,7 @@ J ⋮ kg{" "}
       = 2.0614857887409(40) &times; 10<sup>34</sup> <i>E<sub>h</sub></i>
   </span>
                     <span>
-    CODATA 2018, σ = − 0.09
+    CODATA 2018, σ = − 1.59
   </span>
                 </div>
 
@@ -40426,15 +40344,15 @@ J ⋮ kg{" "}
                     = the universal parabolic constant,{" "}
 
                     <img
-                        src="/equations/zeta_function.svg"
-                        alt="zeta(x)"
+                        src="/equations/g_gi.svg"
+                        alt="G_Gi"
                         style={{
-                            height: "1em",
-                            verticalAlign: "-0.3em",
+                            height: "0.95em",
+                            verticalAlign: "-0.2em",
                             display: "inline",
                         }}
                     />{" "}
-                    = the Riemann zeta function,{" "}
+                    = Gieseking&apos;s constant,{" "}
 
                     <img
                         src="/equations/zhe_2.svg"
@@ -40482,7 +40400,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 2.92126231920798... &times; 10<sup>&minus;8</sup> u
+      = 2.92126231921647... &times; 10<sup>&minus;8</sup> u
 </span>
 
                     <span>prediction</span>
@@ -40522,7 +40440,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = + 1.36"}
+                        {", σ = + 1.37"}
   </span>
                 </div>
 
@@ -40548,7 +40466,7 @@ J ⋮ kg{" "}
       = 2.92126232205(88) &times; 10<sup>&minus;8</sup> u
   </span>
                     <span>
-    CODATA 2018, σ = − 3.23
+    CODATA 2018, σ = − 3.22
   </span>
                 </div>
 
@@ -40621,18 +40539,18 @@ J ⋮ kg{" "}
                         }}
                     />{" "}
                     = the 1<sup>st</sup> hyperbolic partition constant,{" "}
-                    
+
                     <img
-                        src="/equations/zeta_function.svg"
-                        alt="zeta(x)"
+                        src="/equations/g_gi.svg"
+                        alt="G_Gi"
                         style={{
-                            height: "1em",
-                            verticalAlign: "-0.3em",
+                            height: "0.95em",
+                            verticalAlign: "-0.2em",
                             display: "inline",
                         }}
                     />{" "}
-                    = the Riemann zeta function,{" "}
-                    
+                    = Gieseking&apos;s constant,{" "}
+
                     <img
                         src="/equations/zhe_2.svg"
                         alt="zhe_2"
@@ -40643,7 +40561,7 @@ J ⋮ kg{" "}
                         }}
                     />{" "}
                     = the 2<sup>nd</sup> hyperbolic partition constant, and{" "}
-                    
+
                     <img
                         src="/equations/hyperbolic_inversion_boundary.svg"
                         alt="☐"
@@ -40679,7 +40597,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   /> ⋮ <i>E<sub>h</sub></i>{" "}
-      = 3.42317769077001... &times; 10<sup>7</sup> <i>E<sub>h</sub></i>
+      = 3.42317769076006... &times; 10<sup>7</sup> <i>E<sub>h</sub></i>
 </span>
 
                     <span>prediction</span>
@@ -40719,7 +40637,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = − 1.30"}
+                        {", σ = − 1.31"}
   </span>
                 </div>
 
@@ -40745,7 +40663,7 @@ J ⋮ kg{" "}
       = 3.4231776874(10) &times; 10<sup>7</sup> <i>E<sub>h</sub></i>
   </span>
                     <span>
-    CODATA 2018, σ = + 3.37
+    CODATA 2018, σ = + 3.36
   </span>
                 </div>
 
@@ -40842,15 +40760,14 @@ J ⋮ kg{" "}
                     = the electron mass,{" "}
 
                     <img
-                        src="/equations/c_r1.svg"
-                        alt="C_R1"
+                        src="/equations/1st_lemniscate_constant.svg"
+                        alt="L_1"
                         style={{
-                            height: "0.9em",
-                            verticalAlign: "-0.2em",
+                            height: "0.95em",
+                            verticalAlign: "-0.3em",
                             display: "inline",
                         }}
-                    />{" "}
-                    = Ramanujan&apos;s 1<sup>st</sup> continued fraction constant,{" "}
+                    />{" "} = the 1<sup>st</sup> lemniscate constant,{" "}
 
                     <img
                         src="/equations/zhe_2.svg"
@@ -40898,7 +40815,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 2.81794032699479... &times; 10<sup>&minus;15</sup> m
+      = 2.81794032605366... &times; 10<sup>&minus;15</sup> m
 </span>
 
                     <span>prediction</span>
@@ -40939,7 +40856,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = + 5.00"}
+                        {", σ = + 4.27"}
   </span>
                 </div>
 
@@ -40966,7 +40883,7 @@ J ⋮ kg{" "}
 
   </span>
                     <span>
-    CODATA 2018, σ = + 0.61
+    CODATA 2018, σ = − 0.11
   </span>
                 </div>
 
@@ -41063,15 +40980,14 @@ J ⋮ kg{" "}
                     = the electron mass,{" "}
 
                     <img
-                        src="/equations/c_r1.svg"
-                        alt="C_R1"
+                        src="/equations/1st_lemniscate_constant.svg"
+                        alt="L_1"
                         style={{
-                            height: "0.9em",
-                            verticalAlign: "-0.2em",
+                            height: "0.95em",
+                            verticalAlign: "-0.3em",
                             display: "inline",
                         }}
-                    />{" "}
-                    = Ramanujan&apos;s 1<sup>st</sup> continued fraction constant,{" "}
+                    />{" "} = the 1<sup>st</sup> lemniscate constant,{" "}
 
                     <img
                         src="/equations/zhe_2.svg"
@@ -41119,7 +41035,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 5.29177210521101... &times; 10<sup>&minus;11</sup> m
+      = 5.29177210344366... &times; 10<sup>&minus;11</sup> m
 </span>
 
                     <span>prediction</span>
@@ -41160,7 +41076,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = − 0.28"}
+                        {", σ = − 2.43"}
   </span>
                 </div>
 
@@ -41187,7 +41103,7 @@ J ⋮ kg{" "}
 
   </span>
                     <span>
-    CODATA 2018, σ = − 4.77
+    CODATA 2018, σ = − 6.98
   </span>
                 </div>
 
@@ -41312,15 +41228,14 @@ J ⋮ kg{" "}
                     = the electron mass,{" "}
 
                     <img
-                        src="/equations/c_r1.svg"
-                        alt="C_R1"
+                        src="/equations/1st_lemniscate_constant.svg"
+                        alt="L_1"
                         style={{
-                            height: "0.9em",
-                            verticalAlign: "-0.2em",
+                            height: "0.95em",
+                            verticalAlign: "-0.3em",
                             display: "inline",
                         }}
-                    />{" "}
-                    = Ramanujan&apos;s 1<sup>st</sup> continued fraction constant,{" "}
+                    />{" "} = the 1<sup>st</sup> lemniscate constant,{" "}
 
                     <img
                         src="/equations/zhe_2.svg"
@@ -41368,7 +41283,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 6.65245873589771... &times; 10<sup>&minus;29</sup> m<sup>2</sup>
+      = 6.65245873145418... &times; 10<sup>&minus;29</sup> m<sup>2</sup>
 </span>
 
                     <span>prediction</span>
@@ -41409,7 +41324,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = + 4.97"}
+                        {", σ = + 4.25"}
   </span>
                 </div>
 
@@ -41436,7 +41351,7 @@ J ⋮ kg{" "}
 
   </span>
                     <span>
-    CODATA 2018, σ = + 0.63
+    CODATA 2018, σ = − 0.11
   </span>
                 </div>
 
@@ -41500,7 +41415,7 @@ J ⋮ kg{" "}
                     = Archimedes&apos; constant,{" "}
 
                     GeV = the gigaelectron-volt,{" "}
-                    
+
                     <img
                         src="/equations/planck_time.svg"
                         alt="t_p"
@@ -41511,7 +41426,9 @@ J ⋮ kg{" "}
                         }}
                     />{" "}
                     = the Planck time,{" "}
-                    
+
+                    joule{" "} = the joule,{" "}
+
                     <img
                         src="/equations/planck_length.svg"
                         alt="l_p"
@@ -41522,7 +41439,7 @@ J ⋮ kg{" "}
                         }}
                     />{" "}
                     = the Planck length,{" "}
-                    
+
                     <img
                         src="/equations/planck_mass.svg"
                         alt="m_p"
@@ -41546,15 +41463,14 @@ J ⋮ kg{" "}
                     = the kilogram,{" "}
 
                     <img
-                        src="/equations/c_r1.svg"
-                        alt="C_R1"
+                        src="/equations/1st_lemniscate_constant.svg"
+                        alt="L_1"
                         style={{
-                            height: "0.9em",
-                            verticalAlign: "-0.2em",
+                            height: "0.95em",
+                            verticalAlign: "-0.3em",
                             display: "inline",
                         }}
-                    />{" "}
-                    = Ramanujan&apos;s 1<sup>st</sup> continued fraction constant,{" "}
+                    />{" "} = the 1<sup>st</sup> lemniscate constant,{" "}
 
                     <img
                         src="/equations/zhe_1.svg"
@@ -41614,7 +41530,7 @@ J ⋮ kg{" "}
                         }}
                     />{" "}
 
-      = 1.16637852183353... &times; 10<sup>&minus;5</sup> GeV<sup>-2</sup>
+      = 1.16637853274110... &times; 10<sup>&minus;5</sup> GeV<sup>-2</sup>
 </span>
 
                     <span>prediction</span>
@@ -41654,7 +41570,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = − 0.30"}
+                        {", σ = − 0.28"}
   </span>
                 </div>
 
@@ -41677,10 +41593,10 @@ J ⋮ kg{" "}
                             display: "inline",
                         }}
                     />{" "}
-      = 1.1663787(06) &times; 10<sup>&minus;5</sup> GeV<sup>-2</sup>
+      = 1.1663787(6) &times; 10<sup>&minus;5</sup> GeV<sup>-2</sup>
   </span>
                     <span>
-    CODATA 2018, σ = − 0.30
+    CODATA 2018, σ = − 0.28
   </span>
                 </div>
 
@@ -41744,17 +41660,6 @@ J ⋮ kg{" "}
                     = Archimedes&apos; constant,{" "}
 
                     <img
-                        src="/equations/gamma_function.svg"
-                        alt="gamma function"
-                        style={{
-                            height: "1.0em",
-                            verticalAlign: "-0.2em",
-                            display: "inline",
-                        }}
-                    />{" "}
-                    = the gamma function,{" "}
-
-                    <img
                         src="/equations/planck_mass.svg"
                         alt="m_p"
                         style={{
@@ -41788,26 +41693,36 @@ J ⋮ kg{" "}
                     = the Planck temperature,{" "}
 
                     <img
-                        src="/equations/catalan_s_constant.svg"
-                        alt="K"
+                        src="/equations/i.svg"
+                        alt="i"
                         style={{
                             height: "0.7em",
                             verticalAlign: "-0.0em",
                             display: "inline",
                         }}
                     />{" "}
-                    = Catalan&apos;s constant,{" "}
+                    = the imaginary unit,{" "}
 
                     <img
-                        src="/equations/zhe_1.svg"
-                        alt="zhe_1"
+                        src="/equations/derangement_symbol.svg"
+                        alt="!n"
                         style={{
                             height: "0.75em",
-                            verticalAlign: "-0.2em",
+                            verticalAlign: "-0.0em",
                             display: "inline",
                         }}
                     />{" "}
-                    = the 1<sup>st</sup> hyperbolic partition constant,{" "}
+                    = the derangement function,{" "}
+
+                    <img
+                        src="/equations/1st_lemniscate_constant.svg"
+                        alt="L_1"
+                        style={{
+                            height: "0.95em",
+                            verticalAlign: "-0.3em",
+                            display: "inline",
+                        }}
+                    />{" "} = the 1<sup>st</sup> lemniscate constant,{" "}
 
                     <img
                         src="/equations/zhe_3.svg"
@@ -41866,7 +41781,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 5.67037441987317... &times; 10<sup>&minus;8</sup> W/m<sup>3</sup> K<sup>4</sup>
+      = 5.67037441476870... &times; 10<sup>&minus;8</sup> W/(m<sup>2</sup> K<sup>4</sup>)
 </span>
 
                     <span>prediction</span>
@@ -41891,7 +41806,7 @@ J ⋮ kg{" "}
            display: "inline",
        }}
    />{" "}
-      = 5.670374419 &times; 10<sup>&minus;8</sup> W/m<sup>3</sup> K<sup>4</sup>
+      = 5.670374419 &times; 10<sup>&minus;8</sup> W/(m<sup>2</sup> K<sup>4</sup>)
 
 </span>
                     <span>
@@ -41907,7 +41822,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", 10-digit match"}
+                        {", 9.58-digit match"}
   </span>
                 </div>
 
@@ -41930,11 +41845,11 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 5.670374419 &times; 10<sup>&minus;8</sup> W/m<sup>3</sup> K<sup>4</sup>
+      = 5.670374419 &times; 10<sup>&minus;8</sup> W/(m<sup>2</sup> K<sup>4</sup>)
 
   </span>
                     <span>
-    CODATA 2018, 10-digit match
+    CODATA 2018, 9.58-digit match
   </span>
                 </div>
 
@@ -42042,26 +41957,25 @@ J ⋮ kg{" "}
                     = the electron mass,{" "}
 
                     <img
-                        src="/equations/g_gi.svg"
-                        alt="G_Gi"
-                        style={{
-                            height: "0.95em",
-                            verticalAlign: "-0.2em",
-                            display: "inline",
-                        }}
-                    />{" "}
-                    = Gieseking&apos;s constant,{" "}
-
-                    <img
-                        src="/equations/zhe_2.svg"
-                        alt="zhe_2"
+                        src="/equations/omega_2_constant.svg"
+                        alt="omega_2"
                         style={{
                             height: "0.75em",
-                            verticalAlign: "-0.2em",
+                            verticalAlign: "-0.3em",
                             display: "inline",
                         }}
                     />{" "}
-                    = the 2<sup>nd</sup> hyperbolic partition constant,{" "}
+                    = the omega_2 constant,{" "}
+
+                    <img
+                        src="/equations/1st_lemniscate_constant.svg"
+                        alt="L_1"
+                        style={{
+                            height: "0.95em",
+                            verticalAlign: "-0.3em",
+                            display: "inline",
+                        }}
+                    />{" "} = the 1<sup>st</sup> lemniscate constant,{" "}
 
                     <img
                         src="/equations/zhe_3.svg"
@@ -42128,7 +42042,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 6.71713814961807... &times; 10<sup>&minus;1</sup> K/T
+      = 6.71713815557111... &times; 10<sup>&minus;1</sup> K/T
 </span>
 
                     <span>prediction</span>
@@ -42176,7 +42090,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = + 1.15"}
+                        {", σ = + 3.99"}
   </span>
                 </div>
 
@@ -42210,7 +42124,7 @@ J ⋮ kg{" "}
       = 6.7171381563(20) &times; 10<sup>&minus;1</sup> K/T
   </span>
                     <span>
-    CODATA 2018, σ = − 3.34
+    CODATA 2018, σ = − 0.36
   </span>
                 </div>
 
@@ -42318,26 +42232,25 @@ J ⋮ kg{" "}
                     = the proton mass,{" "}
 
                     <img
-                        src="/equations/g_gi.svg"
-                        alt="G_Gi"
-                        style={{
-                            height: "0.95em",
-                            verticalAlign: "-0.2em",
-                            display: "inline",
-                        }}
-                    />{" "}
-                    = Gieseking&apos;s constant,{" "}
-
-                    <img
-                        src="/equations/zhe_2.svg"
-                        alt="zhe_2"
+                        src="/equations/omega_2_constant.svg"
+                        alt="omega_2"
                         style={{
                             height: "0.75em",
-                            verticalAlign: "-0.2em",
+                            verticalAlign: "-0.3em",
                             display: "inline",
                         }}
                     />{" "}
-                    = the 2<sup>nd</sup> hyperbolic partition constant,{" "}
+                    = the omega_2 constant,{" "}
+
+                    <img
+                        src="/equations/1st_lemniscate_constant.svg"
+                        alt="L_1"
+                        style={{
+                            height: "0.95em",
+                            verticalAlign: "-0.3em",
+                            display: "inline",
+                        }}
+                    />{" "} = the 1<sup>st</sup> lemniscate constant,{" "}
 
                     <img
                         src="/equations/zhe_3.svg"
@@ -42404,7 +42317,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 3.65826777199876... &times; 10<sup>&minus;4</sup> K/T
+      = 3.65826777524090... &times; 10<sup>&minus;4</sup> K/T
 </span>
 
                     <span>prediction</span>
@@ -42452,7 +42365,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = + 1.27"}
+                        {", σ = + 4.22"}
   </span>
                 </div>
 
@@ -42486,7 +42399,7 @@ J ⋮ kg{" "}
       = 3.6582677756(11) &times; 10<sup>&minus;4</sup> K/T
   </span>
                     <span>
-    CODATA 2018, σ = − 3.27
+    CODATA 2018, σ = − 0.33
   </span>
                 </div>
 
@@ -42540,16 +42453,18 @@ J ⋮ kg{" "}
                 >
                     Where{" "}
 
+                    volt{" "} = the volt,{" "}
+
                     <img
-                        src="/equations/l_1_constant.svg"
-                        alt="L_1"
+                        src="/equations/pi.svg"
+                        alt="pi"
                         style={{
-                            height: "0.95em",
-                            verticalAlign: "-0.2em",
+                            height: "0.56em",
+                            verticalAlign: "-0.0em",
                             display: "inline",
                         }}
                     />{" "}
-                    = the 1<sup>st</sup> lemniscate constant,{" "}
+                    = Archimedes&apos; constant,{" "}
 
                     <img
                         src="/equations/zhe_1.svg"
@@ -42611,7 +42526,7 @@ J ⋮ kg{" "}
                 >
   <span>
   V<sub>90</sub>{" "}
-      = 1.00000010665218... V
+      = 1.00000010673573... V
 </span>
 
                     <span>prediction</span>
@@ -42628,7 +42543,7 @@ J ⋮ kg{" "}
                 >
   <span>
   V<sub>90</sub>{" "}
-      = 1.00000010666 &times; V
+      = 1.00000010666 V
 </span>
                     <span>
     <a
@@ -42643,7 +42558,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", 11.11-digit match"}
+                        {", 10.92-digit match"}
   </span>
                 </div>
 
@@ -42658,10 +42573,10 @@ J ⋮ kg{" "}
                 >
   <span>
   V<sub>90</sub>{" "}
-      = 1.00000010666 &times; V
+      = 1.00000010666 V
   </span>
                     <span>
-    CODATA 2018, 11.11-digit match
+    CODATA 2018, 10.92-digit match
   </span>
                 </div>
 
@@ -42713,16 +42628,29 @@ J ⋮ kg{" "}
                 >
                     Where{" "}
 
+                    watt{" "} = the watt,{" "}
+
                     <img
-                        src="/equations/j_0-1.svg"
-                        alt="j_0,1"
+                        src="/equations/catalan_s_constant.svg"
+                        alt="K"
                         style={{
-                            height: "1em",
-                            verticalAlign: "-0.2em",
+                            height: "0.7em",
+                            verticalAlign: "-0.0em",
                             display: "inline",
                         }}
                     />{" "}
-                    = the 1<sup>st</sup> root of the Bessel function,{" "}
+                    = Catalan&apos;s constant,{" "}
+
+                    <img
+                        src="/equations/pi.svg"
+                        alt="pi"
+                        style={{
+                            height: "0.56em",
+                            verticalAlign: "-0.0em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = Archimedes&apos; constant,{" "}
 
                     <img
                         src="/equations/zhe_1.svg"
@@ -42784,7 +42712,7 @@ J ⋮ kg{" "}
                 >
   <span>
   W<sub>90</sub>{" "}
-      = 1.00000019552285... W
+      = 1.00000019553252... W
 </span>
 
                     <span>prediction</span>
@@ -42816,7 +42744,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", 11.15-digit match"}
+                        {", 11.97-digit match"}
   </span>
                 </div>
 
@@ -42834,7 +42762,7 @@ J ⋮ kg{" "}
       = 1.00000019553 W
   </span>
                     <span>
-    CODATA 2018, 11.15-digit match
+    CODATA 2018, 11.97-digit match
   </span>
                 </div>
 
@@ -42920,26 +42848,37 @@ J ⋮ kg{" "}
                     = the Planck temperature,{" "}
 
                     <img
-                        src="/equations/l_2.svg"
-                        alt="L_2"
+                        src="/equations/pi.svg"
+                        alt="pi"
                         style={{
-                            height: "0.87em",
-                            verticalAlign: "-0.26em",
+                            height: "0.56em",
+                            verticalAlign: "-0.0em",
                             display: "inline",
                         }}
                     />{" "}
-                    = the 2<sup>nd</sup> lemniscate constant,{" "}
+                    = Archimedes&apos; constant,{" "}
 
                     <img
-                        src="/equations/v_fe.svg"
-                        alt="V_fe"
+                        src="/equations/s_symbol.svg"
+                        alt="s"
                         style={{
-                            height: "0.9em",
-                            verticalAlign: "-0.3em",
+                            height: "0.5em",
+                            verticalAlign: "-0.0em",
                             display: "inline",
                         }}
                     />{" "}
-                    = the figure eight knot hyperbolic volume,{" "}
+                    = the arc length of the unit lemniscate,{" "}
+
+                    <img
+                        src="/equations/zhe_1.svg"
+                        alt="zhe_1"
+                        style={{
+                            height: "0.75em",
+                            verticalAlign: "-0.2em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the 1<sup>st</sup> hyperbolic partition constant,{" "}
 
                     <img
                         src="/equations/zhe_3.svg"
@@ -42990,7 +42929,7 @@ J ⋮ kg{" "}
                 >
   <span>
    K ⋮ kg{" "}
-      = 1.53617918688372... &times; 10<sup>&minus;40</sup> kg
+      = 1.53617918782517... &times; 10<sup>&minus;40</sup> kg
 </span>
 
                     <span>prediction</span>
@@ -43023,7 +42962,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", 9.93-digit match"}
+                        {", 9.92-digit match"}
   </span>
                 </div>
 
@@ -43041,7 +42980,7 @@ J ⋮ kg{" "}
       = 1.536179187 &times; 10<sup>&minus;40</sup> kg
   </span>
                     <span>
-    CODATA 2018, 9.93-digit match
+    CODATA 2018, 9.92-digit match
   </span>
                 </div>
 
@@ -43127,26 +43066,37 @@ J ⋮ kg{" "}
                     = the Planck mass,{" "}
 
                     <img
-                        src="/equations/l_2.svg"
-                        alt="L_2"
+                        src="/equations/pi.svg"
+                        alt="pi"
                         style={{
-                            height: "0.87em",
-                            verticalAlign: "-0.26em",
+                            height: "0.56em",
+                            verticalAlign: "-0.0em",
                             display: "inline",
                         }}
                     />{" "}
-                    = the 2<sup>nd</sup> lemniscate constant,{" "}
+                    = Archimedes&apos; constant,{" "}
 
                     <img
-                        src="/equations/v_fe.svg"
-                        alt="V_fe"
+                        src="/equations/s_symbol.svg"
+                        alt="s"
                         style={{
-                            height: "0.9em",
-                            verticalAlign: "-0.3em",
+                            height: "0.5em",
+                            verticalAlign: "-0.0em",
                             display: "inline",
                         }}
                     />{" "}
-                    = the figure eight knot hyperbolic volume,{" "}
+                    = the arc length of the unit lemniscate,{" "}
+
+                    <img
+                        src="/equations/zhe_1.svg"
+                        alt="zhe_1"
+                        style={{
+                            height: "0.75em",
+                            verticalAlign: "-0.2em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the 1<sup>st</sup> hyperbolic partition constant,{" "}
 
                     <img
                         src="/equations/zhe_3.svg"
@@ -43197,7 +43147,7 @@ J ⋮ kg{" "}
                 >
   <span>
   kg ⋮ K{" "}
-      = 6.50965726204757... &times; 10<sup>39</sup> K
+      = 6.50965725805809... &times; 10<sup>39</sup> K
 </span>
 
                     <span>prediction</span>
@@ -43230,7 +43180,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", 9.50-digit match"}
+                        {", 8.98-digit match"}
   </span>
                 </div>
 
@@ -43248,7 +43198,7 @@ J ⋮ kg{" "}
       = 6.509657260 &times; 10<sup>39</sup> K
   </span>
                     <span>
-    CODATA 2018, 9.50-digit match
+    CODATA 2018, 8.98-digit match
   </span>
                 </div>
 
@@ -43299,7 +43249,7 @@ J ⋮ kg{" "}
                     }}
                 >
                     Where{" "}
-                    
+
                     <img
                         src="/equations/kelvin.svg"
                         alt="K"
@@ -43310,7 +43260,7 @@ J ⋮ kg{" "}
                         }}
                     />{" "}
                     = the kelvin,{" "}
-                    
+
                     <img
                         src="/equations/planck_mass.svg"
                         alt="m_p"
@@ -43332,7 +43282,7 @@ J ⋮ kg{" "}
                         }}
                     />{" "}
                     = the Planck temperature,{" "}
-                    
+
                     <img
                         src="/equations/atomic_mass_constant_symbol.svg"
                         alt="A_mass"
@@ -43345,27 +43295,37 @@ J ⋮ kg{" "}
                     = the atomic mass constant,{" "}
 
                     <img
-                        src="/equations/l_2.svg"
-                        alt="L_2"
+                        src="/equations/pi.svg"
+                        alt="pi"
                         style={{
-                            height: "0.87em",
-                            verticalAlign: "-0.26em",
+                            height: "0.56em",
+                            verticalAlign: "-0.0em",
                             display: "inline",
                         }}
                     />{" "}
-                    = the 2<sup>nd</sup> lemniscate constant,{" "}
+                    = Archimedes&apos; constant,{" "}
 
                     <img
-                        src="/equations/v_fe.svg"
-                        alt="V_fe"
+                        src="/equations/s_symbol.svg"
+                        alt="s"
                         style={{
-                            height: "0.9em",
-                            verticalAlign: "-0.3em",
+                            height: "0.5em",
+                            verticalAlign: "-0.0em",
                             display: "inline",
                         }}
                     />{" "}
-                    = the figure eight knot hyperbolic volume,{" "}
+                    = the arc length of the unit lemniscate,{" "}
 
+                    <img
+                        src="/equations/zhe_1.svg"
+                        alt="zhe_1"
+                        style={{
+                            height: "0.75em",
+                            verticalAlign: "-0.2em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the 1<sup>st</sup> hyperbolic partition constant,{" "}
 
                     <img
                         src="/equations/zhe_3.svg"
@@ -43424,7 +43384,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 9.25108729020561... &times; 10<sup>&minus;14</sup> u
+      = 9.25108729587513... &times; 10<sup>&minus;14</sup> u
 </span>
 
                     <span>prediction</span>
@@ -43465,7 +43425,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = + 0.62"}
+                        {", σ = + 2.58"}
   </span>
                 </div>
 
@@ -43491,7 +43451,7 @@ J ⋮ kg{" "}
       = 9.2510873014(28) &times; 10<sup>&minus;14</sup> u
   </span>
                     <span>
-    CODATA 2018, σ = − 4.00
+    CODATA 2018, σ = − 1.97
   </span>
                 </div>
 
@@ -43576,26 +43536,37 @@ J ⋮ kg{" "}
                     = the Planck mass,{" "}
 
                     <img
-                        src="/equations/l_2.svg"
-                        alt="L_2"
+                        src="/equations/pi.svg"
+                        alt="pi"
                         style={{
-                            height: "0.87em",
-                            verticalAlign: "-0.26em",
+                            height: "0.56em",
+                            verticalAlign: "-0.0em",
                             display: "inline",
                         }}
                     />{" "}
-                    = the 2<sup>nd</sup> lemniscate constant,{" "}
+                    = Archimedes&apos; constant,{" "}
 
                     <img
-                        src="/equations/v_fe.svg"
-                        alt="V_fe"
+                        src="/equations/s_symbol.svg"
+                        alt="s"
                         style={{
-                            height: "0.9em",
-                            verticalAlign: "-0.3em",
+                            height: "0.5em",
+                            verticalAlign: "-0.0em",
                             display: "inline",
                         }}
                     />{" "}
-                    = the figure eight knot hyperbolic volume,{" "}
+                    = the arc length of the unit lemniscate,{" "}
+
+                    <img
+                        src="/equations/zhe_1.svg"
+                        alt="zhe_1"
+                        style={{
+                            height: "0.75em",
+                            verticalAlign: "-0.2em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the 1<sup>st</sup> hyperbolic partition constant,{" "}
 
                     <img
                         src="/equations/zhe_3.svg"
@@ -43654,7 +43625,7 @@ J ⋮ kg{" "}
            display: "inline",
        }}
    />{" "}⋮ K{" "}
-      = 1.08095402043079... &times; 10<sup>13</sup> K
+      = 1.08095401976832... &times; 10<sup>13</sup> K
 </span>
 
                     <span>prediction</span>
@@ -43695,7 +43666,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = − 0.70"}
+                        {", σ = − 2.65"}
   </span>
                 </div>
 
@@ -43721,7 +43692,7 @@ J ⋮ kg{" "}
       = 1.08095401916(33) &times; 10<sup>13</sup> K
   </span>
                     <span>
-    CODATA 2018, σ = + 3.58
+    CODATA 2018, σ = + 1.84
   </span>
                 </div>
 
@@ -43828,27 +43799,50 @@ J ⋮ kg{" "}
                     />{" "}
                     = the Planck mass,{" "}
 
+                    <img src="/equations/v_8_1.svg" alt="V_8_1" style={{height: "1.10em", verticalAlign: "-0.30em", display: "inline"}}/>{" "} = the hyperbolic volume of the 8<sub>1</sub> knot complement,{" "}
+
                     <img
-                        src="/equations/v_fe.svg"
-                        alt="V_fe"
+                        src="/equations/1st_lemniscate_constant.svg"
+                        alt="L_1"
                         style={{
-                            height: "0.9em",
+                            height: "0.95em",
                             verticalAlign: "-0.3em",
                             display: "inline",
                         }}
-                    />{" "}
-                    = the figure eight knot hyperbolic volume,{" "}
+                    />{" "} = the 1<sup>st</sup> lemniscate constant,{" "}
 
                     <img
-                        src="/equations/zhe_theta.svg"
-                        alt="x_theta"
+                        src="/equations/catalan_s_constant.svg"
+                        alt="K"
                         style={{
-                            height: "0.8em",
+                            height: "0.7em",
+                            verticalAlign: "-0.0em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = Catalan&apos;s constant,{" "}
+
+                    <img
+                        src="/equations/zhe_3.svg"
+                        alt="zhe_3"
+                        style={{
+                            height: "0.75em",
                             verticalAlign: "-0.2em",
                             display: "inline",
                         }}
                     />{" "}
-                    = the hyperbolic radian constant, and{" "}
+                    = the 3<sup>rd</sup> hyperbolic partition constant,{" "}
+
+                    <img
+                        src="/equations/zhe_4.svg"
+                        alt="zhe_4"
+                        style={{
+                            height: "0.75em",
+                            verticalAlign: "-0.2em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the 4<sup>th</sup> hyperbolic partition constant, and{" "}
 
                     <img
                         src="/equations/hyperbolic_inversion_boundary.svg"
@@ -43885,7 +43879,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 1.09737315681100... &times; 10<sup>7</sup> 1/m
+      = 1.09737315681508... &times; 10<sup>7</sup> 1/m
 </span>
 
                     <span>prediction</span>
@@ -43925,7 +43919,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = − 3.92"}
+                        {", σ = − 0.51"}
   </span>
                 </div>
 
@@ -43951,7 +43945,7 @@ J ⋮ kg{" "}
       = 1.0973731568160(21) &times; 10<sup>7</sup> 1/m
   </span>
                     <span>
-    CODATA 2018, σ = − 2.38
+    CODATA 2018, σ = − 0.44
   </span>
                 </div>
 
@@ -44058,27 +44052,50 @@ J ⋮ kg{" "}
                     />{" "}
                     = the Planck mass,{" "}
 
+                    <img src="/equations/v_8_1.svg" alt="V_8_1" style={{height: "1.10em", verticalAlign: "-0.30em", display: "inline"}}/>{" "} = the hyperbolic volume of the 8<sub>1</sub> knot complement,{" "}
+
                     <img
-                        src="/equations/v_fe.svg"
-                        alt="V_fe"
+                        src="/equations/1st_lemniscate_constant.svg"
+                        alt="L_1"
                         style={{
-                            height: "0.9em",
+                            height: "0.95em",
                             verticalAlign: "-0.3em",
                             display: "inline",
                         }}
-                    />{" "}
-                    = the figure eight knot hyperbolic volume,{" "}
+                    />{" "} = the 1<sup>st</sup> lemniscate constant,{" "}
 
                     <img
-                        src="/equations/zhe_theta.svg"
-                        alt="x_theta"
+                        src="/equations/catalan_s_constant.svg"
+                        alt="K"
                         style={{
-                            height: "0.8em",
+                            height: "0.7em",
+                            verticalAlign: "-0.0em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = Catalan&apos;s constant,{" "}
+
+                    <img
+                        src="/equations/zhe_3.svg"
+                        alt="zhe_3"
+                        style={{
+                            height: "0.75em",
                             verticalAlign: "-0.2em",
                             display: "inline",
                         }}
                     />{" "}
-                    = the hyperbolic radian constant, and{" "}
+                    = the 3<sup>rd</sup> hyperbolic partition constant,{" "}
+
+                    <img
+                        src="/equations/zhe_4.svg"
+                        alt="zhe_4"
+                        style={{
+                            height: "0.75em",
+                            verticalAlign: "-0.2em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the 4<sup>th</sup> hyperbolic partition constant, and{" "}
 
                     <img
                         src="/equations/hyperbolic_inversion_boundary.svg"
@@ -44115,7 +44132,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   /> ⋮ 1/m{" "}
-      = 2.19474631362199... &times; 10<sup>7</sup> 1/m
+      = 2.19474631363016... &times; 10<sup>7</sup> 1/m
 </span>
 
                     <span>prediction</span>
@@ -44155,7 +44172,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = − 3.92"}
+                        {", σ = − 0.51"}
   </span>
                 </div>
 
@@ -44181,7 +44198,7 @@ J ⋮ kg{" "}
       = 2.1947463136320(43) &times; 10<sup>7</sup> 1/m
   </span>
                     <span>
-    CODATA 2018, σ = − 2.33
+    CODATA 2018, σ = − 0.43
   </span>
                 </div>
 
@@ -44299,27 +44316,50 @@ J ⋮ kg{" "}
                     />{" "}
                     = the electron mass,{" "}
 
+                    <img src="/equations/v_8_1.svg" alt="V_8_1" style={{height: "1.10em", verticalAlign: "-0.30em", display: "inline"}}/>{" "} = the hyperbolic volume of the 8<sub>1</sub> knot complement,{" "}
+
                     <img
-                        src="/equations/v_fe.svg"
-                        alt="V_fe"
+                        src="/equations/1st_lemniscate_constant.svg"
+                        alt="L_1"
                         style={{
-                            height: "0.9em",
+                            height: "0.95em",
                             verticalAlign: "-0.3em",
                             display: "inline",
                         }}
-                    />{" "}
-                    = the figure eight knot hyperbolic volume,{" "}
+                    />{" "} = the 1<sup>st</sup> lemniscate constant,{" "}
 
                     <img
-                        src="/equations/zhe_theta.svg"
-                        alt="x_theta"
+                        src="/equations/catalan_s_constant.svg"
+                        alt="K"
                         style={{
-                            height: "0.8em",
+                            height: "0.7em",
+                            verticalAlign: "-0.0em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = Catalan&apos;s constant,{" "}
+
+                    <img
+                        src="/equations/zhe_3.svg"
+                        alt="zhe_3"
+                        style={{
+                            height: "0.75em",
                             verticalAlign: "-0.2em",
                             display: "inline",
                         }}
                     />{" "}
-                    = the hyperbolic radian constant, and{" "}
+                    = the 3<sup>rd</sup> hyperbolic partition constant,{" "}
+
+                    <img
+                        src="/equations/zhe_4.svg"
+                        alt="zhe_4"
+                        style={{
+                            height: "0.75em",
+                            verticalAlign: "-0.2em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the 4<sup>th</sup> hyperbolic partition constant, and{" "}
 
                     <img
                         src="/equations/hyperbolic_inversion_boundary.svg"
@@ -44356,7 +44396,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 4.55633525292920... &times; 10<sup>&minus;8</sup> E<sub>h</sub>
+      = 4.55633525291224... &times; 10<sup>&minus;8</sup> E<sub>h</sub>
 </span>
 
                     <span>prediction</span>
@@ -44396,7 +44436,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = 3 3.20"}
+                        {", σ = − 0.19"}
   </span>
                 </div>
 
@@ -44422,7 +44462,7 @@ J ⋮ kg{" "}
       = 4.5563352529120(88) &times; 10<sup>&minus;8</sup> E<sub>h</sub>
   </span>
                     <span>
-    CODATA 2018, σ = + 1.95
+    CODATA 2018, σ = + 0.03
   </span>
                 </div>
 
@@ -44519,6 +44559,28 @@ J ⋮ kg{" "}
                     = the Planck time,{" "}
 
                     <img
+                        src="/equations/l_2.svg"
+                        alt="L_2"
+                        style={{
+                            height: "0.87em",
+                            verticalAlign: "-0.26em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the 2<sup>nd</sup> lemniscate constant,{" "}
+
+                    <img
+                        src="/equations/catalan_s_constant.svg"
+                        alt="K"
+                        style={{
+                            height: "0.7em",
+                            verticalAlign: "-0.0em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = Catalan&apos;s constant,{" "}
+
+                    <img
                         src="/equations/zhe_1.svg"
                         alt="zhe_1"
                         style={{
@@ -44530,15 +44592,26 @@ J ⋮ kg{" "}
                     = the 1<sup>st</sup> hyperbolic partition constant,{" "}
 
                     <img
-                        src="/equations/zhe_2.svg"
-                        alt="zhe_2"
+                        src="/equations/zhe_3.svg"
+                        alt="zhe_3"
                         style={{
                             height: "0.75em",
                             verticalAlign: "-0.2em",
                             display: "inline",
                         }}
                     />{" "}
-                    = the 2<sup>nd</sup> hyperbolic partition constant, and{" "}
+                    = the 3<sup>rd</sup> hyperbolic partition constant,{" "}
+
+                    <img
+                        src="/equations/zhe_4.svg"
+                        alt="zhe_4"
+                        style={{
+                            height: "0.75em",
+                            verticalAlign: "-0.2em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the 4<sup>th</sup> hyperbolic partition constant, and{" "}
 
                     <img
                         src="/equations/hyperbolic_inversion_boundary.svg"
@@ -44567,7 +44640,7 @@ J ⋮ kg{" "}
                 >
   <span>
   <i>c</i><sub>1</sub>{" "}
-      = 3.74177185285687... &times; 10<sup>&minus;16</sup> W m<sup>2</sup>
+      = 3.74177185214903... &times; 10<sup>&minus;16</sup> W m<sup>2</sup>
 </span>
 
                     <span>prediction</span>
@@ -44599,7 +44672,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", 10-digit match"}
+                        {", 9.99-digit match"}
   </span>
                 </div>
 
@@ -44617,7 +44690,7 @@ J ⋮ kg{" "}
       = 3.741771852 &times; 10<sup>&minus;16</sup> W m<sup>2</sup>
   </span>
                     <span>
-    CODATA 2018, 10-digit match
+    CODATA 2018, 9.99-digit match
   </span>
                 </div>
 
@@ -44714,6 +44787,28 @@ J ⋮ kg{" "}
                     = the Planck time,{" "}
 
                     <img
+                        src="/equations/l_2.svg"
+                        alt="L_2"
+                        style={{
+                            height: "0.87em",
+                            verticalAlign: "-0.26em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the 2<sup>nd</sup> lemniscate constant,{" "}
+
+                    <img
+                        src="/equations/catalan_s_constant.svg"
+                        alt="K"
+                        style={{
+                            height: "0.7em",
+                            verticalAlign: "-0.0em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = Catalan&apos;s constant,{" "}
+
+                    <img
                         src="/equations/zhe_1.svg"
                         alt="zhe_1"
                         style={{
@@ -44725,15 +44820,26 @@ J ⋮ kg{" "}
                     = the 1<sup>st</sup> hyperbolic partition constant,{" "}
 
                     <img
-                        src="/equations/zhe_2.svg"
-                        alt="zhe_2"
+                        src="/equations/zhe_3.svg"
+                        alt="zhe_3"
                         style={{
                             height: "0.75em",
                             verticalAlign: "-0.2em",
                             display: "inline",
                         }}
                     />{" "}
-                    = the 2<sup>nd</sup> hyperbolic partition constant, and{" "}
+                    = the 3<sup>rd</sup> hyperbolic partition constant,{" "}
+
+                    <img
+                        src="/equations/zhe_4.svg"
+                        alt="zhe_4"
+                        style={{
+                            height: "0.75em",
+                            verticalAlign: "-0.2em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the 4<sup>th</sup> hyperbolic partition constant, and{" "}
 
                     <img
                         src="/equations/hyperbolic_inversion_boundary.svg"
@@ -44762,7 +44868,7 @@ J ⋮ kg{" "}
                 >
   <span>
   <i>c</i><sub>1L</sub>{" "}
-      = 1.19104297260858... &times; 10<sup>&minus;16</sup> W m<sup>2</sup>/sr
+      = 1.19104297238327... &times; 10<sup>&minus;16</sup> W m<sup>2</sup>/sr
 </span>
 
                     <span>prediction</span>
@@ -44794,7 +44900,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", 10-digit match"}
+                        {", 9.96-digit match"}
   </span>
                 </div>
 
@@ -44812,7 +44918,7 @@ J ⋮ kg{" "}
       = 1.191042972 &times; 10<sup>&minus;16</sup> W m<sup>2</sup>/sr
   </span>
                     <span>
-    CODATA 2018, 10-digit match
+    CODATA 2018, 9.96-digit match
   </span>
                 </div>
 
@@ -44909,26 +45015,39 @@ J ⋮ kg{" "}
                     = the Planck time,{" "}
 
                     <img
-                        src="/equations/d_d.svg"
-                        alt="D_d"
-                        style={{
-                            height: "0.95em",
-                            verticalAlign: "-0.2em",
-                            display: "inline",
-                        }}
-                    />{" "}
-                    = the dimer constant,{" "}
-
-                    <img
-                        src="/equations/zhe_2.svg"
-                        alt="zhe_2"
+                        src="/equations/derangement_symbol.svg"
+                        alt="!n"
                         style={{
                             height: "0.75em",
-                            verticalAlign: "-0.2em",
+                            verticalAlign: "-0.0em",
                             display: "inline",
                         }}
                     />{" "}
-                    = the 2<sup>nd</sup> hyperbolic partition constant, and{" "}
+                    = the derangement function,{" "}
+
+                    <img
+                        src="/equations/pi.svg"
+                        alt="pi"
+                        style={{
+                            height: "0.56em",
+                            verticalAlign: "-0.0em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = Archimedes&apos; constant,{" "}
+
+                    <img src="/equations/v_8_1.svg" alt="V_8_1" style={{height: "1.10em", verticalAlign: "-0.30em", display: "inline"}}/>{" "} = the hyperbolic volume of the 8<sub>1</sub> knot complement,{" "}
+
+                    <img
+                        src="/equations/catalan_s_constant.svg"
+                        alt="K"
+                        style={{
+                            height: "0.7em",
+                            verticalAlign: "-0.0em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = Catalan&apos;s constant,{" "}
 
                     <img
                         src="/equations/zhe_3.svg"
@@ -44987,7 +45106,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 2.17987236111219... &times; 10<sup>&minus;18</sup> J
+      = 2.17987236110389... &times; 10<sup>&minus;18</sup> J
 </span>
 
                     <span>prediction</span>
@@ -45027,7 +45146,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = + 3.83"}
+                        {", σ = + 0.37"}
   </span>
                 </div>
 
@@ -45053,7 +45172,7 @@ J ⋮ kg{" "}
       = 2.1798723611035(42) &times; 10<sup>&minus;18</sup> J
   </span>
                     <span>
-    CODATA 2018, σ = + 2.07
+    CODATA 2018, σ = + 0.09
   </span>
                 </div>
 
@@ -45150,26 +45269,39 @@ J ⋮ kg{" "}
                     = the Planck time,{" "}
 
                     <img
-                        src="/equations/d_d.svg"
-                        alt="D_d"
-                        style={{
-                            height: "0.95em",
-                            verticalAlign: "-0.2em",
-                            display: "inline",
-                        }}
-                    />{" "}
-                    = the dimer constant,{" "}
-                    
-                    <img
-                        src="/equations/zhe_2.svg"
-                        alt="zhe_2"
+                        src="/equations/derangement_symbol.svg"
+                        alt="!n"
                         style={{
                             height: "0.75em",
-                            verticalAlign: "-0.2em",
+                            verticalAlign: "-0.0em",
                             display: "inline",
                         }}
                     />{" "}
-                    = the 2<sup>nd</sup> hyperbolic partition constant, and{" "}
+                    = the derangement function,{" "}
+
+                    <img
+                        src="/equations/pi.svg"
+                        alt="pi"
+                        style={{
+                            height: "0.56em",
+                            verticalAlign: "-0.0em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = Archimedes&apos; constant,{" "}
+
+                    <img src="/equations/v_8_1.svg" alt="V_8_1" style={{height: "1.10em", verticalAlign: "-0.30em", display: "inline"}}/>{" "} = the hyperbolic volume of the 8<sub>1</sub> knot complement,{" "}
+
+                    <img
+                        src="/equations/catalan_s_constant.svg"
+                        alt="K"
+                        style={{
+                            height: "0.7em",
+                            verticalAlign: "-0.0em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = Catalan&apos;s constant,{" "}
 
                     <img
                         src="/equations/zhe_3.svg"
@@ -45228,7 +45360,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 4.35974472222439... &times; 10<sup>&minus;18</sup> J
+      = 4.35974472220778... &times; 10<sup>&minus;18</sup> J
 </span>
 
                     <span>prediction</span>
@@ -45268,7 +45400,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = + 3.83"}
+                        {", σ = + 0.37"}
   </span>
                 </div>
 
@@ -45294,7 +45426,7 @@ J ⋮ kg{" "}
       = 4.3597447222071(85) &times; 10<sup>&minus;18</sup> J
   </span>
                     <span>
-    CODATA 2018, σ = + 2.03
+    CODATA 2018, σ = + 0.08
   </span>
                 </div>
 
@@ -45372,6 +45504,8 @@ J ⋮ kg{" "}
                     />{" "}
                     = the 1<sup>st</sup> hyperbolic partition constant,{" "}
 
+                    joule{" "} = the joule,{" "}
+
                     <img
                         src="/equations/planck_time.svg"
                         alt="t_p"
@@ -45406,26 +45540,39 @@ J ⋮ kg{" "}
                     = the electron mass,{" "}
 
                     <img
-                        src="/equations/d_d.svg"
-                        alt="D_d"
-                        style={{
-                            height: "0.95em",
-                            verticalAlign: "-0.2em",
-                            display: "inline",
-                        }}
-                    />{" "}
-                    = the dimer constant,{" "}
-
-                    <img
-                        src="/equations/zhe_2.svg"
-                        alt="zhe_2"
+                        src="/equations/derangement_symbol.svg"
+                        alt="!n"
                         style={{
                             height: "0.75em",
-                            verticalAlign: "-0.2em",
+                            verticalAlign: "-0.0em",
                             display: "inline",
                         }}
                     />{" "}
-                    = the 2<sup>nd</sup> hyperbolic partition constant,{" "}
+                    = the derangement function,{" "}
+
+                    <img
+                        src="/equations/pi.svg"
+                        alt="pi"
+                        style={{
+                            height: "0.56em",
+                            verticalAlign: "-0.0em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = Archimedes&apos; constant,{" "}
+
+                    <img src="/equations/v_8_1.svg" alt="V_8_1" style={{height: "1.10em", verticalAlign: "-0.30em", display: "inline"}}/>{" "} = the hyperbolic volume of the 8<sub>1</sub> knot complement,{" "}
+
+                    <img
+                        src="/equations/catalan_s_constant.svg"
+                        alt="K"
+                        style={{
+                            height: "0.7em",
+                            verticalAlign: "-0.0em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = Catalan&apos;s constant,{" "}
 
                     <img
                         src="/equations/zhe_3.svg"
@@ -45484,7 +45631,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 2.29371227838603... &times; 10<sup>17</sup> <img
+      = 2.29371227839477... &times; 10<sup>17</sup> <img
       src="/equations/hartree_symbol.svg"
       alt="E_h"
       style={{
@@ -45540,7 +45687,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = − 4.35"}
+                        {", σ = − 0.85"}
   </span>
                 </div>
 
@@ -45574,7 +45721,7 @@ J ⋮ kg{" "}
   />
   </span>
                     <span>
-    CODATA 2018, σ = − 2.28
+    CODATA 2018, σ = − 0.34
   </span>
                 </div>
 
@@ -45715,15 +45862,26 @@ J ⋮ kg{" "}
                     = the Planck mass,{" "}
 
                     <img
-                        src="/equations/qrs_constant.svg"
-                        alt="C_Q"
+                        src="/equations/catalan_s_constant.svg"
+                        alt="K"
                         style={{
-                            height: "1.1em",
-                            verticalAlign: "-0.35em",
+                            height: "0.7em",
+                            verticalAlign: "-0.0em",
                             display: "inline",
                         }}
                     />{" "}
-                    = the QRS constant,{" "}
+                    = Catalan&apos;s constant,{" "}
+
+                    <img
+                        src="/equations/zhe_2.svg"
+                        alt="zhe_2"
+                        style={{
+                            height: "0.75em",
+                            verticalAlign: "-0.2em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the 2<sup>nd</sup> hyperbolic partition constant,{" "}
 
                     <img
                         src="/equations/zhe_3.svg"
@@ -45782,7 +45940,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 5.48579909796588... &times; 10<sup>&minus;7</sup> kg/mol
+      = 5.48579909257983... &times; 10<sup>&minus;7</sup> kg/mol
 </span>
 
                     <span>prediction</span>
@@ -45822,7 +45980,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = + 1.04"}
+                        {", σ = − 2.13"}
   </span>
                 </div>
 
@@ -45848,7 +46006,7 @@ J ⋮ kg{" "}
       = 5.4857990888(17) &times; 10<sup>&minus;7</sup> kg/mol
   </span>
                     <span>
-    CODATA 2018, σ = + 5.39
+    CODATA 2018, σ = + 2.22
   </span>
                 </div>
 
@@ -45932,7 +46090,7 @@ J ⋮ kg{" "}
                         }}
                     />{" "}
                     = the 1<sup>st</sup> hyperbolic partition constant,{" "}
-                    
+
                     <img
                         src="/equations/coulomb.svg"
                         alt="C"
@@ -45989,15 +46147,26 @@ J ⋮ kg{" "}
                     = the Planck mass,{" "}
 
                     <img
-                        src="/equations/qrs_constant.svg"
-                        alt="C_Q"
+                        src="/equations/catalan_s_constant.svg"
+                        alt="K"
                         style={{
-                            height: "1.1em",
-                            verticalAlign: "-0.35em",
+                            height: "0.7em",
+                            verticalAlign: "-0.0em",
                             display: "inline",
                         }}
                     />{" "}
-                    = the QRS constant,{" "}
+                    = Catalan&apos;s constant,{" "}
+
+                    <img
+                        src="/equations/zhe_2.svg"
+                        alt="zhe_2"
+                        style={{
+                            height: "0.75em",
+                            verticalAlign: "-0.2em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the 2<sup>nd</sup> hyperbolic partition constant,{" "}
 
                     <img
                         src="/equations/zhe_3.svg"
@@ -46056,7 +46225,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 1.13428925199289... &times; 10<sup>&minus;4</sup> kg/mol
+      = 1.13428931365859... &times; 10<sup>&minus;4</sup> kg/mol
 </span>
 
                     <span>prediction</span>
@@ -46096,7 +46265,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = − 0.24"}
+                        {", σ = + 2.23"}
   </span>
                 </div>
 
@@ -46122,7 +46291,7 @@ J ⋮ kg{" "}
       = 1.134289259(25) &times; 10<sup>&minus;4</sup> kg/mol
   </span>
                     <span>
-    CODATA 2018, σ = − 0.28
+    CODATA 2018, σ = + 2.19
   </span>
                 </div>
 
@@ -46263,15 +46432,26 @@ J ⋮ kg{" "}
                     = the Planck mass,{" "}
 
                     <img
-                        src="/equations/qrs_constant.svg"
-                        alt="C_Q"
+                        src="/equations/catalan_s_constant.svg"
+                        alt="K"
                         style={{
-                            height: "1.1em",
-                            verticalAlign: "-0.35em",
+                            height: "0.7em",
+                            verticalAlign: "-0.0em",
                             display: "inline",
                         }}
                     />{" "}
-                    = the QRS constant,{" "}
+                    = Catalan&apos;s constant,{" "}
+
+                    <img
+                        src="/equations/zhe_2.svg"
+                        alt="zhe_2"
+                        style={{
+                            height: "0.75em",
+                            verticalAlign: "-0.2em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the 2<sup>nd</sup> hyperbolic partition constant,{" "}
 
                     <img
                         src="/equations/zhe_3.svg"
@@ -46330,7 +46510,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 1.00727646795396... &times; 10<sup>&minus;3</sup> kg/mol
+      = 1.00727646696499... &times; 10<sup>&minus;3</sup> kg/mol
 </span>
 
                     <span>prediction</span>
@@ -46370,7 +46550,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = + 1.01"}
+                        {", σ = − 2.18"}
   </span>
                 </div>
 
@@ -46396,7 +46576,7 @@ J ⋮ kg{" "}
       = 1.00727646627(31) &times; 10<sup>&minus;3</sup> kg/mol
   </span>
                     <span>
-    CODATA 2018, σ = + 5.43
+    CODATA 2018, σ = + 2.24
   </span>
                 </div>
 
@@ -46537,15 +46717,26 @@ J ⋮ kg{" "}
                     = the Planck mass,{" "}
 
                     <img
-                        src="/equations/qrs_constant.svg"
-                        alt="C_Q"
+                        src="/equations/catalan_s_constant.svg"
+                        alt="K"
                         style={{
-                            height: "1.1em",
-                            verticalAlign: "-0.35em",
+                            height: "0.7em",
+                            verticalAlign: "-0.0em",
                             display: "inline",
                         }}
                     />{" "}
-                    = the QRS constant,{" "}
+                    = Catalan&apos;s constant,{" "}
+
+                    <img
+                        src="/equations/zhe_2.svg"
+                        alt="zhe_2"
+                        style={{
+                            height: "0.75em",
+                            verticalAlign: "-0.2em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the 2<sup>nd</sup> hyperbolic partition constant,{" "}
 
                     <img
                         src="/equations/zhe_3.svg"
@@ -46604,7 +46795,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 1.00000000136176... &times; 10<sup>&minus;3</sup> kg/mol
+      = 1.00000000037995... &times; 10<sup>&minus;3</sup> kg/mol
 </span>
 
                     <span>prediction</span>
@@ -46644,7 +46835,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = + 1.01"}
+                        {", σ = − 2.16"}
   </span>
                 </div>
 
@@ -46670,7 +46861,7 @@ J ⋮ kg{" "}
       = 0.99999999965(30) &times; 10<sup>&minus;3</sup> kg/mol
   </span>
                     <span>
-    CODATA 2018, σ = + 5.71
+    CODATA 2018, σ = + 2.43
   </span>
                 </div>
 
@@ -46811,15 +47002,26 @@ J ⋮ kg{" "}
                     = the Planck mass,{" "}
 
                     <img
-                        src="/equations/qrs_constant.svg"
-                        alt="C_Q"
+                        src="/equations/catalan_s_constant.svg"
+                        alt="K"
                         style={{
-                            height: "1.1em",
-                            verticalAlign: "-0.35em",
+                            height: "0.7em",
+                            verticalAlign: "-0.0em",
                             display: "inline",
                         }}
                     />{" "}
-                    = the QRS constant,{" "}
+                    = Catalan&apos;s constant,{" "}
+
+                    <img
+                        src="/equations/zhe_2.svg"
+                        alt="zhe_2"
+                        style={{
+                            height: "0.75em",
+                            verticalAlign: "-0.2em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the 2<sup>nd</sup> hyperbolic partition constant,{" "}
 
                     <img
                         src="/equations/zhe_3.svg"
@@ -46878,7 +47080,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 1.00866491684647... &times; 10<sup>&minus;3</sup> kg/mol
+      = 1.00866491585615... &times; 10<sup>&minus;3</sup> kg/mol
 </span>
 
                     <span>prediction</span>
@@ -46918,7 +47120,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = − 0.54"}
+                        {", σ = − 2.48"}
   </span>
                 </div>
 
@@ -46944,7 +47146,7 @@ J ⋮ kg{" "}
       = 1.00866491560(57) &times; 10<sup>&minus;3</sup> kg/mol
   </span>
                     <span>
-    CODATA 2018, σ = + 2.19
+    CODATA 2018, σ = + 0.45
   </span>
                 </div>
 
@@ -47085,15 +47287,26 @@ J ⋮ kg{" "}
                     = the Planck mass,{" "}
 
                     <img
-                        src="/equations/qrs_constant.svg"
-                        alt="C_Q"
+                        src="/equations/catalan_s_constant.svg"
+                        alt="K"
                         style={{
-                            height: "1.1em",
-                            verticalAlign: "-0.35em",
+                            height: "0.7em",
+                            verticalAlign: "-0.0em",
                             display: "inline",
                         }}
                     />{" "}
-                    = the QRS constant,{" "}
+                    = Catalan&apos;s constant,{" "}
+
+                    <img
+                        src="/equations/zhe_2.svg"
+                        alt="zhe_2"
+                        style={{
+                            height: "0.75em",
+                            verticalAlign: "-0.2em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the 2<sup>nd</sup> hyperbolic partition constant,{" "}
 
                     <img
                         src="/equations/zhe_3.svg"
@@ -47152,7 +47365,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 1.90754046781407... &times; 10<sup>&minus;3</sup> kg/mol
+      = 1.90754628157116... &times; 10<sup>&minus;3</sup> kg/mol
 </span>
 
                     <span>prediction</span>
@@ -47192,7 +47405,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = + 0.00"}
+                        {", σ = + 0.05"}
   </span>
                 </div>
 
@@ -47218,7 +47431,7 @@ J ⋮ kg{" "}
       = 1.90754(13) &times; 10<sup>&minus;3</sup> kg/mol
   </span>
                     <span>
-    CODATA 2018, σ = + 0.00
+    CODATA 2018, σ = + 0.05
   </span>
                 </div>
 
@@ -47359,15 +47572,26 @@ J ⋮ kg{" "}
                     = the Planck mass,{" "}
 
                     <img
-                        src="/equations/qrs_constant.svg"
-                        alt="C_Q"
+                        src="/equations/catalan_s_constant.svg"
+                        alt="K"
                         style={{
-                            height: "1.1em",
-                            verticalAlign: "-0.35em",
+                            height: "0.7em",
+                            verticalAlign: "-0.0em",
                             display: "inline",
                         }}
                     />{" "}
-                    = the QRS constant,{" "}
+                    = Catalan&apos;s constant,{" "}
+
+                    <img
+                        src="/equations/zhe_2.svg"
+                        alt="zhe_2"
+                        style={{
+                            height: "0.75em",
+                            verticalAlign: "-0.2em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the 2<sup>nd</sup> hyperbolic partition constant,{" "}
 
                     <img
                         src="/equations/zhe_3.svg"
@@ -47426,7 +47650,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 2.01355321531501... &times; 10<sup>&minus;3</sup> kg/mol
+      = 2.01355321326725... &times; 10<sup>&minus;3</sup> kg/mol
 </span>
 
                     <span>prediction</span>
@@ -47466,7 +47690,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = + 1.04"}
+                        {", σ = − 2.21"}
   </span>
                 </div>
 
@@ -47492,7 +47716,7 @@ J ⋮ kg{" "}
       = 2.01355321205(61) &times; 10<sup>&minus;3</sup> kg/mol
   </span>
                     <span>
-    CODATA 2018, σ = + 5.35
+    CODATA 2018, σ = + 2.00
   </span>
                 </div>
 
@@ -47633,15 +47857,26 @@ J ⋮ kg{" "}
                     = the Planck mass,{" "}
 
                     <img
-                        src="/equations/qrs_constant.svg"
-                        alt="C_Q"
+                        src="/equations/catalan_s_constant.svg"
+                        alt="K"
                         style={{
-                            height: "1.1em",
-                            verticalAlign: "-0.35em",
+                            height: "0.7em",
+                            verticalAlign: "-0.0em",
                             display: "inline",
                         }}
                     />{" "}
-                    = the QRS constant,{" "}
+                    = Catalan&apos;s constant,{" "}
+
+                    <img
+                        src="/equations/zhe_2.svg"
+                        alt="zhe_2"
+                        style={{
+                            height: "0.75em",
+                            verticalAlign: "-0.2em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the 2<sup>nd</sup> hyperbolic partition constant,{" "}
 
                     <img
                         src="/equations/zhe_3.svg"
@@ -47700,7 +47935,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 3.01493225103642... &times; 10<sup>&minus;3</sup> kg/mol
+      = 3.01493224807628... &times; 10<sup>&minus;3</sup> kg/mol
 </span>
 
                     <span>prediction</span>
@@ -47740,7 +47975,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = + 1.00"}
+                        {", σ = − 2.15"}
   </span>
                 </div>
 
@@ -47766,7 +48001,7 @@ J ⋮ kg{" "}
       = 3.01493224613(91) &times; 10<sup>&minus;3</sup> kg/mol
   </span>
                     <span>
-    CODATA 2018, σ = + 5.39
+    CODATA 2018, σ = + 2.14
   </span>
                 </div>
 
@@ -47882,7 +48117,7 @@ J ⋮ kg{" "}
                             display: "inline",
                         }}
                     />{" "}
-                    = the trition mass,{" "}
+                    = the triton mass,{" "}
 
                     <img
                         src="/equations/planck_charge.svg"
@@ -47907,15 +48142,26 @@ J ⋮ kg{" "}
                     = the Planck mass,{" "}
 
                     <img
-                        src="/equations/qrs_constant.svg"
-                        alt="C_Q"
+                        src="/equations/catalan_s_constant.svg"
+                        alt="K"
                         style={{
-                            height: "1.1em",
-                            verticalAlign: "-0.35em",
+                            height: "0.7em",
+                            verticalAlign: "-0.0em",
                             display: "inline",
                         }}
                     />{" "}
-                    = the QRS constant,{" "}
+                    = Catalan&apos;s constant,{" "}
+
+                    <img
+                        src="/equations/zhe_2.svg"
+                        alt="zhe_2"
+                        style={{
+                            height: "0.75em",
+                            verticalAlign: "-0.2em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the 2<sup>nd</sup> hyperbolic partition constant,{" "}
 
                     <img
                         src="/equations/zhe_3.svg"
@@ -47974,7 +48220,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 3.01550071982806... &times; 10<sup>&minus;3</sup> kg/mol
+      = 3.01550071686737... &times; 10<sup>&minus;3</sup> kg/mol
 </span>
 
                     <span>prediction</span>
@@ -48014,7 +48260,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = + 0.74"}
+                        {", σ = − 2.41"}
   </span>
                 </div>
 
@@ -48040,7 +48286,7 @@ J ⋮ kg{" "}
       = 3.01550071517(92) &times; 10<sup>&minus;3</sup> kg/mol
   </span>
                     <span>
-    CODATA 2018, σ = + 5.06
+    CODATA 2018, σ = + 1.84
   </span>
                 </div>
 
@@ -48181,15 +48427,26 @@ J ⋮ kg{" "}
                     = the Planck mass,{" "}
 
                     <img
-                        src="/equations/qrs_constant.svg"
-                        alt="C_Q"
+                        src="/equations/catalan_s_constant.svg"
+                        alt="K"
                         style={{
-                            height: "1.1em",
-                            verticalAlign: "-0.35em",
+                            height: "0.7em",
+                            verticalAlign: "-0.0em",
                             display: "inline",
                         }}
                     />{" "}
-                    = the QRS constant,{" "}
+                    = Catalan&apos;s constant,{" "}
+
+                    <img
+                        src="/equations/zhe_2.svg"
+                        alt="zhe_2"
+                        style={{
+                            height: "0.75em",
+                            verticalAlign: "-0.2em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the 2<sup>nd</sup> hyperbolic partition constant,{" "}
 
                     <img
                         src="/equations/zhe_3.svg"
@@ -48248,7 +48505,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 4.00150618457836... &times; 10<sup>&minus;3</sup> kg/mol
+      = 4.00150618079428... &times; 10<sup>&minus;3</sup> kg/mol
 </span>
 
                     <span>prediction</span>
@@ -48288,7 +48545,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = + 1.07"}
+                        {", σ = − 2.09"}
   </span>
                 </div>
 
@@ -48314,7 +48571,7 @@ J ⋮ kg{" "}
       = 4.0015061777(12) &times; 10<sup>&minus;3</sup> kg/mol
   </span>
                     <span>
-    CODATA 2018, σ = + 5.73
+    CODATA 2018, σ = + 2.58
   </span>
                 </div>
 
@@ -48455,15 +48712,26 @@ J ⋮ kg{" "}
                     = the Planck mass,{" "}
 
                     <img
-                        src="/equations/qrs_constant.svg"
-                        alt="C_Q"
+                        src="/equations/catalan_s_constant.svg"
+                        alt="K"
                         style={{
-                            height: "1.1em",
-                            verticalAlign: "-0.35em",
+                            height: "0.7em",
+                            verticalAlign: "-0.0em",
                             display: "inline",
                         }}
                     />{" "}
-                    = the QRS constant,{" "}
+                    = Catalan&apos;s constant,{" "}
+
+                    <img
+                        src="/equations/zhe_2.svg"
+                        alt="zhe_2"
+                        style={{
+                            height: "0.75em",
+                            verticalAlign: "-0.2em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the 2<sup>nd</sup> hyperbolic partition constant,{" "}
 
                     <img
                         src="/equations/zhe_3.svg"
@@ -48522,7 +48790,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 1.20000000163412... &times; 10<sup>&minus;2</sup> kg/mol
+      = 1.20000000045594... &times; 10<sup>&minus;2</sup> kg/mol
 </span>
 
                     <span>prediction</span>
@@ -48562,7 +48830,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = + 1.04"}
+                        {", σ = − 2.23"}
   </span>
                 </div>
 
@@ -48588,7 +48856,7 @@ J ⋮ kg{" "}
       = 1.19999999958(36) &times; 10<sup>&minus;2</sup> kg/mol
   </span>
                     <span>
-    CODATA 2018, σ = + 5.71
+    CODATA 2018, σ = + 2.43
   </span>
                 </div>
 
@@ -48718,15 +48986,26 @@ J ⋮ kg{" "}
                     = the Planck mass,{" "}
 
                     <img
-                        src="/equations/qrs_constant.svg"
-                        alt="C_Q"
+                        src="/equations/catalan_s_constant.svg"
+                        alt="K"
                         style={{
-                            height: "1.1em",
-                            verticalAlign: "-0.35em",
+                            height: "0.7em",
+                            verticalAlign: "-0.0em",
                             display: "inline",
                         }}
                     />{" "}
-                    = the QRS constant,{" "}
+                    = Catalan&apos;s constant,{" "}
+
+                    <img
+                        src="/equations/zhe_2.svg"
+                        alt="zhe_2"
+                        style={{
+                            height: "0.75em",
+                            verticalAlign: "-0.2em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the 2<sup>nd</sup> hyperbolic partition constant,{" "}
 
                     <img
                         src="/equations/zhe_3.svg"
@@ -48785,7 +49064,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 6.02214076443131... &times; 10<sup>23</sup> 1/mol
+      = 6.02214075851867... &times; 10<sup>23</sup> 1/mol
 </span>
 
                     <span>prediction</span>
@@ -48825,7 +49104,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", 9-digit match"}
+                        {", 8.99-digit match"}
   </span>
                 </div>
 
@@ -48851,7 +49130,7 @@ J ⋮ kg{" "}
       = 6.02214076 &times; 10<sup>23</sup> 1/mol
   </span>
                     <span>
-    CODATA 2018, 9-digit match
+    CODATA 2018, 8.99-digit match
   </span>
                 </div>
 
@@ -49048,7 +49327,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 1.38064900009246... &times; 10<sup>&minus;23</sup> J/K
+      = 1.38064900009247... &times; 10<sup>&minus;23</sup> J/K
 </span>
 
                     <span>prediction</span>
@@ -49088,7 +49367,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", 7-digit match"}
+                        {", 7.00-digit match"}
   </span>
                 </div>
 
@@ -49114,7 +49393,7 @@ J ⋮ kg{" "}
       = 1.380649 &times; 10<sup>&minus;23</sup> J/K
   </span>
                     <span>
-    CODATA 2018, 7-digit match
+    CODATA 2018, 7.00-digit match
   </span>
                 </div>
 
@@ -49313,7 +49592,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 8.61733326153815... &times; 10<sup>&minus;5</sup> eV/K
+      = 8.61733326559902... &times; 10<sup>&minus;5</sup> eV/K
 </span>
 
                     <span>prediction</span>
@@ -49353,7 +49632,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", 9.50-digit match"}
+                        {", 9.64-digit match"}
   </span>
                 </div>
 
@@ -49379,7 +49658,7 @@ J ⋮ kg{" "}
       = 8.617333262 &times; 10<sup>&minus;5</sup> eV/K
   </span>
                     <span>
-    CODATA 2018, 9.50-digit match
+    CODATA 2018, 9.64-digit match
   </span>
                 </div>
 
@@ -49570,7 +49849,7 @@ J ⋮ kg{" "}
                 >
   <span>
   eV ⋮ K{" "}
-      = 1.16045181221091... &times; 10<sup>4</sup> K
+      = 1.16045181166406... &times; 10<sup>4</sup> K
 </span>
 
                     <span>prediction</span>
@@ -49602,7 +49881,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", 10-digit match"}
+                        {", 9.97-digit match"}
   </span>
                 </div>
 
@@ -49620,7 +49899,7 @@ J ⋮ kg{" "}
       = 1.160451812 &times; 10<sup>4</sup> K
   </span>
                     <span>
-    CODATA 2018, 10-digit match
+    CODATA 2018, 9.97-digit match
   </span>
                 </div>
 
@@ -49821,7 +50100,7 @@ J ⋮ kg{" "}
                 >
   <span>
   K ⋮ eV{" "}
-      = 8.61733326153815... &times; 10<sup>&minus;5</sup> eV
+      = 8.61733326559902... &times; 10<sup>&minus;5</sup> eV
 </span>
 
                     <span>prediction</span>
@@ -49853,7 +50132,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", 9.50-digit match"}
+                        {", 9.64-digit match"}
   </span>
                 </div>
 
@@ -49871,7 +50150,7 @@ J ⋮ kg{" "}
       = 8.617333262 &times; 10<sup>&minus;5</sup> eV
   </span>
                     <span>
-    CODATA 2018, 9.50-digit match
+    CODATA 2018, 9.64-digit match
   </span>
                 </div>
 
@@ -50071,7 +50350,7 @@ J ⋮ kg{" "}
                 >
   <span>
   K ⋮ J{" "}
-      = 1.38064900009246... &times; 10<sup>&minus;23</sup> J
+      = 1.38064900009247... &times; 10<sup>&minus;23</sup> J
 </span>
 
                     <span>prediction</span>
@@ -50103,7 +50382,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", 7-digit match"}
+                        {", 7.00-digit match"}
   </span>
                 </div>
 
@@ -50121,7 +50400,7 @@ J ⋮ kg{" "}
       = 1.380649 &times; 10<sup>&minus;23</sup> J
   </span>
                     <span>
-    CODATA 2018, 7-digit match
+    CODATA 2018, 7.00-digit match
   </span>
                 </div>
 
@@ -50173,7 +50452,7 @@ J ⋮ kg{" "}
                 >
                     Where{" "}
 
-                    eV = the electron-volt,{" "}
+                    joule{" "} = the joule,{" "}
 
                     <img
                         src="/equations/planck_time.svg"
@@ -50240,7 +50519,7 @@ J ⋮ kg{" "}
                         }}
                     />{" "}
                     = Archimedes&apos; constant,{" "}
-                    
+
                     <img
                         src="/equations/catalan_s_constant.svg"
                         alt="K"
@@ -50312,7 +50591,7 @@ J ⋮ kg{" "}
                 >
   <span>
   J ⋮ K{" "}
-      = 7.24297051539357... &times; 10<sup>32</sup> K
+      = 7.24297051539353... &times; 10<sup>22</sup> K
 </span>
 
                     <span>prediction</span>
@@ -50329,7 +50608,7 @@ J ⋮ kg{" "}
                 >
   <span>
   J ⋮ K{" "}
-      = 7.242970516 &times; 10<sup>32</sup> K
+      = 7.242970516 &times; 10<sup>22</sup> K
 </span>
                     <span>
     <a
@@ -50344,7 +50623,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", 9.92-digit match"}
+                        {", 9.94-digit match"}
   </span>
                 </div>
 
@@ -50359,10 +50638,10 @@ J ⋮ kg{" "}
                 >
   <span>
   J ⋮ K{" "}
-      = 7.242970516 &times; 10<sup>32</sup> K
+      = 7.242970516 &times; 10<sup>22</sup> K
   </span>
                     <span>
-    CODATA 2018, 9.92-digit match
+    CODATA 2018, 9.94-digit match
   </span>
                 </div>
 
@@ -50581,7 +50860,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 2.65164580464711... &times; 10<sup>25</sup> 1/m<sup>3</sup>
+      = 2.65164580464709... &times; 10<sup>25</sup> 1/m<sup>3</sup>
 </span>
 
                     <span>prediction</span>
@@ -50621,7 +50900,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", 10-digit match"}
+                        {", 9.94-digit match"}
   </span>
                 </div>
 
@@ -50647,7 +50926,7 @@ J ⋮ kg{" "}
       = 2.651645804 &times; 10<sup>25</sup> 1/m<sup>3</sup>
   </span>
                     <span>
-    CODATA 2018, 10-digit match
+    CODATA 2018, 9.94-digit match
   </span>
                 </div>
 
@@ -50865,7 +51144,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 2.686780111155868... &times; 10<sup>25</sup> 1/m<sup>3</sup>
+      = 2.68678011155866... &times; 10<sup>25</sup> 1/m<sup>3</sup>
 </span>
 
                     <span>prediction</span>
@@ -50905,7 +51184,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", 10-digit match"}
+                        {", 9.94-digit match"}
   </span>
                 </div>
 
@@ -50931,7 +51210,7 @@ J ⋮ kg{" "}
       = 2.686780111 &times; 10<sup>25</sup> 1/m<sup>3</sup>
   </span>
                     <span>
-    CODATA 2018, 10-digit match
+    CODATA 2018, 9.94-digit match
   </span>
                 </div>
 
@@ -51049,17 +51328,8 @@ J ⋮ kg{" "}
                     />{" "}
                     = the electron mass,{" "}
 
-                    <img
-                        src="/equations/silver_symbol.svg"
-                        alt="S*"
-                        style={{
-                            height: "0.8em",
-                            verticalAlign: "-0.1em",
-                            display: "inline",
-                        }}
-                    />{" "}
-                    = the silver constant,{" "}
-                    
+                    <img src="/equations/l_ll.svg" alt="L_LL" style={{height: "0.95em", verticalAlign: "-0.2em", display: "inline"}}/>{" "} = the Laplace limit,{" "}
+
                     <img
                         src="/equations/catalan_s_constant.svg"
                         alt="K"
@@ -51072,15 +51342,37 @@ J ⋮ kg{" "}
                     = Catalan&apos;s constant,{" "}
 
                     <img
-                        src="/equations/zhe_theta.svg"
-                        alt="x_theta"
+                        src="/equations/zhe_2.svg"
+                        alt="zhe_2"
                         style={{
-                            height: "0.8em",
+                            height: "0.75em",
                             verticalAlign: "-0.2em",
                             display: "inline",
                         }}
                     />{" "}
-                    = the hyperbolic radian constant, and{" "}
+                    = the 2<sup>nd</sup> hyperbolic partition constant,{" "}
+
+                    <img
+                        src="/equations/zhe_3.svg"
+                        alt="zhe_3"
+                        style={{
+                            height: "0.75em",
+                            verticalAlign: "-0.2em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the 3<sup>rd</sup> hyperbolic partition constant,{" "}
+
+                    <img
+                        src="/equations/zhe_4.svg"
+                        alt="zhe_4"
+                        style={{
+                            height: "0.75em",
+                            verticalAlign: "-0.2em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the 4<sup>th</sup> hyperbolic partition constant, and{" "}
 
                     <img
                         src="/equations/hyperbolic_inversion_boundary.svg"
@@ -51134,7 +51426,7 @@ J ⋮ kg{" "}
       }}
   />
       {" "}
-      = 4.66864477302116... &times; 10<sup>1</sup> 1/m T
+      = 4.66864477042060... &times; 10<sup>1</sup> 1/(m T)
 </span>
 
                     <span>prediction</span>
@@ -51176,7 +51468,7 @@ J ⋮ kg{" "}
       }}
   />
       {" "}
-      = 4.6686447719(15) &times; 10<sup>1</sup> 1/m T
+      = 4.6686447719(15) &times; 10<sup>1</sup> 1/(m T)
 
 </span>
                     <span>
@@ -51192,7 +51484,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = + 0.75"}
+                        {", σ = − 0.99"}
   </span>
                 </div>
 
@@ -51232,10 +51524,10 @@ J ⋮ kg{" "}
       }}
   />
       {" "}
-      = 4.6686447783(14) &times; 10<sup>1</sup> 1/m T
+      = 4.6686447783(14) &times; 10<sup>1</sup> 1/(m T)
   </span>
                     <span>
-    CODATA 2018, σ = − 3.77
+    CODATA 2018, σ = − 5.63
   </span>
                 </div>
 
@@ -51353,16 +51645,7 @@ J ⋮ kg{" "}
                     />{" "}
                     = the proton mass,{" "}
 
-                    <img
-                        src="/equations/silver_symbol.svg"
-                        alt="S*"
-                        style={{
-                            height: "0.8em",
-                            verticalAlign: "-0.1em",
-                            display: "inline",
-                        }}
-                    />{" "}
-                    = the silver constant,{" "}
+                    <img src="/equations/l_ll.svg" alt="L_LL" style={{height: "0.95em", verticalAlign: "-0.2em", display: "inline"}}/>{" "} = the Laplace limit,{" "}
 
                     <img
                         src="/equations/catalan_s_constant.svg"
@@ -51374,17 +51657,39 @@ J ⋮ kg{" "}
                         }}
                     />{" "}
                     = Catalan&apos;s constant,{" "}
-                    
+
                     <img
-                        src="/equations/zhe_theta.svg"
-                        alt="x_theta"
+                        src="/equations/zhe_2.svg"
+                        alt="zhe_2"
                         style={{
-                            height: "0.8em",
+                            height: "0.75em",
                             verticalAlign: "-0.2em",
                             display: "inline",
                         }}
                     />{" "}
-                    = the hyperbolic radian constant, and{" "}
+                    = the 2<sup>nd</sup> hyperbolic partition constant,{" "}
+
+                    <img
+                        src="/equations/zhe_3.svg"
+                        alt="zhe_3"
+                        style={{
+                            height: "0.75em",
+                            verticalAlign: "-0.2em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the 3<sup>rd</sup> hyperbolic partition constant,{" "}
+
+                    <img
+                        src="/equations/zhe_4.svg"
+                        alt="zhe_4"
+                        style={{
+                            height: "0.75em",
+                            verticalAlign: "-0.2em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the 4<sup>th</sup> hyperbolic partition constant, and{" "}
 
                     <img
                         src="/equations/hyperbolic_inversion_boundary.svg"
@@ -51437,7 +51742,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 2.54262341068940... &times; 10<sup>&minus;2</sup> 1/m T
+      = 2.54262340927310... &times; 10<sup>&minus;2</sup> 1/(m T)
 </span>
 
                     <span>prediction</span>
@@ -51478,7 +51783,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 2.54262341009(79) &times; 10<sup>&minus;2</sup> 1/m T
+      = 2.54262341009(79) &times; 10<sup>&minus;2</sup> 1/(m T)
 
 </span>
                     <span>
@@ -51494,7 +51799,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = + 0.76"}
+                        {", σ = − 1.03"}
   </span>
                 </div>
 
@@ -51533,10 +51838,10 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 2.54262341353(78) &times; 10<sup>&minus;2</sup> 1/m T
+      = 2.54262341353(78) &times; 10<sup>&minus;2</sup> 1/(m T)
   </span>
                     <span>
-    CODATA 2018, σ = − 3.64
+    CODATA 2018, σ = − 5.46
   </span>
                 </div>
 
@@ -51599,7 +51904,7 @@ J ⋮ kg{" "}
                             display: "inline",
                         }}
                     />{" "}
-                    = the fixed point of the hyperbolic cotangent,{" "}
+                    = the real fixed point of the hyperbolic cotangent,{" "}
 
                     <img
                         src="/equations/planck_charge.svg"
@@ -51624,15 +51929,26 @@ J ⋮ kg{" "}
                     = the helion mass,{" "}
 
                     <img
-                        src="/equations/domino_tiling_constant.svg"
-                        alt="C_d"
+                        src="/equations/catalan_s_constant.svg"
+                        alt="K"
                         style={{
-                            height: "0.95em",
-                            verticalAlign: "-0.3em",
+                            height: "0.75em",
+                            verticalAlign: "-0.0em",
                             display: "inline",
                         }}
                     />{" "}
-                    = the domino tiling constant,{" "}
+                    = Catalan&apos;s constant,{" "}
+
+                    <img
+                        src="/equations/pi.svg"
+                        alt="pi"
+                        style={{
+                            height: "0.56em",
+                            verticalAlign: "-0.0em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = Archimedes&apos; constant,{" "}
 
                     <img
                         src="/equations/zhe_1.svg"
@@ -51691,7 +52007,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 2.03789460878416... &times; 10<sup>8</sup> 1/s T
+      = 2.03789460878420... &times; 10<sup>8</sup> 1/(s T)
 </span>
 
                     <span>prediction</span>
@@ -51716,7 +52032,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 2.0378946078(18) &times; 10<sup>8</sup> 1/s T
+      = 2.0378946078(18) &times; 10<sup>8</sup> 1/(s T)
 </span>
                     <span>
     <a
@@ -51754,7 +52070,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 2.037894569(24) &times; 10<sup>8</sup> 1/s T
+      = 2.037894569(24) &times; 10<sup>8</sup> 1/(s T)
   </span>
                     <span>
     CODATA 2018, σ = + 1.66
@@ -51818,7 +52134,7 @@ J ⋮ kg{" "}
                             display: "inline",
                         }}
                     />{" "}
-                    = the fixed point of the hyperbolic cotangent,{" "}
+                    = the real fixed point of the hyperbolic cotangent,{" "}
 
                     <img
                         src="/equations/pi.svg"
@@ -51843,7 +52159,7 @@ J ⋮ kg{" "}
                         }}
                     />{" "}
                     = the Planck charge,{" "}
-                    
+
                     <img
                         src="/equations/second.svg"
                         alt="s"
@@ -51867,15 +52183,15 @@ J ⋮ kg{" "}
                     = the helion mass,{" "}
 
                     <img
-                        src="/equations/domino_tiling_constant.svg"
-                        alt="C_d"
+                        src="/equations/catalan_s_constant.svg"
+                        alt="K"
                         style={{
-                            height: "0.95em",
-                            verticalAlign: "-0.3em",
+                            height: "0.75em",
+                            verticalAlign: "-0.0em",
                             display: "inline",
                         }}
                     />{" "}
-                    = the domino tiling constant,{" "}
+                    = Catalan&apos;s constant,{" "}
 
                     <img
                         src="/equations/zhe_1.svg"
@@ -51934,7 +52250,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 3.24341000488323... &times; 10<sup>1</sup> MHz/T
+      = 3.24341000488329... &times; 10<sup>1</sup> MHz/T
 </span>
 
                     <span>prediction</span>
@@ -52061,7 +52377,7 @@ J ⋮ kg{" "}
                             display: "inline",
                         }}
                     />{" "}
-                    = the fixed point of the hyperbolic cotangent,{" "}
+                    = the real fixed point of the hyperbolic cotangent,{" "}
 
                     <img
                         src="/equations/planck_length.svg"
@@ -52118,16 +52434,7 @@ J ⋮ kg{" "}
                     />{" "}
                     = the helion mass,{" "}
 
-                    <img
-                        src="/equations/pi.svg"
-                        alt="pi"
-                        style={{
-                            height: "0.56em",
-                            verticalAlign: "-0.0em",
-                            display: "inline",
-                        }}
-                    />{" "}
-                    = Archimedes&apos; constant,{" "}
+                    <img src="/equations/v_6_1.svg" alt="V_6_1" style={{height: "1.10em", verticalAlign: "-0.30em", display: "inline"}}/>{" "} = the hyperbolic volume of the 6<sub>1</sub> knot complement,{" "}
 
                     <img
                         src="/equations/zhe_1.svg"
@@ -52186,7 +52493,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = – 1.07455311098442... &times; 10<sup>&minus;26</sup> J/T
+      = – 1.07455311005201... &times; 10<sup>&minus;26</sup> J/T
 </span>
 
                     <span>prediction</span>
@@ -52226,7 +52533,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = + 0.68"}
+                        {", σ = + 0.32"}
   </span>
                 </div>
 
@@ -52252,7 +52559,7 @@ J ⋮ kg{" "}
       = – 1.074553090(13) &times; 10<sup>&minus;26</sup> J/T
   </span>
                     <span>
-    CODATA 2018, σ = + 1.61
+    CODATA 2018, σ = − 1.54
   </span>
                 </div>
 
@@ -52313,7 +52620,7 @@ J ⋮ kg{" "}
                             display: "inline",
                         }}
                     />{" "}
-                    = the fixed point of the hyperbolic cotangent,{" "}
+                    = the real fixed point of the hyperbolic cotangent,{" "}
 
                     <img
                         src="/equations/planck_length.svg"
@@ -52371,15 +52678,27 @@ J ⋮ kg{" "}
                     = the helion mass,{" "}
 
                     <img
-                        src="/equations/d_d.svg"
-                        alt="D_d"
+                        src="/equations/s_symbol.svg"
+                        alt="s"
                         style={{
-                            height: "0.95em",
-                            verticalAlign: "-0.2em",
+                            height: "0.5em",
+                            verticalAlign: "-0.0em",
+                            display: "inline",
+                        }}
+                    />{" "} = the arc length of the unit lemniscate,{" "}
+
+                    <img src="/equations/v_8_1.svg" alt="V_8_1" style={{height: "1.10em", verticalAlign: "-0.30em", display: "inline"}}/>{" "} = the hyperbolic volume of the 8<sub>1</sub> knot complement,{" "}
+
+                    <img
+                        src="/equations/pi.svg"
+                        alt="pi"
+                        style={{
+                            height: "0.56em",
+                            verticalAlign: "-0.0em",
                             display: "inline",
                         }}
                     />{" "}
-                    = the dimer constant,{" "}
+                    = Archimedes&apos; constant,{" "}
 
                     <img
                         src="/equations/zhe_1.svg"
@@ -52438,7 +52757,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = – 1.07461755420270... &times; 10<sup>&minus;26</sup> J/T
+      = – 1.07461755091242... &times; 10<sup>&minus;26</sup> J/T
 </span>
 
                     <span>prediction</span>
@@ -52463,7 +52782,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = – 1.0746175198(93) &times; 10<sup>&minus;26</sup> J/T
+      = – 1.07461755198(93) &times; 10<sup>&minus;26</sup> J/T
 </span>
                     <span>
     <a
@@ -52478,7 +52797,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = − 2.39"}
+                        {", σ = + 1.15"}
   </span>
                 </div>
 
@@ -52504,7 +52823,7 @@ J ⋮ kg{" "}
       = – 1.074617532(13) &times; 10<sup>&minus;26</sup> J/T
   </span>
                     <span>
-    CODATA 2018, σ = − 1.71
+    CODATA 2018, σ = − 1.45
   </span>
                 </div>
 
@@ -52565,7 +52884,7 @@ J ⋮ kg{" "}
                             display: "inline",
                         }}
                     />{" "}
-                    = the fixed point of the hyperbolic cotangent,{" "}
+                    = the real fixed point of the hyperbolic cotangent,{" "}
 
                     <img
                         src="/equations/zhe_1.svg"
@@ -52622,27 +52941,18 @@ J ⋮ kg{" "}
                     />{" "}
                     = the electron mass,{" "}
 
-                    <img
-                        src="/equations/euler_s_number.svg"
-                        alt="e"
-                        style={{
-                            height: "0.55em",
-                            verticalAlign: "-0.0em",
-                            display: "inline",
-                        }}
-                    />{" "}
-                    = Euler&apos;s number,{" "}
+                    <img src="/equations/v_k4_3.svg" alt="V_K4_3" style={{height: "1.10em", verticalAlign: "-0.30em", display: "inline"}}/>{" "} = the hyperbolic volume of the K4<sub>3</sub> knot complement,{" "}
 
                     <img
-                        src="/equations/euler-mascheroni_constant.svg"
-                        alt="y"
+                        src="/equations/derangement_symbol.svg"
+                        alt="!n"
                         style={{
-                            height: "0.65em",
+                            height: "0.75em",
                             verticalAlign: "-0.0em",
                             display: "inline",
                         }}
                     />{" "}
-                    = the Euler-Mascheroni constant,{" "}
+                    = the derangement function,{" "}
 
                     <img
                         src="/equations/pi.svg"
@@ -52698,7 +53008,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 8.64058236541607... &times; 10<sup>2</sup>
+      = 8.64058236871977... &times; 10<sup>2</sup>
 </span>
 
                     <span>prediction</span>
@@ -52746,7 +53056,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = − 4.74"}
+                        {", σ = − 4.27"}
   </span>
                 </div>
 
@@ -52780,7 +53090,7 @@ J ⋮ kg{" "}
       = 8.64058257(10) &times; 10<sup>2</sup>
   </span>
                     <span>
-    CODATA 2018, σ = − 2.05
+    CODATA 2018, σ = − 2.01
   </span>
                 </div>
 
@@ -52841,7 +53151,7 @@ J ⋮ kg{" "}
                             display: "inline",
                         }}
                     />{" "}
-                    = the fixed point of the hyperbolic cotangent,{" "}
+                    = the real fixed point of the hyperbolic cotangent,{" "}
 
                     <i>S</i> = the Sierpi&#324;ski constant,{" "}
 
@@ -52890,15 +53200,39 @@ J ⋮ kg{" "}
                     = the helion mass,{" "}
 
                     <img
-                        src="/equations/l_constant.svg"
-                        alt="L"
+                        src="/equations/c_u.svg"
+                        alt="C_Q"
+                        style={{
+                            height: "0.95em",
+                            verticalAlign: "-0.2em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the ubiquitous constant,{" "}
+
+                    <img src="/equations/v_k5_1.svg" alt="V_K5_1" style={{height: "1.10em", verticalAlign: "-0.30em", display: "inline"}}/>{" "} = the hyperbolic volume of the K5<sub>1</sub> knot complement,{" "}
+
+                    <img
+                        src="/equations/derangement_symbol.svg"
+                        alt="!n"
                         style={{
                             height: "0.75em",
                             verticalAlign: "-0.0em",
                             display: "inline",
                         }}
                     />{" "}
-                    = the lemniscate constant, and{" "}
+                    = the derangement function,{" "}
+
+                    <img
+                        src="/equations/catalan_s_constant.svg"
+                        alt="K"
+                        style={{
+                            height: "0.75em",
+                            verticalAlign: "-0.0em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = Catalan&apos;s constant, and{" "}
 
                     <img
                         src="/equations/hyperbolic_inversion_boundary.svg"
@@ -52943,7 +53277,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = – 7.61766577306786... &times; 10<sup>&minus;1</sup>
+      = – 7.61766575052961... &times; 10<sup>&minus;1</sup>
 </span>
 
                     <span>prediction</span>
@@ -52991,7 +53325,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = − 0.15"}
+                        {", σ = + 3.27"}
   </span>
                 </div>
 
@@ -53025,7 +53359,7 @@ J ⋮ kg{" "}
       = – 7.617665618(89) &times; 10<sup>&minus;1</sup>
   </span>
                     <span>
-    CODATA 2018, σ = + 1.74
+    CODATA 2018, σ = − 1.49
   </span>
                 </div>
 
@@ -53086,7 +53420,7 @@ J ⋮ kg{" "}
                             display: "inline",
                         }}
                     />{" "}
-                    = the fixed point of the hyperbolic cotangent,{" "}
+                    = the real fixed point of the hyperbolic cotangent,{" "}
 
                     <i>S</i> = the Sierpi&#324;ski constant,{" "}
 
@@ -53135,26 +53469,15 @@ J ⋮ kg{" "}
                     = the helion mass,{" "}
 
                     <img
-                        src="/equations/pi.svg"
-                        alt="pi"
-                        style={{
-                            height: "0.56em",
-                            verticalAlign: "-0.0em",
-                            display: "inline",
-                        }}
-                    />{" "}
-                    = Archimedes&apos; constant,{" "}
-
-                    <img
-                        src="/equations/l_constant.svg"
-                        alt="L"
+                        src="/equations/catalan_s_constant.svg"
+                        alt="K"
                         style={{
                             height: "0.75em",
                             verticalAlign: "-0.0em",
                             display: "inline",
                         }}
                     />{" "}
-                    = the lemniscate constant, and{" "}
+                    = Catalan&apos;s constant, and{" "}
 
                     <img
                         src="/equations/hyperbolic_inversion_boundary.svg"
@@ -53199,7 +53522,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = – 7.61786134617088... &times; 10<sup>&minus;1</sup>
+      = – 7.61786129034596... &times; 10<sup>&minus;1</sup>
 </span>
 
                     <span>prediction</span>
@@ -53247,7 +53570,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = − 0.39"}
+                        {", σ = + 1.41"}
   </span>
                 </div>
 
@@ -53281,7 +53604,7 @@ J ⋮ kg{" "}
       = – 7.617861313(33) &times; 10<sup>&minus;1</sup>
   </span>
                     <span>
-    CODATA 2018, σ = − 1.00
+    CODATA 2018, σ = + 0.69
   </span>
                 </div>
 
@@ -53364,7 +53687,7 @@ J ⋮ kg{" "}
                             display: "inline",
                         }}
                     />{" "}
-                    = the fixed point of the hyperbolic cotangent,{" "}
+                    = the real fixed point of the hyperbolic cotangent,{" "}
 
                     <img
                         src="/equations/planck_length.svg"
@@ -53422,37 +53745,14 @@ J ⋮ kg{" "}
                     = the neutron mass,{" "}
 
                     <img
-                        src="/equations/pi.svg"
-                        alt="pi"
+                        src="/equations/g_gi.svg"
+                        alt="G_Gi"
                         style={{
-                            height: "0.56em",
-                            verticalAlign: "-0.0em",
-                            display: "inline",
-                        }}
-                    />{" "}
-                    = Archimedes&apos; constant,{" "}
-
-                    <img
-                        src="/equations/zhe_3.svg"
-                        alt="zhe_3"
-                        style={{
-                            height: "0.75em",
+                            height: "0.9em",
                             verticalAlign: "-0.2em",
                             display: "inline",
                         }}
-                    />{" "}
-                    = the 3<sup>rd</sup> hyperbolic partition constant,{" "}
-
-                    <img
-                        src="/equations/zhe_4.svg"
-                        alt="zhe_4"
-                        style={{
-                            height: "0.75em",
-                            verticalAlign: "-0.2em",
-                            display: "inline",
-                        }}
-                    />{" "}
-                    = the 4<sup>th</sup> hyperbolic partition constant, and{" "}
+                    />{" "} = Gieseking&apos;s constant, and{" "}
 
                     <img
                         src="/equations/hyperbolic_inversion_boundary.svg"
@@ -53489,7 +53789,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = – 9.66235818798183... &times; 10<sup>&minus;27</sup> J/T
+      = – 9.66236061633937... &times; 10<sup>&minus;27</sup> J/T
 </span>
 
                     <span>prediction</span>
@@ -53529,7 +53829,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = + 3.09"}
+                        {", σ = + 2.04"}
   </span>
                 </div>
 
@@ -53555,7 +53855,7 @@ J ⋮ kg{" "}
       = – 9.6623651(23) &times; 10<sup>&minus;27</sup> J/T
   </span>
                     <span>
-    CODATA 2018, σ = + 3.01
+    CODATA 2018, σ = + 1.95
   </span>
                 </div>
 
@@ -53649,7 +53949,7 @@ J ⋮ kg{" "}
                             display: "inline",
                         }}
                     />{" "}
-                    = the fixed point of the hyperbolic cotangent,{" "}
+                    = the real fixed point of the hyperbolic cotangent,{" "}
 
                     MHz = the megahertz,{" "}
 
@@ -53663,7 +53963,7 @@ J ⋮ kg{" "}
                         }}
                     />{" "}
                     = the Planck charge,{" "}
-                    
+
                     <img
                         src="/equations/second.svg"
                         alt="s"
@@ -53687,26 +53987,14 @@ J ⋮ kg{" "}
                     = the neutron mass,{" "}
 
                     <img
-                        src="/equations/zhe_3.svg"
-                        alt="zhe_3"
+                        src="/equations/g_gi.svg"
+                        alt="G_Gi"
                         style={{
-                            height: "0.75em",
+                            height: "0.9em",
                             verticalAlign: "-0.2em",
                             display: "inline",
                         }}
-                    />{" "}
-                    = the 3<sup>rd</sup> hyperbolic partition constant,{" "}
-
-                    <img
-                        src="/equations/zhe_4.svg"
-                        alt="zhe_4"
-                        style={{
-                            height: "0.75em",
-                            verticalAlign: "-0.2em",
-                            display: "inline",
-                        }}
-                    />{" "}
-                    = the 4<sup>th</sup> hyperbolic partition constant, and{" "}
+                    />{" "} = Gieseking&apos;s constant, and{" "}
 
                     <img
                         src="/equations/hyperbolic_inversion_boundary.svg"
@@ -53743,7 +54031,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 2.91646871897931... &times; 10<sup>1</sup> MHz/T
+      = 2.91646945195034... &times; 10<sup>1</sup> MHz/T
 </span>
 
                     <span>prediction</span>
@@ -53783,7 +54071,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = − 0.91"}
+                        {", σ = + 0.15"}
   </span>
                 </div>
 
@@ -53809,7 +54097,7 @@ J ⋮ kg{" "}
       = 2.91646931(69) &times; 10<sup>1</sup> MHz/T
   </span>
                     <span>
-    CODATA 2018, σ = − 0.86
+    CODATA 2018, σ = + 0.21
   </span>
                 </div>
 
@@ -53892,7 +54180,7 @@ J ⋮ kg{" "}
                             display: "inline",
                         }}
                     />{" "}
-                    = the fixed point of the hyperbolic cotangent,{" "}
+                    = the real fixed point of the hyperbolic cotangent,{" "}
 
                     <img
                         src="/equations/planck_charge.svg"
@@ -53917,37 +54205,14 @@ J ⋮ kg{" "}
                     = the neutron mass,{" "}
 
                     <img
-                        src="/equations/pi.svg"
-                        alt="pi"
+                        src="/equations/g_gi.svg"
+                        alt="G_Gi"
                         style={{
-                            height: "0.56em",
-                            verticalAlign: "-0.0em",
-                            display: "inline",
-                        }}
-                    />{" "}
-                    = Archimedes&apos; constant,{" "}
-
-                    <img
-                        src="/equations/zhe_3.svg"
-                        alt="zhe_3"
-                        style={{
-                            height: "0.75em",
+                            height: "0.9em",
                             verticalAlign: "-0.2em",
                             display: "inline",
                         }}
-                    />{" "}
-                    = the 3<sup>rd</sup> hyperbolic partition constant,{" "}
-
-                    <img
-                        src="/equations/zhe_4.svg"
-                        alt="zhe_4"
-                        style={{
-                            height: "0.75em",
-                            verticalAlign: "-0.2em",
-                            display: "inline",
-                        }}
-                    />{" "}
-                    = the 4<sup>th</sup> hyperbolic partition constant, and{" "}
+                    />{" "} = Gieseking&apos;s constant, and{" "}
 
                     <img
                         src="/equations/hyperbolic_inversion_boundary.svg"
@@ -53984,7 +54249,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 1.83247134039396... &times; 10<sup>8</sup> 1/s T
+      = 1.83247180093325... &times; 10<sup>8</sup> 1/(s T)
 </span>
 
                     <span>prediction</span>
@@ -54009,7 +54274,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 1.83247174(43) &times; 10<sup>8</sup> 1/s T
+      = 1.83247174(43) &times; 10<sup>8</sup> 1/(s T)
 </span>
                     <span>
     <a
@@ -54024,7 +54289,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = − 0.93"}
+                        {", σ = + 0.14"}
   </span>
                 </div>
 
@@ -54047,10 +54312,10 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 1.83247171(43) &times; 10<sup>8</sup> 1/s T
+      = 1.83247171(43) &times; 10<sup>8</sup> 1/(s T)
   </span>
                     <span>
-    CODATA 2018, σ = − 0.86
+    CODATA 2018, σ = + 0.21
   </span>
                 </div>
 
@@ -54133,7 +54398,7 @@ J ⋮ kg{" "}
                             display: "inline",
                         }}
                     />{" "}
-                    = the fixed point of the hyperbolic cotangent,{" "}
+                    = the real fixed point of the hyperbolic cotangent,{" "}
 
                     <img
                         src="/equations/electron_mass_symbol.svg"
@@ -54158,37 +54423,14 @@ J ⋮ kg{" "}
                     = the neutron mass,{" "}
 
                     <img
-                        src="/equations/pi.svg"
-                        alt="pi"
+                        src="/equations/g_gi.svg"
+                        alt="G_Gi"
                         style={{
-                            height: "0.56em",
-                            verticalAlign: "-0.0em",
-                            display: "inline",
-                        }}
-                    />{" "}
-                    = Archimedes&apos; constant,{" "}
-
-                    <img
-                        src="/equations/zhe_3.svg"
-                        alt="zhe_3"
-                        style={{
-                            height: "0.75em",
+                            height: "0.9em",
                             verticalAlign: "-0.2em",
                             display: "inline",
                         }}
-                    />{" "}
-                    = the 3<sup>rd</sup> hyperbolic partition constant,{" "}
-
-                    <img
-                        src="/equations/zhe_4.svg"
-                        alt="zhe_4"
-                        style={{
-                            height: "0.75em",
-                            verticalAlign: "-0.2em",
-                            display: "inline",
-                        }}
-                    />{" "}
-                    = the 4<sup>th</sup> hyperbolic partition constant, and{" "}
+                    />{" "} = Gieseking&apos;s constant, and{" "}
 
                     <img
                         src="/equations/hyperbolic_inversion_boundary.svg"
@@ -54233,7 +54475,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = – 1.04187546165272... &times; 10<sup>&minus;3</sup>
+      = – 1.04187572349833... &times; 10<sup>&minus;3</sup>
 </span>
 
                     <span>prediction</span>
@@ -54281,7 +54523,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = + 0.75"}
+                        {", σ = − 0.29"}
   </span>
                 </div>
 
@@ -54315,7 +54557,7 @@ J ⋮ kg{" "}
       = – 1.04187563(25) &times; 10<sup>&minus;3</sup>
   </span>
                     <span>
-    CODATA 2018, σ = + 0.67
+    CODATA 2018, σ = − 0.37
   </span>
                 </div>
 
@@ -54398,7 +54640,7 @@ J ⋮ kg{" "}
                             display: "inline",
                         }}
                     />{" "}
-                    = the fixed point of the hyperbolic cotangent,{" "}
+                    = the real fixed point of the hyperbolic cotangent,{" "}
 
                     <img
                         src="/equations/proton_mass_symbol.svg"
@@ -54423,37 +54665,14 @@ J ⋮ kg{" "}
                     = the neutron mass,{" "}
 
                     <img
-                        src="/equations/pi.svg"
-                        alt="pi"
+                        src="/equations/g_gi.svg"
+                        alt="G_Gi"
                         style={{
-                            height: "0.56em",
-                            verticalAlign: "-0.0em",
-                            display: "inline",
-                        }}
-                    />{" "}
-                    = Archimedes&apos; constant,{" "}
-
-                    <img
-                        src="/equations/zhe_3.svg"
-                        alt="zhe_3"
-                        style={{
-                            height: "0.75em",
+                            height: "0.9em",
                             verticalAlign: "-0.2em",
                             display: "inline",
                         }}
-                    />{" "}
-                    = the 3<sup>rd</sup> hyperbolic partition constant,{" "}
-
-                    <img
-                        src="/equations/zhe_4.svg"
-                        alt="zhe_4"
-                        style={{
-                            height: "0.75em",
-                            verticalAlign: "-0.2em",
-                            display: "inline",
-                        }}
-                    />{" "}
-                    = the 4<sup>th</sup> hyperbolic partition constant, and{" "}
+                    />{" "} = Gieseking&apos;s constant, and{" "}
 
                     <img
                         src="/equations/hyperbolic_inversion_boundary.svg"
@@ -54498,7 +54717,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = – 1.91304241427759...
+      = – 1.91304289506610...
 </span>
 
                     <span>prediction</span>
@@ -54531,7 +54750,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = – 1.9130424276(45)
+      = – 1.91304276(45)
 </span>
                     <span>
     <a
@@ -54546,7 +54765,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = + 0.77"}
+                        {", σ = − 0.30"}
   </span>
                 </div>
 
@@ -54577,10 +54796,10 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = – 1.9130424273(45)
+      = – 1.91304273(45)
   </span>
                     <span>
-    CODATA 2018, σ = + 0.70
+    CODATA 2018, σ = − 0.37
   </span>
                 </div>
 
@@ -54663,7 +54882,7 @@ J ⋮ kg{" "}
                             display: "inline",
                         }}
                     />{" "}
-                    = the fixed point of the hyperbolic cotangent,{" "}
+                    = the real fixed point of the hyperbolic cotangent,{" "}
 
                     <img
                         src="/equations/proton_mass_symbol.svg"
@@ -54688,37 +54907,14 @@ J ⋮ kg{" "}
                     = the neutron mass,{" "}
 
                     <img
-                        src="/equations/pi.svg"
-                        alt="pi"
+                        src="/equations/g_gi.svg"
+                        alt="G_Gi"
                         style={{
-                            height: "0.56em",
-                            verticalAlign: "-0.0em",
-                            display: "inline",
-                        }}
-                    />{" "}
-                    = Archimedes&apos; constant,{" "}
-
-                    <img
-                        src="/equations/zhe_3.svg"
-                        alt="zhe_3"
-                        style={{
-                            height: "0.75em",
+                            height: "0.9em",
                             verticalAlign: "-0.2em",
                             display: "inline",
                         }}
-                    />{" "}
-                    = the 3<sup>rd</sup> hyperbolic partition constant,{" "}
-
-                    <img
-                        src="/equations/zhe_4.svg"
-                        alt="zhe_4"
-                        style={{
-                            height: "0.75em",
-                            verticalAlign: "-0.2em",
-                            display: "inline",
-                        }}
-                    />{" "}
-                    = the 4<sup>th</sup> hyperbolic partition constant, and{" "}
+                    />{" "} = Gieseking&apos;s constant, and{" "}
 
                     <img
                         src="/equations/hyperbolic_inversion_boundary.svg"
@@ -54755,7 +54951,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = – 3.82608482855518...
+      = – 3.82608579013220...
 </span>
 
                     <span>prediction</span>
@@ -54795,7 +54991,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = + 0.77"}
+                        {", σ = − 0.30"}
   </span>
                 </div>
 
@@ -54821,7 +55017,7 @@ J ⋮ kg{" "}
       = – 3.82608545(90)
   </span>
                     <span>
-    CODATA 2018, σ = + 0.69
+    CODATA 2018, σ = − 0.38
   </span>
                 </div>
 
@@ -54918,15 +55114,26 @@ J ⋮ kg{" "}
                     = the second,{" "}
 
                     <img
-                        src="/equations/c_cfp.svg"
-                        alt="C_CFP"
+                        src="/equations/c_u.svg"
+                        alt="C_Q"
                         style={{
                             height: "0.95em",
                             verticalAlign: "-0.2em",
                             display: "inline",
                         }}
                     />{" "}
-                    = the fixed point of the hyperbolic cotangent,{" "}
+                    = the ubiquitous constant,{" "}
+
+                    <img
+                        src="/equations/zhe_1.svg"
+                        alt="zhe_1"
+                        style={{
+                            height: "0.75em",
+                            verticalAlign: "-0.2em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the 1<sup>st</sup> hyperbolic partition constant,{" "}
 
                     <img
                         src="/equations/zhe_2.svg"
@@ -54937,29 +55144,7 @@ J ⋮ kg{" "}
                             display: "inline",
                         }}
                     />{" "}
-                    = the 2<sup>nd</sup> hyperbolic partition constant,{" "}
-
-                    <img
-                        src="/equations/zhe_3.svg"
-                        alt="zhe_3"
-                        style={{
-                            height: "0.75em",
-                            verticalAlign: "-0.2em",
-                            display: "inline",
-                        }}
-                    />{" "}
-                    = the 3<sup>rd</sup> hyperbolic partition constant,{" "}
-
-                    <img
-                        src="/equations/zhe_4.svg"
-                        alt="zhe_4"
-                        style={{
-                            height: "0.75em",
-                            verticalAlign: "-0.2em",
-                            display: "inline",
-                        }}
-                    />{" "}
-                    = the 4<sup>th</sup> hyperbolic partition constant, and{" "}
+                    = the 2<sup>nd</sup> hyperbolic partition constant, and{" "}
 
                     <img
                         src="/equations/hyperbolic_inversion_boundary.svg"
@@ -54988,7 +55173,7 @@ J ⋮ kg{" "}
                 >
   <span>
   Hz ⋮ kg{" "}
-      = 7.37249732369515... &times; 10<sup>&minus;51</sup> kg
+      = 7.37249732611401... &times; 10<sup>&minus;51</sup> kg
 </span>
 
                     <span>prediction</span>
@@ -55020,7 +55205,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", 10-digit match"}
+                        {", 9.69-digit match"}
   </span>
                 </div>
 
@@ -55038,7 +55223,7 @@ J ⋮ kg{" "}
       = 7.372497323 &times; 10<sup>&minus;51</sup> kg
   </span>
                     <span>
-    CODATA 2018, 10-digit match
+    CODATA 2018, 9.69-digit match
   </span>
                 </div>
 
@@ -55146,15 +55331,26 @@ J ⋮ kg{" "}
                     = the atomic mass constant,{" "}
 
                     <img
-                        src="/equations/c_cfp.svg"
-                        alt="C_CFP"
+                        src="/equations/c_u.svg"
+                        alt="C_Q"
                         style={{
-                            height: "0.9em",
+                            height: "0.95em",
                             verticalAlign: "-0.2em",
                             display: "inline",
                         }}
                     />{" "}
-                    = the fixed point of the hyperbolic cotangent,{" "}
+                    = the ubiquitous constant,{" "}
+
+                    <img
+                        src="/equations/zhe_1.svg"
+                        alt="zhe_1"
+                        style={{
+                            height: "0.75em",
+                            verticalAlign: "-0.2em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the 1<sup>st</sup> hyperbolic partition constant,{" "}
 
                     <img
                         src="/equations/zhe_2.svg"
@@ -55165,29 +55361,7 @@ J ⋮ kg{" "}
                             display: "inline",
                         }}
                     />{" "}
-                    = the 2<sup>nd</sup> hyperbolic partition constant,{" "}
-
-                    <img
-                        src="/equations/zhe_3.svg"
-                        alt="zhe_3"
-                        style={{
-                            height: "0.75em",
-                            verticalAlign: "-0.2em",
-                            display: "inline",
-                        }}
-                    />{" "}
-                    = the 3<sup>rd</sup> hyperbolic partition constant,{" "}
-
-                    <img
-                        src="/equations/zhe_4.svg"
-                        alt="zhe_4"
-                        style={{
-                            height: "0.75em",
-                            verticalAlign: "-0.2em",
-                            display: "inline",
-                        }}
-                    />{" "}
-                    = the 4<sup>th</sup> hyperbolic partition constant, and{" "}
+                    = the 2<sup>nd</sup> hyperbolic partition constant, and{" "}
 
                     <img
                         src="/equations/hyperbolic_inversion_boundary.svg"
@@ -55224,7 +55398,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 4.43982166082254... &times; 10<sup>&minus;24</sup> u
+      = 4.43982166227921... &times; 10<sup>&minus;24</sup> u
 </span>
 
                     <span>prediction</span>
@@ -55264,7 +55438,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = + 1.30"}
+                        {", σ = + 2.34"}
   </span>
                 </div>
 
@@ -55290,7 +55464,7 @@ J ⋮ kg{" "}
       = 4.4398216652(13) &times; 10<sup>&minus;24</sup> u
   </span>
                     <span>
-    CODATA 2018, σ = − 3.37
+    CODATA 2018, σ = − 2.25
   </span>
                 </div>
 
@@ -55376,15 +55550,26 @@ J ⋮ kg{" "}
                     = the electron mass,{" "}
 
                     <img
-                        src="/equations/c_cfp.svg"
-                        alt="C_CFP"
+                        src="/equations/c_u.svg"
+                        alt="C_Q"
                         style={{
-                            height: "0.9em",
+                            height: "0.95em",
                             verticalAlign: "-0.2em",
                             display: "inline",
                         }}
                     />{" "}
-                    = the fixed point of the hyperbolic cotangent,{" "}
+                    = the ubiquitous constant,{" "}
+
+                    <img
+                        src="/equations/zhe_1.svg"
+                        alt="zhe_1"
+                        style={{
+                            height: "0.75em",
+                            verticalAlign: "-0.2em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the 1<sup>st</sup> hyperbolic partition constant,{" "}
 
                     <img
                         src="/equations/zhe_2.svg"
@@ -55395,29 +55580,7 @@ J ⋮ kg{" "}
                             display: "inline",
                         }}
                     />{" "}
-                    = the 2<sup>nd</sup> hyperbolic partition constant,{" "}
-
-                    <img
-                        src="/equations/zhe_3.svg"
-                        alt="zhe_3"
-                        style={{
-                            height: "0.75em",
-                            verticalAlign: "-0.2em",
-                            display: "inline",
-                        }}
-                    />{" "}
-                    = the 3<sup>rd</sup> hyperbolic partition constant,{" "}
-
-                    <img
-                        src="/equations/zhe_4.svg"
-                        alt="zhe_4"
-                        style={{
-                            height: "0.75em",
-                            verticalAlign: "-0.2em",
-                            display: "inline",
-                        }}
-                    />{" "}
-                    = the 4<sup>th</sup> hyperbolic partition constant, and{" "}
+                    = the 2<sup>nd</sup> hyperbolic partition constant, and{" "}
 
                     <img
                         src="/equations/hyperbolic_inversion_boundary.svg"
@@ -55454,7 +55617,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 1.28808866695581... &times; 10<sup>&minus;21</sup> s
+      = 1.28808866737842... &times; 10<sup>&minus;21</sup> s
 </span>
 
                     <span>prediction</span>
@@ -55494,7 +55657,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = + 1.29"}
+                        {", σ = + 2.35"}
   </span>
                 </div>
 
@@ -55520,7 +55683,7 @@ J ⋮ kg{" "}
       = 1.28808866819(39) &times; 10<sup>&minus;21</sup> s
   </span>
                     <span>
-    CODATA 2018, σ = − 3.16
+    CODATA 2018, σ = − 2.08
   </span>
                 </div>
 
@@ -55617,15 +55780,26 @@ J ⋮ kg{" "}
                     = the Planck mass,{" "}
 
                     <img
-                        src="/equations/c_cfp.svg"
-                        alt="C_CFP"
+                        src="/equations/c_u.svg"
+                        alt="C_Q"
                         style={{
-                            height: "0.9em",
+                            height: "0.95em",
                             verticalAlign: "-0.2em",
                             display: "inline",
                         }}
                     />{" "}
-                    = the fixed point of the hyperbolic cotangent,{" "}
+                    = the ubiquitous constant,{" "}
+
+                    <img
+                        src="/equations/zhe_1.svg"
+                        alt="zhe_1"
+                        style={{
+                            height: "0.75em",
+                            verticalAlign: "-0.2em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the 1<sup>st</sup> hyperbolic partition constant,{" "}
 
                     <img
                         src="/equations/zhe_2.svg"
@@ -55636,29 +55810,7 @@ J ⋮ kg{" "}
                             display: "inline",
                         }}
                     />{" "}
-                    = the 2<sup>nd</sup> hyperbolic partition constant,{" "}
-
-                    <img
-                        src="/equations/zhe_3.svg"
-                        alt="zhe_3"
-                        style={{
-                            height: "0.75em",
-                            verticalAlign: "-0.2em",
-                            display: "inline",
-                        }}
-                    />{" "}
-                    = the 3<sup>rd</sup> hyperbolic partition constant,{" "}
-
-                    <img
-                        src="/equations/zhe_4.svg"
-                        alt="zhe_4"
-                        style={{
-                            height: "0.75em",
-                            verticalAlign: "-0.2em",
-                            display: "inline",
-                        }}
-                    />{" "}
-                    = the 4<sup>th</sup> hyperbolic partition constant, and{" "}
+                    = the 2<sup>nd</sup> hyperbolic partition constant, and{" "}
 
                     <img
                         src="/equations/hyperbolic_inversion_boundary.svg"
@@ -55695,7 +55847,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   /> ⋮ Hz{" "}
-      = 2.25234272093084... &times; 10<sup>23</sup> Hz
+      = 2.25234272019186... &times; 10<sup>23</sup> Hz
 </span>
 
                     <span>prediction</span>
@@ -55735,7 +55887,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = − 1.31"}
+                        {", σ = − 2.37"}
   </span>
                 </div>
 
@@ -55761,7 +55913,7 @@ J ⋮ kg{" "}
       = 2.25234271871(68) &times; 10<sup>23</sup> Hz
   </span>
                     <span>
-    CODATA 2018, σ = + 3.27
+    CODATA 2018, σ = + 2.18
   </span>
                 </div>
 
@@ -55825,6 +55977,17 @@ J ⋮ kg{" "}
                     = Archimedes&apos; constant,{" "}
 
                     <img
+                        src="/equations/kilogram.svg"
+                        alt="kg"
+                        style={{
+                            height: "0.9em",
+                            verticalAlign: "-0.2em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the kilogram,{" "}
+
+                    <img
                         src="/equations/planck_time.svg"
                         alt="t_p"
                         style={{
@@ -55847,15 +56010,26 @@ J ⋮ kg{" "}
                     = the Planck mass,{" "}
 
                     <img
-                        src="/equations/c_cfp.svg"
-                        alt="C_CFP"
+                        src="/equations/c_u.svg"
+                        alt="C_Q"
                         style={{
-                            height: "0.9em",
+                            height: "0.95em",
                             verticalAlign: "-0.2em",
                             display: "inline",
                         }}
                     />{" "}
-                    = the fixed point of the hyperbolic cotangent,{" "}
+                    = the ubiquitous constant,{" "}
+
+                    <img
+                        src="/equations/zhe_1.svg"
+                        alt="zhe_1"
+                        style={{
+                            height: "0.75em",
+                            verticalAlign: "-0.2em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the 1<sup>st</sup> hyperbolic partition constant,{" "}
 
                     <img
                         src="/equations/zhe_2.svg"
@@ -55866,29 +56040,7 @@ J ⋮ kg{" "}
                             display: "inline",
                         }}
                     />{" "}
-                    = the 2<sup>nd</sup> hyperbolic partition constant,{" "}
-
-                    <img
-                        src="/equations/zhe_3.svg"
-                        alt="zhe_3"
-                        style={{
-                            height: "0.75em",
-                            verticalAlign: "-0.2em",
-                            display: "inline",
-                        }}
-                    />{" "}
-                    = the 3<sup>rd</sup> hyperbolic partition constant,{" "}
-
-                    <img
-                        src="/equations/zhe_4.svg"
-                        alt="zhe_4"
-                        style={{
-                            height: "0.75em",
-                            verticalAlign: "-0.2em",
-                            display: "inline",
-                        }}
-                    />{" "}
-                    = the 4<sup>th</sup> hyperbolic partition constant, and{" "}
+                    = the 2<sup>nd</sup> hyperbolic partition constant, and{" "}
 
                     <img
                         src="/equations/hyperbolic_inversion_boundary.svg"
@@ -55917,7 +56069,7 @@ J ⋮ kg{" "}
                 >
   <span>
   kg ⋮ Hz{" "}
-      = 1.35639248967168... &times; 10<sup>50</sup> Hz
+      = 1.35639248922666... &times; 10<sup>50</sup> Hz
 </span>
 
                     <span>prediction</span>
@@ -55949,7 +56101,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", 10-digit match"}
+                        {", 9.98-digit match"}
   </span>
                 </div>
 
@@ -55967,7 +56119,7 @@ J ⋮ kg{" "}
       = 1.356392489 &times; 10<sup>50</sup> Hz
   </span>
                     <span>
-    CODATA 2018, 10-digit match
+    CODATA 2018, 9.98-digit match
   </span>
                 </div>
 
@@ -56064,37 +56216,50 @@ J ⋮ kg{" "}
                     = the electron mass,{" "}
 
                     <img
-                        src="/equations/domino_tiling_constant.svg"
-                        alt="C_d"
+                        src="/equations/pi.svg"
+                        alt="pi"
                         style={{
-                            height: "0.95em",
-                            verticalAlign: "-0.3em",
+                            height: "0.56em",
+                            verticalAlign: "-0.0em",
                             display: "inline",
                         }}
                     />{" "}
-                    = the domino tiling constant,{" "}
+                    = Archimedes&apos; constant,{" "}
+
+                    <img src="/equations/v_6_1.svg" alt="V_6_1" style={{height: "1.10em", verticalAlign: "-0.30em", display: "inline"}}/>{" "} = the hyperbolic volume of the 6<sub>1</sub> knot complement,{" "}
 
                     <img
-                        src="/equations/c_u.svg"
-                        alt="C_Q"
+                        src="/equations/catalan_s_constant.svg"
+                        alt="K"
                         style={{
-                            height: "0.95em",
+                            height: "0.75em",
+                            verticalAlign: "-0.0em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = Catalan&apos;s constant,{" "}
+
+                    <img
+                        src="/equations/zhe_3.svg"
+                        alt="zhe_3"
+                        style={{
+                            height: "0.75em",
                             verticalAlign: "-0.2em",
                             display: "inline",
                         }}
                     />{" "}
-                    = the ubiquitous constant,{" "}
+                    = the 3<sup>rd</sup> hyperbolic partition constant,{" "}
 
                     <img
-                        src="/equations/zhe_theta.svg"
-                        alt="x_theta"
+                        src="/equations/zhe_4.svg"
+                        alt="zhe_4"
                         style={{
-                            height: "0.8em",
+                            height: "0.75em",
                             verticalAlign: "-0.2em",
                             display: "inline",
                         }}
                     />{" "}
-                    = the hyperbolic radian constant, and{" "}
+                    = the 4<sup>th</sup> hyperbolic partition constant, and{" "}
 
                     <img
                         src="/equations/hyperbolic_inversion_boundary.svg"
@@ -56123,7 +56288,7 @@ J ⋮ kg{" "}
                 >
   <span>
   A<sub>time</sub>{" "}
-      = 2.41888432657500... &times; 10<sup>&minus;17</sup> s
+      = 2.41888432657512... &times; 10<sup>&minus;17</sup> s
 </span>
 
                     <span>prediction</span>
@@ -56155,7 +56320,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = − 4.39"}
+                        {", σ = − 4.34"}
   </span>
                 </div>
 
@@ -56173,7 +56338,7 @@ J ⋮ kg{" "}
       = 2.4188843265857(47) &times; 10<sup>&minus;17</sup> s
   </span>
                     <span>
-    CODATA 2018, σ = − 2.28
+    CODATA 2018, σ = − 2.25
   </span>
                 </div>
 
@@ -56270,6 +56435,17 @@ J ⋮ kg{" "}
                     = the Planck mass,{" "}
 
                     <img
+                        src="/equations/second.svg"
+                        alt="s"
+                        style={{
+                            height: "0.55em",
+                            verticalAlign: "-0.0em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the second,{" "}
+
+                    <img
                         src="/equations/electron_mass_symbol.svg"
                         alt="m_e"
                         style={{
@@ -56280,38 +56456,40 @@ J ⋮ kg{" "}
                     />{" "}
                     = the electron mass,{" "}
 
+                    <img src="/equations/v_6_1.svg" alt="V_6_1" style={{height: "1.10em", verticalAlign: "-0.30em", display: "inline"}}/>{" "} = the hyperbolic volume of the 6<sub>1</sub> knot complement,{" "}
+
                     <img
-                        src="/equations/domino_tiling_constant.svg"
-                        alt="C_d"
+                        src="/equations/catalan_s_constant.svg"
+                        alt="K"
                         style={{
-                            height: "0.95em",
-                            verticalAlign: "-0.3em",
+                            height: "0.75em",
+                            verticalAlign: "-0.0em",
                             display: "inline",
                         }}
                     />{" "}
-                    = the domino tiling constant,{" "}
+                    = Catalan&apos;s constant,{" "}
 
                     <img
-                        src="/equations/c_u.svg"
-                        alt="C_Q"
+                        src="/equations/zhe_3.svg"
+                        alt="zhe_3"
                         style={{
-                            height: "0.95em",
+                            height: "0.75em",
                             verticalAlign: "-0.2em",
                             display: "inline",
                         }}
                     />{" "}
-                    = the ubiquitous constant,{" "}
+                    = the 3<sup>rd</sup> hyperbolic partition constant,{" "}
 
                     <img
-                        src="/equations/zhe_theta.svg"
-                        alt="x_theta"
+                        src="/equations/zhe_4.svg"
+                        alt="zhe_4"
                         style={{
-                            height: "0.8em",
+                            height: "0.75em",
                             verticalAlign: "-0.2em",
                             display: "inline",
                         }}
                     />{" "}
-                    = the hyperbolic radian constant, and{" "}
+                    = the 4<sup>th</sup> hyperbolic partition constant, and{" "}
 
                     <img
                         src="/equations/hyperbolic_inversion_boundary.svg"
@@ -56340,7 +56518,7 @@ J ⋮ kg{" "}
                 >
   <span>
   Hz ⋮ E<sub>h</sub>{" "}
-      = 1.51982984605030... &times; 10<sup>&minus;16</sup> E<sub>h</sub>
+      = 1.51982984605038... &times; 10<sup>&minus;16</sup> E<sub>h</sub>
 </span>
 
                     <span>prediction</span>
@@ -56372,7 +56550,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = − 4.18"}
+                        {", σ = − 4.13"}
   </span>
                 </div>
 
@@ -56390,7 +56568,7 @@ J ⋮ kg{" "}
       = 1.5198298460570(29) &times; 10<sup>&minus;16</sup> E<sub>h</sub>
   </span>
                     <span>
-    CODATA 2018, σ = − 2.31
+    CODATA 2018, σ = − 2.28
   </span>
                 </div>
 
@@ -56497,38 +56675,40 @@ J ⋮ kg{" "}
                     />{" "}
                     = the Planck mass,{" "}
 
+                    <img src="/equations/v_6_1.svg" alt="V_6_1" style={{height: "1.10em", verticalAlign: "-0.30em", display: "inline"}}/>{" "} = the hyperbolic volume of the 6<sub>1</sub> knot complement,{" "}
+
                     <img
-                        src="/equations/domino_tiling_constant.svg"
-                        alt="C_d"
+                        src="/equations/catalan_s_constant.svg"
+                        alt="K"
                         style={{
-                            height: "0.95em",
-                            verticalAlign: "-0.3em",
+                            height: "0.75em",
+                            verticalAlign: "-0.0em",
                             display: "inline",
                         }}
                     />{" "}
-                    = the domino tiling constant,{" "}
+                    = Catalan&apos;s constant,{" "}
 
                     <img
-                        src="/equations/c_u.svg"
-                        alt="C_Q"
+                        src="/equations/zhe_3.svg"
+                        alt="zhe_3"
                         style={{
-                            height: "0.95em",
+                            height: "0.75em",
                             verticalAlign: "-0.2em",
                             display: "inline",
                         }}
                     />{" "}
-                    = the ubiquitous constant,{" "}
+                    = the 3<sup>rd</sup> hyperbolic partition constant,{" "}
 
                     <img
-                        src="/equations/zhe_theta.svg"
-                        alt="x_theta"
+                        src="/equations/zhe_4.svg"
+                        alt="zhe_4"
                         style={{
-                            height: "0.8em",
+                            height: "0.75em",
                             verticalAlign: "-0.2em",
                             display: "inline",
                         }}
                     />{" "}
-                    = the hyperbolic radian constant, and{" "}
+                    = the 4<sup>th</sup> hyperbolic partition constant, and{" "}
 
                     <img
                         src="/equations/hyperbolic_inversion_boundary.svg"
@@ -56557,7 +56737,7 @@ J ⋮ kg{" "}
                 >
   <span>
   E<sub>h</sub> ⋮ Hz{" "}
-      = 6.57968392052072... &times; 10<sup>15</sup> Hz
+      = 6.57968392052039... &times; 10<sup>15</sup> Hz
 </span>
 
                     <span>prediction</span>
@@ -56589,7 +56769,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = + 2.89"}
+                        {", σ = + 2.85"}
   </span>
                 </div>
 
@@ -56607,7 +56787,7 @@ J ⋮ kg{" "}
       = 6.579683920502(13) &times; 10<sup>15</sup> Hz
   </span>
                     <span>
-    CODATA 2018, σ = + 1.44
+    CODATA 2018, σ = + 1.41
   </span>
                 </div>
 
@@ -56714,38 +56894,40 @@ J ⋮ kg{" "}
                     />{" "}
                     = the Planck mass,{" "}
 
+                    <img src="/equations/v_6_1.svg" alt="V_6_1" style={{height: "1.10em", verticalAlign: "-0.30em", display: "inline"}}/>{" "} = the hyperbolic volume of the 6<sub>1</sub> knot complement,{" "}
+
                     <img
-                        src="/equations/domino_tiling_constant.svg"
-                        alt="C_d"
+                        src="/equations/catalan_s_constant.svg"
+                        alt="K"
                         style={{
-                            height: "0.95em",
-                            verticalAlign: "-0.3em",
+                            height: "0.75em",
+                            verticalAlign: "-0.0em",
                             display: "inline",
                         }}
                     />{" "}
-                    = the domino tiling constant,{" "}
+                    = Catalan&apos;s constant,{" "}
 
                     <img
-                        src="/equations/c_u.svg"
-                        alt="C_Q"
+                        src="/equations/zhe_3.svg"
+                        alt="zhe_3"
                         style={{
-                            height: "0.95em",
+                            height: "0.75em",
                             verticalAlign: "-0.2em",
                             display: "inline",
                         }}
                     />{" "}
-                    = the ubiquitous constant,{" "}
+                    = the 3<sup>rd</sup> hyperbolic partition constant,{" "}
 
                     <img
-                        src="/equations/zhe_theta.svg"
-                        alt="x_theta"
+                        src="/equations/zhe_4.svg"
+                        alt="zhe_4"
                         style={{
-                            height: "0.8em",
+                            height: "0.75em",
                             verticalAlign: "-0.2em",
                             display: "inline",
                         }}
                     />{" "}
-                    = the hyperbolic radian constant, and{" "}
+                    = the 4<sup>th</sup> hyperbolic partition constant, and{" "}
 
                     <img
                         src="/equations/hyperbolic_inversion_boundary.svg"
@@ -56782,7 +56964,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 3.28984196026036... &times; 10<sup>15</sup> Hz
+      = 3.28984196026020... &times; 10<sup>15</sup> Hz
 </span>
 
                     <span>prediction</span>
@@ -56822,7 +57004,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = + 2.88"}
+                        {", σ = + 2.83"}
   </span>
                 </div>
 
@@ -56848,7 +57030,7 @@ J ⋮ kg{" "}
       = 3.2898419602508(64) &times; 10<sup>15</sup> Hz
   </span>
                     <span>
-    CODATA 2018, σ = + 1.49
+    CODATA 2018, σ = + 1.47
   </span>
                 </div>
 
@@ -56956,6 +57138,17 @@ J ⋮ kg{" "}
                     = the universal parabolic constant,{" "}
 
                     <img
+                        src="/equations/i.svg"
+                        alt="i"
+                        style={{
+                            height: "0.7em",
+                            verticalAlign: "-0.0em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the imaginary unit,{" "}
+
+                    <img
                         src="/equations/zhe_3.svg"
                         alt="zhe_3"
                         style={{
@@ -57004,7 +57197,7 @@ J ⋮ kg{" "}
                 >
   <span>
   kg ⋮ 1/m{" "}
-      = 4.52443833598084... &times; 10<sup>41</sup> cycles/m
+      = 4.52443833598082... &times; 10<sup>41</sup> cycles/m
 </span>
 
                     <span>prediction</span>
@@ -57036,7 +57229,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", 10-digit match"}
+                        {", 9.90-digit match"}
   </span>
                 </div>
 
@@ -57054,7 +57247,7 @@ J ⋮ kg{" "}
       = 4.524438335 &times; 10<sup>41</sup> cycles/m
   </span>
                     <span>
-    CODATA 2018, 10-digit match
+    CODATA 2018, 9.90-digit match
   </span>
                 </div>
 
@@ -57162,6 +57355,17 @@ J ⋮ kg{" "}
                     = the universal parabolic constant,{" "}
 
                     <img
+                        src="/equations/i.svg"
+                        alt="i"
+                        style={{
+                            height: "0.7em",
+                            verticalAlign: "-0.0em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the imaginary unit,{" "}
+
+                    <img
                         src="/equations/zhe_3.svg"
                         alt="zhe_3"
                         style={{
@@ -57218,7 +57422,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   /> ⋮ 1/m{" "}
-      = 7.51300661861781... &times; 10<sup>14</sup> cycles/m
+      = 7.51300661861779... &times; 10<sup>14</sup> cycles/m
 </span>
 
                     <span>prediction</span>
@@ -57258,7 +57462,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = + 0.99"}
+                        {", σ = − 0.99"}
   </span>
                 </div>
 
@@ -57392,6 +57596,17 @@ J ⋮ kg{" "}
                     = the universal parabolic constant,{" "}
 
                     <img
+                        src="/equations/i.svg"
+                        alt="i"
+                        style={{
+                            height: "0.7em",
+                            verticalAlign: "-0.0em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the imaginary unit,{" "}
+
+                    <img
                         src="/equations/zhe_3.svg"
                         alt="zhe_3"
                         style={{
@@ -57440,7 +57655,7 @@ J ⋮ kg{" "}
                 >
   <span>
   1/m ⋮ kg{" "}
-      = 2.21021909404020... &times; 10<sup>&minus;42</sup> kg
+      = 2.21021909404021... &times; 10<sup>&minus;42</sup> kg
 </span>
 
                     <span>prediction</span>
@@ -57472,7 +57687,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", 10-digit match"}
+                        {", 10.00-digit match"}
   </span>
                 </div>
 
@@ -57490,7 +57705,7 @@ J ⋮ kg{" "}
       = 2.210219094 &times; 10<sup>&minus;42</sup> kg
   </span>
                     <span>
-    CODATA 2018, 10-digit match
+    CODATA 2018, 10.00-digit match
   </span>
                 </div>
 
@@ -57609,6 +57824,17 @@ J ⋮ kg{" "}
                     = the universal parabolic constant,{" "}
 
                     <img
+                        src="/equations/i.svg"
+                        alt="i"
+                        style={{
+                            height: "0.7em",
+                            verticalAlign: "-0.0em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the imaginary unit,{" "}
+
+                    <img
                         src="/equations/zhe_3.svg"
                         alt="zhe_3"
                         style={{
@@ -57665,7 +57891,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 1.33102504864185... &times; 10<sup>&minus;15</sup> u
+      = 1.33102504864186... &times; 10<sup>&minus;15</sup> u
 </span>
 
                     <span>prediction</span>
@@ -57837,6 +58063,17 @@ J ⋮ kg{" "}
                         }}
                     />{" "}
                     = the universal parabolic constant,{" "}
+
+                    <img
+                        src="/equations/i.svg"
+                        alt="i"
+                        style={{
+                            height: "0.7em",
+                            verticalAlign: "-0.0em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the imaginary unit,{" "}
 
                     <img
                         src="/equations/zhe_3.svg"
@@ -58069,6 +58306,17 @@ J ⋮ kg{" "}
                     = the universal parabolic constant,{" "}
 
                     <img
+                        src="/equations/i.svg"
+                        alt="i"
+                        style={{
+                            height: "0.7em",
+                            verticalAlign: "-0.0em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the imaginary unit,{" "}
+
+                    <img
                         src="/equations/zhe_3.svg"
                         alt="zhe_3"
                         style={{
@@ -58125,7 +58373,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 1.17344411764093... &times; 10<sup>&minus;14</sup> m/cycle
+      = 1.17344405269448... &times; 10<sup>&minus;14</sup> m/cycle
 </span>
 
                     <span>prediction</span>
@@ -58165,7 +58413,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = + 0.29"}
+                        {", σ = − 2.20"}
   </span>
                 </div>
 
@@ -58191,7 +58439,7 @@ J ⋮ kg{" "}
       = 1.173444110(26) &times; 10<sup>&minus;14</sup> m/cycle
   </span>
                     <span>
-    CODATA 2018, σ = + 0.29
+    CODATA 2018, σ = − 2.20
   </span>
                 </div>
 
@@ -58299,6 +58547,17 @@ J ⋮ kg{" "}
                     = the universal parabolic constant,{" "}
 
                     <img
+                        src="/equations/i.svg"
+                        alt="i"
+                        style={{
+                            height: "0.7em",
+                            verticalAlign: "-0.0em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the imaginary unit,{" "}
+
+                    <img
                         src="/equations/zhe_3.svg"
                         alt="zhe_3"
                         style={{
@@ -58355,7 +58614,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 1.32140985399774... &times; 10<sup>&minus;15</sup> m/cycle
+      = 1.32140985399775... &times; 10<sup>&minus;15</sup> m/cycle
 </span>
 
                     <span>prediction</span>
@@ -58527,6 +58786,17 @@ J ⋮ kg{" "}
                         }}
                     />{" "}
                     = the universal parabolic constant,{" "}
+
+                    <img
+                        src="/equations/i.svg"
+                        alt="i"
+                        style={{
+                            height: "0.7em",
+                            verticalAlign: "-0.0em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the imaginary unit,{" "}
 
                     <img
                         src="/equations/zhe_3.svg"
@@ -58759,6 +59029,17 @@ J ⋮ kg{" "}
                     = the universal parabolic constant,{" "}
 
                     <img
+                        src="/equations/i.svg"
+                        alt="i"
+                        style={{
+                            height: "0.7em",
+                            verticalAlign: "-0.0em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the imaginary unit,{" "}
+
+                    <img
                         src="/equations/zhe_3.svg"
                         alt="zhe_3"
                         style={{
@@ -58815,7 +59096,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 6.97770282157982... &times; 10<sup>&minus;16</sup> m/cycle
+      = 6.97768154831488... &times; 10<sup>&minus;16</sup> m/cycle
 </span>
 
                     <span>prediction</span>
@@ -58855,7 +59136,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = − 0.02"}
+                        {", σ = − 0.06"}
   </span>
                 </div>
 
@@ -58881,7 +59162,7 @@ J ⋮ kg{" "}
       = 6.97771(47) &times; 10<sup>&minus;16</sup> m/cycle
   </span>
                     <span>
-    CODATA 2018, σ = − 0.02
+    CODATA 2018, σ = − 0.06
   </span>
                 </div>
 
@@ -58978,6 +59259,17 @@ J ⋮ kg{" "}
                     = the universal parabolic constant,{" "}
 
                     <img
+                        src="/equations/i.svg"
+                        alt="i"
+                        style={{
+                            height: "0.7em",
+                            verticalAlign: "-0.0em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the imaginary unit,{" "}
+
+                    <img
                         src="/equations/zhe_3.svg"
                         alt="zhe_3"
                         style={{
@@ -59034,7 +59326,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 3.86159267548653... &times; 10<sup>&minus;13</sup> m/cycle
+      = 3.86159267548654... &times; 10<sup>&minus;13</sup> m/cycle
 </span>
 
                     <span>prediction</span>
@@ -59100,7 +59392,7 @@ J ⋮ kg{" "}
       = 3.8615926796(12) &times; 10<sup>&minus;13</sup> m/cycle
   </span>
                     <span>
-    CODATA 2018, σ = − 4.55
+    CODATA 2018, σ = − 3.43
   </span>
                 </div>
 
@@ -59211,6 +59503,17 @@ J ⋮ kg{" "}
                     = the universal parabolic constant,{" "}
 
                     <img
+                        src="/equations/i.svg"
+                        alt="i"
+                        style={{
+                            height: "0.7em",
+                            verticalAlign: "-0.0em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the imaginary unit,{" "}
+
+                    <img
                         src="/equations/zhe_3.svg"
                         alt="zhe_3"
                         style={{
@@ -59267,7 +59570,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 1.86759431764662... &times; 10<sup>&minus;15</sup> m/cycle
+      = 1.86759421428113... &times; 10<sup>&minus;15</sup> m/cycle
 </span>
 
                     <span>prediction</span>
@@ -59307,7 +59610,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = + 0.28"}
+                        {", σ = − 2.18"}
   </span>
                 </div>
 
@@ -59333,7 +59636,7 @@ J ⋮ kg{" "}
       = 1.867594306(42) &times; 10<sup>&minus;15</sup> m/cycle
   </span>
                     <span>
-    CODATA 2018, σ = + 0.28
+    CODATA 2018, σ = − 2.18
   </span>
                 </div>
 
@@ -59430,6 +59733,17 @@ J ⋮ kg{" "}
                     = the universal parabolic constant,{" "}
 
                     <img
+                        src="/equations/i.svg"
+                        alt="i"
+                        style={{
+                            height: "0.7em",
+                            verticalAlign: "-0.0em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the imaginary unit,{" "}
+
+                    <img
                         src="/equations/zhe_3.svg"
                         alt="zhe_3"
                         style={{
@@ -59486,7 +59800,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 2.10308910114080... &times; 10<sup>&minus;16</sup> m/cycle
+      = 2.10308910114081... &times; 10<sup>&minus;16</sup> m/cycle
 </span>
 
                     <span>prediction</span>
@@ -59647,6 +59961,17 @@ J ⋮ kg{" "}
                         }}
                     />{" "}
                     = the universal parabolic constant,{" "}
+
+                    <img
+                        src="/equations/i.svg"
+                        alt="i"
+                        style={{
+                            height: "0.7em",
+                            verticalAlign: "-0.0em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the imaginary unit,{" "}
 
                     <img
                         src="/equations/zhe_3.svg"
@@ -59868,6 +60193,17 @@ J ⋮ kg{" "}
                     = the universal parabolic constant,{" "}
 
                     <img
+                        src="/equations/i.svg"
+                        alt="i"
+                        style={{
+                            height: "0.7em",
+                            verticalAlign: "-0.0em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the imaginary unit,{" "}
+
+                    <img
                         src="/equations/zhe_3.svg"
                         alt="zhe_3"
                         style={{
@@ -59924,7 +60260,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 1.11053589548069... &times; 10<sup>&minus;16</sup> m/cycle
+      = 1.11053250973542... &times; 10<sup>&minus;16</sup> m/cycle
 </span>
 
                     <span>prediction</span>
@@ -59964,7 +60300,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = − 0.03"}
+                        {", σ = − 0.07"}
   </span>
                 </div>
 
@@ -59990,7 +60326,7 @@ J ⋮ kg{" "}
       = 1.110538(75) &times; 10<sup>&minus;16</sup> m/cycle
   </span>
                     <span>
-    CODATA 2018, σ = − 0.03
+    CODATA 2018, σ = − 0.07
   </span>
                 </div>
 
@@ -60177,7 +60513,7 @@ J ⋮ kg{" "}
                 >
   <span>
   <i>b</i>{" "}
-      = 2.8977719537955 &times; 10<sup>&minus;3</sup> m K/cycle
+      = 2.897771955 &times; 10<sup>&minus;3</sup> m K/cycle
 </span>
                     <span>
     <a
@@ -60192,7 +60528,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", 9-digit match"}
+                        {", 9.88-digit match"}
   </span>
                 </div>
 
@@ -60207,10 +60543,10 @@ J ⋮ kg{" "}
                 >
   <span>
   <i>b</i>{" "}
-      = 2.8977719537955 &times; 10<sup>&minus;3</sup> m K/cycle
+      = 2.897771955 &times; 10<sup>&minus;3</sup> m K/cycle
   </span>
                     <span>
-    CODATA 2018, 9-digit match
+    CODATA 2018, 9.88-digit match
   </span>
                 </div>
 
@@ -60429,7 +60765,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", 10-digit match"}
+                        {", 9.98-digit match"}
   </span>
                 </div>
 
@@ -60447,7 +60783,7 @@ J ⋮ kg{" "}
       = 1.438776877 &times; 10<sup>&minus;2</sup> m K
   </span>
                     <span>
-    CODATA 2018, 10-digit match
+    CODATA 2018, 9.98-digit match
   </span>
                 </div>
 
@@ -60646,7 +60982,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", 10-digit match"}
+                        {", 9.98-digit match"}
   </span>
                 </div>
 
@@ -60664,7 +61000,7 @@ J ⋮ kg{" "}
       = 1.438776877 &times; 10<sup>&minus;2</sup> K
   </span>
                     <span>
-    CODATA 2018, 10-digit match
+    CODATA 2018, 9.98-digit match
   </span>
                 </div>
 
@@ -60863,7 +61199,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", 9.23-digit match"}
+                        {", 9.59-digit match"}
   </span>
                 </div>
 
@@ -60881,7 +61217,7 @@ J ⋮ kg{" "}
       = 6.950348004 &times; 10<sup>1</sup> cycles/m
   </span>
                     <span>
-    CODATA 2018, 9.23-digit match
+    CODATA 2018, 9.59-digit match
   </span>
                 </div>
 
@@ -61045,7 +61381,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 6.95034800805251... &times; 10<sup>1</sup> cycles/m K
+      = 6.95034800805251... &times; 10<sup>1</sup> cycles/(m K)
 </span>
 
                     <span>prediction</span>
@@ -61070,7 +61406,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 6.950348004 &times; 10<sup>1</sup> cycles/m K
+      = 6.950348004 &times; 10<sup>1</sup> cycles/(m K)
 </span>
                     <span>
     <a
@@ -61085,7 +61421,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", 9.23-digit match"}
+                        {", 9.59-digit match"}
   </span>
                 </div>
 
@@ -61108,10 +61444,10 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 6.950348004 &times; 10<sup>1</sup> cycles/m K
+      = 6.950348004 &times; 10<sup>1</sup> cycles/(m K)
   </span>
                     <span>
-    CODATA 2018, 9.23-digit match
+    CODATA 2018, 9.59-digit match
   </span>
                 </div>
 
@@ -61286,7 +61622,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 5.87892575796309... &times; 10<sup>10</sup> Hz/K
+      = 5.87892575796312... &times; 10<sup>10</sup> Hz/K
 </span>
 
                     <span>prediction</span>
@@ -61326,7 +61662,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", 10-digit match"}
+                        {", 9.90-digit match"}
   </span>
                 </div>
 
@@ -61352,7 +61688,7 @@ J ⋮ kg{" "}
       = 5.878925757 &times; 10<sup>10</sup> Hz/K
   </span>
                     <span>
-    CODATA 2018, 10-digit match
+    CODATA 2018, 9.90-digit match
   </span>
                 </div>
 
@@ -61587,7 +61923,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", 10-digit match"}
+                        {", 9.96-digit match"}
   </span>
                 </div>
 
@@ -61613,7 +61949,7 @@ J ⋮ kg{" "}
       = 2.083661912 &times; 10<sup>10</sup> Hz/K
   </span>
                     <span>
-    CODATA 2018, 10-digit match
+    CODATA 2018, 9.96-digit match
   </span>
                 </div>
 
@@ -61812,7 +62148,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", 10-digit match"}
+                        {", 9.96-digit match"}
   </span>
                 </div>
 
@@ -61830,7 +62166,7 @@ J ⋮ kg{" "}
       = 2.083661912 &times; 10<sup>10</sup> Hz
   </span>
                     <span>
-    CODATA 2018, 10-digit match
+    CODATA 2018, 9.96-digit match
   </span>
                 </div>
 
@@ -61997,7 +62333,7 @@ J ⋮ kg{" "}
                 >
   <span>
   Hz ⋮ K{" "}
-      = 4.79924307302320... &times; 10<sup>&minus;11</sup> K
+      = 4.79924307302319... &times; 10<sup>&minus;11</sup> K
 </span>
 
                     <span>prediction</span>
@@ -62029,7 +62365,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", 10-digit match"}
+                        {", 10.00-digit match"}
   </span>
                 </div>
 
@@ -62047,7 +62383,7 @@ J ⋮ kg{" "}
       = 4.799243073 &times; 10<sup>&minus;11</sup> K
   </span>
                     <span>
-    CODATA 2018, 10-digit match
+    CODATA 2018, 10.00-digit match
   </span>
                 </div>
 
@@ -62627,18 +62963,20 @@ J ⋮ kg{" "}
                             display: "inline",
                         }}
                     />{" "}
-                    = 100.00000000000... kPa,{" "}
-                    
+                    = 100.000000000000 kPa,{" "}
+
                     <img
-                        src="/equations/j_0-1.svg"
-                        alt="j_0,1"
+                        src="/equations/g_gi.svg"
+                        alt="G_Gi"
                         style={{
-                            height: "1em",
+                            height: "0.9em",
                             verticalAlign: "-0.2em",
                             display: "inline",
                         }}
                     />{" "}
-                    = the 1<sup>st</sup> root of the Bessel function,{" "}
+                    = Gieseking&apos;s constant,{" "}
+
+                    <img src="/equations/v_k5_1.svg" alt="V_K5_1" style={{height: "1.10em", verticalAlign: "-0.30em", display: "inline"}}/>{" "} = the hyperbolic volume of the K5<sub>1</sub> knot complement,{" "}
 
                     <img
                         src="/equations/zhe_1.svg"
@@ -62700,7 +63038,7 @@ J ⋮ kg{" "}
                 >
   <span>
   <i>ST</i><sub>0</sub>{" "}
-      = – 1.15170753432430...
+      = – 1.15170753503576...
 </span>
 
                     <span>prediction</span>
@@ -62732,7 +63070,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = + 1.35"}
+                        {", σ = − 0.16"}
   </span>
                 </div>
 
@@ -62750,7 +63088,7 @@ J ⋮ kg{" "}
       = – 1.15170753706(45)
   </span>
                     <span>
-    CODATA 2018, σ = − 6.08
+    CODATA 2018, σ = + 4.50
   </span>
                 </div>
 
@@ -62915,25 +63253,36 @@ J ⋮ kg{" "}
 
                     <img
                         src="/equations/p_1.svg"
-                        alt="p_0"
+                        alt="p_1"
                         style={{
                             height: "0.7em",
                             verticalAlign: "-0.2em",
                             display: "inline",
                         }}
                     />{" "}
-                    = 101.325000000000... kPa,{" "}
+                    = 101.325000000000 kPa,{" "}
 
                     <img
-                        src="/equations/g_ga.svg"
-                        alt="G_Ga"
+                        src="/equations/g_gi.svg"
+                        alt="G_Gi"
                         style={{
-                            height: "0.95em",
+                            height: "0.9em",
                             verticalAlign: "-0.2em",
                             display: "inline",
                         }}
                     />{" "}
-                    = the Gauss&apos;s constant,{" "}
+                    = Gieseking&apos;s constant,{" "}
+
+                    <img
+                        src="/equations/catalan_s_constant.svg"
+                        alt="K"
+                        style={{
+                            height: "0.7em",
+                            verticalAlign: "-0.0em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = Catalan&apos;s constant,{" "}
 
                     <img
                         src="/equations/zhe_1.svg"
@@ -62995,7 +63344,7 @@ J ⋮ kg{" "}
                 >
   <span>
   <i>ST</i><sub>1</sub>{" "}
-      = – 1.16487052045596...
+      = – 1.16487052030668...
 </span>
 
                     <span>prediction</span>
@@ -63027,7 +63376,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = − 2.20"}
+                        {", σ = + 2.52"}
   </span>
                 </div>
 
@@ -63045,7 +63394,7 @@ J ⋮ kg{" "}
       = – 1.16487052358(45)
   </span>
                     <span>
-    CODATA 2018, σ = − 6.94
+    CODATA 2018, σ = + 7.27
   </span>
                 </div>
 
@@ -63121,6 +63470,17 @@ J ⋮ kg{" "}
                     Where{" "}
 
                     <img
+                        src="/equations/zhe_1.svg"
+                        alt="zhe_1"
+                        style={{
+                            height: "0.75em",
+                            verticalAlign: "-0.2em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the 1<sup>st</sup> hyperbolic partition constant,{" "}
+
+                    <img
                         src="/equations/pi.svg"
                         alt="pi"
                         style={{
@@ -63132,26 +63492,14 @@ J ⋮ kg{" "}
                     = Archimedes&apos; constant,{" "}
 
                     <img
-                        src="/equations/s_symbol.svg"
-                        alt="s"
+                        src="/equations/d_d.svg"
+                        alt="D_d"
                         style={{
-                            height: "0.5em",
-                            verticalAlign: "-0.0em",
-                            display: "inline",
-                        }}
-                    />{" "}
-                    = the arc length of the unit lemniscate,{" "}
-
-                    <img
-                        src="/equations/zhe_1.svg"
-                        alt="zhe_1"
-                        style={{
-                            height: "0.75em",
+                            height: "0.95em",
                             verticalAlign: "-0.2em",
                             display: "inline",
                         }}
-                    />{" "}
-                    = the 1<sup>st</sup> hyperbolic partition constant,{" "}
+                    />{" "} = the dimer constant,{" "}
 
                     <img
                         src="/equations/planck_length.svg"
@@ -63187,15 +63535,48 @@ J ⋮ kg{" "}
                     = the electron mass,{" "}
 
                     <img
-                        src="/equations/zhe_theta.svg"
-                        alt="x_theta"
+                        src="/equations/catalan_s_constant.svg"
+                        alt="K"
                         style={{
-                            height: "0.8em",
+                            height: "0.7em",
+                            verticalAlign: "-0.0em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = Catalan&apos;s constant,{" "}
+
+                    <img
+                        src="/equations/zhe_2.svg"
+                        alt="zhe_2"
+                        style={{
+                            height: "0.75em",
                             verticalAlign: "-0.2em",
                             display: "inline",
                         }}
                     />{" "}
-                    = the hyperbolic radian constant, and{" "}
+                    = the 2<sup>nd</sup> hyperbolic partition constant,{" "}
+
+                    <img
+                        src="/equations/zhe_3.svg"
+                        alt="zhe_3"
+                        style={{
+                            height: "0.75em",
+                            verticalAlign: "-0.2em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the 3<sup>rd</sup> hyperbolic partition constant,{" "}
+
+                    <img
+                        src="/equations/zhe_4.svg"
+                        alt="zhe_4"
+                        style={{
+                            height: "0.75em",
+                            verticalAlign: "-0.2em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the 4<sup>th</sup> hyperbolic partition constant, and{" "}
 
                     <img
                         src="/equations/hyperbolic_inversion_boundary.svg"
@@ -63232,7 +63613,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 5.43102018763799... &times; 10<sup>&minus;10</sup> m
+      = 5.43102084829472... &times; 10<sup>&minus;10</sup> m
 </span>
 
                     <span>prediction</span>
@@ -63273,7 +63654,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = − 3.63"}
+                        {", σ = + 3.79"}
   </span>
                 </div>
 
@@ -63300,7 +63681,7 @@ J ⋮ kg{" "}
 
   </span>
                     <span>
-    CODATA 2018, σ = − 3.63
+    CODATA 2018, σ = + 3.79
   </span>
                 </div>
 
@@ -63353,6 +63734,17 @@ J ⋮ kg{" "}
                     Where{" "}
 
                     <img
+                        src="/equations/zhe_1.svg"
+                        alt="zhe_1"
+                        style={{
+                            height: "0.75em",
+                            verticalAlign: "-0.2em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the 1<sup>st</sup> hyperbolic partition constant,{" "}
+
+                    <img
                         src="/equations/pi.svg"
                         alt="pi"
                         style={{
@@ -63364,26 +63756,14 @@ J ⋮ kg{" "}
                     = Archimedes&apos; constant,{" "}
 
                     <img
-                        src="/equations/s_symbol.svg"
-                        alt="s"
+                        src="/equations/d_d.svg"
+                        alt="D_d"
                         style={{
-                            height: "0.5em",
-                            verticalAlign: "-0.0em",
-                            display: "inline",
-                        }}
-                    />{" "}
-                    = the arc length of the unit lemniscate,{" "}
-
-                    <img
-                        src="/equations/zhe_1.svg"
-                        alt="zhe_1"
-                        style={{
-                            height: "0.75em",
+                            height: "0.95em",
                             verticalAlign: "-0.2em",
                             display: "inline",
                         }}
-                    />{" "}
-                    = the 1<sup>st</sup> hyperbolic partition constant,{" "}
+                    />{" "} = the dimer constant,{" "}
 
                     <img
                         src="/equations/planck_length.svg"
@@ -63419,15 +63799,48 @@ J ⋮ kg{" "}
                     = the electron mass,{" "}
 
                     <img
-                        src="/equations/zhe_theta.svg"
-                        alt="x_theta"
+                        src="/equations/catalan_s_constant.svg"
+                        alt="K"
                         style={{
-                            height: "0.8em",
+                            height: "0.7em",
+                            verticalAlign: "-0.0em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = Catalan&apos;s constant,{" "}
+
+                    <img
+                        src="/equations/zhe_2.svg"
+                        alt="zhe_2"
+                        style={{
+                            height: "0.75em",
                             verticalAlign: "-0.2em",
                             display: "inline",
                         }}
                     />{" "}
-                    = the hyperbolic radian constant, and{" "}
+                    = the 2<sup>nd</sup> hyperbolic partition constant,{" "}
+
+                    <img
+                        src="/equations/zhe_3.svg"
+                        alt="zhe_3"
+                        style={{
+                            height: "0.75em",
+                            verticalAlign: "-0.2em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the 3<sup>rd</sup> hyperbolic partition constant,{" "}
+
+                    <img
+                        src="/equations/zhe_4.svg"
+                        alt="zhe_4"
+                        style={{
+                            height: "0.75em",
+                            verticalAlign: "-0.2em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the 4<sup>th</sup> hyperbolic partition constant, and{" "}
 
                     <img
                         src="/equations/hyperbolic_inversion_boundary.svg"
@@ -63464,7 +63877,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 1.92015560171993... &times; 10<sup>&minus;10</sup> m
+      = 1.92015583529736... &times; 10<sup>&minus;10</sup> m
 </span>
 
                     <span>prediction</span>
@@ -63505,7 +63918,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", σ = − 3.57"}
+                        {", σ = + 3.73"}
   </span>
                 </div>
 
@@ -63532,7 +63945,7 @@ J ⋮ kg{" "}
 
   </span>
                     <span>
-    CODATA 2018, σ = − 3.57
+    CODATA 2018, σ = + 3.73
   </span>
                 </div>
 
@@ -63606,27 +64019,29 @@ J ⋮ kg{" "}
                     />{" "}
                     = the Planck time,{" "}
 
-                    <img
-                        src="/equations/g_gi.svg"
-                        alt="G_Gi"
-                        style={{
-                            height: "0.9em",
-                            verticalAlign: "-0.2em",
-                            display: "inline",
-                        }}
-                    />{" "}
-                    = Gieseking&apos;s constant,{" "}
+                    <img src="/equations/v_5_2.svg" alt="V_5_2" style={{height: "1.10em", verticalAlign: "-0.30em", display: "inline"}}/>{" "} = the hyperbolic volume of the 5<sub>2</sub> knot complement,{" "}
 
                     <img
-                        src="/equations/zhe_1.svg"
-                        alt="zhe_1"
+                        src="/equations/catalan_s_constant.svg"
+                        alt="K"
                         style={{
-                            height: "0.75em",
-                            verticalAlign: "-0.2em",
+                            height: "0.7em",
+                            verticalAlign: "-0.0em",
                             display: "inline",
                         }}
                     />{" "}
-                    = the 1<sup>st</sup> hyperbolic partition constant,{" "}
+                    = Catalan&apos;s constant,{" "}
+
+                    <img
+                        src="/equations/pi.svg"
+                        alt="pi"
+                        style={{
+                            height: "0.56em",
+                            verticalAlign: "-0.0em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = Archimedes&apos; constant,{" "}
 
                     <img
                         src="/equations/zhe_2.svg"
@@ -63637,7 +64052,29 @@ J ⋮ kg{" "}
                             display: "inline",
                         }}
                     />{" "}
-                    = the 2<sup>nd</sup> hyperbolic partition constant, and{" "}
+                    = the 2<sup>nd</sup> hyperbolic partition constant,{" "}
+
+                    <img
+                        src="/equations/zhe_3.svg"
+                        alt="zhe_3"
+                        style={{
+                            height: "0.75em",
+                            verticalAlign: "-0.2em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the 3<sup>rd</sup> hyperbolic partition constant,{" "}
+
+                    <img
+                        src="/equations/zhe_4.svg"
+                        alt="zhe_4"
+                        style={{
+                            height: "0.75em",
+                            verticalAlign: "-0.2em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the 4<sup>th</sup> hyperbolic partition constant, and{" "}
 
                     <img
                         src="/equations/hyperbolic_inversion_boundary.svg"
@@ -63674,7 +64111,7 @@ J ⋮ kg{" "}
           display: "inline",
       }}
   />{" "}
-      = 2.99792458097898... &times; 10<sup>8</sup> m/s
+      = 2.99792457860454... &times; 10<sup>8</sup> m/s
 </span>
 
                     <span>prediction</span>
@@ -63715,7 +64152,7 @@ J ⋮ kg{" "}
   CODATA 2022
 </a>
 
-                        {", 9-digit match"}
+                        {", 8.99-digit match"}
   </span>
                 </div>
 
@@ -63742,7 +64179,7 @@ J ⋮ kg{" "}
 
   </span>
                     <span>
-    CODATA 2018, 9-digit match
+    CODATA 2018, 8.99-digit match
   </span>
                 </div>
 
@@ -63844,16 +64281,40 @@ J ⋮ kg{" "}
                     />{" "}
                     = the Planck time,{" "}
 
+                    <img src="/equations/v_5_2.svg" alt="V_5_2" style={{height: "1.10em", verticalAlign: "-0.30em", display: "inline"}}/>{" "} = the hyperbolic volume of the 5<sub>2</sub> knot complement,{" "}
+
                     <img
-                        src="/equations/i.svg"
-                        alt="i"
+                        src="/equations/catalan_s_constant.svg"
+                        alt="K"
                         style={{
                             height: "0.7em",
                             verticalAlign: "-0.0em",
                             display: "inline",
                         }}
                     />{" "}
-                    = the imaginary unit,{" "}
+                    = Catalan&apos;s constant,{" "}
+
+                    <img
+                        src="/equations/pi.svg"
+                        alt="pi"
+                        style={{
+                            height: "0.56em",
+                            verticalAlign: "-0.0em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = Archimedes&apos; constant,{" "}
+
+                    <img
+                        src="/equations/zhe_2.svg"
+                        alt="zhe_2"
+                        style={{
+                            height: "0.75em",
+                            verticalAlign: "-0.2em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the 2<sup>nd</sup> hyperbolic partition constant,{" "}
 
                     <img
                         src="/equations/zhe_3.svg"
@@ -63904,7 +64365,7 @@ J ⋮ kg{" "}
                 >
   <span>
   A<sub>vel</sub>{" "}
-      = 2.18769126392058... &times; 10<sup>6</sup> m/s
+      = 2.18769126372055... &times; 10<sup>6</sup> m/s
 </span>
 
                     <span>prediction</span>
@@ -63936,7 +64397,7 @@ A<sub>vel</sub>{" "}
   CODATA 2022
 </a>
 
-                        {", σ = + 5.18"}
+                        {", σ = + 4.59"}
   </span>
                 </div>
 
@@ -63951,10 +64412,10 @@ A<sub>vel</sub>{" "}
                 >
   <span>
  A<sub>vel</sub>{" "}
-      = 2.18769126264(33) &times; 10<sup>6</sup> m/s
+      = 2.18769126364(33) &times; 10<sup>6</sup> m/s
   </span>
                     <span>
-    CODATA 2018, σ = + 3.88
+    CODATA 2018, σ = + 0.24
   </span>
                 </div>
 
@@ -64007,15 +64468,15 @@ A<sub>vel</sub>{" "}
                     Where{" "}
 
                     <img
-                        src="/equations/s_symbol.svg"
-                        alt="s"
+                        src="/equations/catalan_s_constant.svg"
+                        alt="K"
                         style={{
-                            height: "0.5em",
+                            height: "0.7em",
                             verticalAlign: "-0.0em",
                             display: "inline",
                         }}
                     />{" "}
-                    = the arc length of the unit lemniscate,{" "}
+                    = Catalan&apos;s constant,{" "}
 
                     <img
                         src="/equations/pi.svg"
@@ -64029,15 +64490,15 @@ A<sub>vel</sub>{" "}
                     = Archimedes&apos; constant,{" "}
 
                     <img
-                        src="/equations/zhe_1.svg"
-                        alt="zhe_1"
+                        src="/equations/zhe_2.svg"
+                        alt="zhe_2"
                         style={{
                             height: "0.75em",
                             verticalAlign: "-0.2em",
                             display: "inline",
                         }}
                     />{" "}
-                    = the 1<sup>st</sup> hyperbolic partition constant,{" "}
+                    = the 2<sup>nd</sup> hyperbolic partition constant,{" "}
 
                     <img
                         src="/equations/zhe_3.svg"
@@ -64059,7 +64520,7 @@ A<sub>vel</sub>{" "}
                             display: "inline",
                         }}
                     />{" "}
-                    = the 4<sup>th</sup> hyperbolic partition constant, and {" "}
+                    = the 4<sup>th</sup> hyperbolic partition constant, and{" "}
 
                     <img
                         src="/equations/hyperbolic_inversion_boundary.svg"
@@ -64096,7 +64557,7 @@ A<sub>vel</sub>{" "}
           display: "inline",
       }}
   />{" "}
-      = 2.56684124759787... &times; 10<sup>&minus;5</sup>
+      = 2.56553948368153... &times; 10<sup>&minus;5</sup>
 </span>
 
                     <span>prediction</span>
@@ -64136,7 +64597,7 @@ A<sub>vel</sub>{" "}
   CODATA 2022
 </a>
 
-                        {", σ = − 0.75"}
+                        {", σ = − 3.93"}
   </span>
                 </div>
 
@@ -64162,7 +64623,7 @@ A<sub>vel</sub>{" "}
       = 2.5689(11) &times; 10<sup>&minus;5</sup>
   </span>
                     <span>
-    CODATA 2018, σ = − 1.87
+    CODATA 2018, σ = − 3.06
   </span>
                 </div>
 
@@ -64214,48 +64675,18 @@ A<sub>vel</sub>{" "}
                 >
                     Where{" "}
 
+                    <img src="/equations/l_ll.svg" alt="L_LL" style={{height: "0.95em", verticalAlign: "-0.2em", display: "inline"}}/>{" "} = the Laplace limit,{" "}
+
                     <img
-                        src="/equations/s_symbol.svg"
-                        alt="s"
+                        src="/equations/catalan_s_constant.svg"
+                        alt="K"
                         style={{
-                            height: "0.5em",
+                            height: "0.7em",
                             verticalAlign: "-0.0em",
                             display: "inline",
                         }}
                     />{" "}
-                    = the arc length of the unit lemniscate,{" "}
-
-                    <img
-                        src="/equations/prime_constant.svg"
-                        alt="P*"
-                        style={{
-                            height: "0.75em",
-                            verticalAlign: "-0.1em",
-                            display: "inline",
-                        }}
-                    />{" "}
-                    = the prime constant,{" "}
-<img
-                        src="/equations/s_symbol.svg"
-                        alt="s"
-                        style={{
-                            height: "0.5em",
-                            verticalAlign: "-0.0em",
-                            display: "inline",
-                        }}
-                    />{" "}
-                    = the arc length of the unit lemniscate,{" "}
-
-                    <img
-                        src="/equations/prime_constant.svg"
-                        alt="P*"
-                        style={{
-                            height: "0.75em",
-                            verticalAlign: "-0.1em",
-                            display: "inline",
-                        }}
-                    />{" "}
-                    = the prime constant,{" "}
+                    = Catalan&apos;s constant,{" "}
 
                     <img
                         src="/equations/pi.svg"
@@ -64267,27 +64698,17 @@ A<sub>vel</sub>{" "}
                         }}
                     />{" "}
                     = Archimedes&apos; constant,{" "}
-                    <img
-                        src="/equations/pi.svg"
-                        alt="pi"
-                        style={{
-                            height: "0.56em",
-                            verticalAlign: "-0.0em",
-                            display: "inline",
-                        }}
-                    />{" "}
-                    = Archimedes&apos; constant,{" "}
 
                     <img
-                        src="/equations/zhe_1.svg"
-                        alt="zhe_1"
+                        src="/equations/zhe_2.svg"
+                        alt="zhe_2"
                         style={{
                             height: "0.75em",
                             verticalAlign: "-0.2em",
                             display: "inline",
                         }}
                     />{" "}
-                    = the 1<sup>st</sup> hyperbolic partition constant,{" "}
+                    = the 2<sup>nd</sup> hyperbolic partition constant,{" "}
 
                     <img
                         src="/equations/zhe_3.svg"
@@ -64346,7 +64767,7 @@ A<sub>vel</sub>{" "}
           display: "inline",
       }}
   />{" "}
-      = 5.99670299153336... &times; 10<sup>&minus;5</sup>
+      = 5.99669899681705... &times; 10<sup>&minus;5</sup>
 </span>
 
                     <span>prediction</span>
@@ -64386,7 +64807,7 @@ A<sub>vel</sub>{" "}
   CODATA 2022
 </a>
 
-                        {", σ = + 0.04"}
+                        {", σ = − 1.70"}
   </span>
                 </div>
 
@@ -64412,7 +64833,7 @@ A<sub>vel</sub>{" "}
       = 5.996743(10) &times; 10<sup>&minus;5</sup>
   </span>
                     <span>
-    CODATA 2018, σ = − 4.00
+    CODATA 2018, σ = − 4.40
   </span>
                 </div>
 
@@ -64520,6 +64941,28 @@ A<sub>vel</sub>{" "}
                     = the Planck mass,{" "}
 
                     <img
+                        src="/equations/derangement_symbol.svg"
+                        alt="!n"
+                        style={{
+                            height: "0.75em",
+                            verticalAlign: "-0.0em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the derangement function,{" "}
+
+                    <img
+                        src="/equations/catalan_s_constant.svg"
+                        alt="K"
+                        style={{
+                            height: "0.7em",
+                            verticalAlign: "-0.0em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = Catalan&apos;s constant,{" "}
+
+                    <img
                         src="/equations/pi.svg"
                         alt="pi"
                         style={{
@@ -64539,7 +64982,29 @@ A<sub>vel</sub>{" "}
                             display: "inline",
                         }}
                     />{" "}
-                    = the 2<sup>nd</sup> hyperbolic partition constant, and{" "}
+                    = the 2<sup>nd</sup> hyperbolic partition constant,{" "}
+
+                    <img
+                        src="/equations/zhe_3.svg"
+                        alt="zhe_3"
+                        style={{
+                            height: "0.75em",
+                            verticalAlign: "-0.2em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the 3<sup>rd</sup> hyperbolic partition constant,{" "}
+
+                    <img
+                        src="/equations/zhe_4.svg"
+                        alt="zhe_4"
+                        style={{
+                            height: "0.75em",
+                            verticalAlign: "-0.2em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the 4<sup>th</sup> hyperbolic partition constant, and{" "}
 
                     <img
                         src="/equations/hyperbolic_inversion_boundary.svg"
@@ -64584,7 +65049,7 @@ A<sub>vel</sub>{" "}
           display: "inline",
       }}
   />{" "}
-      = 1.51926744790089... &times; 10<sup>15</sup> A/J
+      = 1.51926744805751... &times; 10<sup>15</sup> A/J
 </span>
 
                     <span>prediction</span>
@@ -64632,7 +65097,7 @@ A<sub>vel</sub>{" "}
   CODATA 2022
 </a>
 
-                        {", 10-digit match"}
+                        {", 9.89-digit match"}
   </span>
                 </div>
 
@@ -64666,7 +65131,7 @@ A<sub>vel</sub>{" "}
       = 1.519267447 &times; 10<sup>15</sup> A/J
   </span>
                     <span>
-    CODATA 2018, 10-digit match
+    CODATA 2018, 9.89-digit match
   </span>
                 </div>
 
@@ -64785,6 +65250,28 @@ A<sub>vel</sub>{" "}
                     = the Planck mass,{" "}
 
                     <img
+                        src="/equations/derangement_symbol.svg"
+                        alt="!n"
+                        style={{
+                            height: "0.75em",
+                            verticalAlign: "-0.0em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the derangement function,{" "}
+
+                    <img
+                        src="/equations/catalan_s_constant.svg"
+                        alt="K"
+                        style={{
+                            height: "0.7em",
+                            verticalAlign: "-0.0em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = Catalan&apos;s constant,{" "}
+
+                    <img
                         src="/equations/zhe_2.svg"
                         alt="zhe_2"
                         style={{
@@ -64793,7 +65280,29 @@ A<sub>vel</sub>{" "}
                             display: "inline",
                         }}
                     />{" "}
-                    = the 2<sup>nd</sup> hyperbolic partition constant, and{" "}
+                    = the 2<sup>nd</sup> hyperbolic partition constant,{" "}
+
+                    <img
+                        src="/equations/zhe_3.svg"
+                        alt="zhe_3"
+                        style={{
+                            height: "0.75em",
+                            verticalAlign: "-0.2em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the 3<sup>rd</sup> hyperbolic partition constant,{" "}
+
+                    <img
+                        src="/equations/zhe_4.svg"
+                        alt="zhe_4"
+                        style={{
+                            height: "0.75em",
+                            verticalAlign: "-0.2em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the 4<sup>th</sup> hyperbolic partition constant, and{" "}
 
                     <img
                         src="/equations/hyperbolic_inversion_boundary.svg"
@@ -64822,7 +65331,7 @@ A<sub>vel</sub>{" "}
                 >
   <span>
   <i>K<sub>J</sub></i>{" "}
-      = 4.83597848424072... &times; 10<sup>14</sup> Hz/V
+      = 4.83597848473926... &times; 10<sup>14</sup> Hz/V
 </span>
 
                     <span>prediction</span>
@@ -64854,7 +65363,7 @@ A<sub>vel</sub>{" "}
   CODATA 2022
 </a>
 
-                        {", 10-digit match"}
+                        {", 9.93-digit match"}
   </span>
                 </div>
 
@@ -64872,7 +65381,7 @@ A<sub>vel</sub>{" "}
       = 4.835978484 &times; 10<sup>14</sup> Hz/V
   </span>
                     <span>
-    CODATA 2018, 10-digit match
+    CODATA 2018, 9.93-digit match
   </span>
                 </div>
 
@@ -65006,6 +65515,28 @@ A<sub>vel</sub>{" "}
                     = the Planck charge,{" "}
 
                     <img
+                        src="/equations/derangement_symbol.svg"
+                        alt="!n"
+                        style={{
+                            height: "0.75em",
+                            verticalAlign: "-0.0em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the derangement function,{" "}
+
+                    <img
+                        src="/equations/catalan_s_constant.svg"
+                        alt="K"
+                        style={{
+                            height: "0.7em",
+                            verticalAlign: "-0.0em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = Catalan&apos;s constant,{" "}
+
+                    <img
                         src="/equations/zhe_2.svg"
                         alt="zhe_2"
                         style={{
@@ -65014,7 +65545,29 @@ A<sub>vel</sub>{" "}
                             display: "inline",
                         }}
                     />{" "}
-                    = the 2<sup>nd</sup> hyperbolic partition constant, and{" "}
+                    = the 2<sup>nd</sup> hyperbolic partition constant,{" "}
+
+                    <img
+                        src="/equations/zhe_3.svg"
+                        alt="zhe_3"
+                        style={{
+                            height: "0.75em",
+                            verticalAlign: "-0.2em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the 3<sup>rd</sup> hyperbolic partition constant,{" "}
+
+                    <img
+                        src="/equations/zhe_4.svg"
+                        alt="zhe_4"
+                        style={{
+                            height: "0.75em",
+                            verticalAlign: "-0.2em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the 4<sup>th</sup> hyperbolic partition constant, and{" "}
 
                     <img
                         src="/equations/hyperbolic_inversion_boundary.svg"
@@ -65051,7 +65604,7 @@ A<sub>vel</sub>{" "}
           display: "inline",
       }}
   />{" "}
-      = 2.06783384843115... &times; 10<sup>&minus;15</sup> Wb
+      = 2.06783384821798... &times; 10<sup>&minus;15</sup> Wb
 </span>
 
                     <span>prediction</span>
@@ -65091,7 +65644,7 @@ A<sub>vel</sub>{" "}
   CODATA 2022
 </a>
 
-                        {", 10-digit match"}
+                        {", 9.98-digit match"}
   </span>
                 </div>
 
@@ -65117,7 +65670,7 @@ A<sub>vel</sub>{" "}
       = 2.067833848 &times; 10<sup>&minus;15</sup> Wb
   </span>
                     <span>
-    CODATA 2018, 10-digit match
+    CODATA 2018, 9.98-digit match
   </span>
                 </div>
 
@@ -65236,6 +65789,28 @@ A<sub>vel</sub>{" "}
                     = the Planck charge,{" "}
 
                     <img
+                        src="/equations/derangement_symbol.svg"
+                        alt="!n"
+                        style={{
+                            height: "0.75em",
+                            verticalAlign: "-0.0em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the derangement function,{" "}
+
+                    <img
+                        src="/equations/catalan_s_constant.svg"
+                        alt="K"
+                        style={{
+                            height: "0.7em",
+                            verticalAlign: "-0.0em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = Catalan&apos;s constant,{" "}
+
+                    <img
                         src="/equations/pi.svg"
                         alt="pi"
                         style={{
@@ -65255,7 +65830,29 @@ A<sub>vel</sub>{" "}
                             display: "inline",
                         }}
                     />{" "}
-                    = the 2<sup>nd</sup> hyperbolic partition constant, and{" "}
+                    = the 2<sup>nd</sup> hyperbolic partition constant,{" "}
+
+                    <img
+                        src="/equations/zhe_3.svg"
+                        alt="zhe_3"
+                        style={{
+                            height: "0.75em",
+                            verticalAlign: "-0.2em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the 3<sup>rd</sup> hyperbolic partition constant,{" "}
+
+                    <img
+                        src="/equations/zhe_4.svg"
+                        alt="zhe_4"
+                        style={{
+                            height: "0.75em",
+                            verticalAlign: "-0.2em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the 4<sup>th</sup> hyperbolic partition constant, and{" "}
 
                     <img
                         src="/equations/hyperbolic_inversion_boundary.svg"
@@ -65292,7 +65889,7 @@ A<sub>vel</sub>{" "}
           display: "inline",
       }}
   />{" "}
-      = 6.58211956941109... &times; 10<sup>&minus;16</sup> eV s
+      = 6.58211956873255... &times; 10<sup>&minus;16</sup> eV s
 </span>
 
                     <span>prediction</span>
@@ -65332,7 +65929,7 @@ A<sub>vel</sub>{" "}
   CODATA 2022
 </a>
 
-                        {", 10-digit match"}
+                        {", 9.97-digit match"}
   </span>
                 </div>
 
@@ -65358,7 +65955,7 @@ A<sub>vel</sub>{" "}
       = 6.582119569 &times; 10<sup>&minus;16</sup> eV s
   </span>
                     <span>
-    CODATA 2018, 10-digit match
+    CODATA 2018, 9.97-digit match
   </span>
                 </div>
 
@@ -65488,6 +66085,28 @@ A<sub>vel</sub>{" "}
                     = the Planck charge,{" "}
 
                     <img
+                        src="/equations/derangement_symbol.svg"
+                        alt="!n"
+                        style={{
+                            height: "0.75em",
+                            verticalAlign: "-0.0em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the derangement function,{" "}
+
+                    <img
+                        src="/equations/catalan_s_constant.svg"
+                        alt="K"
+                        style={{
+                            height: "0.7em",
+                            verticalAlign: "-0.0em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = Catalan&apos;s constant,{" "}
+
+                    <img
                         src="/equations/zhe_2.svg"
                         alt="zhe_2"
                         style={{
@@ -65496,7 +66115,29 @@ A<sub>vel</sub>{" "}
                             display: "inline",
                         }}
                     />{" "}
-                    = the 2<sup>nd</sup> hyperbolic partition constant, and{" "}
+                    = the 2<sup>nd</sup> hyperbolic partition constant,{" "}
+
+                    <img
+                        src="/equations/zhe_3.svg"
+                        alt="zhe_3"
+                        style={{
+                            height: "0.75em",
+                            verticalAlign: "-0.2em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the 3<sup>rd</sup> hyperbolic partition constant,{" "}
+
+                    <img
+                        src="/equations/zhe_4.svg"
+                        alt="zhe_4"
+                        style={{
+                            height: "0.75em",
+                            verticalAlign: "-0.2em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the 4<sup>th</sup> hyperbolic partition constant, and{" "}
 
                     <img
                         src="/equations/hyperbolic_inversion_boundary.svg"
@@ -65533,7 +66174,7 @@ A<sub>vel</sub>{" "}
           display: "inline",
       }}
   />{" "}
-      = 4.13566769686229... &times; 10<sup>&minus;15</sup> eV/Hz
+      = 4.13566769643596... &times; 10<sup>&minus;15</sup> eV/Hz
 </span>
 
                     <span>prediction</span>
@@ -65573,7 +66214,7 @@ A<sub>vel</sub>{" "}
   CODATA 2022
 </a>
 
-                        {", 10-digit match"}
+                        {", 9.96-digit match"}
   </span>
                 </div>
 
@@ -65599,7 +66240,7 @@ A<sub>vel</sub>{" "}
       = 4.135667696 &times; 10<sup>&minus;15</sup> eV/Hz
   </span>
                     <span>
-    CODATA 2018, 10-digit match
+    CODATA 2018, 9.96-digit match
   </span>
                 </div>
 
@@ -65706,16 +66347,17 @@ A<sub>vel</sub>{" "}
                     />{" "}
                     = the Planck mass,{" "}
 
+                    <img src="/equations/c_u.svg" alt="C_U" style={{height: "0.95em", verticalAlign: "-0.2em", display: "inline"}}/>{" "} = the ubiquitous constant,{" "}
+
                     <img
-                        src="/equations/s_symbol.svg"
-                        alt="s"
+                        src="/equations/domino_tiling_constant.svg"
+                        alt="C_d"
                         style={{
-                            height: "0.5em",
-                            verticalAlign: "-0.0em",
+                            height: "0.95em",
+                            verticalAlign: "-0.3em",
                             display: "inline",
                         }}
-                    />{" "}
-                    = the arc length of the unit lemniscate,{" "}
+                    />{" "} = the domino tiling constant,{" "}
 
                     <img
                         src="/equations/pi.svg"
@@ -65727,6 +66369,17 @@ A<sub>vel</sub>{" "}
                         }}
                     />{" "}
                     = Archimedes&apos; constant,{" "}
+
+                    <img
+                        src="/equations/zhe_2.svg"
+                        alt="zhe_2"
+                        style={{
+                            height: "0.75em",
+                            verticalAlign: "-0.2em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the 2<sup>nd</sup> hyperbolic partition constant,{" "}
 
                     <img
                         src="/equations/zhe_3.svg"
@@ -65777,7 +66430,7 @@ A<sub>vel</sub>{" "}
                 >
   <span>
   A<sub>cd</sub>{" "}
-      = 1.08120238561797... &times; 10<sup>12</sup> C/m<sup>3</sup>
+      = 1.08120238460078... &times; 10<sup>12</sup> C/m<sup>3</sup>
 </span>
 
                     <span>prediction</span>
@@ -65809,7 +66462,7 @@ A<sub>vel</sub>{" "}
   CODATA 2022
 </a>
 
-                        {", σ = − 2.26"}
+                        {", σ = − 4.25"}
   </span>
                 </div>
 
@@ -65827,7 +66480,7 @@ A<sub>vel</sub>{" "}
       = 1.08120238457(49) &times; 10<sup>12</sup> C/m<sup>3</sup>
   </span>
                     <span>
-    CODATA 2018, σ = + 2.13
+    CODATA 2018, σ = + 0.06
   </span>
                 </div>
 
@@ -65935,15 +66588,35 @@ A<sub>vel</sub>{" "}
                     = the Planck mass,{" "}
 
                     <img
-                        src="/equations/v_fe.svg"
-                        alt="V_fe"
+                        src="/equations/1st_lemniscate_constant.svg"
+                        alt="L_1"
                         style={{
-                            height: "0.9em",
+                            height: "0.95em",
                             verticalAlign: "-0.3em",
                             display: "inline",
                         }}
+                    />{" "} = the 1<sup>st</sup> lemniscate constant,{" "}
+
+                    <img
+                        src="/equations/domino_tiling_constant.svg"
+                        alt="C_d"
+                        style={{
+                            height: "0.95em",
+                            verticalAlign: "-0.3em",
+                            display: "inline",
+                        }}
+                    />{" "} = the domino tiling constant,{" "}
+
+                    <img
+                        src="/equations/pi.svg"
+                        alt="pi"
+                        style={{
+                            height: "0.56em",
+                            verticalAlign: "-0.0em",
+                            display: "inline",
+                        }}
                     />{" "}
-                    = the figure eight knot hyperbolic volume,{" "}
+                    = Archimedes&apos; constant,{" "}
 
                     <img
                         src="/equations/zhe_2.svg"
@@ -66005,7 +66678,7 @@ A<sub>vel</sub>{" "}
                 >
   <span>
   A<sub>ef ∇</sub>{" "}
-      = 9.71736242779302... &times; 10<sup>21</sup> V/m<sup>2</sup>
+      = 9.71736244330070... &times; 10<sup>21</sup> V/m<sup>2</sup>
 </span>
 
                     <span>prediction</span>
@@ -66037,7 +66710,7 @@ A<sub>vel</sub>{" "}
   CODATA 2022
 </a>
 
-                        {", σ = − 4.87"}
+                        {", σ = + 0.30"}
   </span>
                 </div>
 
@@ -66055,7 +66728,7 @@ A<sub>vel</sub>{" "}
       = 9.7173624292(29) &times; 10<sup>21</sup> V/m<sup>2</sup>
   </span>
                     <span>
-    CODATA 2018, σ = − 0.49
+    CODATA 2018, σ = + 4.86
   </span>
                 </div>
 
@@ -66163,15 +66836,14 @@ A<sub>vel</sub>{" "}
                     = the Planck mass,{" "}
 
                     <img
-                        src="/equations/s_symbol.svg"
-                        alt="s"
+                        src="/equations/1st_lemniscate_constant.svg"
+                        alt="L_1"
                         style={{
-                            height: "0.5em",
-                            verticalAlign: "-0.0em",
+                            height: "0.95em",
+                            verticalAlign: "-0.3em",
                             display: "inline",
                         }}
-                    />{" "}
-                    = the arc length of the unit lemniscate,{" "}
+                    />{" "} = the 1<sup>st</sup> lemniscate constant,{" "}
 
                     <img
                         src="/equations/pi.svg"
@@ -66183,6 +66855,17 @@ A<sub>vel</sub>{" "}
                         }}
                     />{" "}
                     = Archimedes&apos; constant,{" "}
+
+                    <img
+                        src="/equations/zhe_2.svg"
+                        alt="zhe_2"
+                        style={{
+                            height: "0.75em",
+                            verticalAlign: "-0.2em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the 2<sup>nd</sup> hyperbolic partition constant,{" "}
 
                     <img
                         src="/equations/zhe_3.svg"
@@ -66233,7 +66916,7 @@ A<sub>vel</sub>{" "}
                 >
   <span>
   A<sub>force</sub>{" "}
-      = 8.23872349803771... &times; 10<sup>&minus;8</sup> N
+      = 8.23872349899490... &times; 10<sup>&minus;8</sup> N
 </span>
 
                     <span>prediction</span>
@@ -66265,7 +66948,7 @@ A<sub>vel</sub>{" "}
   CODATA 2022
 </a>
 
-                        {", σ = − 4.43"}
+                        {", σ = − 3.70"}
   </span>
                 </div>
 
@@ -66283,7 +66966,7 @@ A<sub>vel</sub>{" "}
       = 8.2387234983(12) &times; 10<sup>&minus;8</sup> N
   </span>
                     <span>
-    CODATA 2018, σ = + 0.22
+    CODATA 2018, σ = + 0.58
   </span>
                 </div>
 
@@ -66391,26 +67074,47 @@ A<sub>vel</sub>{" "}
                     = the Planck mass,{" "}
 
                     <img
-                        src="/equations/c_cfp.svg"
-                        alt="C_CFP"
+                        src="/equations/l_2.svg"
+                        alt="L_2"
                         style={{
-                            height: "0.9em",
+                            height: "0.87em",
+                            verticalAlign: "-0.26em",
+                            display: "inline",
+                        }}
+                    />{" "} = the 2<sup>nd</sup> lemniscate constant,{" "}
+
+                    <img
+                        src="/equations/pi.svg"
+                        alt="pi"
+                        style={{
+                            height: "0.56em",
+                            verticalAlign: "-0.0em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = Archimedes&apos; constant,{" "}
+
+                    <img
+                        src="/equations/catalan_s_constant.svg"
+                        alt="K"
+                        style={{
+                            height: "0.7em",
+                            verticalAlign: "-0.0em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = Catalan&apos;s constant,{" "}
+
+                    <img
+                        src="/equations/zhe_2.svg"
+                        alt="zhe_2"
+                        style={{
+                            height: "0.75em",
                             verticalAlign: "-0.2em",
                             display: "inline",
                         }}
                     />{" "}
-                    = the fixed point of the hyperbolic cotangent,{" "}
-
-                    <img
-                        src="/equations/v_fe.svg"
-                        alt="V_fe"
-                        style={{
-                            height: "0.9em",
-                            verticalAlign: "-0.3em",
-                            display: "inline",
-                        }}
-                    />{" "}
-                    = the figure eight knot hyperbolic volume,{" "}
+                    = the 2<sup>nd</sup> hyperbolic partition constant,{" "}
 
                     <img
                         src="/equations/zhe_3.svg"
@@ -66461,7 +67165,7 @@ A<sub>vel</sub>{" "}
                 >
   <span>
   A<sub>current</sub>{" "}
-      = 6.62361823748092... &times; 10<sup>&minus;3</sup> A
+      = 6.62361823750655... &times; 10<sup>&minus;3</sup> A
 </span>
 
                     <span>prediction</span>
@@ -66493,7 +67197,7 @@ A<sub>vel</sub>{" "}
   CODATA 2022
 </a>
 
-                        {", σ = − 3.79"}
+                        {", σ = − 0.23"}
   </span>
                 </div>
 
@@ -66511,7 +67215,7 @@ A<sub>vel</sub>{" "}
       = 6.623618237510(13) &times; 10<sup>&minus;3</sup> A
   </span>
                     <span>
-    CODATA 2018, σ = − 2.24
+    CODATA 2018, σ = − 0.27
   </span>
                 </div>
 
@@ -66629,16 +67333,7 @@ A<sub>vel</sub>{" "}
                     />{" "}
                     = the Planck mass,{" "}
 
-                    <img
-                        src="/equations/s_symbol.svg"
-                        alt="s"
-                        style={{
-                            height: "0.5em",
-                            verticalAlign: "-0.0em",
-                            display: "inline",
-                        }}
-                    />{" "}
-                    = the arc length of the unit lemniscate,{" "}
+                    <img src="/equations/c_u.svg" alt="C_U" style={{height: "0.95em", verticalAlign: "-0.2em", display: "inline"}}/>{" "} = the ubiquitous constant,{" "}
 
                     <img
                         src="/equations/pi.svg"
@@ -66650,6 +67345,28 @@ A<sub>vel</sub>{" "}
                         }}
                     />{" "}
                     = Archimedes&apos; constant,{" "}
+
+                    <img
+                        src="/equations/catalan_s_constant.svg"
+                        alt="K"
+                        style={{
+                            height: "0.7em",
+                            verticalAlign: "-0.0em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = Catalan&apos;s constant,{" "}
+
+                    <img
+                        src="/equations/zhe_2.svg"
+                        alt="zhe_2"
+                        style={{
+                            height: "0.75em",
+                            verticalAlign: "-0.2em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the 2<sup>nd</sup> hyperbolic partition constant,{" "}
 
                     <img
                         src="/equations/zhe_3.svg"
@@ -66700,7 +67417,7 @@ A<sub>vel</sub>{" "}
                 >
   <span>
   A<sub>ef</sub>{" "}
-      = 5.14220674774742... &times; 10<sup>11</sup> V/m
+      = 5.14220674985055... &times; 10<sup>11</sup> V/m
 </span>
 
                     <span>prediction</span>
@@ -66732,7 +67449,7 @@ A<sub>vel</sub>{" "}
   CODATA 2022
 </a>
 
-                        {", σ = − 4.22"}
+                        {", σ = − 1.59"}
   </span>
                 </div>
 
@@ -66750,7 +67467,7 @@ A<sub>vel</sub>{" "}
       = 5.14220674763(78) &times; 10<sup>11</sup> V/m
   </span>
                     <span>
-    CODATA 2018, σ = + 0.15
+    CODATA 2018, σ = + 2.85
   </span>
                 </div>
 
@@ -66857,6 +67574,8 @@ A<sub>vel</sub>{" "}
                     />{" "}
                     = the Planck mass,{" "}
 
+                    <img src="/equations/c_u.svg" alt="C_U" style={{height: "0.95em", verticalAlign: "-0.2em", display: "inline"}}/>{" "} = the ubiquitous constant,{" "}
+
                     <img
                         src="/equations/catalan_s_constant.svg"
                         alt="K"
@@ -66939,7 +67658,7 @@ A<sub>vel</sub>{" "}
                 >
   <span>
   A<sub>mfd</sub>{" "}
-      = 2.35051756920560... &times; 10<sup>5</sup> T
+      = 2.35051757434031... &times; 10<sup>5</sup> T
 </span>
 
                     <span>prediction</span>
@@ -66971,7 +67690,7 @@ A<sub>vel</sub>{" "}
   CODATA 2022
 </a>
 
-                        {", σ = − 2.14"}
+                        {", σ = + 4.89"}
   </span>
                 </div>
 
@@ -66989,7 +67708,7 @@ A<sub>vel</sub>{" "}
       = 2.35051756758(71) &times; 10<sup>5</sup> T
   </span>
                     <span>
-    CODATA 2018, σ = + 2.29
+    CODATA 2018, σ = + 9.52
   </span>
                 </div>
 
@@ -67097,6 +67816,17 @@ A<sub>vel</sub>{" "}
                     = the electron mass,{" "}
 
                     <img
+                        src="/equations/derangement_symbol.svg"
+                        alt="!n"
+                        style={{
+                            height: "0.75em",
+                            verticalAlign: "-0.0em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the derangement function,{" "}
+
+                    <img
                         src="/equations/pi.svg"
                         alt="pi"
                         style={{
@@ -67167,7 +67897,7 @@ A<sub>vel</sub>{" "}
                 >
   <span>
   A<sub>edm</sub>{" "}
-      = 8.47835361829680... &times; 10<sup>&minus;30</sup> m C
+      = 8.47835361790150... &times; 10<sup>&minus;30</sup> m C
 </span>
 
                     <span>prediction</span>
@@ -67199,7 +67929,7 @@ A<sub>vel</sub>{" "}
   CODATA 2022
 </a>
 
-                        {", σ = − 1.16"}
+                        {", σ = − 1.46"}
   </span>
                 </div>
 
@@ -67217,7 +67947,7 @@ A<sub>vel</sub>{" "}
       = 8.4783536255(13) &times; 10<sup>&minus;30</sup> m C
   </span>
                     <span>
-    CODATA 2018, σ = − 5.54
+    CODATA 2018, σ = − 5.84
   </span>
                 </div>
 
@@ -67325,6 +68055,17 @@ A<sub>vel</sub>{" "}
                     = the electron mass,{" "}
 
                     <img
+                        src="/equations/derangement_symbol.svg"
+                        alt="!n"
+                        style={{
+                            height: "0.75em",
+                            verticalAlign: "-0.0em",
+                            display: "inline",
+                        }}
+                    />{" "}
+                    = the derangement function,{" "}
+
+                    <img
                         src="/equations/pi.svg"
                         alt="pi"
                         style={{
@@ -67395,7 +68136,7 @@ A<sub>vel</sub>{" "}
                 >
   <span>
   A<sub>mag</sub>{" "}
-      = 7.89103657987750... &times; 10<sup>&minus;29</sup> J/T<sup>2</sup>
+      = 7.89103657914168... &times; 10<sup>&minus;29</sup> J/T<sup>2</sup>
 </span>
 
                     <span>prediction</span>
@@ -67427,7 +68168,7 @@ A<sub>vel</sub>{" "}
   CODATA 2022
 </a>
 
-                        {", σ = + 1.10"}
+                        {", σ = − 0.05"}
   </span>
                 </div>
 
@@ -67445,7 +68186,7 @@ A<sub>vel</sub>{" "}
       = 7.8910366008(48) &times; 10<sup>&minus;29</sup> J/T<sup>2</sup>
   </span>
                     <span>
-    CODATA 2018, σ = − 4.36
+    CODATA 2018, σ = − 4.51
   </span>
                 </div>
 
@@ -67792,26 +68533,26 @@ A<sub>vel</sub>{" "}
                     = the electron mass,{" "}
 
                     <img
-                        src="/equations/s_symbol.svg"
-                        alt="s"
+                        src="/equations/catalan_s_constant.svg"
+                        alt="K"
                         style={{
-                            height: "0.5em",
+                            height: "0.7em",
                             verticalAlign: "-0.0em",
                             display: "inline",
                         }}
                     />{" "}
-                    = the arc length of the unit lemniscate,{" "}
+                    = Catalan&apos;s constant,{" "}
 
                     <img
-                        src="/equations/pi.svg"
-                        alt="pi"
+                        src="/equations/zhe_2.svg"
+                        alt="zhe_2"
                         style={{
-                            height: "0.56em",
-                            verticalAlign: "-0.0em",
+                            height: "0.75em",
+                            verticalAlign: "-0.2em",
                             display: "inline",
                         }}
                     />{" "}
-                    = Archimedes&apos; constant,{" "}
+                    = the 2<sup>nd</sup> hyperbolic partition constant,{" "}
 
                     <img
                         src="/equations/zhe_3.svg"
@@ -67862,7 +68603,7 @@ A<sub>vel</sub>{" "}
                 >
   <span>
   A<sub>ep</sub>{" "}
-      = 1.64877727300424... &times; 10<sup>&minus;41</sup> m<sup>2</sup> C<sup>2</sup>/J
+      = 1.64877727442667... &times; 10<sup>&minus;41</sup> m<sup>2</sup> C<sup>2</sup>/J
 </span>
 
                     <span>prediction</span>
@@ -67894,7 +68635,7 @@ A<sub>vel</sub>{" "}
   CODATA 2022
 </a>
 
-                        {", σ = + 1.73"}
+                        {", σ = + 4.52"}
   </span>
                 </div>
 
@@ -67912,7 +68653,7 @@ A<sub>vel</sub>{" "}
       = 1.64877727436(50) &times; 10<sup>&minus;41</sup> m<sup>2</sup> C<sup>2</sup>/J
   </span>
                     <span>
-    CODATA 2018, σ = − 2.71
+    CODATA 2018, σ = + 0.13
   </span>
                 </div>
 
@@ -68031,17 +68772,6 @@ A<sub>vel</sub>{" "}
                     = the electron mass,{" "}
 
                     <img
-                        src="/equations/derangement_symbol.svg"
-                        alt="!n"
-                        style={{
-                            height: "0.75em",
-                            verticalAlign: "-0.0em",
-                            display: "inline",
-                        }}
-                    />{" "}
-                    = the derangement function,{" "}
-
-                    <img
                         src="/equations/pi.svg"
                         alt="pi"
                         style={{
@@ -68112,7 +68842,7 @@ A<sub>vel</sub>{" "}
                 >
   <span>
   A<sub>1<sup>st</sup> hp</sub>{" "}
-      = 3.20636129236964... &times; 10<sup>&minus;53</sup> m<sup>3</sup> C<sup>3</sup>/J<sup>2</sup>
+      = 3.20636130458485... &times; 10<sup>&minus;53</sup> m<sup>3</sup> C<sup>3</sup>/J<sup>2</sup>
 </span>
 
                     <span>prediction</span>
@@ -68144,7 +68874,7 @@ A<sub>vel</sub>{" "}
   CODATA 2022
 </a>
 
-                        {", σ = − 4.82"}
+                        {", σ = + 3.32"}
   </span>
                 </div>
 
@@ -68162,7 +68892,7 @@ A<sub>vel</sub>{" "}
       = 3.2063613061(15) &times; 10<sup>&minus;53</sup> m<sup>3</sup> C<sup>3</sup>/J<sup>2</sup>
   </span>
                     <span>
-    CODATA 2018, σ = − 9.15
+    CODATA 2018, σ = − 1.01
   </span>
                 </div>
 
@@ -68281,15 +69011,15 @@ A<sub>vel</sub>{" "}
                     = the electron mass,{" "}
 
                     <img
-                        src="/equations/pi.svg"
-                        alt="pi"
+                        src="/equations/catalan_s_constant.svg"
+                        alt="K"
                         style={{
-                            height: "0.56em",
+                            height: "0.7em",
                             verticalAlign: "-0.0em",
                             display: "inline",
                         }}
                     />{" "}
-                    = Archimedes&apos; constant,{" "}
+                    = Catalan&apos;s constant,{" "}
 
                     <img
                         src="/equations/zhe_2.svg"
@@ -68351,7 +69081,7 @@ A<sub>vel</sub>{" "}
                 >
   <span>
   A<sub>2<sup>nd</sup> hp</sub>{" "}
-      = 6.23537998272850... &times; 10<sup>&minus;65</sup> m<sup>4</sup> C<sup>4</sup>/J<sup>3</sup>
+      = 6.23537996367612... &times; 10<sup>&minus;65</sup> m<sup>4</sup> C<sup>4</sup>/J<sup>3</sup>
 </span>
 
                     <span>prediction</span>
@@ -68383,7 +69113,7 @@ A<sub>vel</sub>{" "}
   CODATA 2022
 </a>
 
-                        {", σ = + 2.37"}
+                        {", σ = − 2.52"}
   </span>
                 </div>
 
@@ -68401,7 +69131,7 @@ A<sub>vel</sub>{" "}
       = 6.2353799905(38) &times; 10<sup>&minus;65</sup> m<sup>4</sup> C<sup>4</sup>/J<sup>3</sup>
   </span>
                     <span>
-    CODATA 2018, σ = − 2.05
+    CODATA 2018, σ = − 7.06
   </span>
                 </div>
 
