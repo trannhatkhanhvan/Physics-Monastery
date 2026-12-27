@@ -1,0 +1,110 @@
+PASS: Exact rational balance tests.
+
+=== JOINT FINE-STRUCTURE ANALYSIS ===
+Canonical constants: 288
+Physical relations: 283
+balanced: 243
+non-multiplicative: 8
+unbalanced: 32
+
+=== JOINT CLOSURE AND EXPONENT BALANCE ===
+outside-7-digit-scale | {'unbalanced': 16, 'non-multiplicative': 8, 'balanced': 3}
+within-7-digit-scale | {'balanced': 240, 'unbalanced': 16}
+
+=== EXPONENT BALANCE BY PHYSICAL FAMILY ===
+Atomic mass units | {'balanced': 10}
+Atomic physics | {'balanced': 17}
+Atomic units | {'balanced': 16}
+Compton wavelengths | {'balanced': 11}
+Conventional electrical units | {'unbalanced': 6, 'balanced': 1}
+Electromagnetism | {'balanced': 12}
+Energy conversions | {'balanced': 63, 'unbalanced': 1}
+Gravitation | {'unbalanced': 1}
+Gyromagnetic ratios | {'balanced': 10}
+Magnetic anomalies | {'non-multiplicative': 4, 'balanced': 4, 'unbalanced': 2}
+Magnetic moment ratios | {'unbalanced': 10, 'balanced': 37}
+Magnetic moments | {'balanced': 7}
+Magnetic shielding | {'non-multiplicative': 1}
+Mass differences | {'non-multiplicative': 1}
+Mass-energy equivalents | {'balanced': 10, 'unbalanced': 10}
+Molar masses | {'balanced': 13}
+Natural units | {'balanced': 2, 'unbalanced': 1}
+Physical conversions | {'balanced': 9, 'unbalanced': 1}
+Radiation constants | {'balanced': 7}
+Relative atomic masses | {'balanced': 7}
+Silicon crystallography | {'balanced': 2}
+Thermodynamics | {'balanced': 5, 'non-multiplicative': 2}
+
+=== UNBALANCED EXPONENT RELATIONS ===
+032 | μ_de/μ_B ≈ μ_de / (eV*ℏ/(2*m_e)) | exponent residual: -2 | numerical discrepancy: 0.000146748077646858866434584064266
+033 | μ_de/μ_B ≈ μ_de / μ_B | exponent residual: -2 | numerical discrepancy: 0.000146748077646858866434584064266
+034 | μ_de/μ_N ≈ μ_de / (eV*ℏ/(2*m_+)) | exponent residual: -2 | numerical discrepancy: 0.000146748077646858866434584064266
+035 | μ_de/μ_N ≈ μ_de / μ_N | exponent residual: -2 | numerical discrepancy: 0.000146748077646858866434584064266
+048 | μ_he'/μ_B ≈ μ_he' / (eV*ℏ/(2*m_e)) | exponent residual: 1/2 | numerical discrepancy: 0.000167701315298752923651081213255
+049 | μ_he'/μ_B ≈ μ_he' / μ_B | exponent residual: 1/2 | numerical discrepancy: 0.000167701315298752923651081213255
+050 | μ_he'/μ_N ≈ μ_he' / (eV*ℏ/(2*m_+)) | exponent residual: 1/2 | numerical discrepancy: 0.000167701315298752923651081213255
+051 | μ_he'/μ_N ≈ μ_he' / μ_N | exponent residual: 1/2 | numerical discrepancy: 0.000167701315298752923651081213255
+098 | E_e ̇ ≈ E_e/(10^6*eV) | exponent residual: 1/2 | numerical discrepancy: 0.0000000375491858365713290809411499734
+099 | E_μ ̇ ≈ E_μ/(10^6*eV) | exponent residual: 1/2 | numerical discrepancy: 0.0000000375491858365713290809411499734
+100 | E_+ ̇ ≈ E_+/(10^6*eV) | exponent residual: 1/2 | numerical discrepancy: 0.0000000375491858365713290809411499734
+101 | E_n ̇ ≈ E_n/(10^6*eV) | exponent residual: 1/2 | numerical discrepancy: 0.0000000375491858365713290809411499734
+102 | E_∆ ̇ ≈ E_∆/(10^6*eV) | exponent residual: 1/2 | numerical discrepancy: 0.0000000375491858365713290809411499734
+103 | E_τ ̇ ≈ E_τ/(10^6*eV) | exponent residual: 1/2 | numerical discrepancy: 0.0000000375491858365713290809411499734
+104 | E_de ̇ ≈ E_de/(10^6*eV) | exponent residual: 1/2 | numerical discrepancy: 0.0000000375491858365713290809411499734
+105 | E_he ̇ ≈ E_he/(10^6*eV) | exponent residual: 1/2 | numerical discrepancy: 0.0000000375491858365713290809411499734
+106 | E_tri ̇ ≈ E_tri/(10^6*eV) | exponent residual: 1/2 | numerical discrepancy: 0.0000000375491858365713290809411499734
+107 | E_α ̇ ≈ E_α/(10^6*eV) | exponent residual: 1/2 | numerical discrepancy: 0.0000000375491858365713290809411499734
+190 | μ_he/μ_N ≈ μ_he/μ_N | exponent residual: 1/2 | numerical discrepancy: 0.000167701315298752923651081213255
+191 | μ_he/μ_B ≈ μ_he/μ_B | exponent residual: 1/2 | numerical discrepancy: 0.000167701315298752923651081213255
+202 | g_he ≈ 2*μ_he/μ_N | exponent residual: 1/2 | numerical discrepancy: 0.000167701315298752923651081213255
+203 | g_de ≈ μ_de/μ_N | exponent residual: -2 | numerical discrepancy: 0.000146748077646858866434584064266
+223 | G/ℏc ≈ 10^18*G*eV^2/(ℏ*c^5) | exponent residual: -1 | numerical discrepancy: 0.000000075098370263201301172513397383
+224 | ℏc ̇ ≈ 10^9*ℏ*c/eV | exponent residual: 1/2 | numerical discrepancy: 0.0000000375491858365713290809411499734
+242 | N_mom ̇ ≈ E_e/(10^6*eV) | exponent residual: 1/2 | numerical discrepancy: 0.0000000375491858365713290809411499734
+244 | E_A_mass ̇ ≈ A_mass*c^2/(10^6*eV) | exponent residual: 1/2 | numerical discrepancy: 0.0000000375491858365713290809411499734
+253 | A_90 ≈ (483597900000000*25812.807)/(K_J*R_K) | exponent residual: -1/2 | numerical discrepancy: 0.0000000514596635043937574772349759373
+254 | C_90 ≈ (483597900000000*25812.807)/(K_J*R_K) | exponent residual: -1/2 | numerical discrepancy: 0.0000000514596635043937574772349759373
+255 | F_90 ≈ 25812.807/R_K | exponent residual: -1 | numerical discrepancy: 0.000000422074410555590770176456171702
+256 | H_90 ≈ R_K/25812.807 | exponent residual: 1 | numerical discrepancy: 0.000000422074410555590770176456171702
+257 | Ω_90 ≈ R_K/25812.807 | exponent residual: 1 | numerical discrepancy: 0.000000422074410555590770176456171702
+258 | V_90 ≈ 483597900000000/K_J | exponent residual: 1/2 | numerical discrepancy: 0.000000370614766122908167143666518206
+
+=== BALANCED BUT NUMERICALLY DISCREPANT ===
+092 | E_∆ ≈ m_∆*c^2 | 0.00746998382677551582276626391735
+110 | m_∆/A_mass ≈ m_∆/A_mass | 0.00746998382677551582276626391735
+259 | W_90 ≈ (483597900000000^2*25812.807)/(K_J^2*R_K) | 0.000000319155119042129441279145104625
+
+=== SHARED SIGNED RESIDUAL FAMILIES ===
+
+Population: 7 | Signed departure: -0.0001677013153
+  48 | μ_he'/μ_B ≈ μ_he' / (eV*ℏ/(2*m_e)) | exponent residual: 1/2
+  49 | μ_he'/μ_B ≈ μ_he' / μ_B | exponent residual: 1/2
+  50 | μ_he'/μ_N ≈ μ_he' / (eV*ℏ/(2*m_+)) | exponent residual: 1/2
+  51 | μ_he'/μ_N ≈ μ_he' / μ_N | exponent residual: 1/2
+  190 | μ_he/μ_N ≈ μ_he/μ_N | exponent residual: 1/2
+  191 | μ_he/μ_B ≈ μ_he/μ_B | exponent residual: 1/2
+  202 | g_he ≈ 2*μ_he/μ_N | exponent residual: 1/2
+
+Population: 5 | Signed departure: -0.0001467480776
+  32 | μ_de/μ_B ≈ μ_de / (eV*ℏ/(2*m_e)) | exponent residual: -2
+  33 | μ_de/μ_B ≈ μ_de / μ_B | exponent residual: -2
+  34 | μ_de/μ_N ≈ μ_de / (eV*ℏ/(2*m_+)) | exponent residual: -2
+  35 | μ_de/μ_N ≈ μ_de / μ_N | exponent residual: -2
+  203 | g_de ≈ μ_de/μ_N | exponent residual: -2
+
+Population: 2 | Signed departure: -0.007469983827
+  92 | E_∆ ≈ m_∆*c^2 | exponent residual: 0
+  110 | m_∆/A_mass ≈ m_∆/A_mass | exponent residual: 0
+
+Population: 2 | Signed departure: 4.220745887e-7
+  256 | H_90 ≈ R_K/25812.807 | exponent residual: 1
+  257 | Ω_90 ≈ R_K/25812.807 | exponent residual: 1
+
+PASS: Exactly 288 canonical constants.
+PASS: All physical relations retained.
+PASS: Exact rational exponent analysis.
+PASS: Numerical and exponent residuals separated.
+PASS: Approximately seven-digit physical scale retained.
+PASS: No internal corrections used.
+PASS: Source equations unchanged.
+SAVED: /Users/thadroberts/physics-monastery-site/symmetry_engine/latest-fine-structure-balance.json

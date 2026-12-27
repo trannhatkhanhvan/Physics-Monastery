@@ -1,0 +1,35 @@
+
+/* Compact presentation for Statistics only. */
+
+.page h2 {
+  font-size: 17px;
+  font-weight: 500;
+  margin: 12px 0 6px;
+  line-height: 1.3;
+}
+
+.page h3 {
+  font-size: 15px;
+  font-weight: 500;
+  margin: 4px 0 8px;
+  line-height: 1.3;
+}
+
+.page p {
+  font-size: 13px;
+  line-height: 1.4;
+  margin: 6px 0 10px;
+}
+
+/*
+ * Preserve the equation renderer's layout and artwork.
+ * Only the overall mathematical scale is reduced.
+ */
+
+.mathValue {
+  font-size: 16px !important;
+  line-height: 1.25 !important;
+  width: max-content;
+  min-width: max-content;
+  white-space: nowrap;
+}

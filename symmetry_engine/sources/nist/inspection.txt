@@ -1,0 +1,444 @@
+
+======================================================================
+SOURCE: silicon-value
+URL: https://physics.nist.gov/cgi-bin/cuu/Value?mvolsil|search_for=molar
+======================================================================
+FINAL URL: https://physics.nist.gov/cgi-bin/cuu/Value?mvolsil|search_for=molar
+CONTENT TYPE: text/html
+BYTES: 8737
+SAVED: symmetry_engine/sources/nist/silicon-value.html
+TEXT: CODATA Value: molar volume of silicon
+LINK: https://physics.nist.gov/cuu/index.html
+IMAGE: {'src': '/cuu/Images/HEAD-OvalTitle.gif', 'align': 'top', 'border': '0', 'width': '388', 'height': '83', 'naturalsizeflag': '3', 'alt': 'The NIST Reference on Constants, Units and Uncertainty', 'hspace': '15'}
+LINK: https://physics.nist.gov/cuu/Constants/index.html
+IMAGE: {'src': '/cuu/Images/HEAD-FundCon2.gif', 'width': '550', 'height': '30', 'naturalsizeflag': '3', 'alt': 'Fundamental Physical Constants', 'border': '0', 'hspace': '15', 'vspace': '3'}
+TEXT: Constants
+TEXT: Topics:
+LINK: https://physics.nist.gov/cuu/Constants/index.html
+TEXT: Values
+LINK: https://physics.nist.gov/cuu/Constants/energy.html
+TEXT: Energy
+TEXT: Equivalents
+LINK: https://physics.nist.gov/cuu/Constants/Citations/Search.html
+TEXT: Searchable
+TEXT: Bibliography
+LINK: https://physics.nist.gov/cuu/Constants/background.html
+TEXT: Background
+LINK: https://physics.nist.gov/cuu/Constants/bibliography.html
+TEXT: Constants
+TEXT: Bibliography
+LINK: https://physics.nist.gov/cuu/index.html
+TEXT: Constants,
+TEXT: Units &
+TEXT: Uncertainty
+TEXT: home page
+IMAGE: {'src': '/cuu/Images/space.gif', 'alt': '[skip navigation]', 'width': '141', 'height': '1'}
+TEXT: Click symbol for equation
+TEXT: molar volume of silicon
+LINK: https://physics.nist.gov/cgi-bin/cuu/Value?eqmvolsil|search_for=molar
+IMAGE: {'src': '/cuu/Constants/Value/gif/mvolsil.gif', 'alt': ' $V_{\\rm m}$(Si) ', 'border': '0', 'vspace': '4'}
+IMAGE: {'src': '/cuu/Images/space126.gif', 'alt': '', 'width': '20', 'height': '1'}
+TEXT: Numerical value
+TEXT: 1.205 883 199 x 10
+TEXT: -5
+TEXT: m
+TEXT: 3
+TEXT: mol
+TEXT: -1
+IMAGE: {'src': '/cuu/Images/space126.gif', 'alt': '', 'width': '20', 'height': '1'}
+TEXT: Standard uncertainty
+TEXT: 0.000 000 060 x 10
+TEXT: -5
+TEXT: m
+TEXT: 3
+TEXT: mol
+TEXT: -1
+IMAGE: {'src': '/cuu/Images/space126.gif', 'alt': '', 'width': '20', 'height': '1'}
+TEXT: Relative standard uncertainty
+TEXT: 4.9 x 10
+TEXT: -8
+IMAGE: {'src': '/cuu/Images/space126.gif', 'alt': '', 'width': '20', 'height': '3'}
+TEXT: Concise form
+TEXT: 1.205 883 199(60) x 10
+TEXT: -5
+TEXT: m
+TEXT: 3
+TEXT: mol
+TEXT: -1
+IMAGE: {'src': '/cuu/Images/space.gif', 'width': '1', 'height': '20'}
+TEXT: Click
+LINK: https://physics.nist.gov/cgi-bin/cuu/CCValue?mvolsil|ShowFirst=Browse
+TEXT: here
+TEXT: for
+TEXT: correlation coefficient
+TEXT: of this constant with other constants
+LINK: https://physics.nist.gov/cuu/Constants/bibliography.html
+TEXT: Source: 2022 CODATA
+LINK: https://physics.nist.gov/cuu/Constants/bibliography.html
+TEXT: recommended values
+LINK: https://physics.nist.gov/cgi-bin/cuu/Info/Constants/definitions.html
+TEXT: Definition of
+TEXT: uncertainty
+LINK: https://physics.nist.gov/cgi-bin/cuu/CCValue?mvolsil|ShowFirst=Browse
+TEXT: Correlation coefficient with
+TEXT: any other constant
+LINK: https://physics.nist.gov/cgi-bin/cuu/Results?search_for=molar
+IMAGE: {'src': '/cuu/Images/NAV-Return.gif', 'width': '116', 'height': '17', 'naturalsizeflag': '3', 'border': '0'}
+LINK: https://physics.nist.gov/cuu/Constants/index.html
+IMAGE: {'src': '/cuu/Images/NAV-GoSearch.gif', 'alt': 'Go to a new search', 'border': '0', 'hspace': '8', 'width': '150', 'height': '18'}
+TEXT: (function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a68f4e07884aebbe',t:'MTc5NzEwNTUxNg=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a68f4e07884aebbe',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();
+
+======================================================================
+SOURCE: gas-constant-value
+URL: https://physics.nist.gov/cgi-bin/cuu/Value?r|search_for=molar
+======================================================================
+FINAL URL: https://physics.nist.gov/cgi-bin/cuu/Value?r|search_for=molar
+CONTENT TYPE: text/html
+BYTES: 8545
+SAVED: symmetry_engine/sources/nist/gas-constant-value.html
+TEXT: CODATA Value: molar gas constant
+LINK: https://physics.nist.gov/cuu/index.html
+IMAGE: {'src': '/cuu/Images/HEAD-OvalTitle.gif', 'align': 'top', 'border': '0', 'width': '388', 'height': '83', 'naturalsizeflag': '3', 'alt': 'The NIST Reference on Constants, Units and Uncertainty', 'hspace': '15'}
+LINK: https://physics.nist.gov/cuu/Constants/index.html
+IMAGE: {'src': '/cuu/Images/HEAD-FundCon2.gif', 'width': '550', 'height': '30', 'naturalsizeflag': '3', 'alt': 'Fundamental Physical Constants', 'border': '0', 'hspace': '15', 'vspace': '3'}
+TEXT: Constants
+TEXT: Topics:
+LINK: https://physics.nist.gov/cuu/Constants/index.html
+TEXT: Values
+LINK: https://physics.nist.gov/cuu/Constants/energy.html
+TEXT: Energy
+TEXT: Equivalents
+LINK: https://physics.nist.gov/cuu/Constants/Citations/Search.html
+TEXT: Searchable
+TEXT: Bibliography
+LINK: https://physics.nist.gov/cuu/Constants/background.html
+TEXT: Background
+LINK: https://physics.nist.gov/cuu/Constants/bibliography.html
+TEXT: Constants
+TEXT: Bibliography
+LINK: https://physics.nist.gov/cuu/index.html
+TEXT: Constants,
+TEXT: Units &
+TEXT: Uncertainty
+TEXT: home page
+IMAGE: {'src': '/cuu/Images/space.gif', 'alt': '[skip navigation]', 'width': '141', 'height': '1'}
+TEXT: Click symbol for equation
+TEXT: molar gas constant
+LINK: https://physics.nist.gov/cgi-bin/cuu/Value?eqr|search_for=molar
+IMAGE: {'src': '/cuu/Constants/Value/gif/r.gif', 'alt': ' $R$ ', 'border': '0', 'vspace': '4'}
+IMAGE: {'src': '/cuu/Images/space126.gif', 'alt': '', 'width': '20', 'height': '1'}
+TEXT: Numerical value
+TEXT: 8.314 462 618... J mol
+TEXT: -1
+TEXT: K
+TEXT: -1
+IMAGE: {'src': '/cuu/Images/space126.gif', 'alt': '', 'width': '20', 'height': '1'}
+TEXT: Standard uncertainty
+TEXT: (exact)
+IMAGE: {'src': '/cuu/Images/space126.gif', 'alt': '', 'width': '20', 'height': '1'}
+TEXT: Relative standard uncertainty
+TEXT: (exact)
+IMAGE: {'src': '/cuu/Images/space126.gif', 'alt': '', 'width': '20', 'height': '3'}
+TEXT: Concise form
+TEXT: 8.314 462 618... J mol
+TEXT: -1
+TEXT: K
+TEXT: -1
+IMAGE: {'src': '/cuu/Images/space.gif', 'width': '1', 'height': '20'}
+TEXT: Click
+LINK: https://physics.nist.gov/cgi-bin/cuu/CCValue?r|ShowFirst=Browse
+TEXT: here
+TEXT: for
+TEXT: correlation coefficient
+TEXT: of this constant with other constants
+LINK: https://physics.nist.gov/cuu/Constants/bibliography.html
+TEXT: Source: 2022 CODATA
+LINK: https://physics.nist.gov/cuu/Constants/bibliography.html
+TEXT: recommended values
+LINK: https://physics.nist.gov/cgi-bin/cuu/Info/Constants/definitions.html
+TEXT: Definition of
+TEXT: uncertainty
+LINK: https://physics.nist.gov/cgi-bin/cuu/CCValue?r|ShowFirst=Browse
+TEXT: Correlation coefficient with
+TEXT: any other constant
+LINK: https://physics.nist.gov/cgi-bin/cuu/Results?search_for=molar
+IMAGE: {'src': '/cuu/Images/NAV-Return.gif', 'width': '116', 'height': '17', 'naturalsizeflag': '3', 'border': '0'}
+LINK: https://physics.nist.gov/cuu/Constants/index.html
+IMAGE: {'src': '/cuu/Images/NAV-GoSearch.gif', 'alt': 'Go to a new search', 'border': '0', 'hspace': '8', 'width': '150', 'height': '18'}
+TEXT: (function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a68f4e100e5b769c',t:'MTc5NzEwNTUxOA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a68f4e100e5b769c',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();
+
+======================================================================
+SOURCE: silicon-search
+URL: https://physics.nist.gov/cgi-bin/cuu/Results?search_for=silicon
+======================================================================
+FINAL URL: https://physics.nist.gov/cgi-bin/cuu/Results?search_for=silicon
+CONTENT TYPE: text/html
+BYTES: 6307
+SAVED: symmetry_engine/sources/nist/silicon-search.html
+TEXT: CODATA Values of the Fundamental Constants
+TEXT: window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-9SLN1VEEJ2');
+LINK: https://physics.nist.gov/cuu/index.html
+IMAGE: {'src': '/cuu/Images/cuu.gif', 'align': 'top', 'border': '0', 'width': '388', 'height': '80', 'naturalsizeflag': '3', 'alt': 'The NIST Reference on Constants, Units and Uncertainty', 'hspace': '12'}
+LINK: https://physics.nist.gov/cuu/Constants/index.html
+IMAGE: {'src': '/cuu/Images/HEAD-FundCon2.gif', 'width': '550', 'height': '30', 'naturalsizeflag': '3', 'alt': 'Fundamental Physical Constants', 'border': '0', 'hspace': '15', 'vspace': '3'}
+TEXT: Constants
+TEXT: Topics:
+LINK: https://physics.nist.gov/cuu/Constants/index.html
+TEXT: Values
+LINK: https://physics.nist.gov/cuu/Constants/energy.html
+TEXT: Energy
+TEXT: Equivalents
+LINK: https://physics.nist.gov/cuu/Constants/Citations/Search.html
+TEXT: Searchable
+TEXT: Bibliography
+LINK: https://physics.nist.gov/cuu/Constants/background.html
+TEXT: Background
+LINK: https://physics.nist.gov/cuu/Constants/bibliography.html
+TEXT: Constants
+TEXT: Bibliography
+LINK: https://physics.nist.gov/cuu/index.html
+TEXT: Constants,
+TEXT: Units &
+TEXT: Uncertainty
+TEXT: home page
+IMAGE: {'src': '/cuu/Images/space126.gif', 'width': '141', 'height': '1'}
+TEXT: Search results
+TEXT: matching " silicon "...
+LINK: https://physics.nist.gov/cgi-bin/cuu/Value?asil|search_for=silicon
+TEXT: lattice parameter of silicon
+LINK: https://physics.nist.gov/cgi-bin/cuu/Value?mvolsil|search_for=silicon
+TEXT: molar volume of silicon
+LINK: https://physics.nist.gov/cuu/Constants/index.html
+TEXT: Try a new search
+TEXT: If you did not find what you are looking for, perhaps it is not a fundamental physical constant.
+TEXT: (function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a68f4e181f8ee772',t:'MTc5NzEwNTUxOQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a68f4e181f8ee772',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();
+
+======================================================================
+SOURCE: all-constants-search
+URL: https://physics.nist.gov/cgi-bin/cuu/Results?search_for=all
+======================================================================
+FINAL URL: https://physics.nist.gov/cgi-bin/cuu/Results?search_for=all
+CONTENT TYPE: text/html
+BYTES: 6089
+SAVED: symmetry_engine/sources/nist/all-constants-search.html
+TEXT: CODATA Values of the Fundamental Constants
+TEXT: window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-9SLN1VEEJ2');
+LINK: https://physics.nist.gov/cuu/index.html
+IMAGE: {'src': '/cuu/Images/cuu.gif', 'align': 'top', 'border': '0', 'width': '388', 'height': '80', 'naturalsizeflag': '3', 'alt': 'The NIST Reference on Constants, Units and Uncertainty', 'hspace': '12'}
+LINK: https://physics.nist.gov/cuu/Constants/index.html
+IMAGE: {'src': '/cuu/Images/HEAD-FundCon2.gif', 'width': '550', 'height': '30', 'naturalsizeflag': '3', 'alt': 'Fundamental Physical Constants', 'border': '0', 'hspace': '15', 'vspace': '3'}
+TEXT: Constants
+TEXT: Topics:
+LINK: https://physics.nist.gov/cuu/Constants/index.html
+TEXT: Values
+LINK: https://physics.nist.gov/cuu/Constants/energy.html
+TEXT: Energy
+TEXT: Equivalents
+LINK: https://physics.nist.gov/cuu/Constants/Citations/Search.html
+TEXT: Searchable
+TEXT: Bibliography
+LINK: https://physics.nist.gov/cuu/Constants/background.html
+TEXT: Background
+LINK: https://physics.nist.gov/cuu/Constants/bibliography.html
+TEXT: Constants
+TEXT: Bibliography
+LINK: https://physics.nist.gov/cuu/index.html
+TEXT: Constants,
+TEXT: Units &
+TEXT: Uncertainty
+TEXT: home page
+IMAGE: {'src': '/cuu/Images/space126.gif', 'width': '141', 'height': '1'}
+TEXT: Sorry,
+TEXT: we did not find matching fundamental constants
+TEXT: Perhaps what you are looking for is not a fundamental physical constant.
+LINK: https://physics.nist.gov/cuu/Constants/index.html
+TEXT: Try a new search
+TEXT: (function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a68f4e1ffe552e1f',t:'MTc5NzEwNTUyMA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a68f4e1ffe552e1f',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();
+
+======================================================================
+SOURCE: energy-equivalents
+URL: https://physics.nist.gov/cuu/Constants/factorlist.html
+======================================================================
+FINAL URL: https://physics.nist.gov/cuu/Constants/factorlist.html
+CONTENT TYPE: text/html
+BYTES: 11040
+SAVED: symmetry_engine/sources/nist/energy-equivalents.html
+TEXT: CODATA Values of the Fundamental Constants
+TEXT: window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-9SLN1VEEJ2');
+LINK: https://physics.nist.gov/cuu/index.html
+IMAGE: {'src': '/cuu/Images/cuu.gif', 'align': 'top', 'border': '0', 'width': '388', 'height': '80', 'naturalsizeflag': '3', 'alt': 'The NIST Reference on Constants, Units and Uncertainty', 'hspace': '12'}
+LINK: https://physics.nist.gov/cuu/Constants/index.html
+IMAGE: {'src': '/cuu/Images/HEAD-FundCon2.gif', 'width': '550', 'height': '30', 'naturalsizeflag': '3', 'alt': 'Fundamental Physical Constants', 'border': '0', 'hspace': '15', 'vspace': '3'}
+TEXT: Constants
+TEXT: Topics:
+LINK: https://physics.nist.gov/cuu/Constants/index.html
+TEXT: Values
+LINK: https://physics.nist.gov/cuu/Constants/energy.html
+TEXT: Energy
+TEXT: Equivalents
+LINK: https://physics.nist.gov/cuu/Constants/Citations/Search.html
+TEXT: Searchable
+TEXT: Bibliography
+LINK: https://physics.nist.gov/cuu/Constants/background.html
+TEXT: Background
+LINK: https://physics.nist.gov/cuu/Constants/bibliography.html
+TEXT: Constants
+TEXT: Bibliography
+LINK: https://physics.nist.gov/cuu/index.html
+TEXT: Constants,
+TEXT: Units &
+TEXT: Uncertainty
+TEXT: home page
+IMAGE: {'src': '/cuu/Images/space126.gif', 'alt': '', 'width': '141', 'height': '1'}
+TEXT: Constants in the category " Energy equivalents "...
+TEXT: Return to
+LINK: https://physics.nist.gov/cuu/Constants/energy.html
+TEXT: online conversions
+TEXT: .
+LINK: https://physics.nist.gov/cgi-bin/cuu/Value?uev
+TEXT: atomic mass unit-electron volt relationship
+LINK: https://physics.nist.gov/cgi-bin/cuu/Value?uhr
+TEXT: atomic mass unit-hartree relationship
+LINK: https://physics.nist.gov/cgi-bin/cuu/Value?uhz
+TEXT: atomic mass unit-hertz relationship
+LINK: https://physics.nist.gov/cgi-bin/cuu/Value?uminv
+TEXT: atomic mass unit-inverse meter relationship
+LINK: https://physics.nist.gov/cgi-bin/cuu/Value?uj
+TEXT: atomic mass unit-joule relationship
+LINK: https://physics.nist.gov/cgi-bin/cuu/Value?uk
+TEXT: atomic mass unit-kelvin relationship
+LINK: https://physics.nist.gov/cgi-bin/cuu/Value?ukg
+TEXT: atomic mass unit-kilogram relationship
+LINK: https://physics.nist.gov/cgi-bin/cuu/Value?evu
+TEXT: electron volt-atomic mass unit relationship
+LINK: https://physics.nist.gov/cgi-bin/cuu/Value?evhr
+TEXT: electron volt-hartree relationship
+LINK: https://physics.nist.gov/cgi-bin/cuu/Value?evhz
+TEXT: electron volt-hertz relationship
+LINK: https://physics.nist.gov/cgi-bin/cuu/Value?evminv
+TEXT: electron volt-inverse meter relationship
+LINK: https://physics.nist.gov/cgi-bin/cuu/Value?evj
+TEXT: electron volt-joule relationship
+LINK: https://physics.nist.gov/cgi-bin/cuu/Value?evk
+TEXT: electron volt-kelvin relationship
+LINK: https://physics.nist.gov/cgi-bin/cuu/Value?evkg
+TEXT: electron volt-kilogram relationship
+LINK: https://physics.nist.gov/cgi-bin/cuu/Value?hru
+TEXT: hartree-atomic mass unit relationship
+LINK: https://physics.nist.gov/cgi-bin/cuu/Value?hrev
+TEXT: hartree-electron volt relationship
+LINK: https://physics.nist.gov/cgi-bin/cuu/Value?hrhz
+TEXT: hartree-hertz relationship
+LINK: https://physics.nist.gov/cgi-bin/cuu/Value?hrminv
+TEXT: hartree-inverse meter relationship
+LINK: https://physics.nist.gov/cgi-bin/cuu/Value?hrj
+TEXT: hartree-joule relationship
+LINK: https://physics.nist.gov/cgi-bin/cuu/Value?hrk
+TEXT: hartree-kelvin relationship
+LINK: https://physics.nist.gov/cgi-bin/cuu/Value?hrkg
+TEXT: hartree-kilogram relationship
+LINK: https://physics.nist.gov/cgi-bin/cuu/Value?hzu
+TEXT: hertz-atomic mass unit relationship
+LINK: https://physics.nist.gov/cgi-bin/cuu/Value?hzev
+TEXT: hertz-electron volt relationship
+LINK: https://physics.nist.gov/cgi-bin/cuu/Value?hzhr
+TEXT: hertz-hartree relationship
+LINK: https://physics.nist.gov/cgi-bin/cuu/Value?hzminv
+TEXT: hertz-inverse meter relationship
+LINK: https://physics.nist.gov/cgi-bin/cuu/Value?hzj
+TEXT: hertz-joule relationship
+LINK: https://physics.nist.gov/cgi-bin/cuu/Value?hzk
+TEXT: hertz-kelvin relationship
+LINK: https://physics.nist.gov/cgi-bin/cuu/Value?hzkg
+TEXT: hertz-kilogram relationship
+LINK: https://physics.nist.gov/cgi-bin/cuu/Value?alphinv
+TEXT: inverse fine-structure constant
+LINK: https://physics.nist.gov/cgi-bin/cuu/Value?minvu
+TEXT: inverse meter-atomic mass unit relationship
+LINK: https://physics.nist.gov/cgi-bin/cuu/Value?minvev
+TEXT: inverse meter-electron volt relationship
+LINK: https://physics.nist.gov/cgi-bin/cuu/Value?minvhr
+TEXT: inverse meter-hartree relationship
+LINK: https://physics.nist.gov/cgi-bin/cuu/Value?minvhz
+TEXT: inverse meter-hertz relationship
+LINK: https://physics.nist.gov/cgi-bin/cuu/Value?minvj
+TEXT: inverse meter-joule relationship
+LINK: https://physics.nist.gov/cgi-bin/cuu/Value?minvk
+TEXT: inverse meter-kelvin relationship
+LINK: https://physics.nist.gov/cgi-bin/cuu/Value?minvkg
+TEXT: inverse meter-kilogram relationship
+LINK: https://physics.nist.gov/cgi-bin/cuu/Value?ju
+TEXT: joule-atomic mass unit relationship
+LINK: https://physics.nist.gov/cgi-bin/cuu/Value?jev
+TEXT: joule-electron volt relationship
+LINK: https://physics.nist.gov/cgi-bin/cuu/Value?jhr
+TEXT: joule-hartree relationship
+LINK: https://physics.nist.gov/cgi-bin/cuu/Value?jhz
+TEXT: joule-hertz relationship
+LINK: https://physics.nist.gov/cgi-bin/cuu/Value?jminv
+TEXT: joule-inverse meter relationship
+LINK: https://physics.nist.gov/cgi-bin/cuu/Value?jk
+TEXT: joule-kelvin relationship
+LINK: https://physics.nist.gov/cgi-bin/cuu/Value?jkg
+TEXT: joule-kilogram relationship
+LINK: https://physics.nist.gov/cgi-bin/cuu/Value?ku
+TEXT: kelvin-atomic mass unit relationship
+LINK: https://physics.nist.gov/cgi-bin/cuu/Value?kev
+TEXT: kelvin-electron volt relationship
+LINK: https://physics.nist.gov/cgi-bin/cuu/Value?khr
+TEXT: kelvin-hartree relationship
+LINK: https://physics.nist.gov/cgi-bin/cuu/Value?khz
+TEXT: kelvin-hertz relationship
+LINK: https://physics.nist.gov/cgi-bin/cuu/Value?kminv
+TEXT: kelvin-inverse meter relationship
+LINK: https://physics.nist.gov/cgi-bin/cuu/Value?kj
+TEXT: kelvin-joule relationship
+LINK: https://physics.nist.gov/cgi-bin/cuu/Value?kkg
+TEXT: kelvin-kilogram relationship
+LINK: https://physics.nist.gov/cgi-bin/cuu/Value?kgu
+TEXT: kilogram-atomic mass unit relationship
+LINK: https://physics.nist.gov/cgi-bin/cuu/Value?kgev
+TEXT: kilogram-electron volt relationship
+LINK: https://physics.nist.gov/cgi-bin/cuu/Value?kghr
+TEXT: kilogram-hartree relationship
+LINK: https://physics.nist.gov/cgi-bin/cuu/Value?kghz
+TEXT: kilogram-hertz relationship
+LINK: https://physics.nist.gov/cgi-bin/cuu/Value?kgminv
+TEXT: kilogram-inverse meter relationship
+LINK: https://physics.nist.gov/cgi-bin/cuu/Value?kgj
+TEXT: kilogram-joule relationship
+LINK: https://physics.nist.gov/cgi-bin/cuu/Value?kgk
+TEXT: kilogram-kelvin relationship
+LINK: https://physics.nist.gov/cuu/Constants/index.html
+TEXT: New search
+TEXT: (function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a68f4e281c30eb63',t:'MTc5NzEwNTUyMQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a68f4e281c30eb63',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();
+
+======================================================================
+SOURCE: numerical-listing
+URL: https://physics.nist.gov/cuu/Constants/Table/allascii.txt
+======================================================================
+FINAL URL: https://physics.nist.gov/cuu/Constants/Table/allascii.txt
+CONTENT TYPE: text/plain
+BYTES: 40801
+SAVED: symmetry_engine/sources/nist/numerical-listing.txt
+
+             Fundamental Physical Constants --- Complete Listing
+             2022 CODATA adjustment
+
+
+  From:  http://physics.nist.gov/constants
+
+
+
+  Quantity                                                       Value                 Uncertainty           Unit
+-----------------------------------------------------------------------------------------------------------------------------
+alpha particle-electron mass ratio                          7294.299 541 71          0.000 000 17             
+alpha particle mass                                         6.644 657 3450 e-27      0.000 000 0021 e-27      kg
+alpha particle mass energy equivalent                       5.971 920 1997 e-10      0.000 000 0019 e-10      J
+alpha particle mass energy equivalent in MeV                3727.379 4118            0.000 0012               MeV
+
+=== COLLECTION SUMMARY ===
+Sources attempted: 6
+Successful: 6
+Failed: []
+Canonical recipes unchanged.

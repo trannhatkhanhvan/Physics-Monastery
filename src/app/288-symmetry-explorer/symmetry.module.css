@@ -1,0 +1,3204 @@
+.page {
+  max-width: 1800px;
+  margin: 0 auto;
+  padding: 40px 24px 100px;
+  color: #eef3fc;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  align-items: flex-start;
+  margin-bottom: 28px;
+}
+
+.header h1 {
+  font-size: clamp(32px, 4vw, 52px);
+  font-weight: 500;
+  margin: 8px 0 12px;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: .16em;
+  color: #9bb5db;
+  font-size: 12px;
+}
+
+.muted {
+  color: #9bacbf;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.source {
+  color: #a4b4ca;
+  font: 12px/1.8 monospace;
+  overflow-wrap: anywhere;
+  text-align: right;
+}
+
+.panel {
+  margin: 22px 0;
+  padding: 24px;
+  background: rgba(12, 23, 39, .92);
+  border: 1px solid #34445e;
+  border-radius: 14px;
+}
+
+.sectionHeading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.sectionHeading h2 {
+  font-size: 24px;
+  font-weight: 500;
+  margin: 0 0 7px;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.panel button:not(.slot) {
+  padding: 9px 15px;
+  border: 1px solid #6682a9;
+  border-radius: 7px;
+  color: #f1f5fc;
+  background: #223853;
+  cursor: pointer;
+}
+
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin: 14px 0;
+}
+
+.metric {
+  background: rgba(104, 133, 173, .09);
+  border: 1px solid #34465e;
+  border-radius: 9px;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.metric span {
+  color: #9bacc0;
+  font-size: 12px;
+}
+
+.metric strong {
+  font-size: 27px;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}
+
+.matrixScroll {
+  overflow-x: auto;
+  padding-bottom: 12px;
+}
+
+.matrix {
+  min-width: 1100px;
+  display: grid;
+  grid-template-columns: 52px repeat(8, minmax(125px, 1fr));
+  gap: 5px;
+}
+
+.corner, .columnHead {
+  padding: 11px 5px;
+  text-align: center;
+  font-size: 13px;
+  color: #b4c8e2;
+  font-weight: 600;
+}
+
+.columnHead small {
+  display: block;
+  margin-top: 4px;
+  color: #c6d9fa;
+  font-size: 10px;
+  letter-spacing: .12em;
+}
+
+.fixedHead {
+  background: rgba(86, 130, 186, .16);
+  border-radius: 6px;
+}
+
+.matrixRow {
+  display: contents;
+}
+
+.rowNumber {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #8195ac;
+  font-size: 12px;
+}
+
+.slot {
+  min-height: 52px;
+  padding: 7px 9px;
+  color: #e7effd;
+  background: rgba(51, 99, 118, .19);
+  border: 1px solid rgba(88, 145, 159, .3);
+  border-radius: 6px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 3px;
+  min-width: 0;
+}
+
+.slot:hover {
+  border-color: #b1c6e7;
+}
+
+.slot.locked {
+  background: rgba(86, 105, 132, .13);
+  border-color: rgba(114, 135, 166, .28);
+}
+
+.slot.columnThree {
+  background: rgba(77, 119, 186, .25);
+  border-color: rgba(114, 160, 218, .5);
+}
+
+.slot.active {
+  outline: 2px solid #d9e7fa;
+  outline-offset: -2px;
+}
+
+.slotNumber {
+  font: 10px monospace;
+  color: #91a9ca;
+}
+
+.slotName {
+  font-family: Georgia, serif;
+  font-size: 15px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 100%;
+}
+
+.layerGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.layer, .recipeMeta {
+  border: 1px solid #34445e;
+  border-radius: 8px;
+  padding: 14px;
+  min-width: 0;
+}
+
+.layer label {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.layer label span {
+  color: #9caec7;
+  font-size: 12px;
+  margin-left: auto;
+}
+
+.layer pre, .recipeMeta pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font: 12px/1.6 monospace;
+  color: #b6c9e2;
+  margin: 13px 0 0;
+}
+
+.recipeMeta {
+  margin-top: 12px;
+}
+
+.patternList {
+  display: grid;
+  gap: 9px;
+  margin-top: 20px;
+}
+
+.pattern {
+  padding: 14px;
+  border: 1px solid #34445e;
+  border-radius: 8px;
+  display: grid;
+  gap: 8px;
+}
+
+.pattern code {
+  color: #c3d8ef;
+  overflow-wrap: anywhere;
+  font-size: 12px;
+}
+
+.pattern small {
+  color: #92a8c5;
+  line-height: 1.5;
+}
+
+@media (max-width: 800px) {
+  .page { padding: 22px 12px 70px; }
+  .header { flex-direction: column; }
+  .source { text-align: left; }
+  .metrics { grid-template-columns: repeat(2, 1fr); }
+  .layerGrid { grid-template-columns: 1fr; }
+  .panel { padding: 15px; }
+}
+
+/* BEGIN CLOSED-FORM MATCHED STYLING */
+
+/* Match the Closed-Form Explorer's mathematical typography. */
+.page {
+  max-width: 1800px;
+  margin: 0 auto;
+  padding: 20px 18px 80px;
+  color: #eaf0f9;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 16px;
+}
+
+.page button,
+.page input,
+.page textarea {
+  font-family: inherit;
+}
+
+.header {
+  gap: 20px;
+  margin-bottom: 16px;
+}
+
+.header h1 {
+  font-size: clamp(30px, 3vw, 42px);
+  font-weight: 400;
+  margin: 5px 0 8px;
+  letter-spacing: 0;
+}
+
+.eyebrow {
+  color: #a8bbd2;
+  font-size: 12px;
+  letter-spacing: 0.09em;
+}
+
+.muted {
+  color: #b1c0d2;
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+.source {
+  color: #9aacc1;
+  font-size: 11px;
+}
+
+/* Match the translucent explorer panels. */
+.panel {
+  margin: 12px 0;
+  padding: 14px;
+  background: rgba(17, 25, 38, 0.80);
+  border: 1px solid #334156;
+  border-radius: 12px;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,0.025);
+}
+
+.sectionHeading {
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.sectionHeading h2 {
+  margin: 0 0 5px;
+  font-size: 22px;
+  font-weight: 400;
+}
+
+.actions {
+  gap: 8px;
+}
+
+/* Smoked-glass buttons from the Closed-Form Explorer. */
+.panel button:not(.slot) {
+  box-sizing: border-box;
+  padding: 8px 13px;
+  min-height: 38px;
+  color: #f0f4fb;
+  background: #0d1420;
+  border: 1px solid #465a70;
+  border-radius: 7px;
+  font-size: 15px;
+  font-weight: 400;
+  cursor: pointer;
+  transition:
+    border-color 150ms ease,
+    background 150ms ease,
+    box-shadow 150ms ease;
+}
+
+.panel button:not(.slot):hover {
+  border-color: #849bb5;
+  background: #142237;
+}
+
+.page button:focus-visible {
+  outline: 2px solid #80b7ff;
+  outline-offset: 2px;
+}
+
+/* Compact dashboard measurements. */
+.metrics {
+  gap: 9px;
+  margin: 9px 0;
+}
+
+.metric {
+  padding: 12px 14px;
+  gap: 5px;
+  border-radius: 8px;
+  background: rgba(17, 25, 38, 0.75);
+  border: 1px solid #334156;
+}
+
+.metric span {
+  color: #aebfd2;
+  font-size: 13px;
+}
+
+.metric strong {
+  color: #f0f4fb;
+  font-size: 25px;
+  font-weight: 400;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Preserve all eight columns while reducing visual bulk. */
+.matrixScroll {
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scrollbar-width: thin;
+  padding-bottom: 8px;
+}
+
+.matrix {
+  min-width: 1080px;
+  grid-template-columns:
+    42px repeat(8, minmax(125px, 1fr));
+  gap: 4px;
+}
+
+.corner,
+.columnHead {
+  padding: 9px 4px;
+  color: #c1cee1;
+  font-size: 15px;
+  font-weight: 400;
+}
+
+.columnHead small {
+  color: #aec9e7;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 10px;
+  letter-spacing: 0.09em;
+}
+
+.fixedHead {
+  background: rgba(109, 139, 172, 0.10);
+  border: 1px solid rgba(131, 156, 183, 0.28);
+  border-radius: 6px;
+}
+
+.rowNumber {
+  color: #9aacc1;
+  font-size: 13px;
+}
+
+/* Unselected slots match the dark explorer button surfaces. */
+.slot {
+  box-sizing: border-box;
+  position: relative;
+  min-height: 70px;
+  padding: 22px 8px 10px;
+  gap: 0;
+  color: #eaf0f9;
+  background: rgba(13, 20, 32, 0.78);
+  border: 1px solid #405168;
+  border-radius: 6px;
+  text-align: center;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition:
+    border-color 150ms ease,
+    background 150ms ease,
+    box-shadow 150ms ease;
+}
+
+.slot:hover {
+  background: rgba(31, 47, 67, 0.90);
+  border-color: #849bb5;
+}
+
+/* Locked status is neutral, not the selected state. */
+.slot.locked {
+  background: rgba(25, 32, 44, 0.72);
+  border-color: rgba(96, 113, 135, 0.43);
+}
+
+/* Fixed column: subtle, persistent visual distinction. */
+.slot.columnThree {
+  background: rgba(42, 57, 77, 0.72);
+  border-color: rgba(117, 145, 177, 0.56);
+}
+
+.slot.columnThree:hover {
+  border-color: #a2bedc;
+}
+
+/* Selected equations use the existing glass highlight. */
+.slot.active,
+.slot.active.locked,
+.slot.active.columnThree {
+  background:
+    linear-gradient(
+      155deg,
+      rgba(205,225,246,0.25) 0%,
+      rgba(91,115,145,0.13) 42%,
+      rgba(12,19,30,0.92) 100%
+    );
+  border: 1px solid #a6c8ed;
+  outline: none;
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,0.22),
+    inset 0 -1px 0 rgba(120,155,190,0.12),
+    0 0 7px rgba(155,195,235,0.12);
+  color: #ffffff;
+}
+
+.slot.active:hover {
+  border-color: #c1daf3;
+}
+
+.slotNumber {
+  position: absolute;
+  top: 7px;
+  left: 9px;
+  color: #98aac2;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 11px;
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+}
+
+.slotName {
+  color: inherit;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 1.1;
+  width: 100%;
+  min-height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  white-space: normal;
+  overflow: visible;
+  text-overflow: clip;
+  padding: 0 2px;
+}
+
+.symbolText {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  max-width: 100%;
+}
+
+.symbolExpr {
+  display: inline-flex;
+  align-items: flex-start;
+  justify-content: center;
+  line-height: 1;
+}
+
+.symbolBase {
+  display: inline-block;
+  line-height: 1;
+}
+
+.symbolSub {
+  display: inline-flex;
+  align-items: flex-end;
+  gap: 0.08em;
+  margin-left: 0.05em;
+  font-size: 0.66em;
+  line-height: 1;
+  position: relative;
+  top: 0.68em;
+}
+
+.symbolSubChunk {
+  display: inline-flex;
+  align-items: flex-end;
+  line-height: 1;
+}
+
+.symbolSup {
+  margin-left: 0.03em;
+  font-size: 0.68em;
+  line-height: 1;
+}
+
+.inlinePrime {
+  margin-left: 0.02em;
+  font-size: 0.72em;
+  line-height: 1;
+}
+
+.symbolSlash {
+  display: inline-block;
+  padding: 0 0.16em;
+  line-height: 1;
+  opacity: 0.92;
+}
+
+/* Slot detail panels. */
+
+
+.layerGrid {
+  gap: 10px;
+}
+
+.layer,
+.recipeMeta {
+  padding: 12px;
+  border: 1px solid #405168;
+  border-radius: 8px;
+  background: rgba(13, 20, 32, 0.5);
+}
+
+.layer label {
+  color: #eaf0f9;
+  font-size: 16px;
+}
+
+.layer label strong {
+  font-weight: 400;
+}
+
+.layer label span {
+  color: #9fb2cc;
+  font-size: 12px;
+}
+
+.layer input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  accent-color: #1684f9;
+  cursor: pointer;
+}
+
+.layer input[type="checkbox"]:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+.layer pre,
+.recipeMeta pre {
+  color: #c3d8ef;
+  font-size: 12px;
+  line-height: 1.5;
+  margin-top: 10px;
+}
+
+/* Repeated patterns remain distinct but understated. */
+.patternList {
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.pattern {
+  padding: 12px;
+  background: rgba(13, 20, 32, 0.4);
+  border: 1px solid #405168;
+  border-radius: 7px;
+  gap: 6px;
+}
+
+.pattern strong {
+  color: #f0f4fb;
+  font-weight: 400;
+  font-size: 16px;
+}
+
+.pattern code {
+  color: #bfd5ec;
+}
+
+.pattern small {
+  color: #a2b5cf;
+}
+
+/* Responsive refinements. */
+@media (max-width: 800px) {
+  .page {
+    padding: 16px 10px 60px;
+  }
+
+  .header {
+    flex-direction: column;
+  }
+
+  .source {
+    text-align: left;
+  }
+
+  .metrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .layerGrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .panel {
+    padding: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .metrics {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .sectionHeading h2 {
+    font-size: 20px;
+  }
+}
+
+/* END CLOSED-FORM MATCHED STYLING */
+
+/* BEGIN 288 SITE INTEGRATION */
+
+/* Use the full content width provided by LayoutWrapper. */
+.page {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: none;
+  min-width: 0;
+  margin: 0;
+  padding: 0 0 70px;
+  color: #eff4fb;
+  background: transparent;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+/* Preserve the site's background through glass panels. */
+.panel {
+  box-sizing: border-box;
+  min-width: 0;
+  background: rgba(17, 25, 38, 0.80);
+  border: 1px solid #334156;
+  border-radius: 12px;
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,0.035);
+}
+
+.metric {
+  min-width: 0;
+  background: rgba(17, 25, 38, 0.80);
+  border: 1px solid #334156;
+}
+
+/* The matrix uses available width, not a fixed 1080px. */
+.matrixScroll {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  overflow-x: auto;
+  scrollbar-width: thin;
+}
+
+.matrix {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  grid-template-columns:
+    32px repeat(8, minmax(0, 1fr));
+  column-gap: 4px;
+  row-gap: 4px;
+}
+
+/* Compact cells without altering their click targets. */
+.slot {
+  width: 100%;
+  min-width: 0;
+  min-height: 43px;
+  padding: 5px 6px;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.slotNumber {
+  font-size: 10px;
+  line-height: 1.1;
+}
+
+.slotName {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  font-size: clamp(11px, 0.9vw, 15px);
+  line-height: 1.2;
+}
+
+.columnHead {
+  min-width: 0;
+  padding: 8px 2px;
+  font-size: clamp(11px, 0.9vw, 15px);
+  white-space: nowrap;
+}
+
+.rowNumber {
+  font-size: 12px;
+}
+
+.fixedHead {
+  background: rgba(75, 100, 132, 0.13);
+  border-color: rgba(130, 155, 185, 0.34);
+}
+
+/* Only the actual selected slot gets a glass highlight. */
+.slot.active,
+.slot.active.locked,
+.slot.active.columnThree {
+  background: linear-gradient(
+    155deg,
+    rgba(205,225,246,0.25) 0%,
+    rgba(91,115,145,0.13) 42%,
+    rgba(12,19,30,0.92) 100%
+  );
+  border-color: #a6c8ed;
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,0.22),
+    inset 0 -1px 0 rgba(120,155,190,0.12),
+    0 0 7px rgba(155,195,235,0.12);
+}
+
+/* At narrower widths, scroll rather than crush labels. */
+@media (max-width: 1050px) {
+  .matrix {
+    min-width: 960px;
+  }
+
+  .slotName {
+    font-size: 13px;
+  }
+
+  .columnHead {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 800px) {
+  .page {
+    padding: 0 0 50px;
+  }
+}
+
+/* END 288 SITE INTEGRATION */
+
+
+/* BEGIN RECIPE SIDE LOCK POPUP V3 */
+
+.recipeBackdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  padding: 18px;
+  background: rgba(0, 0, 0, 0.75);
+}
+
+.recipeDialog {
+  box-sizing: border-box;
+  width: min(1100px, 100%);
+  max-height: calc(100dvh - 36px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  padding: 22px;
+  color: #eff4fb;
+  background: rgba(17, 25, 38, 0.98);
+  border: 1px solid #607c9a;
+  border-radius: 12px;
+  box-shadow: 0 25px 80px rgba(0,0,0,0.75);
+  font-family: 'Times New Roman', Times, serif;
+}
+
+.recipeDialogHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.recipeDialogHeader small {
+  color: #9fbbe0;
+  letter-spacing: 0.05em;
+}
+
+.recipeDialogHeader h2 {
+  margin: 8px 0;
+  font-size: 27px;
+  font-weight: normal;
+}
+
+.recipeDialogHeader p {
+  margin: 0;
+  color: #b6cbe4;
+}
+
+.recipeDialog button {
+  padding: 8px 13px;
+  background: #0d1420;
+  color: #f0f4fb;
+  border: 1px solid #465a70;
+  border-radius: 7px;
+  font: inherit;
+  cursor: pointer;
+}
+
+.recipeDialog button:hover {
+  border-color: #a6c8ed;
+}
+
+.recipeSides {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.recipeSide,
+.recipeDetails {
+  min-width: 0;
+  padding: 15px;
+  background: rgba(13,20,32,0.67);
+  border: 1px solid #405168;
+  border-radius: 8px;
+}
+
+.recipeSideHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.recipeSideHeader h3,
+.recipeDetails h3 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: normal;
+}
+
+.recipeDialog button.sideLocked {
+  border-color: #a6c8ed;
+  background: linear-gradient(
+    155deg,
+    rgba(205,225,246,0.25),
+    rgba(91,115,145,0.13) 42%,
+    rgba(12,19,30,0.92)
+  );
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,0.22),
+    0 0 7px rgba(155,195,235,0.12);
+}
+
+.recipeField {
+  margin-top: 18px;
+}
+
+.recipeField h4 {
+  margin: 0 0 7px;
+  color: #adc7e5;
+  font-size: 15px;
+  font-weight: normal;
+}
+
+.recipeField pre,
+.recipeDetails pre {
+  padding: 12px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font: 12px/1.55 monospace;
+  color: #d1e0f2;
+  background: rgba(0,0,0,0.25);
+  border: 1px solid #34465d;
+  border-radius: 6px;
+}
+
+.recipeBoundary {
+  color: #9fb6d2;
+  font-size: 13px;
+}
+
+.recipeDetails {
+  margin-top: 12px;
+}
+
+.recipeDetails p {
+  margin: 10px 0;
+}
+
+.recipeDetails summary {
+  margin-top: 15px;
+  cursor: pointer;
+  color: #b8d3f1;
+}
+
+@media (max-width: 760px) {
+  .recipeBackdrop {
+    padding: 6px;
+  }
+
+  .recipeDialog {
+    max-height: calc(100dvh - 12px);
+    padding: 12px;
+  }
+
+  .recipeSides {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* END RECIPE SIDE LOCK POPUP V3 */
+
+
+/* BEGIN GRAPHS MATCHED SIDE PADLOCK */
+
+.recipeDialog button.padlockButton {
+  box-sizing: border-box;
+  flex: 0 0 35px;
+  width: 35px;
+  min-width: 35px;
+  height: 35px;
+  min-height: 35px;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #eff4fb;
+  background: #0d1420;
+  border: 1px solid #465a70;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.recipeDialog button.padlockButton[aria-pressed="true"] {
+  background: linear-gradient(
+    155deg,
+    rgba(205,225,246,0.25) 0%,
+    rgba(91,115,145,0.13) 42%,
+    rgba(12,19,30,0.92) 100%
+  );
+  border-color: #a6c8ed;
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,0.22),
+    inset 0 -1px 0 rgba(120,155,190,0.12),
+    0 0 7px rgba(155,195,235,0.12);
+  color: #ffffff;
+}
+
+.recipeDialog button.padlockButton:hover {
+  border-color: #849bb5;
+}
+
+.recipeDialog button.padlockButton:focus-visible {
+  outline: 2px solid #80b7ff;
+  outline-offset: 2px;
+}
+
+.recipeDialog button.padlockButton svg {
+  display: block;
+  flex: 0 0 auto;
+}
+
+/* END GRAPHS MATCHED SIDE PADLOCK */
+
+
+/* BEGIN MATHEMATICAL RECIPE READOUTS */
+
+.mathReadout {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 94px;
+  padding: 20px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow-x: auto;
+  background: rgba(5, 11, 20, 0.66);
+  border: 1px solid #34465d;
+  border-radius: 6px;
+  color: #eff4fb;
+  scrollbar-width: thin;
+}
+
+.mathReadout math {
+  display: block;
+  max-width: 100%;
+  font-size: clamp(18px, 1.7vw, 24px);
+  color: inherit;
+  white-space: nowrap;
+}
+
+.mathReadout math mi,
+.mathReadout math mn,
+.mathReadout math mo {
+  color: inherit;
+}
+
+@media (max-width: 760px) {
+  .mathReadout {
+    min-height: 72px;
+    padding: 14px 10px;
+    justify-content: flex-start;
+  }
+
+  .mathReadout math {
+    font-size: 19px;
+  }
+}
+
+/* END MATHEMATICAL RECIPE READOUTS */
+
+
+/* BEGIN HORIZONTAL RECIPE COMPONENTS */
+
+.recipeSides {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+}
+
+.recipeSide {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  align-content: start;
+}
+
+.recipeSideHeader {
+  grid-column: 1 / -1;
+}
+
+.recipeField {
+  min-width: 0;
+  margin-top: 0;
+}
+
+.recipeField h4 {
+  min-height: 22px;
+  margin-bottom: 8px;
+}
+
+.recipeField .mathReadout {
+  min-height: 116px;
+  height: 100%;
+  padding: 12px 8px;
+}
+
+.recipeField .mathReadout math {
+  font-size: clamp(15px, 1.3vw, 21px);
+}
+
+.recipeBoundary {
+  grid-column: 1 / -1;
+  margin: 0;
+}
+
+@media (max-width: 900px) {
+  .recipeSides {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 520px) {
+  .recipeSide {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* END HORIZONTAL RECIPE COMPONENTS */
+
+
+/* BEGIN RECIPE ROOT SVG TYPOGRAPHY */
+
+.recipeRootSvg {
+  display: inline-block;
+  width: auto;
+  height: 1.25em;
+  max-width: none;
+  object-fit: contain;
+  vertical-align: -0.22em;
+  filter: brightness(0) invert(1);
+}
+
+.mathReadout mtext {
+  white-space: nowrap;
+}
+
+.mathReadout msup .recipeRootSvg {
+  height: 1.15em;
+}
+
+@media (max-width: 760px) {
+  .recipeRootSvg {
+    height: 1.15em;
+  }
+}
+
+/* END RECIPE ROOT SVG TYPOGRAPHY */
+
+
+/* BEGIN RECIPE HTML MATH AND FOUR-COLUMN FIX */
+
+/* Two side panels, each containing two horizontal fields. */
+.recipeDialog .recipeSides {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  align-items: start;
+}
+
+.recipeDialog .recipeSide {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-rows: auto auto auto;
+  gap: 12px;
+  align-content: start;
+  align-items: start;
+  min-width: 0;
+}
+
+.recipeDialog .recipeSideHeader {
+  grid-column: 1 / -1;
+  margin-bottom: 0;
+}
+
+.recipeDialog .recipeField {
+  min-width: 0;
+  margin: 0;
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+}
+
+.recipeDialog .recipeField h4 {
+  margin: 0 0 8px;
+  min-height: 22px;
+  font-size: 14px;
+}
+
+.recipeDialog .recipeField .mathReadout {
+  box-sizing: border-box;
+  width: 100%;
+  height: auto;
+  min-height: 108px;
+  padding: 12px 8px;
+  flex: 1 1 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
+/* Proper HTML mathematical notation and original SVG roots. */
+.recipeMathExpression {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: max-content;
+  gap: 0;
+  white-space: nowrap;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 23px;
+  line-height: 1.4;
+  color: #eff4fb;
+}
+
+.recipeMathGroup,
+.recipeProduct,
+.recipeGrouping,
+.recipeFunction,
+.recipePower {
+  display: inline-flex;
+  align-items: center;
+  vertical-align: middle;
+}
+
+.recipeProduct {
+  gap: 0.18em;
+}
+
+.recipeOperator {
+  padding: 0 0.18em;
+}
+
+.recipeFraction {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: center;
+  text-align: center;
+  vertical-align: middle;
+  line-height: 1.1;
+  padding: 0 0.1em;
+}
+
+.recipeNumerator,
+.recipeDenominator {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 100%;
+  padding: 0.12em 0.16em;
+}
+
+.recipeNumerator {
+  border-bottom: 1.4px solid currentColor;
+}
+
+.recipePower {
+  gap: 0;
+  align-items: flex-start;
+}
+
+.recipePowerBase {
+  display: inline-flex;
+  align-items: center;
+}
+
+.recipePower sup {
+  font-size: 0.68em;
+  line-height: 1;
+  margin-left: 0.06em;
+}
+
+.recipeSymbol sub {
+  font-size: 0.65em;
+  line-height: 0;
+  vertical-align: -0.3em;
+}
+
+.recipeFunctionName {
+  font-style: normal;
+}
+
+.recipeSquareRoot {
+  display: inline-flex;
+  align-items: stretch;
+  vertical-align: middle;
+}
+
+.recipeRadical {
+  font-size: 1.25em;
+  line-height: 1;
+  align-self: flex-end;
+}
+
+.recipeRadicand {
+  display: inline-flex;
+  align-items: center;
+  border-top: 1.5px solid currentColor;
+  padding: 0.05em 0.12em;
+}
+
+/* SVGs are now actual HTML images, not children of MathML. */
+.recipeMathExpression .recipeRootImage {
+  display: inline-block;
+  width: auto;
+  height: 1.15em;
+  max-width: none;
+  object-fit: contain;
+  vertical-align: middle;
+  filter: brightness(0) invert(1);
+  flex: 0 0 auto;
+}
+
+.recipeRawFallback {
+  font-size: 0.65em;
+  overflow-wrap: anywhere;
+}
+
+.recipeDialog .recipeBoundary {
+  grid-column: 1 / -1;
+  margin: 0;
+  font-size: 12px;
+}
+
+/* Keep four components across until the screen is truly narrow. */
+@media (max-width: 650px) {
+  .recipeDialog .recipeSides {
+    grid-template-columns: 1fr;
+  }
+
+  .recipeMathExpression {
+    font-size: 21px;
+  }
+}
+
+@media (max-width: 420px) {
+  .recipeDialog .recipeSide {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* END RECIPE HTML MATH AND FOUR-COLUMN FIX */
+
+
+/* BEGIN UNIFIED RECIPE TYPOGRAPHY */
+
+/* One common mathematical scale for every component. */
+.recipeDialog .recipeMathExpression {
+  font-family: "Times New Roman", "Cambria Math", serif;
+  font-size: 22px;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 1.25;
+  letter-spacing: 0;
+  white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: max-content;
+  max-width: none;
+  flex: 0 0 auto;
+}
+
+/* Equal-size mathematical readout surfaces. */
+.recipeDialog .recipeField {
+  display: flex;
+  flex-direction: column;
+  align-self: stretch;
+  min-width: 0;
+  gap: 0;
+}
+
+.recipeDialog .recipeField h4 {
+  min-height: 24px;
+  margin: 0 0 8px;
+  font-size: 14px;
+  line-height: 1.3;
+  font-weight: 400;
+  color: #b5cbe4;
+}
+
+.recipeDialog .recipeField .mathReadout {
+  box-sizing: border-box;
+  height: 104px;
+  min-height: 104px;
+  max-height: 104px;
+  padding: 12px;
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow-x: auto;
+  overflow-y: hidden;
+  background: rgba(5, 11, 20, 0.63);
+  border: 1px solid #3b4e66;
+  border-radius: 7px;
+}
+
+/* Symbols remain in one typographic line. */
+.recipeDialog .recipeSymbol {
+  display: inline-block;
+  position: relative;
+  line-height: 1;
+  white-space: nowrap;
+  vertical-align: baseline;
+  font-style: italic;
+}
+
+.recipeDialog .recipeNumber {
+  display: inline-block;
+  line-height: 1;
+  font-style: normal;
+  font-variant-numeric: lining-nums;
+}
+
+/* Controlled subscripts, independent of flex alignment. */
+.recipeDialog .recipeSymbol sub {
+  display: inline;
+  position: relative;
+  top: 0.32em;
+  font-size: 0.61em;
+  line-height: 0;
+  vertical-align: baseline;
+  margin-left: 0.025em;
+  font-style: italic;
+}
+
+/* Use a consistent baseline throughout each product. */
+.recipeDialog .recipeProduct,
+.recipeDialog .recipeMathGroup,
+.recipeDialog .recipeGrouping,
+.recipeDialog .recipeFunction {
+  display: inline-flex;
+  align-items: baseline;
+  justify-content: center;
+  line-height: 1.2;
+}
+
+.recipeDialog .recipeProduct {
+  gap: 0.16em;
+}
+
+.recipeDialog .recipeOperator {
+  display: inline-block;
+  font-style: normal;
+  padding: 0 0.12em;
+}
+
+/* Consistent fractions with balanced numerator and denominator. */
+.recipeDialog .recipeFraction {
+  display: inline-grid;
+  grid-template-columns: minmax(max-content, 1fr);
+  grid-template-rows: auto auto;
+  align-items: center;
+  justify-items: center;
+  justify-content: center;
+  justify-self: center;
+  align-self: center;
+  width: max-content;
+  line-height: 1.1;
+  padding: 0 0.025em;
+  vertical-align: middle;
+  flex: 0 0 auto;
+}
+
+.recipeDialog .recipeNumerator,
+.recipeDialog .recipeDenominator {
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+  justify-self: center;
+  align-items: baseline;
+  width: 100%;
+  min-width: 0;
+  padding: 0.13em 0.05em;
+  white-space: nowrap;
+}
+
+.recipeDialog .recipeNumerator {
+  border-bottom: 1px solid currentColor;
+  padding-bottom: 0.19em;
+}
+
+.recipeDialog .recipeDenominator {
+  padding-top: 0.18em;
+}
+
+/* Powers use the same proportion as subscripts. */
+.recipeDialog .recipePower {
+  display: inline-flex;
+  align-items: flex-start;
+  line-height: 1;
+}
+
+.recipeDialog .recipePowerBase {
+  display: inline-flex;
+  align-items: baseline;
+}
+
+.recipeDialog .recipePower sup {
+  display: inline-block;
+  position: relative;
+  top: -0.05em;
+  font-size: 0.63em;
+  line-height: 1;
+  margin-left: 0.025em;
+  vertical-align: baseline;
+}
+
+/* Original SVG roots, scaled to ordinary math-letter height.
+   No stretching, faux bolding, or font substitution. */
+.recipeDialog .recipeRootImage,
+.recipeDialog .recipeMathExpression .recipeRootImage {
+  display: inline-block;
+  width: auto;
+  height: 0.87em;
+  min-height: 0;
+  max-height: none;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  object-fit: contain;
+  vertical-align: baseline;
+  flex: 0 0 auto;
+  filter: brightness(0) invert(1);
+  opacity: 0.90;
+}
+
+/* Named functions are upright, unlike scalar variables. */
+.recipeDialog .recipeFunctionName {
+  font-style: normal;
+  font-weight: 400;
+}
+
+/* Consistent left/right panels. */
+.recipeDialog .recipeSides {
+  align-items: stretch;
+  gap: 12px;
+}
+
+.recipeDialog .recipeSide {
+  align-content: start;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 16px;
+}
+
+.recipeDialog .recipeSideHeader {
+  min-height: 39px;
+  align-items: center;
+}
+
+.recipeDialog .recipeSideHeader h3 {
+  font-size: 21px;
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.recipeDialog .recipeBoundary {
+  margin-top: 0;
+  font-size: 12px;
+  color: #a8bfd9;
+}
+
+/* Keep the popup responsive without changing its desktop layout. */
+@media (max-width: 650px) {
+  .recipeDialog .recipeSides {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 420px) {
+  .recipeDialog .recipeSide {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* END UNIFIED RECIPE TYPOGRAPHY */
+
+
+/* BEGIN COMPLETE EQUATION COMPOSITION */
+
+.compositionPanel {
+  border: 1px solid #405168;
+  border-radius: 9px;
+  padding: 16px;
+  background: rgba(13, 20, 32, 0.67);
+}
+
+.compositionControls {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid #34465d;
+}
+
+.compositionControl {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 20px;
+}
+
+.recipeDialog button.padlockButton {
+  width: 35px;
+  min-width: 35px;
+  height: 35px;
+  min-height: 35px;
+  padding: 0;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  flex: 0 0 35px;
+}
+
+.recipeDialog button.padlockButton[aria-pressed="true"] {
+  background: linear-gradient(
+    155deg,
+    rgba(205,225,246,0.25),
+    rgba(91,115,145,0.13) 42%,
+    rgba(12,19,30,0.92)
+  );
+  border-color: #a6c8ed;
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,0.22),
+    0 0 7px rgba(155,195,235,0.12);
+}
+
+.compositionScroll {
+  box-sizing: border-box;
+  width: 100%;
+  overflow-x: auto;
+  padding: 24px 8px;
+  scrollbar-width: thin;
+}
+
+.composedEquation {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: center;
+  width: max-content;
+  min-width: 100%;
+  gap: 0.35em;
+  color: #eff4fb;
+  font-family: "Times New Roman", "Cambria Math", serif;
+  font-size: 29px;
+  font-weight: 400;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+
+.recipeConstantSymbol {
+  display: inline-flex;
+  align-items: baseline;
+  font-style: italic;
+  flex: 0 0 auto;
+}
+
+.recipeConstantSymbol sub {
+  font-size: 0.58em;
+  vertical-align: -0.32em;
+  line-height: 0;
+}
+
+.compositionEquals {
+  margin: 0 0.12em;
+}
+
+.compositionLeft,
+.compositionRight {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.17em;
+  flex: 0 0 auto;
+}
+
+.compositionLeft {
+  padding-right: 0.25em;
+}
+
+.compositionRight {
+  gap: 0.12em;
+}
+
+.compositionOperator {
+  padding: 0 0.14em;
+}
+
+.compositionParen {
+  font-size: 1.45em;
+  font-weight: 300;
+  line-height: 1;
+}
+
+.inversionBoundarySymbol {
+  display: inline-block;
+  font-family: "Cambria Math", "Times New Roman", serif;
+  font-size: 1.05em;
+  line-height: 1;
+  vertical-align: middle;
+}
+
+.composedEquation .recipeRootImage {
+  display: inline-block;
+  width: auto;
+  height: 0.88em;
+  object-fit: contain;
+  filter: brightness(0) invert(1);
+  vertical-align: middle;
+}
+
+.composedEquation .recipeSymbol sub {
+  position: relative;
+  top: 0.29em;
+  font-size: 0.59em;
+  vertical-align: baseline;
+  line-height: 0;
+}
+
+.compositionLegend {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px 18px;
+  color: #a6bdd8;
+  font-size: 12px;
+  border-top: 1px solid #34465d;
+  padding-top: 12px;
+}
+
+.compositionWarning {
+  color: #e0bf8a;
+  font-size: 13px;
+}
+
+@media (max-width: 650px) {
+  .composedEquation {
+    font-size: 23px;
+    justify-content: flex-start;
+  }
+
+  .compositionControl {
+    font-size: 16px;
+  }
+
+  .compositionPanel {
+    padding: 10px;
+  }
+}
+
+/* END COMPLETE EQUATION COMPOSITION */
+
+
+/* BEGIN SYMMETRY SVG SLOT AND ROOT RULES */
+
+.matrix .slot {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  place-items: center;
+  min-height: 70px;
+  padding: 4px 8px;
+  box-sizing: border-box;
+}
+
+.matrix .slotNumber {
+  position: absolute;
+  top: 7px;
+  left: 9px;
+  z-index: 1;
+  line-height: 1;
+  pointer-events: none;
+}
+
+.matrix .slotName {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  margin: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  text-align: center;
+  line-height: 1;
+}
+
+.matrix .slotName .symbolText {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  max-width: 100%;
+}
+
+.matrix .slotSymbolSvg {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 95%;
+  max-height: 34px;
+  object-fit: contain;
+  filter: brightness(0) invert(1);
+}
+
+.columnRootPanel {
+  margin: 14px 0;
+  padding: 12px 16px;
+  border: 1px solid #405168;
+  border-radius: 8px;
+  background: rgba(13, 20, 32, 0.52);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.columnRootLabel {
+  color: #b8c9dc;
+  font-size: 15px;
+}
+
+.columnRootChoices {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.columnRootChoice {
+  display: inline-flex;
+  align-items: flex-start;
+  padding: 8px 12px;
+  border: 1px solid #405168;
+  border-radius: 6px;
+  color: #eff4fb;
+  background: rgba(5, 11, 20, 0.6);
+}
+
+.columnRootChoice img {
+  display: block;
+  width: auto;
+  height: 26px;
+  filter: brightness(0) invert(1);
+}
+
+.columnRootChoice sup {
+  font-size: 13px;
+  line-height: 1;
+  margin-left: 3px;
+}
+
+/* END SYMMETRY SVG SLOT AND ROOT RULES */
+
+/* BEGIN RESTORED FOUR RECTANGLE POPUP */
+
+/* Two independently lockable sides. */
+.recipeDialog .recipeSides {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  align-items: stretch;
+}
+
+/* Each side has two mathematical rectangles. */
+.recipeDialog .recipeSide {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-rows: auto 1fr;
+  gap: 12px;
+  min-width: 0;
+  padding: 15px;
+  align-content: start;
+  align-items: stretch;
+}
+
+/* Each padlock controls its own entire side. */
+.recipeDialog .recipeSideHeader {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 39px;
+  gap: 12px;
+}
+
+/* Keep every mathematical box independent. */
+.recipeDialog .recipeField {
+  min-width: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-self: stretch;
+}
+
+.recipeDialog .recipeField h4 {
+  min-height: 24px;
+  margin: 0 0 8px;
+  color: #b5cbe4;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+/* The original typeset math and SVG roots are preserved. */
+.recipeDialog .recipeField .mathReadout {
+  box-sizing: border-box;
+  width: 100%;
+  height: 110px;
+  min-height: 110px;
+  max-height: 110px;
+  padding: 12px 8px;
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow-x: auto;
+  overflow-y: hidden;
+  background: rgba(5, 11, 20, 0.66);
+  border: 1px solid #405168;
+  border-radius: 7px;
+  scrollbar-width: thin;
+}
+
+@media (max-width: 650px) {
+  .recipeDialog .recipeSides {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 420px) {
+  .recipeDialog .recipeSide {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto;
+  }
+}
+
+/* END RESTORED FOUR RECTANGLE POPUP */
+
+
+/* BEGIN POSTER MATCHED ROOT TYPOGRAPHY */
+
+/* Shared mathematical scale. */
+.recipeDialog .mathReadout {
+  font-family: "Times New Roman", "Cambria Math", serif;
+  font-size: 26px;
+  line-height: 1.25;
+}
+
+/* Render the zeta function with its Greek glyph. */
+.recipeDialog .recipeFunctionName {
+  font-style: italic;
+}
+
+/* Ordinary named functions remain upright. */
+.recipeDialog .recipeFunctionName {
+  font-weight: 400;
+}
+
+/* Proper radical with a continuous overbar. */
+.recipeDialog .recipeSquareRoot {
+  display: inline-flex;
+  align-items: stretch;
+  vertical-align: middle;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.recipeDialog .recipeRadical {
+  display: inline-block;
+  font-family: "Cambria Math", "Times New Roman", serif;
+  font-size: 1.27em;
+  line-height: 1;
+  align-self: flex-end;
+  margin-right: -0.025em;
+}
+
+.recipeDialog .recipeRadicand {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-top: 1.4px solid currentColor;
+  padding: 0.07em 0.09em 0;
+  line-height: 1.05;
+}
+
+/* A negative multiplicative coefficient is a unary sign. */
+.recipeDialog .recipeUnaryMinus {
+  display: inline-block;
+  line-height: 1;
+  margin-right: -0.07em;
+}
+
+/* Same SVG and exponent geometry everywhere. */
+.recipeDialog .recipeRootPower {
+  display: inline-flex;
+  align-items: flex-start;
+  justify-content: center;
+  white-space: nowrap;
+  line-height: 1;
+  vertical-align: middle;
+}
+
+.recipeDialog .recipeRootPower .recipeRootImage {
+  display: block;
+  width: auto;
+  height: 0.98em;
+  max-width: none;
+  min-height: 0;
+  object-fit: contain;
+  flex: 0 0 auto;
+  filter: brightness(0) invert(1);
+  opacity: 1;
+}
+
+.recipeDialog .recipeRootPower > sup {
+  display: inline-block;
+  position: relative;
+  top: -0.03em;
+  font-size: 0.64em;
+  line-height: 1;
+  margin-left: 0.025em;
+  vertical-align: baseline;
+}
+
+/* Allowed roots use exactly the same glyph and power layout. */
+.recipeDialog .columnRootChoice {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 62px;
+  padding: 8px 16px;
+}
+
+.recipeDialog .columnRootChoice .recipeMathExpression {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Times New Roman", "Cambria Math", serif;
+  font-size: 26px;
+  line-height: 1.25;
+  min-width: 0;
+  width: auto;
+}
+
+.recipeDialog .columnRootChoice .recipeRootPower {
+  font-size: 1em;
+}
+
+/* END POSTER MATCHED ROOT TYPOGRAPHY */
+
+
+/* BEGIN FIRST ISLAND SVG TYPOGRAPHY */
+
+/* Preserve the original standalone symbol artwork. */
+.recipeDialog .islandMathSvg {
+  display: inline-block;
+  width: auto;
+  height: 0.86em;
+  max-width: none;
+  max-height: none;
+  object-fit: contain;
+  vertical-align: middle;
+  flex: 0 0 auto;
+  filter: brightness(0) invert(1);
+}
+
+/* Genuine radical with an overbar spanning the SVG. */
+.recipeDialog .islandSquareRoot {
+  display: inline-flex;
+  align-items: stretch;
+  justify-content: center;
+  vertical-align: middle;
+  white-space: nowrap;
+  line-height: 1;
+}
+
+.recipeDialog .islandRadical {
+  display: inline-flex;
+  align-items: flex-end;
+  font-family: "Cambria Math", "Times New Roman", serif;
+  font-style: normal;
+  font-size: 1.30em;
+  line-height: 0.95;
+  margin-right: -0.035em;
+}
+
+.recipeDialog .islandRadicand {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-top: 1.5px solid currentColor;
+  padding: 0.09em 0.10em 0.03em;
+  white-space: nowrap;
+}
+
+/* First-island constant symbol in popup heading. */
+.recipeDialogHeader .islandConstantHeading {
+  display: flex;
+  align-items: center;
+  min-height: 32px;
+  margin: 8px 0 0;
+}
+
+.recipeDialogHeader .islandConstantHeading .slotSymbolSvg {
+  display: block;
+  width: auto;
+  height: 29px;
+  max-width: 100%;
+  max-height: 29px;
+  object-fit: contain;
+  filter: brightness(0) invert(1);
+}
+
+/* END FIRST ISLAND SVG TYPOGRAPHY */
+
+
+/* BEGIN NATIVE SVG SCALE AND POWERS */
+
+/* Source SVG dimensions determine relative glyph sizes. */
+.recipeDialog .islandMathSvg,
+.recipeDialog .recipeRootImage,
+.recipeDialog .recipeMathExpression .recipeRootImage {
+  display: inline-block;
+  max-width: none;
+  max-height: none;
+  min-width: 0;
+  min-height: 0;
+  flex: 0 0 auto;
+  object-fit: contain;
+  vertical-align: baseline;
+  margin: 0;
+  padding: 0;
+  filter: brightness(0) invert(1);
+  opacity: 1;
+}
+
+/* Match the inline mathematical baseline. */
+.recipeDialog .recipePower,
+.recipeDialog .recipeRootPower {
+  display: inline-flex;
+  align-items: baseline;
+  justify-content: flex-start;
+  position: relative;
+  line-height: 1;
+  vertical-align: baseline;
+  white-space: nowrap;
+}
+
+.recipeDialog .recipePowerBase {
+  display: inline-flex;
+  align-items: baseline;
+  line-height: 1;
+}
+
+/* Superscripts sit above the upper-right of the base,
+   not on the baseline beside it. */
+.recipeDialog .recipePower > sup,
+.recipeDialog .recipeRootPower > sup {
+  display: inline-block;
+  position: relative;
+  top: -0.42em;
+  margin-left: 0.015em;
+  padding: 0;
+  font-size: 0.62em;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1;
+  vertical-align: baseline;
+}
+
+/* Keep exponent numerals compact. */
+.recipeDialog .recipePower > sup .recipeNumber,
+.recipeDialog .recipeRootPower > sup .recipeNumber {
+  font-size: 1em;
+  line-height: 1;
+}
+
+/* Real SVG radical, with connected top bar. */
+.recipeDialog .islandSquareRoot {
+  display: inline-flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  height: auto;
+  white-space: nowrap;
+  line-height: 1;
+  vertical-align: middle;
+}
+
+.recipeDialog .islandRadicalSvg {
+  display: block;
+  width: 0.87em;
+  height: 1.40em;
+  flex: 0 0 auto;
+  overflow: visible;
+}
+
+.recipeDialog .islandRadicand {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  border-top: 1.6px solid currentColor;
+  margin-top: 0.145em;
+  padding: 0.13em 0.07em 0.03em 0;
+  min-height: 0;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+/* The root-action box and allowed-root choices use
+   the same mathematical font scale. */
+.recipeDialog .recipeField .mathReadout,
+.recipeDialog .columnRootChoice .recipeMathExpression {
+  font-size: 26px;
+}
+
+.recipeDialog .columnRootChoice .recipeRootPower,
+.recipeDialog .mathReadout .recipeRootPower {
+  font-size: 1em;
+}
+
+/* END NATIVE SVG SCALE AND POWERS */
+
+
+
+
+/* BEGIN BAKED SUPERSCRIPT AND ISLAND MINUS ALIGNMENT */
+
+/* Permanent superscript rise: 17 px. */
+.recipeDialog .recipePower > sup,
+.recipeDialog .recipeRootPower > sup {
+  position: relative;
+  top: 0;
+  transform: translateY(-17px);
+  align-self: baseline;
+  flex: 0 0 auto;
+  margin-left: 0.025em;
+  padding: 0;
+  font-size: 0.62em;
+  line-height: 1;
+  vertical-align: baseline;
+}
+
+.recipeDialog .recipePower > sup .recipeNumber,
+.recipeDialog .recipeRootPower > sup .recipeNumber {
+  font-size: 1em;
+  line-height: 1;
+}
+
+/*
+ * First island only:
+ * Raise the leading negative sign to the height
+ * of the external-boundary fraction bar.
+ */
+.recipeDialog .islandInversionField
+.recipeUnaryMinus {
+  display: inline-block;
+  position: relative;
+  top: -20px;
+  line-height: 1;
+}
+
+/* END BAKED SUPERSCRIPT AND ISLAND MINUS ALIGNMENT */
+
+
+
+
+
+/* BEGIN BAKED THETA AND MINUS ALIGNMENT */
+
+/*
+ * Permanent theta-root offset: +4 px downward.
+ * The existing 17 px superscript rise stays intact.
+ */
+.recipeDialog .thetaPowerGroup {
+  transform: translateY(4px);
+}
+
+/*
+ * Temporary negative-sign height adjustment.
+ * Starting position is the previously established -20 px.
+ * Positive slider values move the minus sign downward.
+ */
+.recipeDialog .islandInversionField .recipeUnaryMinus {
+  position: relative;
+  top: -11px;
+}
+
+/* END BAKED THETA AND MINUS ALIGNMENT */
+
+
+/* Upright electron-volt unit notation. */
+.recipeUprightUnit {
+  display: inline-block;
+  font-style: normal;
+  font-weight: 400;
+  line-height: inherit;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/* BEGIN UNIFIED MATH FACTOR ALIGNMENT */
+
+/*
+ * A mathematical product is a single inline expression.
+ * Do not add positional offsets based on which pair
+ * of constants happens to occur.
+ */
+.recipeDialog .recipeProduct {
+  display: inline-flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 0.16em;
+  line-height: 1;
+}
+
+/*
+ * Within a fraction, symbols share one factor row.
+ * Align their visual boxes consistently without
+ * changing the source SVGs or their relative scale.
+ */
+.recipeDialog .recipeNumerator > .recipeProduct,
+.recipeDialog .recipeDenominator > .recipeProduct {
+  align-items: baseline;
+}
+
+/*
+ * Preserve intrinsic SVG widths and heights.
+ * The existing nativeSvgStyle() controls the scale.
+ */
+.recipeDialog .recipeProduct > img.islandMathSvg {
+  position: static;
+  top: auto;
+  transform: none;
+  margin: 0;
+  padding: 0;
+  flex: 0 0 auto;
+}
+
+/*
+ * Upright units participate in the same factor row.
+ */
+.recipeDialog .recipeProduct > .recipeUprightUnit {
+  position: static;
+  top: auto;
+  margin: 0;
+  padding: 0;
+  font-style: normal;
+}
+
+/* END UNIFIED MATH FACTOR ALIGNMENT */
+
+
+/* BEGIN SHARED SVG BASELINE SYSTEM */
+
+/*
+ * A cropped SVG is positioned relative to its original
+ * font baseline. The source SVG remains unchanged.
+ */
+.recipeDialog .recipeAlignedSvg {
+  display: inline-block;
+  position: relative;
+  flex: 0 0 auto;
+  vertical-align: baseline;
+  line-height: 0;
+  overflow: visible;
+}
+
+/*
+ * The wrapper's bottom edge is the mathematical baseline.
+ * Full image height may extend below that baseline.
+ */
+.recipeDialog .recipeAlignedSvg > .recipeBaselineArtwork {
+  display: block;
+  position: absolute;
+  left: 0;
+  top: 0;
+  max-width: none;
+  max-height: none;
+  min-width: 0;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  object-fit: fill;
+  filter: brightness(0) invert(1);
+  opacity: 1;
+}
+
+
+.recipeDialog .preserveSvgColors,
+.recipeDialogHeader .preserveSvgColors {
+  filter: none !important;
+}
+
+.recipeDialog .recipeAlignedSvg > .recipeBaselineArtworkPreserveColors {
+  filter: none !important;
+}
+
+/* No pair-specific factor adjustments. */
+.recipeDialog .recipeProduct,
+.recipeDialog .recipeNumerator > .recipeProduct,
+.recipeDialog .recipeDenominator > .recipeProduct {
+  align-items: baseline;
+}
+
+/* END SHARED SVG BASELINE SYSTEM */
+
+
+/* BEGIN FIRST-ISLAND SVG CALIBRATION CONTROLS */
+
+.recipeDialog .svgCalibrationPanel {
+  margin-top: 16px;
+  padding: 14px;
+  border: 1px solid #405168;
+  border-radius: 7px;
+  background: rgba(8, 16, 28, 0.68);
+}
+
+.recipeDialog .svgCalibrationPanel h3 {
+  margin: 0 0 12px;
+  font-size: 19px;
+  font-weight: 400;
+}
+
+.recipeDialog .svgCalibrationRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  align-items: flex-end;
+}
+
+.recipeDialog .svgCalibrationRow label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 135px;
+  flex: 1 1 135px;
+  color: #c0d5ed;
+}
+
+.recipeDialog .svgCalibrationRow select {
+  background: #0d1420;
+  color: #eff4fb;
+  border: 1px solid #465a70;
+  padding: 7px;
+}
+
+.recipeDialog .svgCalibrationRow input[type="range"] {
+  width: 100%;
+  accent-color: #9fc3ea;
+}
+
+.recipeDialog .svgCalibrationRow output {
+  font-variant-numeric: tabular-nums;
+}
+
+.recipeDialog .svgCalibrationPanel p {
+  margin: 12px 0 0;
+  color: #9fb5ce;
+  font-size: 13px;
+}
+
+.recipeDialog .svgCalibrationPanel summary {
+  margin-top: 12px;
+  cursor: pointer;
+}
+
+.recipeDialog .svgCalibrationPanel pre {
+  white-space: pre-wrap;
+  user-select: text;
+}
+
+/* END FIRST-ISLAND SVG CALIBRATION CONTROLS */
+
+
+/* BEGIN BAKED FRACTION VERTICAL POSITION */
+
+/*
+ * The entire fraction moves as one unit.
+ * Its numerator, dividing line, and denominator
+ * preserve their positions relative to each other.
+ *
+ * Existing symbol calibrations remain unchanged.
+ */
+.recipeDialog .mathReadout > .recipeFraction {
+  position: relative;
+  top: -3.0px;
+}
+
+/* END BAKED FRACTION VERTICAL POSITION */
+
+
+/* BEGIN EQUATION INFORMATION NUMERICAL COLUMNS */
+
+/* Keep the two main sections side by side: 1/3 and 2/3. */
+.recipeDialog .recipeDetailsColumns {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  gap: 24px;
+  align-items: start;
+  width: 100%;
+}
+
+.recipeDialog .recipeDetailsPrimary,
+.recipeDialog .recipeDetailsNumerical {
+  min-width: 0;
+}
+
+.recipeDialog .recipeDetailsNumerical h3 {
+  margin-top: 0;
+  margin-bottom: 14px;
+}
+
+/*
+ * Four horizontal rows, each using identical columns.
+ * All numerical values start at the same X coordinate.
+ */
+.recipeDialog .recipeNumericalGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 10px;
+}
+
+.recipeDialog .recipeNumericalField {
+  display: grid;
+  grid-template-columns: 210px minmax(0, 1fr);
+  column-gap: 16px;
+  align-items: baseline;
+  min-width: 0;
+}
+
+.recipeDialog .recipeNumericalLabel {
+  color: #aec9e3;
+  font-size: 16px;
+  margin: 0;
+  line-height: 1.5;
+}
+
+.recipeDialog .recipeNumericalValue {
+  min-width: 0;
+  font-size: 17px;
+  font-variant-numeric: lining-nums tabular-nums;
+  font-feature-settings: "lnum" 1, "tnum" 1;
+  overflow-wrap: anywhere;
+  line-height: 1.5;
+  text-align: left;
+}
+
+/*
+ * On narrower screens, retain the aligned numerical rows.
+ * Allow horizontal scrolling rather than stacking the
+ * numerical results underneath Equation Information.
+ */
+.recipeDialog .recipeDetailsColumns {
+  overflow-x: auto;
+}
+
+.recipeDialog .recipeDetailsNumerical {
+  min-width: 0;
+}
+
+/* END EQUATION INFORMATION NUMERICAL COLUMNS */
+
+
+/* BEGIN UNIFIED EQUATION INFORMATION ROW SPACING */
+
+.recipeDialog .recipeDetailsPrimary p {
+  margin: 0 0 5px;
+}
+
+.recipeDialog .recipeDetailsPrimary summary {
+  margin-top: 15px;
+}
+
+.recipeDialog .recipeNumericalGrid {
+  row-gap: 5px;
+}
+
+/* END UNIFIED EQUATION INFORMATION ROW SPACING */
+
+
+/* BEGIN LEFT INFORMATION ROW ALIGNMENT */
+
+/* Align Dimensions with Geometric prediction.
+   Keep both section headings at their existing height. */
+.recipeDialog .recipeDetailsPrimary > h3 + p {
+  padding-top: 16px;
+}
+
+/* END LEFT INFORMATION ROW ALIGNMENT */
+
+
+/* BEGIN UNIFIED 288 SYMBOL CALIBRATION SCALE */
+
+/*
+ * The calibration demonstration and the actual equation
+ * fields must have identical mathematical font scales.
+ * SVG offsets are expressed in sixteenths of an em.
+ */
+.recipeDialog .recipeField .mathReadout,
+.recipeDialog .svgCalibrationPanel .recipeMathExpression {
+  font-size: 26px;
+}
+
+/*
+ * Mixed SVG/text products and SVG-only products now
+ * use the same individual-factor layout.
+ */
+.recipeDialog .recipeProduct {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.16em;
+}
+
+/* END UNIFIED 288 SYMBOL CALIBRATION SCALE */
+
+
+/* BEGIN SHARED EQUATION CALIBRATION CONTEXT */
+
+/*
+ * Actual equations and calibration examples use the
+ * same mathematical coordinate scale.
+ */
+.recipeDialog .recipeMathExpression,
+.recipeDialog .recipeField .recipeMathExpression,
+.recipeDialog .svgCalibrationPanel .recipeMathExpression {
+  font-family: "Times New Roman", Times, serif;
+  font-size: 26px;
+  line-height: 1.25;
+}
+
+/*
+ * The actual equations and calibration demonstrations
+ * use the same intrinsic expression layout.
+ */
+.recipeDialog .recipeField .recipeMathExpression {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: max-content;
+  min-width: max-content;
+  white-space: nowrap;
+}
+
+/* END SHARED EQUATION CALIBRATION CONTEXT */
+
+
+/* BEGIN CONSISTENT FRACTION PRODUCT BASELINE */
+
+/*
+ * A text-only or mixed product already has a font baseline.
+ * An SVG-only product may not have equivalent font metrics.
+ *
+ * Supply the same zero-width typographic reference to both.
+ * Its invisible glyph establishes the font baseline while
+ * contributing no horizontal width to the expression.
+ */
+.recipeDialog .recipeFraction .recipeProduct::before {
+  content: "M";
+  display: block;
+  flex: 0 0 0;
+  width: 0;
+  height: 1em;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 1em;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 1;
+  white-space: nowrap;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+/* END CONSISTENT FRACTION PRODUCT BASELINE */
+
+
+/* A_mass: upright A and upright mass in every equation context.
+   Preserve the established subscript size and placement. */
+.symbolExpr.uprightMassSymbol,
+.symbolExpr.uprightMassSymbol .symbolBase,
+.symbolExpr.uprightMassSymbol .symbolSub,
+.symbolExpr.uprightMassSymbol .symbolSubChunk,
+.recipeSymbol.uprightMassSymbol,
+.recipeSymbol.uprightMassSymbol sub,
+.recipeDialog .recipeSymbol.uprightMassSymbol,
+.recipeDialog .recipeSymbol.uprightMassSymbol sub {
+  font-style: normal;
+}
+
+
+/* ROOT ACTION MATCHED SPACING V1 */
+
+/*
+ * Closed-Forms-style compact composition:
+ *
+ * - root and superscript remain one mathematical atom
+ * - binary operators have symmetric spacing
+ * - all six roots use identical rules
+ * - no changes to calibrated x/y or powerX/powerY
+ *
+ * Scoped to root-action readouts; ordinary fractions
+ * and mathematical symbol calibration are unaffected.
+ */
+
+.recipeDialog .rootActionMatchedSpacing .recipeMathExpression {
+  display: inline-flex;
+  align-items: baseline;
+  justify-content: center;
+  width: max-content;
+  min-width: max-content;
+  white-space: nowrap;
+}
+
+.recipeDialog .rootActionMatchedSpacing .recipeMathGroup {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0;
+  white-space: nowrap;
+}
+
+.recipeDialog .rootActionMatchedSpacing .recipeOperator {
+  display: inline-block;
+  padding: 0;
+  margin-inline: 0.20em;
+  flex: 0 0 auto;
+}
+
+.recipeDialog .rootActionMatchedSpacing .recipeRootPower {
+  display: inline-flex;
+  align-items: baseline;
+  justify-content: flex-start;
+  white-space: nowrap;
+  vertical-align: baseline;
+  line-height: 1;
+}
+
+.recipeDialog .rootActionMatchedSpacing .recipeRootPower > sup {
+  margin-left: 0.015em;
+}
+
+/* END ROOT ACTION MATCHED SPACING V1 */
+
+
+/* CLOSED-FORMS ROOT LABEL EXACT COPY V1 */
+
+/* Uniform mathematical root indices */
+.closedFormRootMathLabel {
+  display: inline-block;
+  white-space: nowrap;
+  line-height: 1.4;
+}
+
+.closedFormRootMathLabel sub,
+.closedFormRootMathLabel sup {
+  position: relative;
+  vertical-align: baseline;
+  font-size: 0.72em;
+  line-height: 0;
+  font-weight: inherit;
+}
+
+.closedFormRootMathLabel sub {
+  bottom: -0.28em;
+}
+
+.closedFormRootMathLabel sup {
+  top: -0.52em;
+}
+
+/* END CLOSED-FORMS ROOT LABEL EXACT COPY V1 */
+
+/* GROUPED_PI_RATIO_ROW_CENTERING_V3 */
+
+/*
+ * The fraction bar, numerator, and denominator share
+ * one horizontal center.
+ *
+ * Product contains two invisible references:
+ *
+ * 1. data-calibration-baseline: zero-width DOM marker
+ * 2. recipeProduct::before: invisible typographic M
+ *
+ * Although their widths are zero, the flex gap creates
+ * horizontal space around them.
+ *
+ * For these special parenthesized fractions, remove
+ * that phantom space so the visible factors determine
+ * the actual horizontal center.
+ *
+ * Keep the typographic M for vertical baseline alignment.
+ * Do not modify any saved calibration offsets.
+ */
+
+.recipeDialog .groupedPiRatioFraction {
+  display: inline-grid;
+  grid-template-columns: max-content;
+  justify-items: stretch;
+  width: max-content;
+  min-width: 0;
+}
+
+.recipeDialog .groupedPiRatioFraction > .groupedPiRatioRow {
+  box-sizing: border-box;
+  grid-column: 1;
+
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+
+  width: 100%;
+  min-width: 0;
+
+  margin: 0;
+  padding-left: 0;
+  padding-right: 0;
+
+  text-align: center;
+}
+
+.recipeDialog .groupedPiRatioFraction > .groupedPiRatioRow
+  .recipeProduct {
+  display: inline-flex;
+  flex: 0 0 auto;
+  width: max-content;
+  align-items: baseline;
+  justify-content: center;
+}
+
+/*
+ * The zero-height DOM marker is not needed for layout.
+ * It must not create a flex gap before the first factor.
+ */
+.recipeDialog .groupedPiRatioFraction
+  .recipeProduct > [data-calibration-baseline] {
+  display: none;
+}
+
+/*
+ * Preserve the invisible M's vertical baseline function,
+ * but cancel the horizontal flex gap it introduces.
+ *
+ * The remaining product width now comes from its
+ * visible mathematical factors.
+ */
+.recipeDialog .groupedPiRatioFraction
+  .recipeProduct::before {
+  margin-right: -0.16em;
+}
+
+/* END GROUPED_PI_RATIO_ROW_CENTERING_V3 */
+
+
+/* RADICAL_TEXT_BASELINE_ALIGNMENT_V1 */
+
+/*
+ * In mixed products such as 35 sqrt(5), the text
+ * inside sqrt(5) establishes the mathematical baseline.
+ *
+ * Exclude the radical SVG from flex baseline alignment.
+ * Preserve all radical dimensions and artwork.
+ */
+
+.recipeDialog .recipeProduct .islandSquareRoot {
+  align-items: baseline;
+  vertical-align: baseline;
+}
+
+.recipeDialog .recipeProduct .islandSquareRoot
+  > .islandRadicalSvg {
+  align-self: flex-start;
+}
+
+/* END RADICAL_TEXT_BASELINE_ALIGNMENT_V1 */
+
+
+/* Closed-Form settings gear, reused in recipe popups. */
+.recipeDialog button.calibrationGearButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  width: 42px;
+  height: 42px;
+  min-width: 42px;
+  min-height: 42px;
+  padding: 0;
+  flex: 0 0 42px;
+  color: #eaf0f9;
+  background: #0d1420;
+  border: 1px solid #54677f;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.recipeDialog button.calibrationGearButton:hover,
+.recipeDialog button.calibrationGearButton[aria-expanded="true"] {
+  background: #304f73;
+}
+
+.recipeDialog button.calibrationGearButton:focus-visible {
+  outline: 2px solid #80b7ff;
+  outline-offset: 2px;
+}
+
+
+/* CALIBRATION_GREEN_GUIDES_V1 */
+
+/*
+ * Only the six calibration practice fractions.
+ * The existing numerator border is the zero reference.
+ *
+ * ::before moves upward.
+ * ::after moves downward.
+ *
+ * At zero both coincide with the divider.
+ */
+
+.recipeDialog .svgCalibrationPanel
+  .recipeMathExpression .recipeFraction > .recipeNumerator {
+  position: relative;
+}
+
+.recipeDialog .svgCalibrationPanel
+  .recipeMathExpression .recipeFraction > .recipeNumerator::before,
+.recipeDialog .svgCalibrationPanel
+  .recipeMathExpression .recipeFraction > .recipeNumerator::after {
+  content: "";
+  display: block;
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 1px;
+  padding: 0;
+  margin: 0;
+  background: #59d68a;
+  pointer-events: none;
+  z-index: 5;
+}
+
+.recipeDialog .svgCalibrationPanel
+  .recipeMathExpression .recipeFraction > .recipeNumerator::before {
+  transform: translateY(
+    calc(-1px * var(--calibration-guide-distance-px, 0))
+  );
+}
+
+.recipeDialog .svgCalibrationPanel
+  .recipeMathExpression .recipeFraction > .recipeNumerator::after {
+  transform: translateY(
+    calc(1px * var(--calibration-guide-distance-px, 0))
+  );
+}
+
+/* END CALIBRATION_GREEN_GUIDES_V1 */
+
+
+/* CLICK_TO_CALIBRATE_SYMBOL_V1 */
+
+.recipeDialog .svgCalibrationPanel
+  .recipeMathExpression [data-calibration-token] {
+  cursor: pointer;
+}
+
+.recipeDialog .svgCalibrationPanel
+  .recipeMathExpression [data-calibration-token]:hover {
+  outline: 1px solid rgba(120, 190, 255, 0.75);
+  outline-offset: 2px;
+  border-radius: 3px;
+}
+
+/* END CLICK_TO_CALIBRATE_SYMBOL_V1 */
+
+
+/* CALIBRATION_YELLOW_GUIDE_V1 */
+
+/*
+ * The existing numerator/denominator dividing bar
+ * is the zero reference.
+ *
+ * This separate yellow guide is below that bar.
+ * It does not participate in layout measurements.
+ */
+
+.recipeDialog .svgCalibrationPanel
+  .recipeMathExpression .recipeFraction > .recipeDenominator {
+  position: relative;
+}
+
+.recipeDialog .svgCalibrationPanel
+  .recipeMathExpression .recipeFraction > .recipeDenominator::after {
+  content: "";
+  display: block;
+  position: absolute;
+  top: -1px;
+  left: 0;
+  right: 0;
+  height: 1px;
+  padding: 0;
+  margin: 0;
+  border: 0;
+  background: #e6c44f;
+  pointer-events: none;
+  z-index: 6;
+  transform: translateY(
+    calc(var(--calibration-yellow-distance-px, 14) * 1px)
+  );
+}
+
+/* END CALIBRATION_YELLOW_GUIDE_V1 */
+
+
+/* POWER_PINK_REFERENCE_GUIDES_V1 */
+
+/*
+ * Powered practice fractions only.
+ *
+ * The existing yellow ::after line is already located
+ * at the yellow guide's measured distance below the
+ * divisor.
+ *
+ * Shadow 1: x px above that yellow line.
+ * Shadow 2: yellow distance + x px above yellow,
+ *           equivalently x px above the divisor.
+ *
+ * No fraction layout, bar geometry, SVG position,
+ * or exponent offset is modified.
+ */
+
+.recipeDialog .svgCalibrationPanel
+  [data-calibration-powered="true"]
+  .recipeMathExpression
+  .recipeFraction > .recipeDenominator::after {
+  box-shadow:
+    0 calc(0px - var(--calibration-pink-distance, 6px))
+      0 0 #ed92c5,
+    /* PINK_FROM_UPPER_GREEN_REFERENCE_V1 */
+    0 calc(
+      0px
+      - var(--calibration-yellow-distance-length, 32px)
+      - var(--calibration-green-distance-length, 9px)
+      - var(--calibration-pink-distance, 6px)
+    ) 0 0 #ed92c5;
+}
+
+/* END POWER_PINK_REFERENCE_GUIDES_V1 */
+
+
+/* BEGIN COMPACT EXPLORER HEADER */
+
+.header.compactHeader {
+  display: grid;
+  grid-template-columns:
+    minmax(0, 1fr)
+    minmax(0, auto);
+  align-items: start;
+  column-gap: 20px;
+  row-gap: 12px;
+  margin-top: 0;
+  margin-bottom: 12px;
+}
+
+.compactHeader > div:first-child {
+  min-width: 0;
+}
+
+.compactHeader .eyebrow {
+  margin: 0;
+}
+
+.compactHeader h1 {
+  font-size: 28px;
+  line-height: 1.15;
+  margin: 5px 0 7px;
+}
+
+.compactHeader .muted {
+  margin: 0;
+  white-space: nowrap;
+}
+
+@media (max-width: 1100px) {
+  .compactHeader .muted {
+    white-space: normal;
+  }
+}
+
+.headerNavigation {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  min-width: 0;
+  gap: 3px;
+}
+
+.headerNavigation .source {
+  margin: 0;
+  text-align: right;
+}
+
+@media (max-width: 1100px) {
+  .header.compactHeader {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .headerNavigation {
+    align-items: flex-start;
+  }
+
+  .headerNavigation .source {
+    text-align: left;
+  }
+}
+
+/* END COMPACT EXPLORER HEADER */
+
+
+/* SHARED NUMERAL CALIBRATION */
+
+.recipeDialog .recipeNumber[data-calibrated-numeral] {
+  display: inline-block;
+  transform: translate(
+    var(--numeral-x, 0em),
+    var(--numeral-y, 0em)
+  );
+}
+
+/* Preserve established superscript positioning. */
+.recipeDialog sup .recipeNumber[data-calibrated-numeral] {
+  transform: none;
+}
+
+/* END SHARED NUMERAL CALIBRATION */
+

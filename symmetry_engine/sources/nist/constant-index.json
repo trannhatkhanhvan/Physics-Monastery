@@ -1,0 +1,1792 @@
+{
+  "source": {
+    "requested_url": "https://physics.nist.gov/cgi-bin/cuu/Category?view=html&All+values.x=1&All+values.y=1",
+    "final_url": "https://physics.nist.gov/cgi-bin/cuu/Category?view=html&All+values.x=1&All+values.y=1",
+    "retrieved_at": "2026-12-12T20:04:42.733969+00:00",
+    "sha256": "befd5da335d7698f296e89e72a8c8e7b83ecf548a2f75295c4eb87fbc5abad57",
+    "local_path": "symmetry_engine/sources/nist/cache/3962db8a19c1e7b52eae7adda7f99a8203ed26d998b005750886161c9ead407c.html"
+  },
+  "count": 356,
+  "entries": [
+    {
+      "nist_id": "mal",
+      "name": "alpha particle mass",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mal|search_for=all!"
+    },
+    {
+      "nist_id": "malc2",
+      "name": "alpha particle mass energy equivalent",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?malc2|search_for=all!"
+    },
+    {
+      "nist_id": "malc2mev",
+      "name": "alpha particle mass energy equivalent in MeV",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?malc2mev|search_for=all!"
+    },
+    {
+      "nist_id": "malu",
+      "name": "alpha particle mass in u",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?malu|search_for=all!"
+    },
+    {
+      "nist_id": "mmal",
+      "name": "alpha particle molar mass",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mmal|search_for=all!"
+    },
+    {
+      "nist_id": "aral",
+      "name": "alpha particle relative atomic mass",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?aral|search_for=all!"
+    },
+    {
+      "nist_id": "ral",
+      "name": "alpha particle rms charge radius",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?ral|search_for=all!"
+    },
+    {
+      "nist_id": "malsme",
+      "name": "alpha particle-electron mass ratio",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?malsme|search_for=all!"
+    },
+    {
+      "nist_id": "malsmp",
+      "name": "alpha particle-proton mass ratio",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?malsmp|search_for=all!"
+    },
+    {
+      "nist_id": "angstar",
+      "name": "Angstrom star",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?angstar|search_for=all!"
+    },
+    {
+      "nist_id": "u",
+      "name": "atomic mass constant",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?u|search_for=all!"
+    },
+    {
+      "nist_id": "uj",
+      "name": "atomic mass constant energy equivalent",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?uj|search_for=all!"
+    },
+    {
+      "nist_id": "muc2mev",
+      "name": "atomic mass constant energy equivalent in MeV",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?muc2mev|search_for=all!"
+    },
+    {
+      "nist_id": "uev",
+      "name": "atomic mass unit-electron volt relationship",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?uev|search_for=all!"
+    },
+    {
+      "nist_id": "uhr",
+      "name": "atomic mass unit-hartree relationship",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?uhr|search_for=all!"
+    },
+    {
+      "nist_id": "uhz",
+      "name": "atomic mass unit-hertz relationship",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?uhz|search_for=all!"
+    },
+    {
+      "nist_id": "uminv",
+      "name": "atomic mass unit-inverse meter relationship",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?uminv|search_for=all!"
+    },
+    {
+      "nist_id": "Ruj",
+      "name": "atomic mass unit-joule relationship",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?Ruj|search_for=all!"
+    },
+    {
+      "nist_id": "uk",
+      "name": "atomic mass unit-kelvin relationship",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?uk|search_for=all!"
+    },
+    {
+      "nist_id": "Rukg",
+      "name": "atomic mass unit-kilogram relationship",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?Rukg|search_for=all!"
+    },
+    {
+      "nist_id": "auhypol",
+      "name": "atomic unit of 1st hyperpolarizability",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?auhypol|search_for=all!"
+    },
+    {
+      "nist_id": "au2hypol",
+      "name": "atomic unit of 2nd hyperpolarizability",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?au2hypol|search_for=all!"
+    },
+    {
+      "nist_id": "Ahbar",
+      "name": "atomic unit of action",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?Ahbar|search_for=all!"
+    },
+    {
+      "nist_id": "Ae",
+      "name": "atomic unit of charge",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?Ae|search_for=all!"
+    },
+    {
+      "nist_id": "aucd",
+      "name": "atomic unit of charge density",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?aucd|search_for=all!"
+    },
+    {
+      "nist_id": "aucur",
+      "name": "atomic unit of current",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?aucur|search_for=all!"
+    },
+    {
+      "nist_id": "auedm",
+      "name": "atomic unit of electric dipole moment",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?auedm|search_for=all!"
+    },
+    {
+      "nist_id": "auefld",
+      "name": "atomic unit of electric field",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?auefld|search_for=all!"
+    },
+    {
+      "nist_id": "auefg",
+      "name": "atomic unit of electric field gradient",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?auefg|search_for=all!"
+    },
+    {
+      "nist_id": "auepol",
+      "name": "atomic unit of electric polarizability",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?auepol|search_for=all!"
+    },
+    {
+      "nist_id": "auep",
+      "name": "atomic unit of electric potential",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?auep|search_for=all!"
+    },
+    {
+      "nist_id": "aueqm",
+      "name": "atomic unit of electric quadrupole moment",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?aueqm|search_for=all!"
+    },
+    {
+      "nist_id": "Ahr",
+      "name": "atomic unit of energy",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?Ahr|search_for=all!"
+    },
+    {
+      "nist_id": "auforce",
+      "name": "atomic unit of force",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?auforce|search_for=all!"
+    },
+    {
+      "nist_id": "Abohrrada0",
+      "name": "atomic unit of length",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?Abohrrada0|search_for=all!"
+    },
+    {
+      "nist_id": "aumdm",
+      "name": "atomic unit of magnetic dipole moment",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?aumdm|search_for=all!"
+    },
+    {
+      "nist_id": "aumfd",
+      "name": "atomic unit of magnetic flux density",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?aumfd|search_for=all!"
+    },
+    {
+      "nist_id": "aumag",
+      "name": "atomic unit of magnetizability",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?aumag|search_for=all!"
+    },
+    {
+      "nist_id": "Ame",
+      "name": "atomic unit of mass",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?Ame|search_for=all!"
+    },
+    {
+      "nist_id": "aumom",
+      "name": "atomic unit of momentum",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?aumom|search_for=all!"
+    },
+    {
+      "nist_id": "auperm",
+      "name": "atomic unit of permittivity",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?auperm|search_for=all!"
+    },
+    {
+      "nist_id": "aut",
+      "name": "atomic unit of time",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?aut|search_for=all!"
+    },
+    {
+      "nist_id": "auvel",
+      "name": "atomic unit of velocity",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?auvel|search_for=all!"
+    },
+    {
+      "nist_id": "na",
+      "name": "Avogadro constant",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?na|search_for=all!"
+    },
+    {
+      "nist_id": "mub",
+      "name": "Bohr magneton",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mub|search_for=all!"
+    },
+    {
+      "nist_id": "mubev",
+      "name": "Bohr magneton in eV/T",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mubev|search_for=all!"
+    },
+    {
+      "nist_id": "mubshhz",
+      "name": "Bohr magneton in Hz/T",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mubshhz|search_for=all!"
+    },
+    {
+      "nist_id": "mubshcminv",
+      "name": "Bohr magneton in inverse meter per tesla",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mubshcminv|search_for=all!"
+    },
+    {
+      "nist_id": "mubskk",
+      "name": "Bohr magneton in K/T",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mubskk|search_for=all!"
+    },
+    {
+      "nist_id": "bohrrada0",
+      "name": "Bohr radius",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?bohrrada0|search_for=all!"
+    },
+    {
+      "nist_id": "k",
+      "name": "Boltzmann constant",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?k|search_for=all!"
+    },
+    {
+      "nist_id": "kev",
+      "name": "Boltzmann constant in eV/K",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?kev|search_for=all!"
+    },
+    {
+      "nist_id": "kshhz",
+      "name": "Boltzmann constant in Hz/K",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?kshhz|search_for=all!"
+    },
+    {
+      "nist_id": "kshcminv",
+      "name": "Boltzmann constant in inverse meter per kelvin",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?kshcminv|search_for=all!"
+    },
+    {
+      "nist_id": "z0",
+      "name": "characteristic impedance of vacuum",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?z0|search_for=all!"
+    },
+    {
+      "nist_id": "re",
+      "name": "classical electron radius",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?re|search_for=all!"
+    },
+    {
+      "nist_id": "ecomwl",
+      "name": "Compton wavelength",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?ecomwl|search_for=all!"
+    },
+    {
+      "nist_id": "conqu2e2sh",
+      "name": "conductance quantum",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?conqu2e2sh|search_for=all!"
+    },
+    {
+      "nist_id": "ampere90",
+      "name": "conventional value of ampere-90",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?ampere90|search_for=all!"
+    },
+    {
+      "nist_id": "charge90",
+      "name": "conventional value of coulomb-90",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?charge90|search_for=all!"
+    },
+    {
+      "nist_id": "capacitance90",
+      "name": "conventional value of farad-90",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?capacitance90|search_for=all!"
+    },
+    {
+      "nist_id": "inductance90",
+      "name": "conventional value of henry-90",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?inductance90|search_for=all!"
+    },
+    {
+      "nist_id": "kj90",
+      "name": "conventional value of Josephson constant",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?kj90|search_for=all!"
+    },
+    {
+      "nist_id": "ohm90",
+      "name": "conventional value of ohm-90",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?ohm90|search_for=all!"
+    },
+    {
+      "nist_id": "volt90",
+      "name": "conventional value of volt-90",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?volt90|search_for=all!"
+    },
+    {
+      "nist_id": "rk90",
+      "name": "conventional value of von Klitzing constant",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?rk90|search_for=all!"
+    },
+    {
+      "nist_id": "power90",
+      "name": "conventional value of watt-90",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?power90|search_for=all!"
+    },
+    {
+      "nist_id": "xucukalph1",
+      "name": "Copper x unit",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?xucukalph1|search_for=all!"
+    },
+    {
+      "nist_id": "gdn",
+      "name": "deuteron g factor",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?gdn|search_for=all!"
+    },
+    {
+      "nist_id": "mud",
+      "name": "deuteron magnetic moment",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mud|search_for=all!"
+    },
+    {
+      "nist_id": "mudsmub",
+      "name": "deuteron magnetic moment to Bohr magneton ratio",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mudsmub|search_for=all!"
+    },
+    {
+      "nist_id": "mudsmun",
+      "name": "deuteron magnetic moment to nuclear magneton ratio",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mudsmun|search_for=all!"
+    },
+    {
+      "nist_id": "md",
+      "name": "deuteron mass",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?md|search_for=all!"
+    },
+    {
+      "nist_id": "mdc2",
+      "name": "deuteron mass energy equivalent",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mdc2|search_for=all!"
+    },
+    {
+      "nist_id": "mdc2mev",
+      "name": "deuteron mass energy equivalent in MeV",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mdc2mev|search_for=all!"
+    },
+    {
+      "nist_id": "mdu",
+      "name": "deuteron mass in u",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mdu|search_for=all!"
+    },
+    {
+      "nist_id": "mmd",
+      "name": "deuteron molar mass",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mmd|search_for=all!"
+    },
+    {
+      "nist_id": "ard",
+      "name": "deuteron relative atomic mass",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?ard|search_for=all!"
+    },
+    {
+      "nist_id": "rd",
+      "name": "deuteron rms charge radius",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?rd|search_for=all!"
+    },
+    {
+      "nist_id": "mudsmuem",
+      "name": "deuteron-electron magnetic moment ratio",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mudsmuem|search_for=all!"
+    },
+    {
+      "nist_id": "mdsme",
+      "name": "deuteron-electron mass ratio",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mdsme|search_for=all!"
+    },
+    {
+      "nist_id": "mudsmunn",
+      "name": "deuteron-neutron magnetic moment ratio",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mudsmunn|search_for=all!"
+    },
+    {
+      "nist_id": "mudsmup",
+      "name": "deuteron-proton magnetic moment ratio",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mudsmup|search_for=all!"
+    },
+    {
+      "nist_id": "mdsmp",
+      "name": "deuteron-proton mass ratio",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mdsmp|search_for=all!"
+    },
+    {
+      "nist_id": "esme",
+      "name": "electron charge to mass quotient",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?esme|search_for=all!"
+    },
+    {
+      "nist_id": "gem",
+      "name": "electron g factor",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?gem|search_for=all!"
+    },
+    {
+      "nist_id": "gammae",
+      "name": "electron gyromagnetic ratio",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?gammae|search_for=all!"
+    },
+    {
+      "nist_id": "gammaebar",
+      "name": "electron gyromagnetic ratio in MHz/T",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?gammaebar|search_for=all!"
+    },
+    {
+      "nist_id": "muem",
+      "name": "electron magnetic moment",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?muem|search_for=all!"
+    },
+    {
+      "nist_id": "ae",
+      "name": "electron magnetic moment anomaly",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?ae|search_for=all!"
+    },
+    {
+      "nist_id": "muemsmub",
+      "name": "electron magnetic moment to Bohr magneton ratio",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?muemsmub|search_for=all!"
+    },
+    {
+      "nist_id": "muemsmun",
+      "name": "electron magnetic moment to nuclear magneton ratio",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?muemsmun|search_for=all!"
+    },
+    {
+      "nist_id": "me",
+      "name": "electron mass",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?me|search_for=all!"
+    },
+    {
+      "nist_id": "mec2",
+      "name": "electron mass energy equivalent",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mec2|search_for=all!"
+    },
+    {
+      "nist_id": "mec2mev",
+      "name": "electron mass energy equivalent in MeV",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mec2mev|search_for=all!"
+    },
+    {
+      "nist_id": "meu",
+      "name": "electron mass in u",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?meu|search_for=all!"
+    },
+    {
+      "nist_id": "mme",
+      "name": "electron molar mass",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mme|search_for=all!"
+    },
+    {
+      "nist_id": "are",
+      "name": "electron relative atomic mass",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?are|search_for=all!"
+    },
+    {
+      "nist_id": "mesmalpha",
+      "name": "electron to alpha particle mass ratio",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mesmalpha|search_for=all!"
+    },
+    {
+      "nist_id": "muemsmuhp",
+      "name": "electron to shielded helion magnetic moment ratio",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?muemsmuhp|search_for=all!"
+    },
+    {
+      "nist_id": "muemsmupp",
+      "name": "electron to shielded proton magnetic moment ratio",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?muemsmupp|search_for=all!"
+    },
+    {
+      "nist_id": "evj",
+      "name": "electron volt",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?evj|search_for=all!"
+    },
+    {
+      "nist_id": "evu",
+      "name": "electron volt-atomic mass unit relationship",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?evu|search_for=all!"
+    },
+    {
+      "nist_id": "evhr",
+      "name": "electron volt-hartree relationship",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?evhr|search_for=all!"
+    },
+    {
+      "nist_id": "evhz",
+      "name": "electron volt-hertz relationship",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?evhz|search_for=all!"
+    },
+    {
+      "nist_id": "evminv",
+      "name": "electron volt-inverse meter relationship",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?evminv|search_for=all!"
+    },
+    {
+      "nist_id": "Revj",
+      "name": "electron volt-joule relationship",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?Revj|search_for=all!"
+    },
+    {
+      "nist_id": "evk",
+      "name": "electron volt-kelvin relationship",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?evk|search_for=all!"
+    },
+    {
+      "nist_id": "evkg",
+      "name": "electron volt-kilogram relationship",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?evkg|search_for=all!"
+    },
+    {
+      "nist_id": "muemsmud",
+      "name": "electron-deuteron magnetic moment ratio",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?muemsmud|search_for=all!"
+    },
+    {
+      "nist_id": "mesmd",
+      "name": "electron-deuteron mass ratio",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mesmd|search_for=all!"
+    },
+    {
+      "nist_id": "mesmh",
+      "name": "electron-helion mass ratio",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mesmh|search_for=all!"
+    },
+    {
+      "nist_id": "muemsmumum",
+      "name": "electron-muon magnetic moment ratio",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?muemsmumum|search_for=all!"
+    },
+    {
+      "nist_id": "mesmmu",
+      "name": "electron-muon mass ratio",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mesmmu|search_for=all!"
+    },
+    {
+      "nist_id": "muemsmunn",
+      "name": "electron-neutron magnetic moment ratio",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?muemsmunn|search_for=all!"
+    },
+    {
+      "nist_id": "mesmn",
+      "name": "electron-neutron mass ratio",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mesmn|search_for=all!"
+    },
+    {
+      "nist_id": "muemsmup",
+      "name": "electron-proton magnetic moment ratio",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?muemsmup|search_for=all!"
+    },
+    {
+      "nist_id": "mesmp",
+      "name": "electron-proton mass ratio",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mesmp|search_for=all!"
+    },
+    {
+      "nist_id": "mesmtau",
+      "name": "electron-tau mass ratio",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mesmtau|search_for=all!"
+    },
+    {
+      "nist_id": "mesmt",
+      "name": "electron-triton mass ratio",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mesmt|search_for=all!"
+    },
+    {
+      "nist_id": "e",
+      "name": "elementary charge",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?e|search_for=all!"
+    },
+    {
+      "nist_id": "eshbar",
+      "name": "elementary charge over h-bar",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?eshbar|search_for=all!"
+    },
+    {
+      "nist_id": "f",
+      "name": "Faraday constant",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?f|search_for=all!"
+    },
+    {
+      "nist_id": "gf",
+      "name": "Fermi coupling constant",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?gf|search_for=all!"
+    },
+    {
+      "nist_id": "alph",
+      "name": "fine-structure constant",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?alph|search_for=all!"
+    },
+    {
+      "nist_id": "c11strc",
+      "name": "first radiation constant",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?c11strc|search_for=all!"
+    },
+    {
+      "nist_id": "c1l",
+      "name": "first radiation constant for spectral radiance",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?c1l|search_for=all!"
+    },
+    {
+      "nist_id": "hr",
+      "name": "Hartree energy",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?hr|search_for=all!"
+    },
+    {
+      "nist_id": "hrev",
+      "name": "Hartree energy in eV",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?hrev|search_for=all!"
+    },
+    {
+      "nist_id": "hru",
+      "name": "hartree-atomic mass unit relationship",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?hru|search_for=all!"
+    },
+    {
+      "nist_id": "Rhrev",
+      "name": "hartree-electron volt relationship",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?Rhrev|search_for=all!"
+    },
+    {
+      "nist_id": "hrhz",
+      "name": "hartree-hertz relationship",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?hrhz|search_for=all!"
+    },
+    {
+      "nist_id": "hrminv",
+      "name": "hartree-inverse meter relationship",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?hrminv|search_for=all!"
+    },
+    {
+      "nist_id": "hrj",
+      "name": "hartree-joule relationship",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?hrj|search_for=all!"
+    },
+    {
+      "nist_id": "hrk",
+      "name": "hartree-kelvin relationship",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?hrk|search_for=all!"
+    },
+    {
+      "nist_id": "hrkg",
+      "name": "hartree-kilogram relationship",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?hrkg|search_for=all!"
+    },
+    {
+      "nist_id": "ghn",
+      "name": "helion g factor",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?ghn|search_for=all!"
+    },
+    {
+      "nist_id": "muh",
+      "name": "helion magnetic moment",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?muh|search_for=all!"
+    },
+    {
+      "nist_id": "muhsmub",
+      "name": "helion magnetic moment to Bohr magneton ratio",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?muhsmub|search_for=all!"
+    },
+    {
+      "nist_id": "muhsmun",
+      "name": "helion magnetic moment to nuclear magneton ratio",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?muhsmun|search_for=all!"
+    },
+    {
+      "nist_id": "mh",
+      "name": "helion mass",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mh|search_for=all!"
+    },
+    {
+      "nist_id": "mhc2",
+      "name": "helion mass energy equivalent",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mhc2|search_for=all!"
+    },
+    {
+      "nist_id": "mhc2mev",
+      "name": "helion mass energy equivalent in MeV",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mhc2mev|search_for=all!"
+    },
+    {
+      "nist_id": "mhu",
+      "name": "helion mass in u",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mhu|search_for=all!"
+    },
+    {
+      "nist_id": "mmh",
+      "name": "helion molar mass",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mmh|search_for=all!"
+    },
+    {
+      "nist_id": "arh",
+      "name": "helion relative atomic mass",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?arh|search_for=all!"
+    },
+    {
+      "nist_id": "sigmah",
+      "name": "helion shielding shift",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?sigmah|search_for=all!"
+    },
+    {
+      "nist_id": "mhsme",
+      "name": "helion-electron mass ratio",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mhsme|search_for=all!"
+    },
+    {
+      "nist_id": "mhsmp",
+      "name": "helion-proton mass ratio",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mhsmp|search_for=all!"
+    },
+    {
+      "nist_id": "hzu",
+      "name": "hertz-atomic mass unit relationship",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?hzu|search_for=all!"
+    },
+    {
+      "nist_id": "hzev",
+      "name": "hertz-electron volt relationship",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?hzev|search_for=all!"
+    },
+    {
+      "nist_id": "hzhr",
+      "name": "hertz-hartree relationship",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?hzhr|search_for=all!"
+    },
+    {
+      "nist_id": "hzminv",
+      "name": "hertz-inverse meter relationship",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?hzminv|search_for=all!"
+    },
+    {
+      "nist_id": "hzj",
+      "name": "hertz-joule relationship",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?hzj|search_for=all!"
+    },
+    {
+      "nist_id": "hzk",
+      "name": "hertz-kelvin relationship",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?hzk|search_for=all!"
+    },
+    {
+      "nist_id": "hzkg",
+      "name": "hertz-kilogram relationship",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?hzkg|search_for=all!"
+    },
+    {
+      "nist_id": "nucs",
+      "name": "hyperfine transition frequency of Cs-133",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?nucs|search_for=all!"
+    },
+    {
+      "nist_id": "alphinv",
+      "name": "inverse fine-structure constant",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?alphinv|search_for=all!"
+    },
+    {
+      "nist_id": "minvu",
+      "name": "inverse meter-atomic mass unit relationship",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?minvu|search_for=all!"
+    },
+    {
+      "nist_id": "minvev",
+      "name": "inverse meter-electron volt relationship",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?minvev|search_for=all!"
+    },
+    {
+      "nist_id": "minvhr",
+      "name": "inverse meter-hartree relationship",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?minvhr|search_for=all!"
+    },
+    {
+      "nist_id": "minvhz",
+      "name": "inverse meter-hertz relationship",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?minvhz|search_for=all!"
+    },
+    {
+      "nist_id": "minvj",
+      "name": "inverse meter-joule relationship",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?minvj|search_for=all!"
+    },
+    {
+      "nist_id": "minvk",
+      "name": "inverse meter-kelvin relationship",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?minvk|search_for=all!"
+    },
+    {
+      "nist_id": "minvkg",
+      "name": "inverse meter-kilogram relationship",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?minvkg|search_for=all!"
+    },
+    {
+      "nist_id": "invconqu",
+      "name": "inverse of conductance quantum",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?invconqu|search_for=all!"
+    },
+    {
+      "nist_id": "kjos",
+      "name": "Josephson constant",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?kjos|search_for=all!"
+    },
+    {
+      "nist_id": "ju",
+      "name": "joule-atomic mass unit relationship",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?ju|search_for=all!"
+    },
+    {
+      "nist_id": "jev",
+      "name": "joule-electron volt relationship",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?jev|search_for=all!"
+    },
+    {
+      "nist_id": "jhr",
+      "name": "joule-hartree relationship",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?jhr|search_for=all!"
+    },
+    {
+      "nist_id": "jhz",
+      "name": "joule-hertz relationship",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?jhz|search_for=all!"
+    },
+    {
+      "nist_id": "jminv",
+      "name": "joule-inverse meter relationship",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?jminv|search_for=all!"
+    },
+    {
+      "nist_id": "jk",
+      "name": "joule-kelvin relationship",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?jk|search_for=all!"
+    },
+    {
+      "nist_id": "jkg",
+      "name": "joule-kilogram relationship",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?jkg|search_for=all!"
+    },
+    {
+      "nist_id": "ku",
+      "name": "kelvin-atomic mass unit relationship",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?ku|search_for=all!"
+    },
+    {
+      "nist_id": "Rkev",
+      "name": "kelvin-electron volt relationship",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?Rkev|search_for=all!"
+    },
+    {
+      "nist_id": "khr",
+      "name": "kelvin-hartree relationship",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?khr|search_for=all!"
+    },
+    {
+      "nist_id": "khz",
+      "name": "kelvin-hertz relationship",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?khz|search_for=all!"
+    },
+    {
+      "nist_id": "kminv",
+      "name": "kelvin-inverse meter relationship",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?kminv|search_for=all!"
+    },
+    {
+      "nist_id": "kj",
+      "name": "kelvin-joule relationship",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?kj|search_for=all!"
+    },
+    {
+      "nist_id": "kkg",
+      "name": "kelvin-kilogram relationship",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?kkg|search_for=all!"
+    },
+    {
+      "nist_id": "kgu",
+      "name": "kilogram-atomic mass unit relationship",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?kgu|search_for=all!"
+    },
+    {
+      "nist_id": "kgev",
+      "name": "kilogram-electron volt relationship",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?kgev|search_for=all!"
+    },
+    {
+      "nist_id": "kghr",
+      "name": "kilogram-hartree relationship",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?kghr|search_for=all!"
+    },
+    {
+      "nist_id": "kghz",
+      "name": "kilogram-hertz relationship",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?kghz|search_for=all!"
+    },
+    {
+      "nist_id": "kgminv",
+      "name": "kilogram-inverse meter relationship",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?kgminv|search_for=all!"
+    },
+    {
+      "nist_id": "kgj",
+      "name": "kilogram-joule relationship",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?kgj|search_for=all!"
+    },
+    {
+      "nist_id": "kgk",
+      "name": "kilogram-kelvin relationship",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?kgk|search_for=all!"
+    },
+    {
+      "nist_id": "asil",
+      "name": "lattice parameter of silicon",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?asil|search_for=all!"
+    },
+    {
+      "nist_id": "d220sil",
+      "name": "lattice spacing of ideal Si (220)",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?d220sil|search_for=all!"
+    },
+    {
+      "nist_id": "n0",
+      "name": "Loschmidt constant (273.15 K, 100 kPa)",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?n0|search_for=all!"
+    },
+    {
+      "nist_id": "n0std",
+      "name": "Loschmidt constant (273.15 K, 101.325 kPa)",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?n0std|search_for=all!"
+    },
+    {
+      "nist_id": "kcd",
+      "name": "luminous efficacy",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?kcd|search_for=all!"
+    },
+    {
+      "nist_id": "flxquhs2e",
+      "name": "magnetic flux quantum",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?flxquhs2e|search_for=all!"
+    },
+    {
+      "nist_id": "r",
+      "name": "molar gas constant",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?r|search_for=all!"
+    },
+    {
+      "nist_id": "mu",
+      "name": "molar mass constant",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mu|search_for=all!"
+    },
+    {
+      "nist_id": "mm12c",
+      "name": "molar mass of carbon-12",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mm12c|search_for=all!"
+    },
+    {
+      "nist_id": "nah",
+      "name": "molar Planck constant",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?nah|search_for=all!"
+    },
+    {
+      "nist_id": "mvol",
+      "name": "molar volume of ideal gas (273.15 K, 100 kPa)",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mvol|search_for=all!"
+    },
+    {
+      "nist_id": "mvolstd",
+      "name": "molar volume of ideal gas (273.15 K, 101.325 kPa)",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mvolstd|search_for=all!"
+    },
+    {
+      "nist_id": "mvolsil",
+      "name": "molar volume of silicon",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mvolsil|search_for=all!"
+    },
+    {
+      "nist_id": "xumokalph1",
+      "name": "Molybdenum x unit",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?xumokalph1|search_for=all!"
+    },
+    {
+      "nist_id": "mcomwl",
+      "name": "muon Compton wavelength",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mcomwl|search_for=all!"
+    },
+    {
+      "nist_id": "gmum",
+      "name": "muon g factor",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?gmum|search_for=all!"
+    },
+    {
+      "nist_id": "mumum",
+      "name": "muon magnetic moment",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mumum|search_for=all!"
+    },
+    {
+      "nist_id": "am",
+      "name": "muon magnetic moment anomaly",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?am|search_for=all!"
+    },
+    {
+      "nist_id": "amu",
+      "name": "muon magnetic moment anomaly",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?amu|search_for=all!"
+    },
+    {
+      "nist_id": "mumumsmub",
+      "name": "muon magnetic moment to Bohr magneton ratio",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mumumsmub|search_for=all!"
+    },
+    {
+      "nist_id": "mumumsmun",
+      "name": "muon magnetic moment to nuclear magneton ratio",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mumumsmun|search_for=all!"
+    },
+    {
+      "nist_id": "mmu",
+      "name": "muon mass",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mmu|search_for=all!"
+    },
+    {
+      "nist_id": "mmuc2",
+      "name": "muon mass energy equivalent",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mmuc2|search_for=all!"
+    },
+    {
+      "nist_id": "mmuc2mev",
+      "name": "muon mass energy equivalent in MeV",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mmuc2mev|search_for=all!"
+    },
+    {
+      "nist_id": "mmuu",
+      "name": "muon mass in u",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mmuu|search_for=all!"
+    },
+    {
+      "nist_id": "mmmu",
+      "name": "muon molar mass",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mmmu|search_for=all!"
+    },
+    {
+      "nist_id": "mmusme",
+      "name": "muon-electron mass ratio",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mmusme|search_for=all!"
+    },
+    {
+      "nist_id": "mmusmn",
+      "name": "muon-neutron mass ratio",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mmusmn|search_for=all!"
+    },
+    {
+      "nist_id": "mumumsmup",
+      "name": "muon-proton magnetic moment ratio",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mumumsmup|search_for=all!"
+    },
+    {
+      "nist_id": "mmusmp",
+      "name": "muon-proton mass ratio",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mmusmp|search_for=all!"
+    },
+    {
+      "nist_id": "mmusmtau",
+      "name": "muon-tau mass ratio",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mmusmtau|search_for=all!"
+    },
+    {
+      "nist_id": "Nhbar",
+      "name": "natural unit of action",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?Nhbar|search_for=all!"
+    },
+    {
+      "nist_id": "Nhbarev",
+      "name": "natural unit of action in eV s",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?Nhbarev|search_for=all!"
+    },
+    {
+      "nist_id": "Nmec2",
+      "name": "natural unit of energy",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?Nmec2|search_for=all!"
+    },
+    {
+      "nist_id": "Nmec2mev",
+      "name": "natural unit of energy in MeV",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?Nmec2mev|search_for=all!"
+    },
+    {
+      "nist_id": "Necomwlbar",
+      "name": "natural unit of length",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?Necomwlbar|search_for=all!"
+    },
+    {
+      "nist_id": "Nme",
+      "name": "natural unit of mass",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?Nme|search_for=all!"
+    },
+    {
+      "nist_id": "mec",
+      "name": "natural unit of momentum",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mec|search_for=all!"
+    },
+    {
+      "nist_id": "mecmevsc",
+      "name": "natural unit of momentum in MeV/c",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mecmevsc|search_for=all!"
+    },
+    {
+      "nist_id": "nut",
+      "name": "natural unit of time",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?nut|search_for=all!"
+    },
+    {
+      "nist_id": "Nc",
+      "name": "natural unit of velocity",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?Nc|search_for=all!"
+    },
+    {
+      "nist_id": "ncomwl",
+      "name": "neutron Compton wavelength",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?ncomwl|search_for=all!"
+    },
+    {
+      "nist_id": "gnn",
+      "name": "neutron g factor",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?gnn|search_for=all!"
+    },
+    {
+      "nist_id": "gamman",
+      "name": "neutron gyromagnetic ratio",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?gamman|search_for=all!"
+    },
+    {
+      "nist_id": "gammanbar",
+      "name": "neutron gyromagnetic ratio in MHz/T",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?gammanbar|search_for=all!"
+    },
+    {
+      "nist_id": "munn",
+      "name": "neutron magnetic moment",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?munn|search_for=all!"
+    },
+    {
+      "nist_id": "munsmub",
+      "name": "neutron magnetic moment to Bohr magneton ratio",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?munsmub|search_for=all!"
+    },
+    {
+      "nist_id": "munsmun",
+      "name": "neutron magnetic moment to nuclear magneton ratio",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?munsmun|search_for=all!"
+    },
+    {
+      "nist_id": "mn",
+      "name": "neutron mass",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mn|search_for=all!"
+    },
+    {
+      "nist_id": "mnc2",
+      "name": "neutron mass energy equivalent",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mnc2|search_for=all!"
+    },
+    {
+      "nist_id": "mnc2mev",
+      "name": "neutron mass energy equivalent in MeV",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mnc2mev|search_for=all!"
+    },
+    {
+      "nist_id": "mnu",
+      "name": "neutron mass in u",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mnu|search_for=all!"
+    },
+    {
+      "nist_id": "mmn",
+      "name": "neutron molar mass",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mmn|search_for=all!"
+    },
+    {
+      "nist_id": "arn",
+      "name": "neutron relative atomic mass",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?arn|search_for=all!"
+    },
+    {
+      "nist_id": "munsmupp",
+      "name": "neutron to shielded proton magnetic moment ratio",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?munsmupp|search_for=all!"
+    },
+    {
+      "nist_id": "munsmue",
+      "name": "neutron-electron magnetic moment ratio",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?munsmue|search_for=all!"
+    },
+    {
+      "nist_id": "mnsme",
+      "name": "neutron-electron mass ratio",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mnsme|search_for=all!"
+    },
+    {
+      "nist_id": "mnsmmu",
+      "name": "neutron-muon mass ratio",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mnsmmu|search_for=all!"
+    },
+    {
+      "nist_id": "munsmup",
+      "name": "neutron-proton magnetic moment ratio",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?munsmup|search_for=all!"
+    },
+    {
+      "nist_id": "mnmmp",
+      "name": "neutron-proton mass difference",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mnmmp|search_for=all!"
+    },
+    {
+      "nist_id": "mnmmpc2",
+      "name": "neutron-proton mass difference energy equivalent",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mnmmpc2|search_for=all!"
+    },
+    {
+      "nist_id": "mnmmpc2mev",
+      "name": "neutron-proton mass difference energy equivalent in MeV",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mnmmpc2mev|search_for=all!"
+    },
+    {
+      "nist_id": "mnmmpu",
+      "name": "neutron-proton mass difference in u",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mnmmpu|search_for=all!"
+    },
+    {
+      "nist_id": "mnsmp",
+      "name": "neutron-proton mass ratio",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mnsmp|search_for=all!"
+    },
+    {
+      "nist_id": "mnsmtau",
+      "name": "neutron-tau mass ratio",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mnsmtau|search_for=all!"
+    },
+    {
+      "nist_id": "bg",
+      "name": "Newtonian constant of gravitation",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?bg|search_for=all!"
+    },
+    {
+      "nist_id": "bgspu",
+      "name": "Newtonian constant of gravitation over h-bar c",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?bgspu|search_for=all!"
+    },
+    {
+      "nist_id": "mun",
+      "name": "nuclear magneton",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mun|search_for=all!"
+    },
+    {
+      "nist_id": "munev",
+      "name": "nuclear magneton in eV/T",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?munev|search_for=all!"
+    },
+    {
+      "nist_id": "munshcminv",
+      "name": "nuclear magneton in inverse meter per tesla",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?munshcminv|search_for=all!"
+    },
+    {
+      "nist_id": "munskk",
+      "name": "nuclear magneton in K/T",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?munskk|search_for=all!"
+    },
+    {
+      "nist_id": "munshhz",
+      "name": "nuclear magneton in MHz/T",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?munshhz|search_for=all!"
+    },
+    {
+      "nist_id": "h",
+      "name": "Planck constant",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?h|search_for=all!"
+    },
+    {
+      "nist_id": "hev",
+      "name": "Planck constant in eV/Hz",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?hev|search_for=all!"
+    },
+    {
+      "nist_id": "plkl",
+      "name": "Planck length",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?plkl|search_for=all!"
+    },
+    {
+      "nist_id": "plkm",
+      "name": "Planck mass",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?plkm|search_for=all!"
+    },
+    {
+      "nist_id": "plkmc2gev",
+      "name": "Planck mass energy equivalent in GeV",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?plkmc2gev|search_for=all!"
+    },
+    {
+      "nist_id": "plktmp",
+      "name": "Planck temperature",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?plktmp|search_for=all!"
+    },
+    {
+      "nist_id": "plkt",
+      "name": "Planck time",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?plkt|search_for=all!"
+    },
+    {
+      "nist_id": "esmp",
+      "name": "proton charge to mass quotient",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?esmp|search_for=all!"
+    },
+    {
+      "nist_id": "pcomwl",
+      "name": "proton Compton wavelength",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?pcomwl|search_for=all!"
+    },
+    {
+      "nist_id": "gp",
+      "name": "proton g factor",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?gp|search_for=all!"
+    },
+    {
+      "nist_id": "gammap",
+      "name": "proton gyromagnetic ratio",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?gammap|search_for=all!"
+    },
+    {
+      "nist_id": "gammapbar",
+      "name": "proton gyromagnetic ratio in MHz/T",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?gammapbar|search_for=all!"
+    },
+    {
+      "nist_id": "mup",
+      "name": "proton magnetic moment",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mup|search_for=all!"
+    },
+    {
+      "nist_id": "mupsmub",
+      "name": "proton magnetic moment to Bohr magneton ratio",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mupsmub|search_for=all!"
+    },
+    {
+      "nist_id": "mupsmun",
+      "name": "proton magnetic moment to nuclear magneton ratio",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mupsmun|search_for=all!"
+    },
+    {
+      "nist_id": "sigmapp",
+      "name": "proton magnetic shielding correction",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?sigmapp|search_for=all!"
+    },
+    {
+      "nist_id": "mp",
+      "name": "proton mass",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mp|search_for=all!"
+    },
+    {
+      "nist_id": "mpc2",
+      "name": "proton mass energy equivalent",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mpc2|search_for=all!"
+    },
+    {
+      "nist_id": "mpc2mev",
+      "name": "proton mass energy equivalent in MeV",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mpc2mev|search_for=all!"
+    },
+    {
+      "nist_id": "mpu",
+      "name": "proton mass in u",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mpu|search_for=all!"
+    },
+    {
+      "nist_id": "mmp",
+      "name": "proton molar mass",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mmp|search_for=all!"
+    },
+    {
+      "nist_id": "arp",
+      "name": "proton relative atomic mass",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?arp|search_for=all!"
+    },
+    {
+      "nist_id": "rp",
+      "name": "proton rms charge radius",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?rp|search_for=all!"
+    },
+    {
+      "nist_id": "mpsme",
+      "name": "proton-electron mass ratio",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mpsme|search_for=all!"
+    },
+    {
+      "nist_id": "mpsmmu",
+      "name": "proton-muon mass ratio",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mpsmmu|search_for=all!"
+    },
+    {
+      "nist_id": "mupsmunn",
+      "name": "proton-neutron magnetic moment ratio",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mupsmunn|search_for=all!"
+    },
+    {
+      "nist_id": "mpsmn",
+      "name": "proton-neutron mass ratio",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mpsmn|search_for=all!"
+    },
+    {
+      "nist_id": "mpsmtau",
+      "name": "proton-tau mass ratio",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mpsmtau|search_for=all!"
+    },
+    {
+      "nist_id": "qucirchs2me",
+      "name": "quantum of circulation",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?qucirchs2me|search_for=all!"
+    },
+    {
+      "nist_id": "hsme",
+      "name": "quantum of circulation times 2",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?hsme|search_for=all!"
+    },
+    {
+      "nist_id": "ecomwlbar",
+      "name": "reduced Compton wavelength",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?ecomwlbar|search_for=all!"
+    },
+    {
+      "nist_id": "mcomwlbar",
+      "name": "reduced muon Compton wavelength",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mcomwlbar|search_for=all!"
+    },
+    {
+      "nist_id": "ncomwlbar",
+      "name": "reduced neutron Compton wavelength",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?ncomwlbar|search_for=all!"
+    },
+    {
+      "nist_id": "hbar",
+      "name": "reduced Planck constant",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?hbar|search_for=all!"
+    },
+    {
+      "nist_id": "hbarev",
+      "name": "reduced Planck constant in eV s",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?hbarev|search_for=all!"
+    },
+    {
+      "nist_id": "hbcmevf",
+      "name": "reduced Planck constant times c in MeV fm",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?hbcmevf|search_for=all!"
+    },
+    {
+      "nist_id": "pcomwlbar",
+      "name": "reduced proton Compton wavelength",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?pcomwlbar|search_for=all!"
+    },
+    {
+      "nist_id": "tcomwlbar",
+      "name": "reduced tau Compton wavelength",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?tcomwlbar|search_for=all!"
+    },
+    {
+      "nist_id": "ryd",
+      "name": "Rydberg constant",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?ryd|search_for=all!"
+    },
+    {
+      "nist_id": "rydchz",
+      "name": "Rydberg constant times c in Hz",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?rydchz|search_for=all!"
+    },
+    {
+      "nist_id": "rydhcev",
+      "name": "Rydberg constant times hc in eV",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?rydhcev|search_for=all!"
+    },
+    {
+      "nist_id": "rydhcj",
+      "name": "Rydberg constant times hc in J",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?rydhcj|search_for=all!"
+    },
+    {
+      "nist_id": "s0sr",
+      "name": "Sackur-Tetrode constant (1 K, 100 kPa)",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?s0sr|search_for=all!"
+    },
+    {
+      "nist_id": "s0srstd",
+      "name": "Sackur-Tetrode constant (1 K, 101.325 kPa)",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?s0srstd|search_for=all!"
+    },
+    {
+      "nist_id": "c22ndrc",
+      "name": "second radiation constant",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?c22ndrc|search_for=all!"
+    },
+    {
+      "nist_id": "gammahp",
+      "name": "shielded helion gyromagnetic ratio",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?gammahp|search_for=all!"
+    },
+    {
+      "nist_id": "gammahpbar",
+      "name": "shielded helion gyromagnetic ratio in MHz/T",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?gammahpbar|search_for=all!"
+    },
+    {
+      "nist_id": "muhp",
+      "name": "shielded helion magnetic moment",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?muhp|search_for=all!"
+    },
+    {
+      "nist_id": "muhpsmub",
+      "name": "shielded helion magnetic moment to Bohr magneton ratio",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?muhpsmub|search_for=all!"
+    },
+    {
+      "nist_id": "muhpsmun",
+      "name": "shielded helion magnetic moment to nuclear magneton ratio",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?muhpsmun|search_for=all!"
+    },
+    {
+      "nist_id": "muhpsmup",
+      "name": "shielded helion to proton magnetic moment ratio",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?muhpsmup|search_for=all!"
+    },
+    {
+      "nist_id": "muhpsmupp",
+      "name": "shielded helion to shielded proton magnetic moment ratio",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?muhpsmupp|search_for=all!"
+    },
+    {
+      "nist_id": "gammapp",
+      "name": "shielded proton gyromagnetic ratio",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?gammapp|search_for=all!"
+    },
+    {
+      "nist_id": "gammappbar",
+      "name": "shielded proton gyromagnetic ratio in MHz/T",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?gammappbar|search_for=all!"
+    },
+    {
+      "nist_id": "mupp",
+      "name": "shielded proton magnetic moment",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mupp|search_for=all!"
+    },
+    {
+      "nist_id": "muppsmub",
+      "name": "shielded proton magnetic moment to Bohr magneton ratio",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?muppsmub|search_for=all!"
+    },
+    {
+      "nist_id": "muppsmun",
+      "name": "shielded proton magnetic moment to nuclear magneton ratio",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?muppsmun|search_for=all!"
+    },
+    {
+      "nist_id": "sdp",
+      "name": "shielding difference of d and p in HD",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?sdp|search_for=all!"
+    },
+    {
+      "nist_id": "stp",
+      "name": "shielding difference of t and p in HT",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?stp|search_for=all!"
+    },
+    {
+      "nist_id": "c",
+      "name": "speed of light in vacuum",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?c|search_for=all!"
+    },
+    {
+      "nist_id": "gn",
+      "name": "standard acceleration of gravity",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?gn|search_for=all!"
+    },
+    {
+      "nist_id": "stdatm",
+      "name": "standard atmosphere",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?stdatm|search_for=all!"
+    },
+    {
+      "nist_id": "stdspr",
+      "name": "standard-state pressure",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?stdspr|search_for=all!"
+    },
+    {
+      "nist_id": "sigma",
+      "name": "Stefan-Boltzmann constant",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?sigma|search_for=all!"
+    },
+    {
+      "nist_id": "tcomwl",
+      "name": "tau Compton wavelength",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?tcomwl|search_for=all!"
+    },
+    {
+      "nist_id": "mtauc2mev",
+      "name": "tau energy equivalent",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mtauc2mev|search_for=all!"
+    },
+    {
+      "nist_id": "mtau",
+      "name": "tau mass",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mtau|search_for=all!"
+    },
+    {
+      "nist_id": "mtauc2",
+      "name": "tau mass energy equivalent",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mtauc2|search_for=all!"
+    },
+    {
+      "nist_id": "mtauu",
+      "name": "tau mass in u",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mtauu|search_for=all!"
+    },
+    {
+      "nist_id": "mmtau",
+      "name": "tau molar mass",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mmtau|search_for=all!"
+    },
+    {
+      "nist_id": "mtausme",
+      "name": "tau-electron mass ratio",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mtausme|search_for=all!"
+    },
+    {
+      "nist_id": "mtausmmu",
+      "name": "tau-muon mass ratio",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mtausmmu|search_for=all!"
+    },
+    {
+      "nist_id": "mtausmn",
+      "name": "tau-neutron mass ratio",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mtausmn|search_for=all!"
+    },
+    {
+      "nist_id": "mtausmp",
+      "name": "tau-proton mass ratio",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mtausmp|search_for=all!"
+    },
+    {
+      "nist_id": "sigmae",
+      "name": "Thomson cross section",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?sigmae|search_for=all!"
+    },
+    {
+      "nist_id": "gtn",
+      "name": "triton g factor",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?gtn|search_for=all!"
+    },
+    {
+      "nist_id": "mut",
+      "name": "triton magnetic moment",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mut|search_for=all!"
+    },
+    {
+      "nist_id": "mutsmub",
+      "name": "triton magnetic moment to Bohr magneton ratio",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mutsmub|search_for=all!"
+    },
+    {
+      "nist_id": "mutsmun",
+      "name": "triton magnetic moment to nuclear magneton ratio",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mutsmun|search_for=all!"
+    },
+    {
+      "nist_id": "mt",
+      "name": "triton mass",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mt|search_for=all!"
+    },
+    {
+      "nist_id": "mtc2",
+      "name": "triton mass energy equivalent",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mtc2|search_for=all!"
+    },
+    {
+      "nist_id": "mtc2mev",
+      "name": "triton mass energy equivalent in MeV",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mtc2mev|search_for=all!"
+    },
+    {
+      "nist_id": "mtu",
+      "name": "triton mass in u",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mtu|search_for=all!"
+    },
+    {
+      "nist_id": "mmt",
+      "name": "triton molar mass",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mmt|search_for=all!"
+    },
+    {
+      "nist_id": "art",
+      "name": "triton relative atomic mass",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?art|search_for=all!"
+    },
+    {
+      "nist_id": "mutsmup",
+      "name": "triton to proton magnetic moment ratio",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mutsmup|search_for=all!"
+    },
+    {
+      "nist_id": "mtsme",
+      "name": "triton-electron mass ratio",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mtsme|search_for=all!"
+    },
+    {
+      "nist_id": "mtsmp",
+      "name": "triton-proton mass ratio",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mtsmp|search_for=all!"
+    },
+    {
+      "nist_id": "ukg",
+      "name": "unified atomic mass unit",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?ukg|search_for=all!"
+    },
+    {
+      "nist_id": "ep0",
+      "name": "vacuum electric permittivity",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?ep0|search_for=all!"
+    },
+    {
+      "nist_id": "mu0",
+      "name": "vacuum magnetic permeability",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mu0|search_for=all!"
+    },
+    {
+      "nist_id": "rk",
+      "name": "von Klitzing constant",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?rk|search_for=all!"
+    },
+    {
+      "nist_id": "rmwmz",
+      "name": "W to Z mass ratio",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?rmwmz|search_for=all!"
+    },
+    {
+      "nist_id": "sin2th",
+      "name": "weak mixing angle",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?sin2th|search_for=all!"
+    },
+    {
+      "nist_id": "bpwien",
+      "name": "Wien frequency displacement law constant",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?bpwien|search_for=all!"
+    },
+    {
+      "nist_id": "bwien",
+      "name": "Wien wavelength displacement law constant",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?bwien|search_for=all!"
+    }
+  ]
+}

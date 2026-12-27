@@ -47,10 +47,6 @@ export async function GET() {
 }
 
 export async function POST(request) {
-  return NextResponse.json(
-    { error: 'Closed-Form Explorer temporarily unavailable' },
-    { status: 503, headers: { 'Cache-Control': 'no-store' } }
-  );
 
   let body;
   try {

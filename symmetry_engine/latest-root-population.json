@@ -1,0 +1,5467 @@
+{
+  "schema": 1,
+  "baseline": {
+    "recipe_sha256": "14840ca3510999f83ff7266d645c9d5372e6164a095c702cc97c2598b2937417",
+    "numerical_sha256": "a3db2fb4bd7a9ac2176108291523d807eee7565f2cfe19a91232327b2e421907"
+  },
+  "vocabulary": [
+    {
+      "column": 1,
+      "expression": "zhe_theta",
+      "family": "rotation",
+      "metadata": {
+        "power": 1
+      },
+      "parity": "even",
+      "admissible": true,
+      "algebraic_class": "zhe_theta",
+      "unsigned_algebraic_class": "-zhe_theta",
+      "population": 6,
+      "status": "OCCUPIED"
+    },
+    {
+      "column": 1,
+      "expression": "zhe_theta**2",
+      "family": "rotation",
+      "metadata": {
+        "power": 2
+      },
+      "parity": "even",
+      "admissible": true,
+      "algebraic_class": "zhe_theta**2",
+      "unsigned_algebraic_class": "-zhe_theta**2",
+      "population": 16,
+      "status": "OCCUPIED"
+    },
+    {
+      "column": 1,
+      "expression": "zhe_theta**3",
+      "family": "rotation",
+      "metadata": {
+        "power": 3
+      },
+      "parity": "even",
+      "admissible": true,
+      "algebraic_class": "zhe_theta**3",
+      "unsigned_algebraic_class": "-zhe_theta**3",
+      "population": 8,
+      "status": "OCCUPIED"
+    },
+    {
+      "column": 1,
+      "expression": "zhe_theta**4",
+      "family": "rotation",
+      "metadata": {
+        "power": 4
+      },
+      "parity": "even",
+      "admissible": true,
+      "algebraic_class": "zhe_theta**4",
+      "unsigned_algebraic_class": "-zhe_theta**4",
+      "population": 6,
+      "status": "OCCUPIED"
+    },
+    {
+      "column": 1,
+      "expression": "zhe_theta**5",
+      "family": "rotation",
+      "metadata": {
+        "power": 5
+      },
+      "parity": "even",
+      "admissible": true,
+      "algebraic_class": "zhe_theta**5",
+      "unsigned_algebraic_class": "-zhe_theta**5",
+      "population": 0,
+      "status": "UNUSED"
+    },
+    {
+      "column": 1,
+      "expression": "zhe_theta**6",
+      "family": "rotation",
+      "metadata": {
+        "power": 6
+      },
+      "parity": "even",
+      "admissible": true,
+      "algebraic_class": "zhe_theta**6",
+      "unsigned_algebraic_class": "-zhe_theta**6",
+      "population": 0,
+      "status": "UNUSED"
+    },
+    {
+      "column": 1,
+      "expression": "zhe_theta**7",
+      "family": "rotation",
+      "metadata": {
+        "power": 7
+      },
+      "parity": "even",
+      "admissible": true,
+      "algebraic_class": "zhe_theta**7",
+      "unsigned_algebraic_class": "-zhe_theta**7",
+      "population": 0,
+      "status": "UNUSED"
+    },
+    {
+      "column": 1,
+      "expression": "zhe_theta**8",
+      "family": "rotation",
+      "metadata": {
+        "power": 8
+      },
+      "parity": "even",
+      "admissible": true,
+      "algebraic_class": "zhe_theta**8",
+      "unsigned_algebraic_class": "-zhe_theta**8",
+      "population": 0,
+      "status": "UNUSED"
+    },
+    {
+      "column": 2,
+      "expression": "zhe_r",
+      "family": "dilation",
+      "metadata": {
+        "power": 1
+      },
+      "parity": "even",
+      "admissible": true,
+      "algebraic_class": "zhe_r",
+      "unsigned_algebraic_class": "-zhe_r",
+      "population": 0,
+      "status": "UNUSED"
+    },
+    {
+      "column": 2,
+      "expression": "zhe_r**2",
+      "family": "dilation",
+      "metadata": {
+        "power": 2
+      },
+      "parity": "even",
+      "admissible": true,
+      "algebraic_class": "2*pi + zhe_1**2 + zhe_1*zhe_2 + zhe_2**2",
+      "unsigned_algebraic_class": "-2*pi - zhe_1**2 - zhe_1*zhe_2 - zhe_2**2",
+      "population": 12,
+      "status": "OCCUPIED"
+    },
+    {
+      "column": 2,
+      "expression": "zhe_r**3",
+      "family": "dilation",
+      "metadata": {
+        "power": 3
+      },
+      "parity": "even",
+      "admissible": true,
+      "algebraic_class": "2*pi*zhe_r + zhe_1**2*zhe_r + zhe_1*zhe_2*zhe_r + zhe_2**2*zhe_r",
+      "unsigned_algebraic_class": "-2*pi*zhe_r - zhe_1**2*zhe_r - zhe_1*zhe_2*zhe_r - zhe_2**2*zhe_r",
+      "population": 12,
+      "status": "OCCUPIED"
+    },
+    {
+      "column": 2,
+      "expression": "zhe_r**4",
+      "family": "dilation",
+      "metadata": {
+        "power": 4
+      },
+      "parity": "even",
+      "admissible": true,
+      "algebraic_class": "2*a*pi*zhe_1 + 2*a*pi*zhe_2 + 4*pi**2 + 2*pi*zhe_1**2 + 2*pi*zhe_2**2 + zhe_1**2*zhe_2**2",
+      "unsigned_algebraic_class": "-2*a*pi*zhe_1 - 2*a*pi*zhe_2 - 4*pi**2 - 2*pi*zhe_1**2 - 2*pi*zhe_2**2 - zhe_1**2*zhe_2**2",
+      "population": 12,
+      "status": "OCCUPIED"
+    },
+    {
+      "column": 2,
+      "expression": "zhe_r**5",
+      "family": "dilation",
+      "metadata": {
+        "power": 5
+      },
+      "parity": "even",
+      "admissible": true,
+      "algebraic_class": "2*a*pi*zhe_1*zhe_r + 2*a*pi*zhe_2*zhe_r + 4*pi**2*zhe_r + 2*pi*zhe_1**2*zhe_r + 2*pi*zhe_2**2*zhe_r + zhe_1**2*zhe_2**2*zhe_r",
+      "unsigned_algebraic_class": "-2*a*pi*zhe_1*zhe_r - 2*a*pi*zhe_2*zhe_r - 4*pi**2*zhe_r - 2*pi*zhe_1**2*zhe_r - 2*pi*zhe_2**2*zhe_r - zhe_1**2*zhe_2**2*zhe_r",
+      "population": 0,
+      "status": "UNUSED"
+    },
+    {
+      "column": 2,
+      "expression": "zhe_r**6",
+      "family": "dilation",
+      "metadata": {
+        "power": 6
+      },
+      "parity": "even",
+      "admissible": true,
+      "algebraic_class": "4*a**2*pi**2 + 4*a*pi**2*zhe_1 + 4*a*pi**2*zhe_2 + 2*a*pi*zhe_1**2*zhe_2 + 2*a*pi*zhe_1*zhe_2**2 + 8*pi**3 + 4*pi**2*zhe_1**2 + 4*pi**2*zhe_2**2 - 4*pi**2 + 2*pi*zhe_1**2*zhe_2**2 + 2*pi*zhe_1*zhe_2",
+      "unsigned_algebraic_class": "-4*a**2*pi**2 - 4*a*pi**2*zhe_1 - 4*a*pi**2*zhe_2 - 2*a*pi*zhe_1**2*zhe_2 - 2*a*pi*zhe_1*zhe_2**2 - 8*pi**3 - 4*pi**2*zhe_1**2 - 4*pi**2*zhe_2**2 + 4*pi**2 - 2*pi*zhe_1**2*zhe_2**2 - 2*pi*zhe_1*zhe_2",
+      "population": 0,
+      "status": "UNUSED"
+    },
+    {
+      "column": 2,
+      "expression": "zhe_r**7",
+      "family": "dilation",
+      "metadata": {
+        "power": 7
+      },
+      "parity": "even",
+      "admissible": true,
+      "algebraic_class": "4*a**2*pi**2*zhe_r + 4*a*pi**2*zhe_1*zhe_r + 4*a*pi**2*zhe_2*zhe_r + 2*a*pi*zhe_1**2*zhe_2*zhe_r + 2*a*pi*zhe_1*zhe_2**2*zhe_r + 8*pi**3*zhe_r + 4*pi**2*zhe_1**2*zhe_r + 4*pi**2*zhe_2**2*zhe_r - 4*pi**2*zhe_r + 2*pi*zhe_1**2*zhe_2**2*zhe_r + 2*pi*zhe_1*zhe_2*zhe_r",
+      "unsigned_algebraic_class": "-4*a**2*pi**2*zhe_r - 4*a*pi**2*zhe_1*zhe_r - 4*a*pi**2*zhe_2*zhe_r - 2*a*pi*zhe_1**2*zhe_2*zhe_r - 2*a*pi*zhe_1*zhe_2**2*zhe_r - 8*pi**3*zhe_r - 4*pi**2*zhe_1**2*zhe_r - 4*pi**2*zhe_2**2*zhe_r + 4*pi**2*zhe_r - 2*pi*zhe_1**2*zhe_2**2*zhe_r - 2*pi*zhe_1*zhe_2*zhe_r",
+      "population": 0,
+      "status": "UNUSED"
+    },
+    {
+      "column": 2,
+      "expression": "zhe_r**8",
+      "family": "dilation",
+      "metadata": {
+        "power": 8
+      },
+      "parity": "even",
+      "admissible": true,
+      "algebraic_class": "16*a**2*pi**3 + 4*a**2*pi**2*zhe_1**2 + 4*a**2*pi**2*zhe_1*zhe_2 + 4*a**2*pi**2*zhe_2**2 + 8*a*pi**3*zhe_1 + 8*a*pi**3*zhe_2 + 4*a*pi**2*zhe_1**2*zhe_2 + 4*a*pi**2*zhe_1*zhe_2**2 + 4*a*pi**2*zhe_1 + 4*a*pi**2*zhe_2 + 16*pi**4 + 8*pi**3*zhe_1**2 + 8*pi**3*zhe_2**2 - 16*pi**3 + 4*pi**2*zhe_1**2*zhe_2**2 - 4*pi**2*zhe_1**2 - 4*pi**2*zhe_2**2 + 4*pi**2",
+      "unsigned_algebraic_class": "-16*a**2*pi**3 - 4*a**2*pi**2*zhe_1**2 - 4*a**2*pi**2*zhe_1*zhe_2 - 4*a**2*pi**2*zhe_2**2 - 8*a*pi**3*zhe_1 - 8*a*pi**3*zhe_2 - 4*a*pi**2*zhe_1**2*zhe_2 - 4*a*pi**2*zhe_1*zhe_2**2 - 4*a*pi**2*zhe_1 - 4*a*pi**2*zhe_2 - 16*pi**4 - 8*pi**3*zhe_1**2 - 8*pi**3*zhe_2**2 + 16*pi**3 - 4*pi**2*zhe_1**2*zhe_2**2 + 4*pi**2*zhe_1**2 + 4*pi**2*zhe_2**2 - 4*pi**2",
+      "population": 0,
+      "status": "UNUSED"
+    },
+    {
+      "column": 3,
+      "expression": "zhe_1*zhe_2",
+      "family": "pair-product",
+      "metadata": {
+        "selected": [
+          1,
+          2
+        ],
+        "power": 1
+      },
+      "parity": "even",
+      "admissible": true,
+      "algebraic_class": "zhe_1*zhe_2",
+      "unsigned_algebraic_class": "-zhe_1*zhe_2",
+      "population": 0,
+      "status": "UNUSED"
+    },
+    {
+      "column": 3,
+      "expression": "zhe_1*zhe_3",
+      "family": "pair-product",
+      "metadata": {
+        "selected": [
+          1,
+          3
+        ],
+        "power": 1
+      },
+      "parity": "mixed",
+      "admissible": false,
+      "algebraic_class": "zhe_1*zhe_3",
+      "unsigned_algebraic_class": "-zhe_1*zhe_3",
+      "population": 0,
+      "status": "EXCLUDED"
+    },
+    {
+      "column": 3,
+      "expression": "zhe_1*zhe_4",
+      "family": "pair-product",
+      "metadata": {
+        "selected": [
+          1,
+          4
+        ],
+        "power": 1
+      },
+      "parity": "mixed",
+      "admissible": false,
+      "algebraic_class": "-zhe_1**2 - zhe_1*zhe_2 - zhe_1*zhe_3",
+      "unsigned_algebraic_class": "-zhe_1**2 - zhe_1*zhe_2 - zhe_1*zhe_3",
+      "population": 0,
+      "status": "EXCLUDED"
+    },
+    {
+      "column": 3,
+      "expression": "zhe_2*zhe_3",
+      "family": "pair-product",
+      "metadata": {
+        "selected": [
+          2,
+          3
+        ],
+        "power": 1
+      },
+      "parity": "mixed",
+      "admissible": false,
+      "algebraic_class": "zhe_2*zhe_3",
+      "unsigned_algebraic_class": "-zhe_2*zhe_3",
+      "population": 0,
+      "status": "EXCLUDED"
+    },
+    {
+      "column": 3,
+      "expression": "zhe_2*zhe_4",
+      "family": "pair-product",
+      "metadata": {
+        "selected": [
+          2,
+          4
+        ],
+        "power": 1
+      },
+      "parity": "mixed",
+      "admissible": false,
+      "algebraic_class": "-zhe_1*zhe_2 - zhe_2**2 - zhe_2*zhe_3",
+      "unsigned_algebraic_class": "-zhe_1*zhe_2 - zhe_2**2 - zhe_2*zhe_3",
+      "population": 0,
+      "status": "EXCLUDED"
+    },
+    {
+      "column": 3,
+      "expression": "zhe_3*zhe_4",
+      "family": "pair-product",
+      "metadata": {
+        "selected": [
+          3,
+          4
+        ],
+        "power": 1
+      },
+      "parity": "even",
+      "admissible": true,
+      "algebraic_class": "2*pi + zhe_1**2 + zhe_1*zhe_2 + zhe_2**2",
+      "unsigned_algebraic_class": "-2*pi - zhe_1**2 - zhe_1*zhe_2 - zhe_2**2",
+      "population": 36,
+      "status": "OCCUPIED"
+    },
+    {
+      "column": 4,
+      "expression": "zhe_1*zhe_2*zhe_3",
+      "family": "triple-product",
+      "metadata": {
+        "selected": [
+          1,
+          2,
+          3
+        ],
+        "power": 1
+      },
+      "parity": "mixed",
+      "admissible": false,
+      "algebraic_class": "zhe_1*zhe_2*zhe_3",
+      "unsigned_algebraic_class": "-zhe_1*zhe_2*zhe_3",
+      "population": 0,
+      "status": "EXCLUDED"
+    },
+    {
+      "column": 4,
+      "expression": "zhe_1**2*zhe_2**2*zhe_3**2",
+      "family": "triple-product",
+      "metadata": {
+        "selected": [
+          1,
+          2,
+          3
+        ],
+        "power": 2
+      },
+      "parity": "mixed",
+      "admissible": false,
+      "algebraic_class": "2*a*pi*zhe_1*zhe_2*zhe_3 - 2*pi*zhe_1*zhe_2 - 2*pi*zhe_1*zhe_3 - 2*pi*zhe_2*zhe_3",
+      "unsigned_algebraic_class": "-2*a*pi*zhe_1*zhe_2*zhe_3 + 2*pi*zhe_1*zhe_2 + 2*pi*zhe_1*zhe_3 + 2*pi*zhe_2*zhe_3",
+      "population": 0,
+      "status": "EXCLUDED"
+    },
+    {
+      "column": 4,
+      "expression": "zhe_1**3*zhe_2**3*zhe_3**3",
+      "family": "triple-product",
+      "metadata": {
+        "selected": [
+          1,
+          2,
+          3
+        ],
+        "power": 3
+      },
+      "parity": "mixed",
+      "admissible": false,
+      "algebraic_class": "4*a**2*pi**2*zhe_1*zhe_2*zhe_3 - 4*a*pi**2*zhe_1*zhe_2 - 4*a*pi**2*zhe_1*zhe_3 - 4*a*pi**2*zhe_2*zhe_3 - 4*pi**2*zhe_1*zhe_2*zhe_3 + 4*pi**2*zhe_1 + 4*pi**2*zhe_2 + 4*pi**2*zhe_3",
+      "unsigned_algebraic_class": "-4*a**2*pi**2*zhe_1*zhe_2*zhe_3 + 4*a*pi**2*zhe_1*zhe_2 + 4*a*pi**2*zhe_1*zhe_3 + 4*a*pi**2*zhe_2*zhe_3 + 4*pi**2*zhe_1*zhe_2*zhe_3 - 4*pi**2*zhe_1 - 4*pi**2*zhe_2 - 4*pi**2*zhe_3",
+      "population": 0,
+      "status": "EXCLUDED"
+    },
+    {
+      "column": 4,
+      "expression": "zhe_1**4*zhe_2**4*zhe_3**4",
+      "family": "triple-product",
+      "metadata": {
+        "selected": [
+          1,
+          2,
+          3
+        ],
+        "power": 4
+      },
+      "parity": "mixed",
+      "admissible": false,
+      "algebraic_class": "8*a**3*pi**3*zhe_1*zhe_2*zhe_3 - 8*a**2*pi**3*zhe_1*zhe_2 - 8*a**2*pi**3*zhe_1*zhe_3 - 8*a**2*pi**3*zhe_2*zhe_3 - 16*a*pi**3*zhe_1*zhe_2*zhe_3 + 8*a*pi**3*zhe_1 + 8*a*pi**3*zhe_2 + 8*a*pi**3*zhe_3 + 8*pi**3*zhe_1*zhe_2 + 8*pi**3*zhe_1*zhe_3 + 8*pi**3*zhe_2*zhe_3 - 8*pi**3",
+      "unsigned_algebraic_class": "-8*a**3*pi**3*zhe_1*zhe_2*zhe_3 + 8*a**2*pi**3*zhe_1*zhe_2 + 8*a**2*pi**3*zhe_1*zhe_3 + 8*a**2*pi**3*zhe_2*zhe_3 + 16*a*pi**3*zhe_1*zhe_2*zhe_3 - 8*a*pi**3*zhe_1 - 8*a*pi**3*zhe_2 - 8*a*pi**3*zhe_3 - 8*pi**3*zhe_1*zhe_2 - 8*pi**3*zhe_1*zhe_3 - 8*pi**3*zhe_2*zhe_3 + 8*pi**3",
+      "population": 0,
+      "status": "EXCLUDED"
+    },
+    {
+      "column": 4,
+      "expression": "zhe_1**5*zhe_2**5*zhe_3**5",
+      "family": "triple-product",
+      "metadata": {
+        "selected": [
+          1,
+          2,
+          3
+        ],
+        "power": 5
+      },
+      "parity": "mixed",
+      "admissible": false,
+      "algebraic_class": "16*a**4*pi**4*zhe_1*zhe_2*zhe_3 - 16*a**3*pi**4*zhe_1*zhe_2 - 16*a**3*pi**4*zhe_1*zhe_3 - 16*a**3*pi**4*zhe_2*zhe_3 - 48*a**2*pi**4*zhe_1*zhe_2*zhe_3 + 16*a**2*pi**4*zhe_1 + 16*a**2*pi**4*zhe_2 + 16*a**2*pi**4*zhe_3 + 32*a*pi**4*zhe_1*zhe_2 + 32*a*pi**4*zhe_1*zhe_3 + 32*a*pi**4*zhe_2*zhe_3 - 16*a*pi**4 + 16*pi**4*zhe_1*zhe_2*zhe_3 - 16*pi**4*zhe_1 - 16*pi**4*zhe_2 - 16*pi**4*zhe_3 - 8*pi**3*zhe_1*zhe_2*zhe_3",
+      "unsigned_algebraic_class": "-16*a**4*pi**4*zhe_1*zhe_2*zhe_3 + 16*a**3*pi**4*zhe_1*zhe_2 + 16*a**3*pi**4*zhe_1*zhe_3 + 16*a**3*pi**4*zhe_2*zhe_3 + 48*a**2*pi**4*zhe_1*zhe_2*zhe_3 - 16*a**2*pi**4*zhe_1 - 16*a**2*pi**4*zhe_2 - 16*a**2*pi**4*zhe_3 - 32*a*pi**4*zhe_1*zhe_2 - 32*a*pi**4*zhe_1*zhe_3 - 32*a*pi**4*zhe_2*zhe_3 + 16*a*pi**4 - 16*pi**4*zhe_1*zhe_2*zhe_3 + 16*pi**4*zhe_1 + 16*pi**4*zhe_2 + 16*pi**4*zhe_3 + 8*pi**3*zhe_1*zhe_2*zhe_3",
+      "population": 0,
+      "status": "EXCLUDED"
+    },
+    {
+      "column": 4,
+      "expression": "zhe_1**6*zhe_2**6*zhe_3**6",
+      "family": "triple-product",
+      "metadata": {
+        "selected": [
+          1,
+          2,
+          3
+        ],
+        "power": 6
+      },
+      "parity": "mixed",
+      "admissible": false,
+      "algebraic_class": "32*a**5*pi**5*zhe_1*zhe_2*zhe_3 - 32*a**4*pi**5*zhe_1*zhe_2 - 32*a**4*pi**5*zhe_1*zhe_3 - 32*a**4*pi**5*zhe_2*zhe_3 - 128*a**3*pi**5*zhe_1*zhe_2*zhe_3 + 32*a**3*pi**5*zhe_1 + 32*a**3*pi**5*zhe_2 + 32*a**3*pi**5*zhe_3 + 96*a**2*pi**5*zhe_1*zhe_2 + 96*a**2*pi**5*zhe_1*zhe_3 + 96*a**2*pi**5*zhe_2*zhe_3 - 32*a**2*pi**5 + 96*a*pi**5*zhe_1*zhe_2*zhe_3 - 64*a*pi**5*zhe_1 - 64*a*pi**5*zhe_2 - 64*a*pi**5*zhe_3 - 32*a*pi**4*zhe_1*zhe_2*zhe_3 - 32*pi**5*zhe_1*zhe_2 - 32*pi**5*zhe_1*zhe_3 - 32*pi**5*zhe_2*zhe_3 + 32*pi**5 + 16*pi**4*zhe_1*zhe_2 + 16*pi**4*zhe_1*zhe_3 + 16*pi**4*zhe_2*zhe_3",
+      "unsigned_algebraic_class": "-32*a**5*pi**5*zhe_1*zhe_2*zhe_3 + 32*a**4*pi**5*zhe_1*zhe_2 + 32*a**4*pi**5*zhe_1*zhe_3 + 32*a**4*pi**5*zhe_2*zhe_3 + 128*a**3*pi**5*zhe_1*zhe_2*zhe_3 - 32*a**3*pi**5*zhe_1 - 32*a**3*pi**5*zhe_2 - 32*a**3*pi**5*zhe_3 - 96*a**2*pi**5*zhe_1*zhe_2 - 96*a**2*pi**5*zhe_1*zhe_3 - 96*a**2*pi**5*zhe_2*zhe_3 + 32*a**2*pi**5 - 96*a*pi**5*zhe_1*zhe_2*zhe_3 + 64*a*pi**5*zhe_1 + 64*a*pi**5*zhe_2 + 64*a*pi**5*zhe_3 + 32*a*pi**4*zhe_1*zhe_2*zhe_3 + 32*pi**5*zhe_1*zhe_2 + 32*pi**5*zhe_1*zhe_3 + 32*pi**5*zhe_2*zhe_3 - 32*pi**5 - 16*pi**4*zhe_1*zhe_2 - 16*pi**4*zhe_1*zhe_3 - 16*pi**4*zhe_2*zhe_3",
+      "population": 0,
+      "status": "EXCLUDED"
+    },
+    {
+      "column": 4,
+      "expression": "zhe_1**7*zhe_2**7*zhe_3**7",
+      "family": "triple-product",
+      "metadata": {
+        "selected": [
+          1,
+          2,
+          3
+        ],
+        "power": 7
+      },
+      "parity": "mixed",
+      "admissible": false,
+      "algebraic_class": "64*a**6*pi**6*zhe_1*zhe_2*zhe_3 - 64*a**5*pi**6*zhe_1*zhe_2 - 64*a**5*pi**6*zhe_1*zhe_3 - 64*a**5*pi**6*zhe_2*zhe_3 - 320*a**4*pi**6*zhe_1*zhe_2*zhe_3 + 64*a**4*pi**6*zhe_1 + 64*a**4*pi**6*zhe_2 + 64*a**4*pi**6*zhe_3 + 256*a**3*pi**6*zhe_1*zhe_2 + 256*a**3*pi**6*zhe_1*zhe_3 + 256*a**3*pi**6*zhe_2*zhe_3 - 64*a**3*pi**6 + 384*a**2*pi**6*zhe_1*zhe_2*zhe_3 - 192*a**2*pi**6*zhe_1 - 192*a**2*pi**6*zhe_2 - 192*a**2*pi**6*zhe_3 - 96*a**2*pi**5*zhe_1*zhe_2*zhe_3 - 192*a*pi**6*zhe_1*zhe_2 - 192*a*pi**6*zhe_1*zhe_3 - 192*a*pi**6*zhe_2*zhe_3 + 128*a*pi**6 + 64*a*pi**5*zhe_1*zhe_2 + 64*a*pi**5*zhe_1*zhe_3 + 64*a*pi**5*zhe_2*zhe_3 - 64*pi**6*zhe_1*zhe_2*zhe_3 + 64*pi**6*zhe_1 + 64*pi**6*zhe_2 + 64*pi**6*zhe_3 + 64*pi**5*zhe_1*zhe_2*zhe_3 - 32*pi**5*zhe_1 - 32*pi**5*zhe_2 - 32*pi**5*zhe_3",
+      "unsigned_algebraic_class": "-64*a**6*pi**6*zhe_1*zhe_2*zhe_3 + 64*a**5*pi**6*zhe_1*zhe_2 + 64*a**5*pi**6*zhe_1*zhe_3 + 64*a**5*pi**6*zhe_2*zhe_3 + 320*a**4*pi**6*zhe_1*zhe_2*zhe_3 - 64*a**4*pi**6*zhe_1 - 64*a**4*pi**6*zhe_2 - 64*a**4*pi**6*zhe_3 - 256*a**3*pi**6*zhe_1*zhe_2 - 256*a**3*pi**6*zhe_1*zhe_3 - 256*a**3*pi**6*zhe_2*zhe_3 + 64*a**3*pi**6 - 384*a**2*pi**6*zhe_1*zhe_2*zhe_3 + 192*a**2*pi**6*zhe_1 + 192*a**2*pi**6*zhe_2 + 192*a**2*pi**6*zhe_3 + 96*a**2*pi**5*zhe_1*zhe_2*zhe_3 + 192*a*pi**6*zhe_1*zhe_2 + 192*a*pi**6*zhe_1*zhe_3 + 192*a*pi**6*zhe_2*zhe_3 - 128*a*pi**6 - 64*a*pi**5*zhe_1*zhe_2 - 64*a*pi**5*zhe_1*zhe_3 - 64*a*pi**5*zhe_2*zhe_3 + 64*pi**6*zhe_1*zhe_2*zhe_3 - 64*pi**6*zhe_1 - 64*pi**6*zhe_2 - 64*pi**6*zhe_3 - 64*pi**5*zhe_1*zhe_2*zhe_3 + 32*pi**5*zhe_1 + 32*pi**5*zhe_2 + 32*pi**5*zhe_3",
+      "population": 0,
+      "status": "EXCLUDED"
+    },
+    {
+      "column": 4,
+      "expression": "zhe_1**8*zhe_2**8*zhe_3**8",
+      "family": "triple-product",
+      "metadata": {
+        "selected": [
+          1,
+          2,
+          3
+        ],
+        "power": 8
+      },
+      "parity": "mixed",
+      "admissible": false,
+      "algebraic_class": "128*a**7*pi**7*zhe_1*zhe_2*zhe_3 - 128*a**6*pi**7*zhe_1*zhe_2 - 128*a**6*pi**7*zhe_1*zhe_3 - 128*a**6*pi**7*zhe_2*zhe_3 - 768*a**5*pi**7*zhe_1*zhe_2*zhe_3 + 128*a**5*pi**7*zhe_1 + 128*a**5*pi**7*zhe_2 + 128*a**5*pi**7*zhe_3 + 640*a**4*pi**7*zhe_1*zhe_2 + 640*a**4*pi**7*zhe_1*zhe_3 + 640*a**4*pi**7*zhe_2*zhe_3 - 128*a**4*pi**7 + 1280*a**3*pi**7*zhe_1*zhe_2*zhe_3 - 512*a**3*pi**7*zhe_1 - 512*a**3*pi**7*zhe_2 - 512*a**3*pi**7*zhe_3 - 256*a**3*pi**6*zhe_1*zhe_2*zhe_3 - 768*a**2*pi**7*zhe_1*zhe_2 - 768*a**2*pi**7*zhe_1*zhe_3 - 768*a**2*pi**7*zhe_2*zhe_3 + 384*a**2*pi**7 + 192*a**2*pi**6*zhe_1*zhe_2 + 192*a**2*pi**6*zhe_1*zhe_3 + 192*a**2*pi**6*zhe_2*zhe_3 - 512*a*pi**7*zhe_1*zhe_2*zhe_3 + 384*a*pi**7*zhe_1 + 384*a*pi**7*zhe_2 + 384*a*pi**7*zhe_3 + 384*a*pi**6*zhe_1*zhe_2*zhe_3 - 128*a*pi**6*zhe_1 - 128*a*pi**6*zhe_2 - 128*a*pi**6*zhe_3 + 128*pi**7*zhe_1*zhe_2 + 128*pi**7*zhe_1*zhe_3 + 128*pi**7*zhe_2*zhe_3 - 128*pi**7 - 128*pi**6*zhe_1*zhe_2 - 128*pi**6*zhe_1*zhe_3 - 128*pi**6*zhe_2*zhe_3 + 64*pi**6",
+      "unsigned_algebraic_class": "-128*a**7*pi**7*zhe_1*zhe_2*zhe_3 + 128*a**6*pi**7*zhe_1*zhe_2 + 128*a**6*pi**7*zhe_1*zhe_3 + 128*a**6*pi**7*zhe_2*zhe_3 + 768*a**5*pi**7*zhe_1*zhe_2*zhe_3 - 128*a**5*pi**7*zhe_1 - 128*a**5*pi**7*zhe_2 - 128*a**5*pi**7*zhe_3 - 640*a**4*pi**7*zhe_1*zhe_2 - 640*a**4*pi**7*zhe_1*zhe_3 - 640*a**4*pi**7*zhe_2*zhe_3 + 128*a**4*pi**7 - 1280*a**3*pi**7*zhe_1*zhe_2*zhe_3 + 512*a**3*pi**7*zhe_1 + 512*a**3*pi**7*zhe_2 + 512*a**3*pi**7*zhe_3 + 256*a**3*pi**6*zhe_1*zhe_2*zhe_3 + 768*a**2*pi**7*zhe_1*zhe_2 + 768*a**2*pi**7*zhe_1*zhe_3 + 768*a**2*pi**7*zhe_2*zhe_3 - 384*a**2*pi**7 - 192*a**2*pi**6*zhe_1*zhe_2 - 192*a**2*pi**6*zhe_1*zhe_3 - 192*a**2*pi**6*zhe_2*zhe_3 + 512*a*pi**7*zhe_1*zhe_2*zhe_3 - 384*a*pi**7*zhe_1 - 384*a*pi**7*zhe_2 - 384*a*pi**7*zhe_3 - 384*a*pi**6*zhe_1*zhe_2*zhe_3 + 128*a*pi**6*zhe_1 + 128*a*pi**6*zhe_2 + 128*a*pi**6*zhe_3 - 128*pi**7*zhe_1*zhe_2 - 128*pi**7*zhe_1*zhe_3 - 128*pi**7*zhe_2*zhe_3 + 128*pi**7 + 128*pi**6*zhe_1*zhe_2 + 128*pi**6*zhe_1*zhe_3 + 128*pi**6*zhe_2*zhe_3 - 64*pi**6",
+      "population": 0,
+      "status": "EXCLUDED"
+    },
+    {
+      "column": 4,
+      "expression": "zhe_1*zhe_2*zhe_4",
+      "family": "triple-product",
+      "metadata": {
+        "selected": [
+          1,
+          2,
+          4
+        ],
+        "power": 1
+      },
+      "parity": "mixed",
+      "admissible": false,
+      "algebraic_class": "-zhe_1**2*zhe_2 - zhe_1*zhe_2**2 - zhe_1*zhe_2*zhe_3",
+      "unsigned_algebraic_class": "-zhe_1**2*zhe_2 - zhe_1*zhe_2**2 - zhe_1*zhe_2*zhe_3",
+      "population": 0,
+      "status": "EXCLUDED"
+    },
+    {
+      "column": 4,
+      "expression": "zhe_1**2*zhe_2**2*zhe_4**2",
+      "family": "triple-product",
+      "metadata": {
+        "selected": [
+          1,
+          2,
+          4
+        ],
+        "power": 2
+      },
+      "parity": "mixed",
+      "admissible": false,
+      "algebraic_class": "-2*a*pi*zhe_1**2*zhe_2 - 2*a*pi*zhe_1*zhe_2**2 - 2*a*pi*zhe_1*zhe_2*zhe_3 + 2*pi*zhe_1**2 + 2*pi*zhe_1*zhe_2 + 2*pi*zhe_1*zhe_3 + 2*pi*zhe_2**2 + 2*pi*zhe_2*zhe_3",
+      "unsigned_algebraic_class": "-2*a*pi*zhe_1**2*zhe_2 - 2*a*pi*zhe_1*zhe_2**2 - 2*a*pi*zhe_1*zhe_2*zhe_3 + 2*pi*zhe_1**2 + 2*pi*zhe_1*zhe_2 + 2*pi*zhe_1*zhe_3 + 2*pi*zhe_2**2 + 2*pi*zhe_2*zhe_3",
+      "population": 0,
+      "status": "EXCLUDED"
+    },
+    {
+      "column": 4,
+      "expression": "zhe_1**3*zhe_2**3*zhe_4**3",
+      "family": "triple-product",
+      "metadata": {
+        "selected": [
+          1,
+          2,
+          4
+        ],
+        "power": 3
+      },
+      "parity": "mixed",
+      "admissible": false,
+      "algebraic_class": "-4*a**2*pi**2*zhe_1**2*zhe_2 - 4*a**2*pi**2*zhe_1*zhe_2**2 - 4*a**2*pi**2*zhe_1*zhe_2*zhe_3 + 4*a*pi**2*zhe_1**2 + 4*a*pi**2*zhe_1*zhe_2 + 4*a*pi**2*zhe_1*zhe_3 + 4*a*pi**2*zhe_2**2 + 4*a*pi**2*zhe_2*zhe_3 + 4*pi**2*zhe_1**2*zhe_2 + 4*pi**2*zhe_1*zhe_2**2 + 4*pi**2*zhe_1*zhe_2*zhe_3 - 4*pi**2*zhe_3",
+      "unsigned_algebraic_class": "-4*a**2*pi**2*zhe_1**2*zhe_2 - 4*a**2*pi**2*zhe_1*zhe_2**2 - 4*a**2*pi**2*zhe_1*zhe_2*zhe_3 + 4*a*pi**2*zhe_1**2 + 4*a*pi**2*zhe_1*zhe_2 + 4*a*pi**2*zhe_1*zhe_3 + 4*a*pi**2*zhe_2**2 + 4*a*pi**2*zhe_2*zhe_3 + 4*pi**2*zhe_1**2*zhe_2 + 4*pi**2*zhe_1*zhe_2**2 + 4*pi**2*zhe_1*zhe_2*zhe_3 - 4*pi**2*zhe_3",
+      "population": 0,
+      "status": "EXCLUDED"
+    },
+    {
+      "column": 4,
+      "expression": "zhe_1**4*zhe_2**4*zhe_4**4",
+      "family": "triple-product",
+      "metadata": {
+        "selected": [
+          1,
+          2,
+          4
+        ],
+        "power": 4
+      },
+      "parity": "mixed",
+      "admissible": false,
+      "algebraic_class": "-8*a**3*pi**3*zhe_1**2*zhe_2 - 8*a**3*pi**3*zhe_1*zhe_2**2 - 8*a**3*pi**3*zhe_1*zhe_2*zhe_3 + 8*a**2*pi**3*zhe_1**2 + 8*a**2*pi**3*zhe_1*zhe_2 + 8*a**2*pi**3*zhe_1*zhe_3 + 8*a**2*pi**3*zhe_2**2 + 8*a**2*pi**3*zhe_2*zhe_3 + 16*a*pi**3*zhe_1**2*zhe_2 + 16*a*pi**3*zhe_1*zhe_2**2 + 16*a*pi**3*zhe_1*zhe_2*zhe_3 - 8*a*pi**3*zhe_3 - 8*pi**3*zhe_1**2 - 8*pi**3*zhe_1*zhe_2 - 8*pi**3*zhe_1*zhe_3 - 8*pi**3*zhe_2**2 - 8*pi**3*zhe_2*zhe_3 - 8*pi**3",
+      "unsigned_algebraic_class": "-8*a**3*pi**3*zhe_1**2*zhe_2 - 8*a**3*pi**3*zhe_1*zhe_2**2 - 8*a**3*pi**3*zhe_1*zhe_2*zhe_3 + 8*a**2*pi**3*zhe_1**2 + 8*a**2*pi**3*zhe_1*zhe_2 + 8*a**2*pi**3*zhe_1*zhe_3 + 8*a**2*pi**3*zhe_2**2 + 8*a**2*pi**3*zhe_2*zhe_3 + 16*a*pi**3*zhe_1**2*zhe_2 + 16*a*pi**3*zhe_1*zhe_2**2 + 16*a*pi**3*zhe_1*zhe_2*zhe_3 - 8*a*pi**3*zhe_3 - 8*pi**3*zhe_1**2 - 8*pi**3*zhe_1*zhe_2 - 8*pi**3*zhe_1*zhe_3 - 8*pi**3*zhe_2**2 - 8*pi**3*zhe_2*zhe_3 - 8*pi**3",
+      "population": 0,
+      "status": "EXCLUDED"
+    },
+    {
+      "column": 4,
+      "expression": "zhe_1**5*zhe_2**5*zhe_4**5",
+      "family": "triple-product",
+      "metadata": {
+        "selected": [
+          1,
+          2,
+          4
+        ],
+        "power": 5
+      },
+      "parity": "mixed",
+      "admissible": false,
+      "algebraic_class": "-16*a**4*pi**4*zhe_1**2*zhe_2 - 16*a**4*pi**4*zhe_1*zhe_2**2 - 16*a**4*pi**4*zhe_1*zhe_2*zhe_3 + 16*a**3*pi**4*zhe_1**2 + 16*a**3*pi**4*zhe_1*zhe_2 + 16*a**3*pi**4*zhe_1*zhe_3 + 16*a**3*pi**4*zhe_2**2 + 16*a**3*pi**4*zhe_2*zhe_3 + 48*a**2*pi**4*zhe_1**2*zhe_2 + 48*a**2*pi**4*zhe_1*zhe_2**2 + 48*a**2*pi**4*zhe_1*zhe_2*zhe_3 - 16*a**2*pi**4*zhe_3 - 32*a*pi**4*zhe_1**2 - 32*a*pi**4*zhe_1*zhe_2 - 32*a*pi**4*zhe_1*zhe_3 - 32*a*pi**4*zhe_2**2 - 32*a*pi**4*zhe_2*zhe_3 - 16*a*pi**4 - 16*pi**4*zhe_1**2*zhe_2 - 16*pi**4*zhe_1*zhe_2**2 - 16*pi**4*zhe_1*zhe_2*zhe_3 + 16*pi**4*zhe_3 + 8*pi**3*zhe_1**2*zhe_2 + 8*pi**3*zhe_1*zhe_2**2 + 8*pi**3*zhe_1*zhe_2*zhe_3",
+      "unsigned_algebraic_class": "-16*a**4*pi**4*zhe_1**2*zhe_2 - 16*a**4*pi**4*zhe_1*zhe_2**2 - 16*a**4*pi**4*zhe_1*zhe_2*zhe_3 + 16*a**3*pi**4*zhe_1**2 + 16*a**3*pi**4*zhe_1*zhe_2 + 16*a**3*pi**4*zhe_1*zhe_3 + 16*a**3*pi**4*zhe_2**2 + 16*a**3*pi**4*zhe_2*zhe_3 + 48*a**2*pi**4*zhe_1**2*zhe_2 + 48*a**2*pi**4*zhe_1*zhe_2**2 + 48*a**2*pi**4*zhe_1*zhe_2*zhe_3 - 16*a**2*pi**4*zhe_3 - 32*a*pi**4*zhe_1**2 - 32*a*pi**4*zhe_1*zhe_2 - 32*a*pi**4*zhe_1*zhe_3 - 32*a*pi**4*zhe_2**2 - 32*a*pi**4*zhe_2*zhe_3 - 16*a*pi**4 - 16*pi**4*zhe_1**2*zhe_2 - 16*pi**4*zhe_1*zhe_2**2 - 16*pi**4*zhe_1*zhe_2*zhe_3 + 16*pi**4*zhe_3 + 8*pi**3*zhe_1**2*zhe_2 + 8*pi**3*zhe_1*zhe_2**2 + 8*pi**3*zhe_1*zhe_2*zhe_3",
+      "population": 0,
+      "status": "EXCLUDED"
+    },
+    {
+      "column": 4,
+      "expression": "zhe_1**6*zhe_2**6*zhe_4**6",
+      "family": "triple-product",
+      "metadata": {
+        "selected": [
+          1,
+          2,
+          4
+        ],
+        "power": 6
+      },
+      "parity": "mixed",
+      "admissible": false,
+      "algebraic_class": "-32*a**5*pi**5*zhe_1**2*zhe_2 - 32*a**5*pi**5*zhe_1*zhe_2**2 - 32*a**5*pi**5*zhe_1*zhe_2*zhe_3 + 32*a**4*pi**5*zhe_1**2 + 32*a**4*pi**5*zhe_1*zhe_2 + 32*a**4*pi**5*zhe_1*zhe_3 + 32*a**4*pi**5*zhe_2**2 + 32*a**4*pi**5*zhe_2*zhe_3 + 128*a**3*pi**5*zhe_1**2*zhe_2 + 128*a**3*pi**5*zhe_1*zhe_2**2 + 128*a**3*pi**5*zhe_1*zhe_2*zhe_3 - 32*a**3*pi**5*zhe_3 - 96*a**2*pi**5*zhe_1**2 - 96*a**2*pi**5*zhe_1*zhe_2 - 96*a**2*pi**5*zhe_1*zhe_3 - 96*a**2*pi**5*zhe_2**2 - 96*a**2*pi**5*zhe_2*zhe_3 - 32*a**2*pi**5 - 96*a*pi**5*zhe_1**2*zhe_2 - 96*a*pi**5*zhe_1*zhe_2**2 - 96*a*pi**5*zhe_1*zhe_2*zhe_3 + 64*a*pi**5*zhe_3 + 32*a*pi**4*zhe_1**2*zhe_2 + 32*a*pi**4*zhe_1*zhe_2**2 + 32*a*pi**4*zhe_1*zhe_2*zhe_3 + 32*pi**5*zhe_1**2 + 32*pi**5*zhe_1*zhe_2 + 32*pi**5*zhe_1*zhe_3 + 32*pi**5*zhe_2**2 + 32*pi**5*zhe_2*zhe_3 + 32*pi**5 - 16*pi**4*zhe_1**2 - 16*pi**4*zhe_1*zhe_2 - 16*pi**4*zhe_1*zhe_3 - 16*pi**4*zhe_2**2 - 16*pi**4*zhe_2*zhe_3",
+      "unsigned_algebraic_class": "-32*a**5*pi**5*zhe_1**2*zhe_2 - 32*a**5*pi**5*zhe_1*zhe_2**2 - 32*a**5*pi**5*zhe_1*zhe_2*zhe_3 + 32*a**4*pi**5*zhe_1**2 + 32*a**4*pi**5*zhe_1*zhe_2 + 32*a**4*pi**5*zhe_1*zhe_3 + 32*a**4*pi**5*zhe_2**2 + 32*a**4*pi**5*zhe_2*zhe_3 + 128*a**3*pi**5*zhe_1**2*zhe_2 + 128*a**3*pi**5*zhe_1*zhe_2**2 + 128*a**3*pi**5*zhe_1*zhe_2*zhe_3 - 32*a**3*pi**5*zhe_3 - 96*a**2*pi**5*zhe_1**2 - 96*a**2*pi**5*zhe_1*zhe_2 - 96*a**2*pi**5*zhe_1*zhe_3 - 96*a**2*pi**5*zhe_2**2 - 96*a**2*pi**5*zhe_2*zhe_3 - 32*a**2*pi**5 - 96*a*pi**5*zhe_1**2*zhe_2 - 96*a*pi**5*zhe_1*zhe_2**2 - 96*a*pi**5*zhe_1*zhe_2*zhe_3 + 64*a*pi**5*zhe_3 + 32*a*pi**4*zhe_1**2*zhe_2 + 32*a*pi**4*zhe_1*zhe_2**2 + 32*a*pi**4*zhe_1*zhe_2*zhe_3 + 32*pi**5*zhe_1**2 + 32*pi**5*zhe_1*zhe_2 + 32*pi**5*zhe_1*zhe_3 + 32*pi**5*zhe_2**2 + 32*pi**5*zhe_2*zhe_3 + 32*pi**5 - 16*pi**4*zhe_1**2 - 16*pi**4*zhe_1*zhe_2 - 16*pi**4*zhe_1*zhe_3 - 16*pi**4*zhe_2**2 - 16*pi**4*zhe_2*zhe_3",
+      "population": 0,
+      "status": "EXCLUDED"
+    },
+    {
+      "column": 4,
+      "expression": "zhe_1**7*zhe_2**7*zhe_4**7",
+      "family": "triple-product",
+      "metadata": {
+        "selected": [
+          1,
+          2,
+          4
+        ],
+        "power": 7
+      },
+      "parity": "mixed",
+      "admissible": false,
+      "algebraic_class": "-64*a**6*pi**6*zhe_1**2*zhe_2 - 64*a**6*pi**6*zhe_1*zhe_2**2 - 64*a**6*pi**6*zhe_1*zhe_2*zhe_3 + 64*a**5*pi**6*zhe_1**2 + 64*a**5*pi**6*zhe_1*zhe_2 + 64*a**5*pi**6*zhe_1*zhe_3 + 64*a**5*pi**6*zhe_2**2 + 64*a**5*pi**6*zhe_2*zhe_3 + 320*a**4*pi**6*zhe_1**2*zhe_2 + 320*a**4*pi**6*zhe_1*zhe_2**2 + 320*a**4*pi**6*zhe_1*zhe_2*zhe_3 - 64*a**4*pi**6*zhe_3 - 256*a**3*pi**6*zhe_1**2 - 256*a**3*pi**6*zhe_1*zhe_2 - 256*a**3*pi**6*zhe_1*zhe_3 - 256*a**3*pi**6*zhe_2**2 - 256*a**3*pi**6*zhe_2*zhe_3 - 64*a**3*pi**6 - 384*a**2*pi**6*zhe_1**2*zhe_2 - 384*a**2*pi**6*zhe_1*zhe_2**2 - 384*a**2*pi**6*zhe_1*zhe_2*zhe_3 + 192*a**2*pi**6*zhe_3 + 96*a**2*pi**5*zhe_1**2*zhe_2 + 96*a**2*pi**5*zhe_1*zhe_2**2 + 96*a**2*pi**5*zhe_1*zhe_2*zhe_3 + 192*a*pi**6*zhe_1**2 + 192*a*pi**6*zhe_1*zhe_2 + 192*a*pi**6*zhe_1*zhe_3 + 192*a*pi**6*zhe_2**2 + 192*a*pi**6*zhe_2*zhe_3 + 128*a*pi**6 - 64*a*pi**5*zhe_1**2 - 64*a*pi**5*zhe_1*zhe_2 - 64*a*pi**5*zhe_1*zhe_3 - 64*a*pi**5*zhe_2**2 - 64*a*pi**5*zhe_2*zhe_3 + 64*pi**6*zhe_1**2*zhe_2 + 64*pi**6*zhe_1*zhe_2**2 + 64*pi**6*zhe_1*zhe_2*zhe_3 - 64*pi**6*zhe_3 - 64*pi**5*zhe_1**2*zhe_2 - 64*pi**5*zhe_1*zhe_2**2 - 64*pi**5*zhe_1*zhe_2*zhe_3 + 32*pi**5*zhe_3",
+      "unsigned_algebraic_class": "-64*a**6*pi**6*zhe_1**2*zhe_2 - 64*a**6*pi**6*zhe_1*zhe_2**2 - 64*a**6*pi**6*zhe_1*zhe_2*zhe_3 + 64*a**5*pi**6*zhe_1**2 + 64*a**5*pi**6*zhe_1*zhe_2 + 64*a**5*pi**6*zhe_1*zhe_3 + 64*a**5*pi**6*zhe_2**2 + 64*a**5*pi**6*zhe_2*zhe_3 + 320*a**4*pi**6*zhe_1**2*zhe_2 + 320*a**4*pi**6*zhe_1*zhe_2**2 + 320*a**4*pi**6*zhe_1*zhe_2*zhe_3 - 64*a**4*pi**6*zhe_3 - 256*a**3*pi**6*zhe_1**2 - 256*a**3*pi**6*zhe_1*zhe_2 - 256*a**3*pi**6*zhe_1*zhe_3 - 256*a**3*pi**6*zhe_2**2 - 256*a**3*pi**6*zhe_2*zhe_3 - 64*a**3*pi**6 - 384*a**2*pi**6*zhe_1**2*zhe_2 - 384*a**2*pi**6*zhe_1*zhe_2**2 - 384*a**2*pi**6*zhe_1*zhe_2*zhe_3 + 192*a**2*pi**6*zhe_3 + 96*a**2*pi**5*zhe_1**2*zhe_2 + 96*a**2*pi**5*zhe_1*zhe_2**2 + 96*a**2*pi**5*zhe_1*zhe_2*zhe_3 + 192*a*pi**6*zhe_1**2 + 192*a*pi**6*zhe_1*zhe_2 + 192*a*pi**6*zhe_1*zhe_3 + 192*a*pi**6*zhe_2**2 + 192*a*pi**6*zhe_2*zhe_3 + 128*a*pi**6 - 64*a*pi**5*zhe_1**2 - 64*a*pi**5*zhe_1*zhe_2 - 64*a*pi**5*zhe_1*zhe_3 - 64*a*pi**5*zhe_2**2 - 64*a*pi**5*zhe_2*zhe_3 + 64*pi**6*zhe_1**2*zhe_2 + 64*pi**6*zhe_1*zhe_2**2 + 64*pi**6*zhe_1*zhe_2*zhe_3 - 64*pi**6*zhe_3 - 64*pi**5*zhe_1**2*zhe_2 - 64*pi**5*zhe_1*zhe_2**2 - 64*pi**5*zhe_1*zhe_2*zhe_3 + 32*pi**5*zhe_3",
+      "population": 0,
+      "status": "EXCLUDED"
+    },
+    {
+      "column": 4,
+      "expression": "zhe_1**8*zhe_2**8*zhe_4**8",
+      "family": "triple-product",
+      "metadata": {
+        "selected": [
+          1,
+          2,
+          4
+        ],
+        "power": 8
+      },
+      "parity": "mixed",
+      "admissible": false,
+      "algebraic_class": "-128*a**7*pi**7*zhe_1**2*zhe_2 - 128*a**7*pi**7*zhe_1*zhe_2**2 - 128*a**7*pi**7*zhe_1*zhe_2*zhe_3 + 128*a**6*pi**7*zhe_1**2 + 128*a**6*pi**7*zhe_1*zhe_2 + 128*a**6*pi**7*zhe_1*zhe_3 + 128*a**6*pi**7*zhe_2**2 + 128*a**6*pi**7*zhe_2*zhe_3 + 768*a**5*pi**7*zhe_1**2*zhe_2 + 768*a**5*pi**7*zhe_1*zhe_2**2 + 768*a**5*pi**7*zhe_1*zhe_2*zhe_3 - 128*a**5*pi**7*zhe_3 - 640*a**4*pi**7*zhe_1**2 - 640*a**4*pi**7*zhe_1*zhe_2 - 640*a**4*pi**7*zhe_1*zhe_3 - 640*a**4*pi**7*zhe_2**2 - 640*a**4*pi**7*zhe_2*zhe_3 - 128*a**4*pi**7 - 1280*a**3*pi**7*zhe_1**2*zhe_2 - 1280*a**3*pi**7*zhe_1*zhe_2**2 - 1280*a**3*pi**7*zhe_1*zhe_2*zhe_3 + 512*a**3*pi**7*zhe_3 + 256*a**3*pi**6*zhe_1**2*zhe_2 + 256*a**3*pi**6*zhe_1*zhe_2**2 + 256*a**3*pi**6*zhe_1*zhe_2*zhe_3 + 768*a**2*pi**7*zhe_1**2 + 768*a**2*pi**7*zhe_1*zhe_2 + 768*a**2*pi**7*zhe_1*zhe_3 + 768*a**2*pi**7*zhe_2**2 + 768*a**2*pi**7*zhe_2*zhe_3 + 384*a**2*pi**7 - 192*a**2*pi**6*zhe_1**2 - 192*a**2*pi**6*zhe_1*zhe_2 - 192*a**2*pi**6*zhe_1*zhe_3 - 192*a**2*pi**6*zhe_2**2 - 192*a**2*pi**6*zhe_2*zhe_3 + 512*a*pi**7*zhe_1**2*zhe_2 + 512*a*pi**7*zhe_1*zhe_2**2 + 512*a*pi**7*zhe_1*zhe_2*zhe_3 - 384*a*pi**7*zhe_3 - 384*a*pi**6*zhe_1**2*zhe_2 - 384*a*pi**6*zhe_1*zhe_2**2 - 384*a*pi**6*zhe_1*zhe_2*zhe_3 + 128*a*pi**6*zhe_3 - 128*pi**7*zhe_1**2 - 128*pi**7*zhe_1*zhe_2 - 128*pi**7*zhe_1*zhe_3 - 128*pi**7*zhe_2**2 - 128*pi**7*zhe_2*zhe_3 - 128*pi**7 + 128*pi**6*zhe_1**2 + 128*pi**6*zhe_1*zhe_2 + 128*pi**6*zhe_1*zhe_3 + 128*pi**6*zhe_2**2 + 128*pi**6*zhe_2*zhe_3 + 64*pi**6",
+      "unsigned_algebraic_class": "-128*a**7*pi**7*zhe_1**2*zhe_2 - 128*a**7*pi**7*zhe_1*zhe_2**2 - 128*a**7*pi**7*zhe_1*zhe_2*zhe_3 + 128*a**6*pi**7*zhe_1**2 + 128*a**6*pi**7*zhe_1*zhe_2 + 128*a**6*pi**7*zhe_1*zhe_3 + 128*a**6*pi**7*zhe_2**2 + 128*a**6*pi**7*zhe_2*zhe_3 + 768*a**5*pi**7*zhe_1**2*zhe_2 + 768*a**5*pi**7*zhe_1*zhe_2**2 + 768*a**5*pi**7*zhe_1*zhe_2*zhe_3 - 128*a**5*pi**7*zhe_3 - 640*a**4*pi**7*zhe_1**2 - 640*a**4*pi**7*zhe_1*zhe_2 - 640*a**4*pi**7*zhe_1*zhe_3 - 640*a**4*pi**7*zhe_2**2 - 640*a**4*pi**7*zhe_2*zhe_3 - 128*a**4*pi**7 - 1280*a**3*pi**7*zhe_1**2*zhe_2 - 1280*a**3*pi**7*zhe_1*zhe_2**2 - 1280*a**3*pi**7*zhe_1*zhe_2*zhe_3 + 512*a**3*pi**7*zhe_3 + 256*a**3*pi**6*zhe_1**2*zhe_2 + 256*a**3*pi**6*zhe_1*zhe_2**2 + 256*a**3*pi**6*zhe_1*zhe_2*zhe_3 + 768*a**2*pi**7*zhe_1**2 + 768*a**2*pi**7*zhe_1*zhe_2 + 768*a**2*pi**7*zhe_1*zhe_3 + 768*a**2*pi**7*zhe_2**2 + 768*a**2*pi**7*zhe_2*zhe_3 + 384*a**2*pi**7 - 192*a**2*pi**6*zhe_1**2 - 192*a**2*pi**6*zhe_1*zhe_2 - 192*a**2*pi**6*zhe_1*zhe_3 - 192*a**2*pi**6*zhe_2**2 - 192*a**2*pi**6*zhe_2*zhe_3 + 512*a*pi**7*zhe_1**2*zhe_2 + 512*a*pi**7*zhe_1*zhe_2**2 + 512*a*pi**7*zhe_1*zhe_2*zhe_3 - 384*a*pi**7*zhe_3 - 384*a*pi**6*zhe_1**2*zhe_2 - 384*a*pi**6*zhe_1*zhe_2**2 - 384*a*pi**6*zhe_1*zhe_2*zhe_3 + 128*a*pi**6*zhe_3 - 128*pi**7*zhe_1**2 - 128*pi**7*zhe_1*zhe_2 - 128*pi**7*zhe_1*zhe_3 - 128*pi**7*zhe_2**2 - 128*pi**7*zhe_2*zhe_3 - 128*pi**7 + 128*pi**6*zhe_1**2 + 128*pi**6*zhe_1*zhe_2 + 128*pi**6*zhe_1*zhe_3 + 128*pi**6*zhe_2**2 + 128*pi**6*zhe_2*zhe_3 + 64*pi**6",
+      "population": 0,
+      "status": "EXCLUDED"
+    },
+    {
+      "column": 4,
+      "expression": "zhe_1*zhe_3*zhe_4",
+      "family": "triple-product",
+      "metadata": {
+        "selected": [
+          1,
+          3,
+          4
+        ],
+        "power": 1
+      },
+      "parity": "even",
+      "admissible": true,
+      "algebraic_class": "2*pi*zhe_1 + zhe_1**3 + zhe_1**2*zhe_2 + zhe_1*zhe_2**2",
+      "unsigned_algebraic_class": "-2*pi*zhe_1 - zhe_1**3 - zhe_1**2*zhe_2 - zhe_1*zhe_2**2",
+      "population": 3,
+      "status": "OCCUPIED"
+    },
+    {
+      "column": 4,
+      "expression": "zhe_1**2*zhe_3**2*zhe_4**2",
+      "family": "triple-product",
+      "metadata": {
+        "selected": [
+          1,
+          3,
+          4
+        ],
+        "power": 2
+      },
+      "parity": "even",
+      "admissible": true,
+      "algebraic_class": "4*a*pi**2*zhe_1 + 2*a*pi*zhe_1**3 + 2*a*pi*zhe_1**2*zhe_2 + 2*a*pi*zhe_1*zhe_2**2 - 4*pi**2 - 2*pi*zhe_2**2",
+      "unsigned_algebraic_class": "-4*a*pi**2*zhe_1 - 2*a*pi*zhe_1**3 - 2*a*pi*zhe_1**2*zhe_2 - 2*a*pi*zhe_1*zhe_2**2 + 4*pi**2 + 2*pi*zhe_2**2",
+      "population": 3,
+      "status": "OCCUPIED"
+    },
+    {
+      "column": 4,
+      "expression": "zhe_1**3*zhe_3**3*zhe_4**3",
+      "family": "triple-product",
+      "metadata": {
+        "selected": [
+          1,
+          3,
+          4
+        ],
+        "power": 3
+      },
+      "parity": "even",
+      "admissible": true,
+      "algebraic_class": "8*a**2*pi**3*zhe_1 + 4*a**2*pi**2*zhe_1**3 + 4*a**2*pi**2*zhe_1**2*zhe_2 + 4*a**2*pi**2*zhe_1*zhe_2**2 - 8*a*pi**3 - 4*a*pi**2*zhe_2**2 - 8*pi**3*zhe_1 - 4*pi**2*zhe_1**3 - 4*pi**2*zhe_1**2*zhe_2 - 4*pi**2*zhe_1*zhe_2**2 - 4*pi**2*zhe_2",
+      "unsigned_algebraic_class": "-8*a**2*pi**3*zhe_1 - 4*a**2*pi**2*zhe_1**3 - 4*a**2*pi**2*zhe_1**2*zhe_2 - 4*a**2*pi**2*zhe_1*zhe_2**2 + 8*a*pi**3 + 4*a*pi**2*zhe_2**2 + 8*pi**3*zhe_1 + 4*pi**2*zhe_1**3 + 4*pi**2*zhe_1**2*zhe_2 + 4*pi**2*zhe_1*zhe_2**2 + 4*pi**2*zhe_2",
+      "population": 3,
+      "status": "OCCUPIED"
+    },
+    {
+      "column": 4,
+      "expression": "zhe_1**4*zhe_3**4*zhe_4**4",
+      "family": "triple-product",
+      "metadata": {
+        "selected": [
+          1,
+          3,
+          4
+        ],
+        "power": 4
+      },
+      "parity": "even",
+      "admissible": true,
+      "algebraic_class": "16*a**3*pi**4*zhe_1 + 8*a**3*pi**3*zhe_1**3 + 8*a**3*pi**3*zhe_1**2*zhe_2 + 8*a**3*pi**3*zhe_1*zhe_2**2 - 16*a**2*pi**4 - 8*a**2*pi**3*zhe_2**2 - 32*a*pi**4*zhe_1 - 16*a*pi**3*zhe_1**3 - 16*a*pi**3*zhe_1**2*zhe_2 - 16*a*pi**3*zhe_1*zhe_2**2 - 8*a*pi**3*zhe_2 + 16*pi**4 + 8*pi**3*zhe_2**2 - 8*pi**3",
+      "unsigned_algebraic_class": "-16*a**3*pi**4*zhe_1 - 8*a**3*pi**3*zhe_1**3 - 8*a**3*pi**3*zhe_1**2*zhe_2 - 8*a**3*pi**3*zhe_1*zhe_2**2 + 16*a**2*pi**4 + 8*a**2*pi**3*zhe_2**2 + 32*a*pi**4*zhe_1 + 16*a*pi**3*zhe_1**3 + 16*a*pi**3*zhe_1**2*zhe_2 + 16*a*pi**3*zhe_1*zhe_2**2 + 8*a*pi**3*zhe_2 - 16*pi**4 - 8*pi**3*zhe_2**2 + 8*pi**3",
+      "population": 3,
+      "status": "OCCUPIED"
+    },
+    {
+      "column": 4,
+      "expression": "zhe_1**5*zhe_3**5*zhe_4**5",
+      "family": "triple-product",
+      "metadata": {
+        "selected": [
+          1,
+          3,
+          4
+        ],
+        "power": 5
+      },
+      "parity": "even",
+      "admissible": true,
+      "algebraic_class": "32*a**4*pi**5*zhe_1 + 16*a**4*pi**4*zhe_1**3 + 16*a**4*pi**4*zhe_1**2*zhe_2 + 16*a**4*pi**4*zhe_1*zhe_2**2 - 32*a**3*pi**5 - 16*a**3*pi**4*zhe_2**2 - 96*a**2*pi**5*zhe_1 - 48*a**2*pi**4*zhe_1**3 - 48*a**2*pi**4*zhe_1**2*zhe_2 - 48*a**2*pi**4*zhe_1*zhe_2**2 - 16*a**2*pi**4*zhe_2 + 64*a*pi**5 + 32*a*pi**4*zhe_2**2 - 16*a*pi**4 + 32*pi**5*zhe_1 + 16*pi**4*zhe_1**3 + 16*pi**4*zhe_1**2*zhe_2 + 16*pi**4*zhe_1*zhe_2**2 - 16*pi**4*zhe_1 + 16*pi**4*zhe_2 - 8*pi**3*zhe_1**3 - 8*pi**3*zhe_1**2*zhe_2 - 8*pi**3*zhe_1*zhe_2**2",
+      "unsigned_algebraic_class": "-32*a**4*pi**5*zhe_1 - 16*a**4*pi**4*zhe_1**3 - 16*a**4*pi**4*zhe_1**2*zhe_2 - 16*a**4*pi**4*zhe_1*zhe_2**2 + 32*a**3*pi**5 + 16*a**3*pi**4*zhe_2**2 + 96*a**2*pi**5*zhe_1 + 48*a**2*pi**4*zhe_1**3 + 48*a**2*pi**4*zhe_1**2*zhe_2 + 48*a**2*pi**4*zhe_1*zhe_2**2 + 16*a**2*pi**4*zhe_2 - 64*a*pi**5 - 32*a*pi**4*zhe_2**2 + 16*a*pi**4 - 32*pi**5*zhe_1 - 16*pi**4*zhe_1**3 - 16*pi**4*zhe_1**2*zhe_2 - 16*pi**4*zhe_1*zhe_2**2 + 16*pi**4*zhe_1 - 16*pi**4*zhe_2 + 8*pi**3*zhe_1**3 + 8*pi**3*zhe_1**2*zhe_2 + 8*pi**3*zhe_1*zhe_2**2",
+      "population": 0,
+      "status": "UNUSED"
+    },
+    {
+      "column": 4,
+      "expression": "zhe_1**6*zhe_3**6*zhe_4**6",
+      "family": "triple-product",
+      "metadata": {
+        "selected": [
+          1,
+          3,
+          4
+        ],
+        "power": 6
+      },
+      "parity": "even",
+      "admissible": true,
+      "algebraic_class": "64*a**5*pi**6*zhe_1 + 32*a**5*pi**5*zhe_1**3 + 32*a**5*pi**5*zhe_1**2*zhe_2 + 32*a**5*pi**5*zhe_1*zhe_2**2 - 64*a**4*pi**6 - 32*a**4*pi**5*zhe_2**2 - 256*a**3*pi**6*zhe_1 - 128*a**3*pi**5*zhe_1**3 - 128*a**3*pi**5*zhe_1**2*zhe_2 - 128*a**3*pi**5*zhe_1*zhe_2**2 - 32*a**3*pi**5*zhe_2 + 192*a**2*pi**6 + 96*a**2*pi**5*zhe_2**2 - 32*a**2*pi**5 + 192*a*pi**6*zhe_1 + 96*a*pi**5*zhe_1**3 + 96*a*pi**5*zhe_1**2*zhe_2 + 96*a*pi**5*zhe_1*zhe_2**2 - 64*a*pi**5*zhe_1 + 64*a*pi**5*zhe_2 - 32*a*pi**4*zhe_1**3 - 32*a*pi**4*zhe_1**2*zhe_2 - 32*a*pi**4*zhe_1*zhe_2**2 - 64*pi**6 - 32*pi**5*zhe_2**2 + 64*pi**5 + 16*pi**4*zhe_2**2",
+      "unsigned_algebraic_class": "-64*a**5*pi**6*zhe_1 - 32*a**5*pi**5*zhe_1**3 - 32*a**5*pi**5*zhe_1**2*zhe_2 - 32*a**5*pi**5*zhe_1*zhe_2**2 + 64*a**4*pi**6 + 32*a**4*pi**5*zhe_2**2 + 256*a**3*pi**6*zhe_1 + 128*a**3*pi**5*zhe_1**3 + 128*a**3*pi**5*zhe_1**2*zhe_2 + 128*a**3*pi**5*zhe_1*zhe_2**2 + 32*a**3*pi**5*zhe_2 - 192*a**2*pi**6 - 96*a**2*pi**5*zhe_2**2 + 32*a**2*pi**5 - 192*a*pi**6*zhe_1 - 96*a*pi**5*zhe_1**3 - 96*a*pi**5*zhe_1**2*zhe_2 - 96*a*pi**5*zhe_1*zhe_2**2 + 64*a*pi**5*zhe_1 - 64*a*pi**5*zhe_2 + 32*a*pi**4*zhe_1**3 + 32*a*pi**4*zhe_1**2*zhe_2 + 32*a*pi**4*zhe_1*zhe_2**2 + 64*pi**6 + 32*pi**5*zhe_2**2 - 64*pi**5 - 16*pi**4*zhe_2**2",
+      "population": 3,
+      "status": "OCCUPIED"
+    },
+    {
+      "column": 4,
+      "expression": "zhe_1**7*zhe_3**7*zhe_4**7",
+      "family": "triple-product",
+      "metadata": {
+        "selected": [
+          1,
+          3,
+          4
+        ],
+        "power": 7
+      },
+      "parity": "even",
+      "admissible": true,
+      "algebraic_class": "128*a**6*pi**7*zhe_1 + 64*a**6*pi**6*zhe_1**3 + 64*a**6*pi**6*zhe_1**2*zhe_2 + 64*a**6*pi**6*zhe_1*zhe_2**2 - 128*a**5*pi**7 - 64*a**5*pi**6*zhe_2**2 - 640*a**4*pi**7*zhe_1 - 320*a**4*pi**6*zhe_1**3 - 320*a**4*pi**6*zhe_1**2*zhe_2 - 320*a**4*pi**6*zhe_1*zhe_2**2 - 64*a**4*pi**6*zhe_2 + 512*a**3*pi**7 + 256*a**3*pi**6*zhe_2**2 - 64*a**3*pi**6 + 768*a**2*pi**7*zhe_1 + 384*a**2*pi**6*zhe_1**3 + 384*a**2*pi**6*zhe_1**2*zhe_2 + 384*a**2*pi**6*zhe_1*zhe_2**2 - 192*a**2*pi**6*zhe_1 + 192*a**2*pi**6*zhe_2 - 96*a**2*pi**5*zhe_1**3 - 96*a**2*pi**5*zhe_1**2*zhe_2 - 96*a**2*pi**5*zhe_1*zhe_2**2 - 384*a*pi**7 - 192*a*pi**6*zhe_2**2 + 256*a*pi**6 + 64*a*pi**5*zhe_2**2 - 128*pi**7*zhe_1 - 64*pi**6*zhe_1**3 - 64*pi**6*zhe_1**2*zhe_2 - 64*pi**6*zhe_1*zhe_2**2 + 128*pi**6*zhe_1 - 64*pi**6*zhe_2 + 64*pi**5*zhe_1**3 + 64*pi**5*zhe_1**2*zhe_2 + 64*pi**5*zhe_1*zhe_2**2 + 32*pi**5*zhe_2",
+      "unsigned_algebraic_class": "-128*a**6*pi**7*zhe_1 - 64*a**6*pi**6*zhe_1**3 - 64*a**6*pi**6*zhe_1**2*zhe_2 - 64*a**6*pi**6*zhe_1*zhe_2**2 + 128*a**5*pi**7 + 64*a**5*pi**6*zhe_2**2 + 640*a**4*pi**7*zhe_1 + 320*a**4*pi**6*zhe_1**3 + 320*a**4*pi**6*zhe_1**2*zhe_2 + 320*a**4*pi**6*zhe_1*zhe_2**2 + 64*a**4*pi**6*zhe_2 - 512*a**3*pi**7 - 256*a**3*pi**6*zhe_2**2 + 64*a**3*pi**6 - 768*a**2*pi**7*zhe_1 - 384*a**2*pi**6*zhe_1**3 - 384*a**2*pi**6*zhe_1**2*zhe_2 - 384*a**2*pi**6*zhe_1*zhe_2**2 + 192*a**2*pi**6*zhe_1 - 192*a**2*pi**6*zhe_2 + 96*a**2*pi**5*zhe_1**3 + 96*a**2*pi**5*zhe_1**2*zhe_2 + 96*a**2*pi**5*zhe_1*zhe_2**2 + 384*a*pi**7 + 192*a*pi**6*zhe_2**2 - 256*a*pi**6 - 64*a*pi**5*zhe_2**2 + 128*pi**7*zhe_1 + 64*pi**6*zhe_1**3 + 64*pi**6*zhe_1**2*zhe_2 + 64*pi**6*zhe_1*zhe_2**2 - 128*pi**6*zhe_1 + 64*pi**6*zhe_2 - 64*pi**5*zhe_1**3 - 64*pi**5*zhe_1**2*zhe_2 - 64*pi**5*zhe_1*zhe_2**2 - 32*pi**5*zhe_2",
+      "population": 0,
+      "status": "UNUSED"
+    },
+    {
+      "column": 4,
+      "expression": "zhe_1**8*zhe_3**8*zhe_4**8",
+      "family": "triple-product",
+      "metadata": {
+        "selected": [
+          1,
+          3,
+          4
+        ],
+        "power": 8
+      },
+      "parity": "even",
+      "admissible": true,
+      "algebraic_class": "256*a**7*pi**8*zhe_1 + 128*a**7*pi**7*zhe_1**3 + 128*a**7*pi**7*zhe_1**2*zhe_2 + 128*a**7*pi**7*zhe_1*zhe_2**2 - 256*a**6*pi**8 - 128*a**6*pi**7*zhe_2**2 - 1536*a**5*pi**8*zhe_1 - 768*a**5*pi**7*zhe_1**3 - 768*a**5*pi**7*zhe_1**2*zhe_2 - 768*a**5*pi**7*zhe_1*zhe_2**2 - 128*a**5*pi**7*zhe_2 + 1280*a**4*pi**8 + 640*a**4*pi**7*zhe_2**2 - 128*a**4*pi**7 + 2560*a**3*pi**8*zhe_1 + 1280*a**3*pi**7*zhe_1**3 + 1280*a**3*pi**7*zhe_1**2*zhe_2 + 1280*a**3*pi**7*zhe_1*zhe_2**2 - 512*a**3*pi**7*zhe_1 + 512*a**3*pi**7*zhe_2 - 256*a**3*pi**6*zhe_1**3 - 256*a**3*pi**6*zhe_1**2*zhe_2 - 256*a**3*pi**6*zhe_1*zhe_2**2 - 1536*a**2*pi**8 - 768*a**2*pi**7*zhe_2**2 + 768*a**2*pi**7 + 192*a**2*pi**6*zhe_2**2 - 1024*a*pi**8*zhe_1 - 512*a*pi**7*zhe_1**3 - 512*a*pi**7*zhe_1**2*zhe_2 - 512*a*pi**7*zhe_1*zhe_2**2 + 768*a*pi**7*zhe_1 - 384*a*pi**7*zhe_2 + 384*a*pi**6*zhe_1**3 + 384*a*pi**6*zhe_1**2*zhe_2 + 384*a*pi**6*zhe_1*zhe_2**2 + 128*a*pi**6*zhe_2 + 256*pi**8 + 128*pi**7*zhe_2**2 - 384*pi**7 - 128*pi**6*zhe_2**2 + 64*pi**6",
+      "unsigned_algebraic_class": "-256*a**7*pi**8*zhe_1 - 128*a**7*pi**7*zhe_1**3 - 128*a**7*pi**7*zhe_1**2*zhe_2 - 128*a**7*pi**7*zhe_1*zhe_2**2 + 256*a**6*pi**8 + 128*a**6*pi**7*zhe_2**2 + 1536*a**5*pi**8*zhe_1 + 768*a**5*pi**7*zhe_1**3 + 768*a**5*pi**7*zhe_1**2*zhe_2 + 768*a**5*pi**7*zhe_1*zhe_2**2 + 128*a**5*pi**7*zhe_2 - 1280*a**4*pi**8 - 640*a**4*pi**7*zhe_2**2 + 128*a**4*pi**7 - 2560*a**3*pi**8*zhe_1 - 1280*a**3*pi**7*zhe_1**3 - 1280*a**3*pi**7*zhe_1**2*zhe_2 - 1280*a**3*pi**7*zhe_1*zhe_2**2 + 512*a**3*pi**7*zhe_1 - 512*a**3*pi**7*zhe_2 + 256*a**3*pi**6*zhe_1**3 + 256*a**3*pi**6*zhe_1**2*zhe_2 + 256*a**3*pi**6*zhe_1*zhe_2**2 + 1536*a**2*pi**8 + 768*a**2*pi**7*zhe_2**2 - 768*a**2*pi**7 - 192*a**2*pi**6*zhe_2**2 + 1024*a*pi**8*zhe_1 + 512*a*pi**7*zhe_1**3 + 512*a*pi**7*zhe_1**2*zhe_2 + 512*a*pi**7*zhe_1*zhe_2**2 - 768*a*pi**7*zhe_1 + 384*a*pi**7*zhe_2 - 384*a*pi**6*zhe_1**3 - 384*a*pi**6*zhe_1**2*zhe_2 - 384*a*pi**6*zhe_1*zhe_2**2 - 128*a*pi**6*zhe_2 - 256*pi**8 - 128*pi**7*zhe_2**2 + 384*pi**7 + 128*pi**6*zhe_2**2 - 64*pi**6",
+      "population": 3,
+      "status": "OCCUPIED"
+    },
+    {
+      "column": 4,
+      "expression": "zhe_2*zhe_3*zhe_4",
+      "family": "triple-product",
+      "metadata": {
+        "selected": [
+          2,
+          3,
+          4
+        ],
+        "power": 1
+      },
+      "parity": "even",
+      "admissible": true,
+      "algebraic_class": "2*a*pi - 2*pi*zhe_1 - zhe_1**3",
+      "unsigned_algebraic_class": "-2*a*pi + 2*pi*zhe_1 + zhe_1**3",
+      "population": 8,
+      "status": "OCCUPIED"
+    },
+    {
+      "column": 4,
+      "expression": "zhe_2**2*zhe_3**2*zhe_4**2",
+      "family": "triple-product",
+      "metadata": {
+        "selected": [
+          2,
+          3,
+          4
+        ],
+        "power": 2
+      },
+      "parity": "even",
+      "admissible": true,
+      "algebraic_class": "4*a**2*pi**2 - 4*a*pi**2*zhe_1 - 2*a*pi*zhe_1**3 - 4*pi**2 - 2*pi*zhe_1**2",
+      "unsigned_algebraic_class": "-4*a**2*pi**2 + 4*a*pi**2*zhe_1 + 2*a*pi*zhe_1**3 + 4*pi**2 + 2*pi*zhe_1**2",
+      "population": 10,
+      "status": "OCCUPIED"
+    },
+    {
+      "column": 5,
+      "expression": "zhe_1 - zhe_2",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          1,
+          2
+        ],
+        "weights": [
+          1,
+          -1,
+          0,
+          0
+        ],
+        "power": 1
+      },
+      "parity": "even",
+      "admissible": true,
+      "algebraic_class": "zhe_1 - zhe_2",
+      "unsigned_algebraic_class": "-zhe_1 + zhe_2",
+      "population": 27,
+      "status": "OCCUPIED"
+    },
+    {
+      "column": 5,
+      "expression": "zhe_1 + zhe_2",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          1,
+          2
+        ],
+        "weights": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "power": 1
+      },
+      "parity": "even",
+      "admissible": true,
+      "algebraic_class": "zhe_1 + zhe_2",
+      "unsigned_algebraic_class": "-zhe_1 - zhe_2",
+      "population": 4,
+      "status": "OCCUPIED"
+    },
+    {
+      "column": 5,
+      "expression": "zhe_1 - zhe_3",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          1,
+          3
+        ],
+        "weights": [
+          1,
+          0,
+          -1,
+          0
+        ],
+        "power": 1
+      },
+      "parity": "mixed",
+      "admissible": false,
+      "algebraic_class": "zhe_1 - zhe_3",
+      "unsigned_algebraic_class": "-zhe_1 + zhe_3",
+      "population": 0,
+      "status": "EXCLUDED"
+    },
+    {
+      "column": 5,
+      "expression": "zhe_1 + zhe_3",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          1,
+          3
+        ],
+        "weights": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "power": 1
+      },
+      "parity": "mixed",
+      "admissible": false,
+      "algebraic_class": "zhe_1 + zhe_3",
+      "unsigned_algebraic_class": "-zhe_1 - zhe_3",
+      "population": 0,
+      "status": "EXCLUDED"
+    },
+    {
+      "column": 5,
+      "expression": "zhe_1 - zhe_4",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          1,
+          4
+        ],
+        "weights": [
+          1,
+          0,
+          0,
+          -1
+        ],
+        "power": 1
+      },
+      "parity": "mixed",
+      "admissible": false,
+      "algebraic_class": "2*zhe_1 + zhe_2 + zhe_3",
+      "unsigned_algebraic_class": "-2*zhe_1 - zhe_2 - zhe_3",
+      "population": 0,
+      "status": "EXCLUDED"
+    },
+    {
+      "column": 5,
+      "expression": "zhe_1 + zhe_4",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          1,
+          4
+        ],
+        "weights": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "power": 1
+      },
+      "parity": "mixed",
+      "admissible": false,
+      "algebraic_class": "-zhe_2 - zhe_3",
+      "unsigned_algebraic_class": "-zhe_2 - zhe_3",
+      "population": 0,
+      "status": "EXCLUDED"
+    },
+    {
+      "column": 5,
+      "expression": "zhe_2 - zhe_3",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          2,
+          3
+        ],
+        "weights": [
+          0,
+          1,
+          -1,
+          0
+        ],
+        "power": 1
+      },
+      "parity": "mixed",
+      "admissible": false,
+      "algebraic_class": "zhe_2 - zhe_3",
+      "unsigned_algebraic_class": "-zhe_2 + zhe_3",
+      "population": 0,
+      "status": "EXCLUDED"
+    },
+    {
+      "column": 5,
+      "expression": "zhe_2 + zhe_3",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          2,
+          3
+        ],
+        "weights": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "power": 1
+      },
+      "parity": "mixed",
+      "admissible": false,
+      "algebraic_class": "zhe_2 + zhe_3",
+      "unsigned_algebraic_class": "-zhe_2 - zhe_3",
+      "population": 0,
+      "status": "EXCLUDED"
+    },
+    {
+      "column": 5,
+      "expression": "zhe_2 - zhe_4",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          2,
+          4
+        ],
+        "weights": [
+          0,
+          1,
+          0,
+          -1
+        ],
+        "power": 1
+      },
+      "parity": "mixed",
+      "admissible": false,
+      "algebraic_class": "zhe_1 + 2*zhe_2 + zhe_3",
+      "unsigned_algebraic_class": "-zhe_1 - 2*zhe_2 - zhe_3",
+      "population": 0,
+      "status": "EXCLUDED"
+    },
+    {
+      "column": 5,
+      "expression": "zhe_2 + zhe_4",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          2,
+          4
+        ],
+        "weights": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "power": 1
+      },
+      "parity": "mixed",
+      "admissible": false,
+      "algebraic_class": "-zhe_1 - zhe_3",
+      "unsigned_algebraic_class": "-zhe_1 - zhe_3",
+      "population": 0,
+      "status": "EXCLUDED"
+    },
+    {
+      "column": 5,
+      "expression": "zhe_3 - zhe_4",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          3,
+          4
+        ],
+        "weights": [
+          0,
+          0,
+          1,
+          -1
+        ],
+        "power": 1
+      },
+      "parity": "odd",
+      "admissible": true,
+      "algebraic_class": "zhe_1 + zhe_2 + 2*zhe_3",
+      "unsigned_algebraic_class": "-zhe_1 - zhe_2 - 2*zhe_3",
+      "population": 1,
+      "status": "OCCUPIED"
+    },
+    {
+      "column": 5,
+      "expression": "zhe_3 + zhe_4",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          3,
+          4
+        ],
+        "weights": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "power": 1
+      },
+      "parity": "even",
+      "admissible": true,
+      "algebraic_class": "-zhe_1 - zhe_2",
+      "unsigned_algebraic_class": "-zhe_1 - zhe_2",
+      "population": 4,
+      "status": "OCCUPIED"
+    },
+    {
+      "column": 6,
+      "expression": "zhe_1 - zhe_2 - zhe_3",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          1,
+          2,
+          3
+        ],
+        "weights": [
+          1,
+          -1,
+          -1,
+          0
+        ],
+        "power": 1
+      },
+      "parity": "mixed",
+      "admissible": false,
+      "algebraic_class": "zhe_1 - zhe_2 - zhe_3",
+      "unsigned_algebraic_class": "-zhe_1 + zhe_2 + zhe_3",
+      "population": 0,
+      "status": "EXCLUDED"
+    },
+    {
+      "column": 6,
+      "expression": "zhe_1 - zhe_2 + zhe_3",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          1,
+          2,
+          3
+        ],
+        "weights": [
+          1,
+          -1,
+          1,
+          0
+        ],
+        "power": 1
+      },
+      "parity": "mixed",
+      "admissible": false,
+      "algebraic_class": "zhe_1 - zhe_2 + zhe_3",
+      "unsigned_algebraic_class": "-zhe_1 + zhe_2 - zhe_3",
+      "population": 0,
+      "status": "EXCLUDED"
+    },
+    {
+      "column": 6,
+      "expression": "zhe_1 + zhe_2 - zhe_3",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          1,
+          2,
+          3
+        ],
+        "weights": [
+          1,
+          1,
+          -1,
+          0
+        ],
+        "power": 1
+      },
+      "parity": "mixed",
+      "admissible": false,
+      "algebraic_class": "zhe_1 + zhe_2 - zhe_3",
+      "unsigned_algebraic_class": "-zhe_1 - zhe_2 + zhe_3",
+      "population": 0,
+      "status": "EXCLUDED"
+    },
+    {
+      "column": 6,
+      "expression": "zhe_1 + zhe_2 + zhe_3",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          1,
+          2,
+          3
+        ],
+        "weights": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "power": 1
+      },
+      "parity": "mixed",
+      "admissible": false,
+      "algebraic_class": "zhe_1 + zhe_2 + zhe_3",
+      "unsigned_algebraic_class": "-zhe_1 - zhe_2 - zhe_3",
+      "population": 0,
+      "status": "EXCLUDED"
+    },
+    {
+      "column": 6,
+      "expression": "zhe_1 - zhe_2 - zhe_4",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          1,
+          2,
+          4
+        ],
+        "weights": [
+          1,
+          -1,
+          0,
+          -1
+        ],
+        "power": 1
+      },
+      "parity": "mixed",
+      "admissible": false,
+      "algebraic_class": "2*zhe_1 + zhe_3",
+      "unsigned_algebraic_class": "-2*zhe_1 - zhe_3",
+      "population": 0,
+      "status": "EXCLUDED"
+    },
+    {
+      "column": 6,
+      "expression": "zhe_1 - zhe_2 + zhe_4",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          1,
+          2,
+          4
+        ],
+        "weights": [
+          1,
+          -1,
+          0,
+          1
+        ],
+        "power": 1
+      },
+      "parity": "mixed",
+      "admissible": false,
+      "algebraic_class": "-2*zhe_2 - zhe_3",
+      "unsigned_algebraic_class": "-2*zhe_2 - zhe_3",
+      "population": 0,
+      "status": "EXCLUDED"
+    },
+    {
+      "column": 6,
+      "expression": "zhe_1 + zhe_2 - zhe_4",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          1,
+          2,
+          4
+        ],
+        "weights": [
+          1,
+          1,
+          0,
+          -1
+        ],
+        "power": 1
+      },
+      "parity": "mixed",
+      "admissible": false,
+      "algebraic_class": "2*zhe_1 + 2*zhe_2 + zhe_3",
+      "unsigned_algebraic_class": "-2*zhe_1 - 2*zhe_2 - zhe_3",
+      "population": 0,
+      "status": "EXCLUDED"
+    },
+    {
+      "column": 6,
+      "expression": "zhe_1 + zhe_2 + zhe_4",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          1,
+          2,
+          4
+        ],
+        "weights": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "power": 1
+      },
+      "parity": "mixed",
+      "admissible": false,
+      "algebraic_class": "-zhe_3",
+      "unsigned_algebraic_class": "-zhe_3",
+      "population": 0,
+      "status": "EXCLUDED"
+    },
+    {
+      "column": 6,
+      "expression": "zhe_1 - zhe_3 - zhe_4",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          1,
+          3,
+          4
+        ],
+        "weights": [
+          1,
+          0,
+          -1,
+          -1
+        ],
+        "power": 1
+      },
+      "parity": "even",
+      "admissible": true,
+      "algebraic_class": "2*zhe_1 + zhe_2",
+      "unsigned_algebraic_class": "-2*zhe_1 - zhe_2",
+      "population": 6,
+      "status": "OCCUPIED"
+    },
+    {
+      "column": 6,
+      "expression": "zhe_1 - zhe_3 + zhe_4",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          1,
+          3,
+          4
+        ],
+        "weights": [
+          1,
+          0,
+          -1,
+          1
+        ],
+        "power": 1
+      },
+      "parity": "mixed",
+      "admissible": false,
+      "algebraic_class": "-zhe_2 - 2*zhe_3",
+      "unsigned_algebraic_class": "-zhe_2 - 2*zhe_3",
+      "population": 0,
+      "status": "EXCLUDED"
+    },
+    {
+      "column": 6,
+      "expression": "zhe_1 + zhe_3 - zhe_4",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          1,
+          3,
+          4
+        ],
+        "weights": [
+          1,
+          0,
+          1,
+          -1
+        ],
+        "power": 1
+      },
+      "parity": "mixed",
+      "admissible": false,
+      "algebraic_class": "2*zhe_1 + zhe_2 + 2*zhe_3",
+      "unsigned_algebraic_class": "-2*zhe_1 - zhe_2 - 2*zhe_3",
+      "population": 0,
+      "status": "EXCLUDED"
+    },
+    {
+      "column": 6,
+      "expression": "zhe_1 + zhe_3 + zhe_4",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          1,
+          3,
+          4
+        ],
+        "weights": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "power": 1
+      },
+      "parity": "even",
+      "admissible": true,
+      "algebraic_class": "-zhe_2",
+      "unsigned_algebraic_class": "-zhe_2",
+      "population": 12,
+      "status": "OCCUPIED"
+    },
+    {
+      "column": 6,
+      "expression": "zhe_2 - zhe_3 - zhe_4",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          2,
+          3,
+          4
+        ],
+        "weights": [
+          0,
+          1,
+          -1,
+          -1
+        ],
+        "power": 1
+      },
+      "parity": "even",
+      "admissible": true,
+      "algebraic_class": "zhe_1 + 2*zhe_2",
+      "unsigned_algebraic_class": "-zhe_1 - 2*zhe_2",
+      "population": 12,
+      "status": "OCCUPIED"
+    },
+    {
+      "column": 6,
+      "expression": "zhe_2 - zhe_3 + zhe_4",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          2,
+          3,
+          4
+        ],
+        "weights": [
+          0,
+          1,
+          -1,
+          1
+        ],
+        "power": 1
+      },
+      "parity": "mixed",
+      "admissible": false,
+      "algebraic_class": "-zhe_1 - 2*zhe_3",
+      "unsigned_algebraic_class": "-zhe_1 - 2*zhe_3",
+      "population": 0,
+      "status": "EXCLUDED"
+    },
+    {
+      "column": 6,
+      "expression": "zhe_2 + zhe_3 - zhe_4",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          2,
+          3,
+          4
+        ],
+        "weights": [
+          0,
+          1,
+          1,
+          -1
+        ],
+        "power": 1
+      },
+      "parity": "mixed",
+      "admissible": false,
+      "algebraic_class": "zhe_1 + 2*zhe_2 + 2*zhe_3",
+      "unsigned_algebraic_class": "-zhe_1 - 2*zhe_2 - 2*zhe_3",
+      "population": 0,
+      "status": "EXCLUDED"
+    },
+    {
+      "column": 6,
+      "expression": "zhe_2 + zhe_3 + zhe_4",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          2,
+          3,
+          4
+        ],
+        "weights": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "power": 1
+      },
+      "parity": "even",
+      "admissible": true,
+      "algebraic_class": "-zhe_1",
+      "unsigned_algebraic_class": "-zhe_1",
+      "population": 6,
+      "status": "OCCUPIED"
+    },
+    {
+      "column": 7,
+      "expression": "zhe_1**2 - zhe_2**2",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          1,
+          2
+        ],
+        "weights": [
+          1,
+          -1,
+          0,
+          0
+        ],
+        "power": 2
+      },
+      "parity": "even",
+      "admissible": true,
+      "algebraic_class": "zhe_1**2 - zhe_2**2",
+      "unsigned_algebraic_class": "-zhe_1**2 + zhe_2**2",
+      "population": 11,
+      "status": "OCCUPIED"
+    },
+    {
+      "column": 7,
+      "expression": "zhe_1**2 + zhe_2**2",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          1,
+          2
+        ],
+        "weights": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "power": 2
+      },
+      "parity": "even",
+      "admissible": true,
+      "algebraic_class": "zhe_1**2 + zhe_2**2",
+      "unsigned_algebraic_class": "-zhe_1**2 - zhe_2**2",
+      "population": 7,
+      "status": "OCCUPIED"
+    },
+    {
+      "column": 7,
+      "expression": "zhe_1**2 - zhe_3**2",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          1,
+          3
+        ],
+        "weights": [
+          1,
+          0,
+          -1,
+          0
+        ],
+        "power": 2
+      },
+      "parity": "mixed",
+      "admissible": false,
+      "algebraic_class": "2*pi + 2*zhe_1**2 + zhe_1*zhe_2 + zhe_1*zhe_3 + zhe_2**2 + zhe_2*zhe_3",
+      "unsigned_algebraic_class": "-2*pi - 2*zhe_1**2 - zhe_1*zhe_2 - zhe_1*zhe_3 - zhe_2**2 - zhe_2*zhe_3",
+      "population": 0,
+      "status": "EXCLUDED"
+    },
+    {
+      "column": 7,
+      "expression": "zhe_1**2 + zhe_3**2",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          1,
+          3
+        ],
+        "weights": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "power": 2
+      },
+      "parity": "mixed",
+      "admissible": false,
+      "algebraic_class": "-2*pi - zhe_1*zhe_2 - zhe_1*zhe_3 - zhe_2**2 - zhe_2*zhe_3",
+      "unsigned_algebraic_class": "-2*pi - zhe_1*zhe_2 - zhe_1*zhe_3 - zhe_2**2 - zhe_2*zhe_3",
+      "population": 0,
+      "status": "EXCLUDED"
+    },
+    {
+      "column": 7,
+      "expression": "zhe_1**2 - zhe_4**2",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          1,
+          4
+        ],
+        "weights": [
+          1,
+          0,
+          0,
+          -1
+        ],
+        "power": 2
+      },
+      "parity": "mixed",
+      "admissible": false,
+      "algebraic_class": "2*pi + zhe_1**2 - zhe_1*zhe_2 - zhe_1*zhe_3 - zhe_2*zhe_3",
+      "unsigned_algebraic_class": "-2*pi - zhe_1**2 + zhe_1*zhe_2 + zhe_1*zhe_3 + zhe_2*zhe_3",
+      "population": 0,
+      "status": "EXCLUDED"
+    },
+    {
+      "column": 7,
+      "expression": "zhe_1**2 + zhe_4**2",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          1,
+          4
+        ],
+        "weights": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "power": 2
+      },
+      "parity": "mixed",
+      "admissible": false,
+      "algebraic_class": "-2*pi + zhe_1**2 + zhe_1*zhe_2 + zhe_1*zhe_3 + zhe_2*zhe_3",
+      "unsigned_algebraic_class": "-2*pi + zhe_1**2 + zhe_1*zhe_2 + zhe_1*zhe_3 + zhe_2*zhe_3",
+      "population": 0,
+      "status": "EXCLUDED"
+    },
+    {
+      "column": 7,
+      "expression": "zhe_2**2 - zhe_3**2",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          2,
+          3
+        ],
+        "weights": [
+          0,
+          1,
+          -1,
+          0
+        ],
+        "power": 2
+      },
+      "parity": "mixed",
+      "admissible": false,
+      "algebraic_class": "2*pi + zhe_1**2 + zhe_1*zhe_2 + zhe_1*zhe_3 + 2*zhe_2**2 + zhe_2*zhe_3",
+      "unsigned_algebraic_class": "-2*pi - zhe_1**2 - zhe_1*zhe_2 - zhe_1*zhe_3 - 2*zhe_2**2 - zhe_2*zhe_3",
+      "population": 0,
+      "status": "EXCLUDED"
+    },
+    {
+      "column": 7,
+      "expression": "zhe_2**2 + zhe_3**2",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          2,
+          3
+        ],
+        "weights": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "power": 2
+      },
+      "parity": "mixed",
+      "admissible": false,
+      "algebraic_class": "-2*pi - zhe_1**2 - zhe_1*zhe_2 - zhe_1*zhe_3 - zhe_2*zhe_3",
+      "unsigned_algebraic_class": "-2*pi - zhe_1**2 - zhe_1*zhe_2 - zhe_1*zhe_3 - zhe_2*zhe_3",
+      "population": 0,
+      "status": "EXCLUDED"
+    },
+    {
+      "column": 7,
+      "expression": "zhe_2**2 - zhe_4**2",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          2,
+          4
+        ],
+        "weights": [
+          0,
+          1,
+          0,
+          -1
+        ],
+        "power": 2
+      },
+      "parity": "mixed",
+      "admissible": false,
+      "algebraic_class": "2*pi - zhe_1*zhe_2 - zhe_1*zhe_3 + zhe_2**2 - zhe_2*zhe_3",
+      "unsigned_algebraic_class": "-2*pi + zhe_1*zhe_2 + zhe_1*zhe_3 - zhe_2**2 + zhe_2*zhe_3",
+      "population": 0,
+      "status": "EXCLUDED"
+    },
+    {
+      "column": 7,
+      "expression": "zhe_2**2 + zhe_4**2",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          2,
+          4
+        ],
+        "weights": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "power": 2
+      },
+      "parity": "mixed",
+      "admissible": false,
+      "algebraic_class": "-2*pi + zhe_1*zhe_2 + zhe_1*zhe_3 + zhe_2**2 + zhe_2*zhe_3",
+      "unsigned_algebraic_class": "-2*pi + zhe_1*zhe_2 + zhe_1*zhe_3 + zhe_2**2 + zhe_2*zhe_3",
+      "population": 0,
+      "status": "EXCLUDED"
+    },
+    {
+      "column": 7,
+      "expression": "zhe_3**2 - zhe_4**2",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          3,
+          4
+        ],
+        "weights": [
+          0,
+          0,
+          1,
+          -1
+        ],
+        "power": 2
+      },
+      "parity": "odd",
+      "admissible": true,
+      "algebraic_class": "-zhe_1**2 - 2*zhe_1*zhe_2 - 2*zhe_1*zhe_3 - zhe_2**2 - 2*zhe_2*zhe_3",
+      "unsigned_algebraic_class": "-zhe_1**2 - 2*zhe_1*zhe_2 - 2*zhe_1*zhe_3 - zhe_2**2 - 2*zhe_2*zhe_3",
+      "population": 14,
+      "status": "OCCUPIED"
+    },
+    {
+      "column": 7,
+      "expression": "zhe_3**2 + zhe_4**2",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          3,
+          4
+        ],
+        "weights": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "power": 2
+      },
+      "parity": "even",
+      "admissible": true,
+      "algebraic_class": "-4*pi - zhe_1**2 - zhe_2**2",
+      "unsigned_algebraic_class": "-4*pi - zhe_1**2 - zhe_2**2",
+      "population": 4,
+      "status": "OCCUPIED"
+    },
+    {
+      "column": 8,
+      "expression": "zhe_1**2 - zhe_2**2 - zhe_3**2",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          1,
+          2,
+          3
+        ],
+        "weights": [
+          1,
+          -1,
+          -1,
+          0
+        ],
+        "power": 2
+      },
+      "parity": "mixed",
+      "admissible": false,
+      "algebraic_class": "2*pi + 2*zhe_1**2 + zhe_1*zhe_2 + zhe_1*zhe_3 + zhe_2*zhe_3",
+      "unsigned_algebraic_class": "-2*pi - 2*zhe_1**2 - zhe_1*zhe_2 - zhe_1*zhe_3 - zhe_2*zhe_3",
+      "population": 0,
+      "status": "EXCLUDED"
+    },
+    {
+      "column": 8,
+      "expression": "zhe_1**2 - zhe_2**2 + zhe_3**2",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          1,
+          2,
+          3
+        ],
+        "weights": [
+          1,
+          -1,
+          1,
+          0
+        ],
+        "power": 2
+      },
+      "parity": "mixed",
+      "admissible": false,
+      "algebraic_class": "-2*pi - zhe_1*zhe_2 - zhe_1*zhe_3 - 2*zhe_2**2 - zhe_2*zhe_3",
+      "unsigned_algebraic_class": "-2*pi - zhe_1*zhe_2 - zhe_1*zhe_3 - 2*zhe_2**2 - zhe_2*zhe_3",
+      "population": 0,
+      "status": "EXCLUDED"
+    },
+    {
+      "column": 8,
+      "expression": "zhe_1**2 + zhe_2**2 - zhe_3**2",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          1,
+          2,
+          3
+        ],
+        "weights": [
+          1,
+          1,
+          -1,
+          0
+        ],
+        "power": 2
+      },
+      "parity": "mixed",
+      "admissible": false,
+      "algebraic_class": "2*pi + 2*zhe_1**2 + zhe_1*zhe_2 + zhe_1*zhe_3 + 2*zhe_2**2 + zhe_2*zhe_3",
+      "unsigned_algebraic_class": "-2*pi - 2*zhe_1**2 - zhe_1*zhe_2 - zhe_1*zhe_3 - 2*zhe_2**2 - zhe_2*zhe_3",
+      "population": 0,
+      "status": "EXCLUDED"
+    },
+    {
+      "column": 8,
+      "expression": "zhe_1**2 + zhe_2**2 + zhe_3**2",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          1,
+          2,
+          3
+        ],
+        "weights": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "power": 2
+      },
+      "parity": "mixed",
+      "admissible": false,
+      "algebraic_class": "-2*pi - zhe_1*zhe_2 - zhe_1*zhe_3 - zhe_2*zhe_3",
+      "unsigned_algebraic_class": "-2*pi - zhe_1*zhe_2 - zhe_1*zhe_3 - zhe_2*zhe_3",
+      "population": 0,
+      "status": "EXCLUDED"
+    },
+    {
+      "column": 8,
+      "expression": "zhe_1**2 - zhe_2**2 - zhe_4**2",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          1,
+          2,
+          4
+        ],
+        "weights": [
+          1,
+          -1,
+          0,
+          -1
+        ],
+        "power": 2
+      },
+      "parity": "mixed",
+      "admissible": false,
+      "algebraic_class": "2*pi + zhe_1**2 - zhe_1*zhe_2 - zhe_1*zhe_3 - zhe_2**2 - zhe_2*zhe_3",
+      "unsigned_algebraic_class": "-2*pi - zhe_1**2 + zhe_1*zhe_2 + zhe_1*zhe_3 + zhe_2**2 + zhe_2*zhe_3",
+      "population": 0,
+      "status": "EXCLUDED"
+    },
+    {
+      "column": 8,
+      "expression": "zhe_1**2 - zhe_2**2 + zhe_4**2",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          1,
+          2,
+          4
+        ],
+        "weights": [
+          1,
+          -1,
+          0,
+          1
+        ],
+        "power": 2
+      },
+      "parity": "mixed",
+      "admissible": false,
+      "algebraic_class": "-2*pi + zhe_1**2 + zhe_1*zhe_2 + zhe_1*zhe_3 - zhe_2**2 + zhe_2*zhe_3",
+      "unsigned_algebraic_class": "-2*pi + zhe_1**2 + zhe_1*zhe_2 + zhe_1*zhe_3 - zhe_2**2 + zhe_2*zhe_3",
+      "population": 0,
+      "status": "EXCLUDED"
+    },
+    {
+      "column": 8,
+      "expression": "zhe_1**2 + zhe_2**2 - zhe_4**2",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          1,
+          2,
+          4
+        ],
+        "weights": [
+          1,
+          1,
+          0,
+          -1
+        ],
+        "power": 2
+      },
+      "parity": "mixed",
+      "admissible": false,
+      "algebraic_class": "2*pi + zhe_1**2 - zhe_1*zhe_2 - zhe_1*zhe_3 + zhe_2**2 - zhe_2*zhe_3",
+      "unsigned_algebraic_class": "-2*pi - zhe_1**2 + zhe_1*zhe_2 + zhe_1*zhe_3 - zhe_2**2 + zhe_2*zhe_3",
+      "population": 0,
+      "status": "EXCLUDED"
+    },
+    {
+      "column": 8,
+      "expression": "zhe_1**2 + zhe_2**2 + zhe_4**2",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          1,
+          2,
+          4
+        ],
+        "weights": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "power": 2
+      },
+      "parity": "mixed",
+      "admissible": false,
+      "algebraic_class": "-2*pi + zhe_1**2 + zhe_1*zhe_2 + zhe_1*zhe_3 + zhe_2**2 + zhe_2*zhe_3",
+      "unsigned_algebraic_class": "-2*pi + zhe_1**2 + zhe_1*zhe_2 + zhe_1*zhe_3 + zhe_2**2 + zhe_2*zhe_3",
+      "population": 0,
+      "status": "EXCLUDED"
+    },
+    {
+      "column": 8,
+      "expression": "zhe_1**2 - zhe_3**2 - zhe_4**2",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          1,
+          3,
+          4
+        ],
+        "weights": [
+          1,
+          0,
+          -1,
+          -1
+        ],
+        "power": 2
+      },
+      "parity": "even",
+      "admissible": true,
+      "algebraic_class": "4*pi + 2*zhe_1**2 + zhe_2**2",
+      "unsigned_algebraic_class": "-4*pi - 2*zhe_1**2 - zhe_2**2",
+      "population": 4,
+      "status": "OCCUPIED"
+    },
+    {
+      "column": 8,
+      "expression": "zhe_1**2 - zhe_3**2 + zhe_4**2",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          1,
+          3,
+          4
+        ],
+        "weights": [
+          1,
+          0,
+          -1,
+          1
+        ],
+        "power": 2
+      },
+      "parity": "mixed",
+      "admissible": false,
+      "algebraic_class": "2*zhe_1**2 + 2*zhe_1*zhe_2 + 2*zhe_1*zhe_3 + zhe_2**2 + 2*zhe_2*zhe_3",
+      "unsigned_algebraic_class": "-2*zhe_1**2 - 2*zhe_1*zhe_2 - 2*zhe_1*zhe_3 - zhe_2**2 - 2*zhe_2*zhe_3",
+      "population": 0,
+      "status": "EXCLUDED"
+    },
+    {
+      "column": 8,
+      "expression": "zhe_1**2 + zhe_3**2 - zhe_4**2",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          1,
+          3,
+          4
+        ],
+        "weights": [
+          1,
+          0,
+          1,
+          -1
+        ],
+        "power": 2
+      },
+      "parity": "mixed",
+      "admissible": false,
+      "algebraic_class": "-2*zhe_1*zhe_2 - 2*zhe_1*zhe_3 - zhe_2**2 - 2*zhe_2*zhe_3",
+      "unsigned_algebraic_class": "-2*zhe_1*zhe_2 - 2*zhe_1*zhe_3 - zhe_2**2 - 2*zhe_2*zhe_3",
+      "population": 0,
+      "status": "EXCLUDED"
+    },
+    {
+      "column": 8,
+      "expression": "zhe_1**2 + zhe_3**2 + zhe_4**2",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          1,
+          3,
+          4
+        ],
+        "weights": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "power": 2
+      },
+      "parity": "even",
+      "admissible": true,
+      "algebraic_class": "-4*pi - zhe_2**2",
+      "unsigned_algebraic_class": "-4*pi - zhe_2**2",
+      "population": 19,
+      "status": "OCCUPIED"
+    },
+    {
+      "column": 8,
+      "expression": "zhe_2**2 - zhe_3**2 - zhe_4**2",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          2,
+          3,
+          4
+        ],
+        "weights": [
+          0,
+          1,
+          -1,
+          -1
+        ],
+        "power": 2
+      },
+      "parity": "even",
+      "admissible": true,
+      "algebraic_class": "4*pi + zhe_1**2 + 2*zhe_2**2",
+      "unsigned_algebraic_class": "-4*pi - zhe_1**2 - 2*zhe_2**2",
+      "population": 7,
+      "status": "OCCUPIED"
+    },
+    {
+      "column": 8,
+      "expression": "zhe_2**2 - zhe_3**2 + zhe_4**2",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          2,
+          3,
+          4
+        ],
+        "weights": [
+          0,
+          1,
+          -1,
+          1
+        ],
+        "power": 2
+      },
+      "parity": "mixed",
+      "admissible": false,
+      "algebraic_class": "zhe_1**2 + 2*zhe_1*zhe_2 + 2*zhe_1*zhe_3 + 2*zhe_2**2 + 2*zhe_2*zhe_3",
+      "unsigned_algebraic_class": "-zhe_1**2 - 2*zhe_1*zhe_2 - 2*zhe_1*zhe_3 - 2*zhe_2**2 - 2*zhe_2*zhe_3",
+      "population": 0,
+      "status": "EXCLUDED"
+    },
+    {
+      "column": 8,
+      "expression": "zhe_2**2 + zhe_3**2 - zhe_4**2",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          2,
+          3,
+          4
+        ],
+        "weights": [
+          0,
+          1,
+          1,
+          -1
+        ],
+        "power": 2
+      },
+      "parity": "mixed",
+      "admissible": false,
+      "algebraic_class": "-zhe_1**2 - 2*zhe_1*zhe_2 - 2*zhe_1*zhe_3 - 2*zhe_2*zhe_3",
+      "unsigned_algebraic_class": "-zhe_1**2 - 2*zhe_1*zhe_2 - 2*zhe_1*zhe_3 - 2*zhe_2*zhe_3",
+      "population": 0,
+      "status": "EXCLUDED"
+    },
+    {
+      "column": 8,
+      "expression": "zhe_2**2 + zhe_3**2 + zhe_4**2",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          2,
+          3,
+          4
+        ],
+        "weights": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "power": 2
+      },
+      "parity": "even",
+      "admissible": true,
+      "algebraic_class": "-4*pi - zhe_1**2",
+      "unsigned_algebraic_class": "-4*pi - zhe_1**2",
+      "population": 6,
+      "status": "OCCUPIED"
+    }
+  ],
+  "assignments": [
+    {
+      "number": 1,
+      "constant_id": "eV",
+      "column": 1,
+      "key": [
+        1,
+        "zhe_theta"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 2,
+      "constant_id": "J⋮eV",
+      "column": 1,
+      "key": [
+        1,
+        "zhe_theta"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 3,
+      "constant_id": "-e/m_e",
+      "column": 1,
+      "key": [
+        1,
+        "zhe_theta"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 4,
+      "constant_id": "e/m_+",
+      "column": 1,
+      "key": [
+        1,
+        "zhe_theta"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 5,
+      "constant_id": "μ_B/h",
+      "column": 1,
+      "key": [
+        1,
+        "zhe_theta"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 6,
+      "constant_id": "μ_N/h",
+      "column": 1,
+      "key": [
+        1,
+        "zhe_theta"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 7,
+      "constant_id": "Delta_nu_Cs",
+      "column": 1,
+      "key": [
+        1,
+        "zhe_theta**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 8,
+      "constant_id": "eV⋮Hz",
+      "column": 1,
+      "key": [
+        1,
+        "zhe_theta**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 9,
+      "constant_id": "J⋮Hz",
+      "column": 1,
+      "key": [
+        1,
+        "zhe_theta**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 10,
+      "constant_id": "Hz⋮J",
+      "column": 1,
+      "key": [
+        1,
+        "zhe_theta**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 11,
+      "constant_id": "Hz⋮eV",
+      "column": 1,
+      "key": [
+        1,
+        "zhe_theta**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 12,
+      "constant_id": "ℏ̇",
+      "column": 1,
+      "key": [
+        1,
+        "zhe_theta**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 13,
+      "constant_id": "ℏ",
+      "column": 1,
+      "key": [
+        1,
+        "zhe_theta**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 14,
+      "constant_id": "h",
+      "column": 1,
+      "key": [
+        1,
+        "zhe_theta**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 15,
+      "constant_id": "q_c",
+      "column": 1,
+      "key": [
+        1,
+        "zhe_theta**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 16,
+      "constant_id": "2q_c",
+      "column": 1,
+      "key": [
+        1,
+        "zhe_theta**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 17,
+      "constant_id": "μ_B/e",
+      "column": 1,
+      "key": [
+        1,
+        "zhe_theta**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 18,
+      "constant_id": "μ_N/e",
+      "column": 1,
+      "key": [
+        1,
+        "zhe_theta**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 19,
+      "constant_id": "G_0^-1",
+      "column": 1,
+      "key": [
+        1,
+        "zhe_theta**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 20,
+      "constant_id": "G_0",
+      "column": 1,
+      "key": [
+        1,
+        "zhe_theta**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 21,
+      "constant_id": "A_90",
+      "column": 1,
+      "key": [
+        1,
+        "zhe_theta**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 22,
+      "constant_id": "C_90",
+      "column": 1,
+      "key": [
+        1,
+        "zhe_theta**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 23,
+      "constant_id": "F_90",
+      "column": 1,
+      "key": [
+        1,
+        "zhe_theta**3"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 24,
+      "constant_id": "H_90",
+      "column": 1,
+      "key": [
+        1,
+        "zhe_theta**3"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 25,
+      "constant_id": "Ω_90",
+      "column": 1,
+      "key": [
+        1,
+        "zhe_theta**3"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 26,
+      "constant_id": "ℏc ̇",
+      "column": 1,
+      "key": [
+        1,
+        "zhe_theta**3"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 27,
+      "constant_id": "1/m⋮eV",
+      "column": 1,
+      "key": [
+        1,
+        "zhe_theta**3"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 28,
+      "constant_id": "eV⋮1/m",
+      "column": 1,
+      "key": [
+        1,
+        "zhe_theta**3"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 29,
+      "constant_id": "1/m⋮J",
+      "column": 1,
+      "key": [
+        1,
+        "zhe_theta**3"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 30,
+      "constant_id": "J⋮1/m",
+      "column": 1,
+      "key": [
+        1,
+        "zhe_theta**3"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 31,
+      "constant_id": "κ",
+      "column": 1,
+      "key": [
+        1,
+        "zhe_theta**4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 32,
+      "constant_id": "A_perm",
+      "column": 1,
+      "key": [
+        1,
+        "zhe_theta**4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 33,
+      "constant_id": "ε_0",
+      "column": 1,
+      "key": [
+        1,
+        "zhe_theta**4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 34,
+      "constant_id": "σ_+'",
+      "column": 1,
+      "key": [
+        1,
+        "zhe_theta**4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 35,
+      "constant_id": "σ_he",
+      "column": 1,
+      "key": [
+        1,
+        "zhe_theta**4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 36,
+      "constant_id": "μ_0",
+      "column": 1,
+      "key": [
+        1,
+        "zhe_theta**4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 37,
+      "constant_id": "μ_n/μ_+",
+      "column": 2,
+      "key": [
+        2,
+        "zhe_r**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 38,
+      "constant_id": "μ_+/μ_n",
+      "column": 2,
+      "key": [
+        2,
+        "zhe_r**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 39,
+      "constant_id": "μ_e/μ_n",
+      "column": 2,
+      "key": [
+        2,
+        "zhe_r**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 40,
+      "constant_id": "μ_n/μ_e",
+      "column": 2,
+      "key": [
+        2,
+        "zhe_r**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 41,
+      "constant_id": "A_mdm",
+      "column": 2,
+      "key": [
+        2,
+        "zhe_r**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 42,
+      "constant_id": "μ_B",
+      "column": 2,
+      "key": [
+        2,
+        "zhe_r**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 43,
+      "constant_id": "μ_N",
+      "column": 2,
+      "key": [
+        2,
+        "zhe_r**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 44,
+      "constant_id": "μ_tri",
+      "column": 2,
+      "key": [
+        2,
+        "zhe_r**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 45,
+      "constant_id": "μ_tri/μ_+",
+      "column": 2,
+      "key": [
+        2,
+        "zhe_r**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 46,
+      "constant_id": "μ_tri/μ_N",
+      "column": 2,
+      "key": [
+        2,
+        "zhe_r**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 47,
+      "constant_id": "μ_tri/μ_B",
+      "column": 2,
+      "key": [
+        2,
+        "zhe_r**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 48,
+      "constant_id": "g_tri",
+      "column": 2,
+      "key": [
+        2,
+        "zhe_r**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 49,
+      "constant_id": "μ_e/μ_μ",
+      "column": 2,
+      "key": [
+        2,
+        "zhe_r**3"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 50,
+      "constant_id": "G",
+      "column": 2,
+      "key": [
+        2,
+        "zhe_r**3"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 51,
+      "constant_id": "G/ℏc",
+      "column": 2,
+      "key": [
+        2,
+        "zhe_r**3"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 52,
+      "constant_id": "m_n",
+      "column": 2,
+      "key": [
+        2,
+        "zhe_r**3"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 53,
+      "constant_id": "m_+",
+      "column": 2,
+      "key": [
+        2,
+        "zhe_r**3"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 54,
+      "constant_id": "m_α",
+      "column": 2,
+      "key": [
+        2,
+        "zhe_r**3"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 55,
+      "constant_id": "m_μ",
+      "column": 2,
+      "key": [
+        2,
+        "zhe_r**3"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 56,
+      "constant_id": "μ_de/μ_e",
+      "column": 2,
+      "key": [
+        2,
+        "zhe_r**3"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 57,
+      "constant_id": "μ_e/μ_de",
+      "column": 2,
+      "key": [
+        2,
+        "zhe_r**3"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 58,
+      "constant_id": "μ_de",
+      "column": 2,
+      "key": [
+        2,
+        "zhe_r**3"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 59,
+      "constant_id": "μ_de/μ_n",
+      "column": 2,
+      "key": [
+        2,
+        "zhe_r**3"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 60,
+      "constant_id": "μ_de/μ_+",
+      "column": 2,
+      "key": [
+        2,
+        "zhe_r**3"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 61,
+      "constant_id": "g_he",
+      "column": 2,
+      "key": [
+        2,
+        "zhe_r**4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 62,
+      "constant_id": "μ_he/μ_N",
+      "column": 2,
+      "key": [
+        2,
+        "zhe_r**4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 63,
+      "constant_id": "μ_he/μ_B",
+      "column": 2,
+      "key": [
+        2,
+        "zhe_r**4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 64,
+      "constant_id": "μ_he'/μ_B",
+      "column": 2,
+      "key": [
+        2,
+        "zhe_r**4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 65,
+      "constant_id": "μ_he'/μ_N",
+      "column": 2,
+      "key": [
+        2,
+        "zhe_r**4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 66,
+      "constant_id": "m_e",
+      "column": 2,
+      "key": [
+        2,
+        "zhe_r**4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 67,
+      "constant_id": "m_∆",
+      "column": 2,
+      "key": [
+        2,
+        "zhe_r**4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 68,
+      "constant_id": "m_tri",
+      "column": 2,
+      "key": [
+        2,
+        "zhe_r**4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 69,
+      "constant_id": "K_cd",
+      "column": 2,
+      "key": [
+        2,
+        "zhe_r**4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 70,
+      "constant_id": "m_de",
+      "column": 2,
+      "key": [
+        2,
+        "zhe_r**4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 71,
+      "constant_id": "m_τ",
+      "column": 2,
+      "key": [
+        2,
+        "zhe_r**4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 72,
+      "constant_id": "m_he",
+      "column": 2,
+      "key": [
+        2,
+        "zhe_r**4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 73,
+      "constant_id": "E_p ̇",
+      "column": 3,
+      "key": [
+        3,
+        "zhe_3*zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 74,
+      "constant_id": "R_K",
+      "column": 3,
+      "key": [
+        3,
+        "zhe_3*zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 75,
+      "constant_id": "Z_0",
+      "column": 3,
+      "key": [
+        3,
+        "zhe_3*zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 76,
+      "constant_id": "Z_p",
+      "column": 3,
+      "key": [
+        3,
+        "zhe_3*zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 77,
+      "constant_id": "Hz⋮1/m",
+      "column": 3,
+      "key": [
+        3,
+        "zhe_3*zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 78,
+      "constant_id": "A_vel",
+      "column": 3,
+      "key": [
+        3,
+        "zhe_3*zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 79,
+      "constant_id": "A_mom",
+      "column": 3,
+      "key": [
+        3,
+        "zhe_3*zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 80,
+      "constant_id": "N_mom",
+      "column": 3,
+      "key": [
+        3,
+        "zhe_3*zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 81,
+      "constant_id": "N_mom ̇",
+      "column": 3,
+      "key": [
+        3,
+        "zhe_3*zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 82,
+      "constant_id": "E_A_mass ̇",
+      "column": 3,
+      "key": [
+        3,
+        "zhe_3*zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 83,
+      "constant_id": "E_e ̇",
+      "column": 3,
+      "key": [
+        3,
+        "zhe_3*zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 84,
+      "constant_id": "E_μ ̇",
+      "column": 3,
+      "key": [
+        3,
+        "zhe_3*zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 85,
+      "constant_id": "E_+ ̇",
+      "column": 3,
+      "key": [
+        3,
+        "zhe_3*zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 86,
+      "constant_id": "E_n ̇",
+      "column": 3,
+      "key": [
+        3,
+        "zhe_3*zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 87,
+      "constant_id": "E_∆ ̇",
+      "column": 3,
+      "key": [
+        3,
+        "zhe_3*zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 88,
+      "constant_id": "E_τ ̇",
+      "column": 3,
+      "key": [
+        3,
+        "zhe_3*zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 89,
+      "constant_id": "E_de ̇",
+      "column": 3,
+      "key": [
+        3,
+        "zhe_3*zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 90,
+      "constant_id": "E_he ̇",
+      "column": 3,
+      "key": [
+        3,
+        "zhe_3*zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 91,
+      "constant_id": "E_tri ̇",
+      "column": 3,
+      "key": [
+        3,
+        "zhe_3*zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 92,
+      "constant_id": "E_α ̇",
+      "column": 3,
+      "key": [
+        3,
+        "zhe_3*zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 93,
+      "constant_id": "kg⋮eV",
+      "column": 3,
+      "key": [
+        3,
+        "zhe_3*zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 94,
+      "constant_id": "eV⋮kg",
+      "column": 3,
+      "key": [
+        3,
+        "zhe_3*zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 95,
+      "constant_id": "J⋮kg",
+      "column": 3,
+      "key": [
+        3,
+        "zhe_3*zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 96,
+      "constant_id": "J⋮A_mass",
+      "column": 3,
+      "key": [
+        3,
+        "zhe_3*zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 97,
+      "constant_id": "kg⋮J",
+      "column": 3,
+      "key": [
+        3,
+        "zhe_3*zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 98,
+      "constant_id": "A_mass⋮J",
+      "column": 3,
+      "key": [
+        3,
+        "zhe_3*zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 99,
+      "constant_id": "E_e",
+      "column": 3,
+      "key": [
+        3,
+        "zhe_3*zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 100,
+      "constant_id": "E_μ",
+      "column": 3,
+      "key": [
+        3,
+        "zhe_3*zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 101,
+      "constant_id": "E_+",
+      "column": 3,
+      "key": [
+        3,
+        "zhe_3*zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 102,
+      "constant_id": "E_n",
+      "column": 3,
+      "key": [
+        3,
+        "zhe_3*zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 103,
+      "constant_id": "E_∆",
+      "column": 3,
+      "key": [
+        3,
+        "zhe_3*zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 104,
+      "constant_id": "E_τ",
+      "column": 3,
+      "key": [
+        3,
+        "zhe_3*zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 105,
+      "constant_id": "E_de",
+      "column": 3,
+      "key": [
+        3,
+        "zhe_3*zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 106,
+      "constant_id": "E_he",
+      "column": 3,
+      "key": [
+        3,
+        "zhe_3*zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 107,
+      "constant_id": "E_tri",
+      "column": 3,
+      "key": [
+        3,
+        "zhe_3*zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 108,
+      "constant_id": "E_α",
+      "column": 3,
+      "key": [
+        3,
+        "zhe_3*zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 109,
+      "constant_id": "g_de",
+      "column": 4,
+      "key": [
+        4,
+        "zhe_1*zhe_3*zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 110,
+      "constant_id": "μ_de/μ_N",
+      "column": 4,
+      "key": [
+        4,
+        "zhe_1*zhe_3*zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 111,
+      "constant_id": "μ_de/μ_B",
+      "column": 4,
+      "key": [
+        4,
+        "zhe_1*zhe_3*zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 112,
+      "constant_id": "a_e",
+      "column": 4,
+      "key": [
+        4,
+        "zhe_1**2*zhe_3**2*zhe_4**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 113,
+      "constant_id": "a_μ",
+      "column": 4,
+      "key": [
+        4,
+        "zhe_1**2*zhe_3**2*zhe_4**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 114,
+      "constant_id": "μ_μ",
+      "column": 4,
+      "key": [
+        4,
+        "zhe_1**2*zhe_3**2*zhe_4**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 115,
+      "constant_id": "μ_μ/μ_B",
+      "column": 4,
+      "key": [
+        4,
+        "zhe_1**3*zhe_3**3*zhe_4**3"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 116,
+      "constant_id": "μ_μ/μ_N",
+      "column": 4,
+      "key": [
+        4,
+        "zhe_1**3*zhe_3**3*zhe_4**3"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 117,
+      "constant_id": "g_μ",
+      "column": 4,
+      "key": [
+        4,
+        "zhe_1**3*zhe_3**3*zhe_4**3"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 118,
+      "constant_id": "R",
+      "column": 4,
+      "key": [
+        4,
+        "zhe_1**4*zhe_3**4*zhe_4**4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 119,
+      "constant_id": "V_m_0",
+      "column": 4,
+      "key": [
+        4,
+        "zhe_1**4*zhe_3**4*zhe_4**4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 120,
+      "constant_id": "V_m_1",
+      "column": 4,
+      "key": [
+        4,
+        "zhe_1**4*zhe_3**4*zhe_4**4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 121,
+      "constant_id": "μ_e/μ_B",
+      "column": 4,
+      "key": [
+        4,
+        "zhe_1**6*zhe_3**6*zhe_4**6"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 122,
+      "constant_id": "μ_e/μ_N",
+      "column": 4,
+      "key": [
+        4,
+        "zhe_1**6*zhe_3**6*zhe_4**6"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 123,
+      "constant_id": "g_e",
+      "column": 4,
+      "key": [
+        4,
+        "zhe_1**6*zhe_3**6*zhe_4**6"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 124,
+      "constant_id": "μ_e",
+      "column": 4,
+      "key": [
+        4,
+        "zhe_1**8*zhe_3**8*zhe_4**8"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 125,
+      "constant_id": "γ_e",
+      "column": 4,
+      "key": [
+        4,
+        "zhe_1**8*zhe_3**8*zhe_4**8"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 126,
+      "constant_id": "γ_e ̇",
+      "column": 4,
+      "key": [
+        4,
+        "zhe_1**8*zhe_3**8*zhe_4**8"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 127,
+      "constant_id": "γ_+' ̇",
+      "column": 4,
+      "key": [
+        4,
+        "zhe_2*zhe_3*zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 128,
+      "constant_id": "γ_+'",
+      "column": 4,
+      "key": [
+        4,
+        "zhe_2*zhe_3*zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 129,
+      "constant_id": "μ_+'",
+      "column": 4,
+      "key": [
+        4,
+        "zhe_2*zhe_3*zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 130,
+      "constant_id": "μ_+/μ_B",
+      "column": 4,
+      "key": [
+        4,
+        "zhe_2*zhe_3*zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 131,
+      "constant_id": "μ_+/μ_N",
+      "column": 4,
+      "key": [
+        4,
+        "zhe_2*zhe_3*zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 132,
+      "constant_id": "g_+",
+      "column": 4,
+      "key": [
+        4,
+        "zhe_2*zhe_3*zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 133,
+      "constant_id": "μ_n/μ_+'",
+      "column": 4,
+      "key": [
+        4,
+        "zhe_2*zhe_3*zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 134,
+      "constant_id": "μ_e/μ_+",
+      "column": 4,
+      "key": [
+        4,
+        "zhe_2*zhe_3*zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 135,
+      "constant_id": "μ_e/μ_+'",
+      "column": 4,
+      "key": [
+        4,
+        "zhe_2**2*zhe_3**2*zhe_4**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 136,
+      "constant_id": "μ_μ/μ_+",
+      "column": 4,
+      "key": [
+        4,
+        "zhe_2**2*zhe_3**2*zhe_4**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 137,
+      "constant_id": "μ_+'/μ_N",
+      "column": 4,
+      "key": [
+        4,
+        "zhe_2**2*zhe_3**2*zhe_4**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 138,
+      "constant_id": "μ_+'/μ_B",
+      "column": 4,
+      "key": [
+        4,
+        "zhe_2**2*zhe_3**2*zhe_4**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 139,
+      "constant_id": "F",
+      "column": 4,
+      "key": [
+        4,
+        "zhe_2**2*zhe_3**2*zhe_4**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 140,
+      "constant_id": "M_p",
+      "column": 4,
+      "key": [
+        4,
+        "zhe_2**2*zhe_3**2*zhe_4**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 141,
+      "constant_id": "V_m(Si)",
+      "column": 4,
+      "key": [
+        4,
+        "zhe_2**2*zhe_3**2*zhe_4**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 142,
+      "constant_id": "μ_+",
+      "column": 4,
+      "key": [
+        4,
+        "zhe_2**2*zhe_3**2*zhe_4**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 143,
+      "constant_id": "γ_+ ̇",
+      "column": 4,
+      "key": [
+        4,
+        "zhe_2**2*zhe_3**2*zhe_4**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 144,
+      "constant_id": "γ_+",
+      "column": 4,
+      "key": [
+        4,
+        "zhe_2**2*zhe_3**2*zhe_4**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 145,
+      "constant_id": "c",
+      "column": 5,
+      "key": [
+        5,
+        "zhe_1 - zhe_2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 146,
+      "constant_id": "1/m⋮Hz",
+      "column": 5,
+      "key": [
+        5,
+        "zhe_1 - zhe_2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 147,
+      "constant_id": "r_e",
+      "column": 5,
+      "key": [
+        5,
+        "zhe_1 - zhe_2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 148,
+      "constant_id": "a_0",
+      "column": 5,
+      "key": [
+        5,
+        "zhe_1 - zhe_2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 149,
+      "constant_id": "σ_e",
+      "column": 5,
+      "key": [
+        5,
+        "zhe_1 - zhe_2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 150,
+      "constant_id": "G_F/(ℏc)^3",
+      "column": 5,
+      "key": [
+        5,
+        "zhe_1 - zhe_2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 151,
+      "constant_id": "σ",
+      "column": 5,
+      "key": [
+        5,
+        "zhe_3 - zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 152,
+      "constant_id": "A_mass",
+      "column": 5,
+      "key": [
+        5,
+        "zhe_1 - zhe_2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 153,
+      "constant_id": "kg⋮A_mass",
+      "column": 5,
+      "key": [
+        5,
+        "zhe_1 - zhe_2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 154,
+      "constant_id": "A_r(e)",
+      "column": 5,
+      "key": [
+        5,
+        "zhe_1 - zhe_2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 155,
+      "constant_id": "A_r(+)",
+      "column": 5,
+      "key": [
+        5,
+        "zhe_1 - zhe_2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 156,
+      "constant_id": "A_r(n)",
+      "column": 5,
+      "key": [
+        5,
+        "zhe_1 - zhe_2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 157,
+      "constant_id": "A_r(de)",
+      "column": 5,
+      "key": [
+        5,
+        "zhe_1 - zhe_2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 158,
+      "constant_id": "A_r(he)",
+      "column": 5,
+      "key": [
+        5,
+        "zhe_1 - zhe_2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 159,
+      "constant_id": "A_r(tri)",
+      "column": 5,
+      "key": [
+        5,
+        "zhe_1 - zhe_2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 160,
+      "constant_id": "A_r(α)",
+      "column": 5,
+      "key": [
+        5,
+        "zhe_1 - zhe_2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 161,
+      "constant_id": "m_e/A_mass",
+      "column": 5,
+      "key": [
+        5,
+        "zhe_1 - zhe_2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 162,
+      "constant_id": "m_∆/A_mass",
+      "column": 5,
+      "key": [
+        5,
+        "zhe_1 - zhe_2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 163,
+      "constant_id": "m_μ/A_mass",
+      "column": 5,
+      "key": [
+        5,
+        "zhe_1 - zhe_2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 164,
+      "constant_id": "m_+/A_mass",
+      "column": 5,
+      "key": [
+        5,
+        "zhe_1 - zhe_2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 165,
+      "constant_id": "m_n/A_mass",
+      "column": 5,
+      "key": [
+        5,
+        "zhe_1 - zhe_2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 166,
+      "constant_id": "m_τ/A_mass",
+      "column": 5,
+      "key": [
+        5,
+        "zhe_1 - zhe_2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 167,
+      "constant_id": "m_de/A_mass",
+      "column": 5,
+      "key": [
+        5,
+        "zhe_1 - zhe_2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 168,
+      "constant_id": "m_he/A_mass",
+      "column": 5,
+      "key": [
+        5,
+        "zhe_1 - zhe_2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 169,
+      "constant_id": "m_tri/A_mass",
+      "column": 5,
+      "key": [
+        5,
+        "zhe_1 - zhe_2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 170,
+      "constant_id": "m_α/A_mass",
+      "column": 5,
+      "key": [
+        5,
+        "zhe_1 - zhe_2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 171,
+      "constant_id": "eV⋮A_mass",
+      "column": 5,
+      "key": [
+        5,
+        "zhe_1 - zhe_2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 172,
+      "constant_id": "A_mass⋮eV",
+      "column": 5,
+      "key": [
+        5,
+        "zhe_1 - zhe_2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 173,
+      "constant_id": "A_e_pot",
+      "column": 5,
+      "key": [
+        5,
+        "zhe_1 + zhe_2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 174,
+      "constant_id": "R_∞hc ̇",
+      "column": 5,
+      "key": [
+        5,
+        "zhe_1 + zhe_2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 175,
+      "constant_id": "E_h⋮eV",
+      "column": 5,
+      "key": [
+        5,
+        "zhe_1 + zhe_2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 176,
+      "constant_id": "eV⋮E_h",
+      "column": 5,
+      "key": [
+        5,
+        "zhe_1 + zhe_2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 177,
+      "constant_id": "E_h⋮kg",
+      "column": 5,
+      "key": [
+        5,
+        "zhe_3 + zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 178,
+      "constant_id": "kg⋮E_h",
+      "column": 5,
+      "key": [
+        5,
+        "zhe_3 + zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 179,
+      "constant_id": "E_h⋮A_mass",
+      "column": 5,
+      "key": [
+        5,
+        "zhe_3 + zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 180,
+      "constant_id": "A_mass⋮E_h",
+      "column": 5,
+      "key": [
+        5,
+        "zhe_3 + zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 181,
+      "constant_id": "K⋮kg",
+      "column": 6,
+      "key": [
+        6,
+        "zhe_1 - zhe_3 - zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 182,
+      "constant_id": "kg⋮K",
+      "column": 6,
+      "key": [
+        6,
+        "zhe_1 - zhe_3 - zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 183,
+      "constant_id": "K⋮A_mass",
+      "column": 6,
+      "key": [
+        6,
+        "zhe_1 - zhe_3 - zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 184,
+      "constant_id": "A_mass⋮K",
+      "column": 6,
+      "key": [
+        6,
+        "zhe_1 - zhe_3 - zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 185,
+      "constant_id": "ST_0",
+      "column": 6,
+      "key": [
+        6,
+        "zhe_1 - zhe_3 - zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 186,
+      "constant_id": "ST_1",
+      "column": 6,
+      "key": [
+        6,
+        "zhe_1 - zhe_3 - zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 187,
+      "constant_id": "A_ep",
+      "column": 6,
+      "key": [
+        6,
+        "zhe_1 + zhe_3 + zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 188,
+      "constant_id": "A_ef",
+      "column": 6,
+      "key": [
+        6,
+        "zhe_1 + zhe_3 + zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 189,
+      "constant_id": "A_force",
+      "column": 6,
+      "key": [
+        6,
+        "zhe_1 + zhe_3 + zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 190,
+      "constant_id": "A_cd",
+      "column": 6,
+      "key": [
+        6,
+        "zhe_1 + zhe_3 + zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 191,
+      "constant_id": "A_2^nd_hp",
+      "column": 6,
+      "key": [
+        6,
+        "zhe_1 + zhe_3 + zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 192,
+      "constant_id": "A_1^st_hp",
+      "column": 6,
+      "key": [
+        6,
+        "zhe_1 + zhe_3 + zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 193,
+      "constant_id": "A_eqm",
+      "column": 6,
+      "key": [
+        6,
+        "zhe_1 + zhe_3 + zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 194,
+      "constant_id": "A_mag",
+      "column": 6,
+      "key": [
+        6,
+        "zhe_1 + zhe_3 + zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 195,
+      "constant_id": "A_edm",
+      "column": 6,
+      "key": [
+        6,
+        "zhe_1 + zhe_3 + zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 196,
+      "constant_id": "A_mfd",
+      "column": 6,
+      "key": [
+        6,
+        "zhe_1 + zhe_3 + zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 197,
+      "constant_id": "A_current",
+      "column": 6,
+      "key": [
+        6,
+        "zhe_1 + zhe_3 + zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 198,
+      "constant_id": "A_ef∇",
+      "column": 6,
+      "key": [
+        6,
+        "zhe_1 + zhe_3 + zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 199,
+      "constant_id": "k_B",
+      "column": 6,
+      "key": [
+        6,
+        "zhe_2 - zhe_3 - zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 200,
+      "constant_id": "k_B ⃛",
+      "column": 6,
+      "key": [
+        6,
+        "zhe_2 - zhe_3 - zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 201,
+      "constant_id": "K⋮eV",
+      "column": 6,
+      "key": [
+        6,
+        "zhe_2 - zhe_3 - zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 202,
+      "constant_id": "K⋮J",
+      "column": 6,
+      "key": [
+        6,
+        "zhe_2 - zhe_3 - zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 203,
+      "constant_id": "eV⋮K",
+      "column": 6,
+      "key": [
+        6,
+        "zhe_2 - zhe_3 - zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 204,
+      "constant_id": "J⋮K",
+      "column": 6,
+      "key": [
+        6,
+        "zhe_2 - zhe_3 - zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 205,
+      "constant_id": "n_0",
+      "column": 6,
+      "key": [
+        6,
+        "zhe_2 - zhe_3 - zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 206,
+      "constant_id": "n_1",
+      "column": 6,
+      "key": [
+        6,
+        "zhe_2 - zhe_3 - zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 207,
+      "constant_id": "μ_B/k_B",
+      "column": 6,
+      "key": [
+        6,
+        "zhe_2 - zhe_3 - zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 208,
+      "constant_id": "μ_N/k_B",
+      "column": 6,
+      "key": [
+        6,
+        "zhe_2 - zhe_3 - zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 209,
+      "constant_id": "μ_B/hc",
+      "column": 6,
+      "key": [
+        6,
+        "zhe_2 - zhe_3 - zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 210,
+      "constant_id": "μ_N/hc",
+      "column": 6,
+      "key": [
+        6,
+        "zhe_2 - zhe_3 - zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 211,
+      "constant_id": "R_∞hc ̈",
+      "column": 6,
+      "key": [
+        6,
+        "zhe_2 + zhe_3 + zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 212,
+      "constant_id": "E_h",
+      "column": 6,
+      "key": [
+        6,
+        "zhe_2 + zhe_3 + zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 213,
+      "constant_id": "J⋮E_h",
+      "column": 6,
+      "key": [
+        6,
+        "zhe_2 + zhe_3 + zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 214,
+      "constant_id": "R_∞",
+      "column": 6,
+      "key": [
+        6,
+        "zhe_2 + zhe_3 + zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 215,
+      "constant_id": "E_h⋮1/m",
+      "column": 6,
+      "key": [
+        6,
+        "zhe_2 + zhe_3 + zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 216,
+      "constant_id": "1/m⋮E_h",
+      "column": 6,
+      "key": [
+        6,
+        "zhe_2 + zhe_3 + zhe_4"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 217,
+      "constant_id": "γ_he'",
+      "column": 7,
+      "key": [
+        7,
+        "zhe_1**2 + zhe_2**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 218,
+      "constant_id": "γ_he ̇'",
+      "column": 7,
+      "key": [
+        7,
+        "zhe_1**2 + zhe_2**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 219,
+      "constant_id": "μ_he",
+      "column": 7,
+      "key": [
+        7,
+        "zhe_1**2 + zhe_2**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 220,
+      "constant_id": "μ_he'",
+      "column": 7,
+      "key": [
+        7,
+        "zhe_1**2 + zhe_2**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 221,
+      "constant_id": "μ_e/μ_he'",
+      "column": 7,
+      "key": [
+        7,
+        "zhe_1**2 + zhe_2**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 222,
+      "constant_id": "μ_he'/μ_+'",
+      "column": 7,
+      "key": [
+        7,
+        "zhe_1**2 + zhe_2**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 223,
+      "constant_id": "μ_he'/μ_+",
+      "column": 7,
+      "key": [
+        7,
+        "zhe_1**2 + zhe_2**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 224,
+      "constant_id": "μ_n",
+      "column": 7,
+      "key": [
+        7,
+        "zhe_1**2 - zhe_2**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 225,
+      "constant_id": "γ_n ̇",
+      "column": 7,
+      "key": [
+        7,
+        "zhe_1**2 - zhe_2**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 226,
+      "constant_id": "γ_n",
+      "column": 7,
+      "key": [
+        7,
+        "zhe_1**2 - zhe_2**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 227,
+      "constant_id": "μ_n/μ_B",
+      "column": 7,
+      "key": [
+        7,
+        "zhe_1**2 - zhe_2**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 228,
+      "constant_id": "μ_n/μ_N",
+      "column": 7,
+      "key": [
+        7,
+        "zhe_1**2 - zhe_2**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 229,
+      "constant_id": "g_n",
+      "column": 7,
+      "key": [
+        7,
+        "zhe_1**2 - zhe_2**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 230,
+      "constant_id": "Hz⋮kg",
+      "column": 7,
+      "key": [
+        7,
+        "zhe_1**2 - zhe_2**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 231,
+      "constant_id": "Hz⋮A_mass",
+      "column": 7,
+      "key": [
+        7,
+        "zhe_1**2 - zhe_2**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 232,
+      "constant_id": "N_time",
+      "column": 7,
+      "key": [
+        7,
+        "zhe_1**2 - zhe_2**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 233,
+      "constant_id": "A_mass⋮Hz",
+      "column": 7,
+      "key": [
+        7,
+        "zhe_1**2 - zhe_2**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 234,
+      "constant_id": "kg⋮Hz",
+      "column": 7,
+      "key": [
+        7,
+        "zhe_1**2 - zhe_2**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 235,
+      "constant_id": "A_time",
+      "column": 7,
+      "key": [
+        7,
+        "zhe_3**2 + zhe_4**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 236,
+      "constant_id": "Hz⋮E_h",
+      "column": 7,
+      "key": [
+        7,
+        "zhe_3**2 + zhe_4**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 237,
+      "constant_id": "E_h⋮Hz",
+      "column": 7,
+      "key": [
+        7,
+        "zhe_3**2 + zhe_4**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 238,
+      "constant_id": "R_∞_c ̇",
+      "column": 7,
+      "key": [
+        7,
+        "zhe_3**2 + zhe_4**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 239,
+      "constant_id": "kg⋮1/m",
+      "column": 7,
+      "key": [
+        7,
+        "zhe_3**2 - zhe_4**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 240,
+      "constant_id": "A_mass⋮1/m",
+      "column": 7,
+      "key": [
+        7,
+        "zhe_3**2 - zhe_4**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 241,
+      "constant_id": "1/m⋮kg",
+      "column": 7,
+      "key": [
+        7,
+        "zhe_3**2 - zhe_4**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 242,
+      "constant_id": "1/m⋮A_mass",
+      "column": 7,
+      "key": [
+        7,
+        "zhe_3**2 - zhe_4**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 243,
+      "constant_id": "λ_C",
+      "column": 7,
+      "key": [
+        7,
+        "zhe_3**2 - zhe_4**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 244,
+      "constant_id": "λ_μ",
+      "column": 7,
+      "key": [
+        7,
+        "zhe_3**2 - zhe_4**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 245,
+      "constant_id": "λ_+",
+      "column": 7,
+      "key": [
+        7,
+        "zhe_3**2 - zhe_4**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 246,
+      "constant_id": "λ_n",
+      "column": 7,
+      "key": [
+        7,
+        "zhe_3**2 - zhe_4**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 247,
+      "constant_id": "λ_τ",
+      "column": 7,
+      "key": [
+        7,
+        "zhe_3**2 - zhe_4**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 248,
+      "constant_id": "λ_-",
+      "column": 7,
+      "key": [
+        7,
+        "zhe_3**2 - zhe_4**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 249,
+      "constant_id": "λ_μ_-",
+      "column": 7,
+      "key": [
+        7,
+        "zhe_3**2 - zhe_4**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 250,
+      "constant_id": "λ_+_-",
+      "column": 7,
+      "key": [
+        7,
+        "zhe_3**2 - zhe_4**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 251,
+      "constant_id": "λ_n_-",
+      "column": 7,
+      "key": [
+        7,
+        "zhe_3**2 - zhe_4**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 252,
+      "constant_id": "λ_τ_-",
+      "column": 7,
+      "key": [
+        7,
+        "zhe_3**2 - zhe_4**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 253,
+      "constant_id": "b'",
+      "column": 8,
+      "key": [
+        8,
+        "zhe_1**2 - zhe_3**2 - zhe_4**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 254,
+      "constant_id": "k_B ̈",
+      "column": 8,
+      "key": [
+        8,
+        "zhe_1**2 - zhe_3**2 - zhe_4**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 255,
+      "constant_id": "K⋮Hz",
+      "column": 8,
+      "key": [
+        8,
+        "zhe_1**2 - zhe_3**2 - zhe_4**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 256,
+      "constant_id": "Hz⋮K",
+      "column": 8,
+      "key": [
+        8,
+        "zhe_1**2 - zhe_3**2 - zhe_4**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 257,
+      "constant_id": "b",
+      "column": 8,
+      "key": [
+        8,
+        "zhe_1**2 + zhe_3**2 + zhe_4**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 258,
+      "constant_id": "c_2",
+      "column": 8,
+      "key": [
+        8,
+        "zhe_1**2 + zhe_3**2 + zhe_4**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 259,
+      "constant_id": "1/m⋮K",
+      "column": 8,
+      "key": [
+        8,
+        "zhe_1**2 + zhe_3**2 + zhe_4**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 260,
+      "constant_id": "K⋮1/m",
+      "column": 8,
+      "key": [
+        8,
+        "zhe_1**2 + zhe_3**2 + zhe_4**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 261,
+      "constant_id": "k_B ̇",
+      "column": 8,
+      "key": [
+        8,
+        "zhe_1**2 + zhe_3**2 + zhe_4**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 262,
+      "constant_id": "E_h⋮K",
+      "column": 8,
+      "key": [
+        8,
+        "zhe_1**2 + zhe_3**2 + zhe_4**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 263,
+      "constant_id": "K⋮E_h",
+      "column": 8,
+      "key": [
+        8,
+        "zhe_1**2 + zhe_3**2 + zhe_4**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 264,
+      "constant_id": "M_e",
+      "column": 8,
+      "key": [
+        8,
+        "zhe_1**2 + zhe_3**2 + zhe_4**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 265,
+      "constant_id": "M_μ",
+      "column": 8,
+      "key": [
+        8,
+        "zhe_1**2 + zhe_3**2 + zhe_4**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 266,
+      "constant_id": "M_+",
+      "column": 8,
+      "key": [
+        8,
+        "zhe_1**2 + zhe_3**2 + zhe_4**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 267,
+      "constant_id": "M_A_mass",
+      "column": 8,
+      "key": [
+        8,
+        "zhe_1**2 + zhe_3**2 + zhe_4**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 268,
+      "constant_id": "M_n",
+      "column": 8,
+      "key": [
+        8,
+        "zhe_1**2 + zhe_3**2 + zhe_4**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 269,
+      "constant_id": "M_τ",
+      "column": 8,
+      "key": [
+        8,
+        "zhe_1**2 + zhe_3**2 + zhe_4**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 270,
+      "constant_id": "M_de",
+      "column": 8,
+      "key": [
+        8,
+        "zhe_1**2 + zhe_3**2 + zhe_4**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 271,
+      "constant_id": "M_he",
+      "column": 8,
+      "key": [
+        8,
+        "zhe_1**2 + zhe_3**2 + zhe_4**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 272,
+      "constant_id": "M_tri",
+      "column": 8,
+      "key": [
+        8,
+        "zhe_1**2 + zhe_3**2 + zhe_4**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 273,
+      "constant_id": "M_α",
+      "column": 8,
+      "key": [
+        8,
+        "zhe_1**2 + zhe_3**2 + zhe_4**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 274,
+      "constant_id": "M_12_C",
+      "column": 8,
+      "key": [
+        8,
+        "zhe_1**2 + zhe_3**2 + zhe_4**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 275,
+      "constant_id": "N_A",
+      "column": 8,
+      "key": [
+        8,
+        "zhe_1**2 + zhe_3**2 + zhe_4**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 276,
+      "constant_id": "a",
+      "column": 8,
+      "key": [
+        8,
+        "zhe_2**2 + zhe_3**2 + zhe_4**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 277,
+      "constant_id": "d_220",
+      "column": 8,
+      "key": [
+        8,
+        "zhe_2**2 + zhe_3**2 + zhe_4**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 278,
+      "constant_id": "σ_dp",
+      "column": 8,
+      "key": [
+        8,
+        "zhe_2**2 + zhe_3**2 + zhe_4**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 279,
+      "constant_id": "σ_tp",
+      "column": 8,
+      "key": [
+        8,
+        "zhe_2**2 + zhe_3**2 + zhe_4**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 280,
+      "constant_id": "V_90",
+      "column": 8,
+      "key": [
+        8,
+        "zhe_2**2 + zhe_3**2 + zhe_4**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 281,
+      "constant_id": "W_90",
+      "column": 8,
+      "key": [
+        8,
+        "zhe_2**2 + zhe_3**2 + zhe_4**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 282,
+      "constant_id": "c_1",
+      "column": 8,
+      "key": [
+        8,
+        "zhe_2**2 - zhe_3**2 - zhe_4**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 283,
+      "constant_id": "c_1L",
+      "column": 8,
+      "key": [
+        8,
+        "zhe_2**2 - zhe_3**2 - zhe_4**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 284,
+      "constant_id": "e/ℏ",
+      "column": 8,
+      "key": [
+        8,
+        "zhe_2**2 - zhe_3**2 - zhe_4**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 285,
+      "constant_id": "K_J",
+      "column": 8,
+      "key": [
+        8,
+        "zhe_2**2 - zhe_3**2 - zhe_4**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 286,
+      "constant_id": "Φ_0",
+      "column": 8,
+      "key": [
+        8,
+        "zhe_2**2 - zhe_3**2 - zhe_4**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 287,
+      "constant_id": "ℏ¨",
+      "column": 8,
+      "key": [
+        8,
+        "zhe_2**2 - zhe_3**2 - zhe_4**2"
+      ],
+      "sign": 1
+    },
+    {
+      "number": 288,
+      "constant_id": "h˙",
+      "column": 8,
+      "key": [
+        8,
+        "zhe_2**2 - zhe_3**2 - zhe_4**2"
+      ],
+      "sign": 1
+    }
+  ],
+  "population_matrices": [
+    {
+      "column": 5,
+      "matrix_power": 1,
+      "kind": "pair",
+      "matrix": [
+        [
+          4,
+          27
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "signature_columns": [
+        "trace",
+        "difference"
+      ],
+      "conjugation_status": [
+        [
+          "even",
+          "even"
+        ],
+        [
+          "even",
+          "odd"
+        ]
+      ],
+      "row_totals": [
+        31,
+        5
+      ],
+      "column_totals": [
+        8,
+        28
+      ],
+      "covered_population": 36,
+      "outside_population": 0,
+      "walsh_coefficients": [
+        {
+          "signature": "00",
+          "contrast": "total",
+          "coefficient": 36
+        },
+        {
+          "signature": "01",
+          "contrast": "trace-difference",
+          "coefficient": -20
+        },
+        {
+          "signature": "10",
+          "contrast": "spectral-sector",
+          "coefficient": 26
+        },
+        {
+          "signature": "11",
+          "contrast": "spectral-sector*trace-difference",
+          "coefficient": -26
+        }
+      ]
+    },
+    {
+      "column": 6,
+      "matrix_power": 1,
+      "kind": "triple",
+      "matrix": [
+        [
+          12,
+          0,
+          0,
+          6
+        ],
+        [
+          6,
+          0,
+          0,
+          12
+        ]
+      ],
+      "signature_columns": [
+        "++",
+        "+-",
+        "-+",
+        "--"
+      ],
+      "conjugation_status": [
+        [
+          "even",
+          "mixed",
+          "mixed",
+          "even"
+        ],
+        [
+          "even",
+          "mixed",
+          "mixed",
+          "even"
+        ]
+      ],
+      "row_totals": [
+        18,
+        18
+      ],
+      "column_totals": [
+        18,
+        0,
+        0,
+        18
+      ],
+      "covered_population": 36,
+      "outside_population": 0,
+      "walsh_coefficients": [
+        {
+          "signature": "000",
+          "contrast": "total",
+          "coefficient": 36
+        },
+        {
+          "signature": "001",
+          "contrast": "sign-zhe_4",
+          "coefficient": 0
+        },
+        {
+          "signature": "010",
+          "contrast": "sign-zhe_3",
+          "coefficient": 0
+        },
+        {
+          "signature": "011",
+          "contrast": "sign-zhe_3*sign-zhe_4",
+          "coefficient": 36
+        },
+        {
+          "signature": "100",
+          "contrast": "oscillatory-root",
+          "coefficient": 0
+        },
+        {
+          "signature": "101",
+          "contrast": "oscillatory-root*sign-zhe_4",
+          "coefficient": 12
+        },
+        {
+          "signature": "110",
+          "contrast": "oscillatory-root*sign-zhe_3",
+          "coefficient": 12
+        },
+        {
+          "signature": "111",
+          "contrast": "oscillatory-root*sign-zhe_3*sign-zhe_4",
+          "coefficient": 0
+        }
+      ],
+      "even_population_matrix": [
+        [
+          12,
+          6
+        ],
+        [
+          6,
+          12
+        ]
+      ],
+      "even_walsh_coefficients": [
+        {
+          "signature": "00",
+          "contrast": "total",
+          "coefficient": 36
+        },
+        {
+          "signature": "01",
+          "contrast": "paired-sign",
+          "coefficient": 0
+        },
+        {
+          "signature": "10",
+          "contrast": "oscillatory-root",
+          "coefficient": 0
+        },
+        {
+          "signature": "11",
+          "contrast": "oscillatory-root*paired-sign",
+          "coefficient": 12
+        }
+      ]
+    },
+    {
+      "column": 7,
+      "matrix_power": 2,
+      "kind": "pair",
+      "matrix": [
+        [
+          7,
+          11
+        ],
+        [
+          4,
+          14
+        ]
+      ],
+      "signature_columns": [
+        "trace",
+        "difference"
+      ],
+      "conjugation_status": [
+        [
+          "even",
+          "even"
+        ],
+        [
+          "even",
+          "odd"
+        ]
+      ],
+      "row_totals": [
+        18,
+        18
+      ],
+      "column_totals": [
+        11,
+        25
+      ],
+      "covered_population": 36,
+      "outside_population": 0,
+      "walsh_coefficients": [
+        {
+          "signature": "00",
+          "contrast": "total",
+          "coefficient": 36
+        },
+        {
+          "signature": "01",
+          "contrast": "trace-difference",
+          "coefficient": -14
+        },
+        {
+          "signature": "10",
+          "contrast": "spectral-sector",
+          "coefficient": 0
+        },
+        {
+          "signature": "11",
+          "contrast": "spectral-sector*trace-difference",
+          "coefficient": 6
+        }
+      ]
+    },
+    {
+      "column": 8,
+      "matrix_power": 2,
+      "kind": "triple",
+      "matrix": [
+        [
+          19,
+          0,
+          0,
+          4
+        ],
+        [
+          6,
+          0,
+          0,
+          7
+        ]
+      ],
+      "signature_columns": [
+        "++",
+        "+-",
+        "-+",
+        "--"
+      ],
+      "conjugation_status": [
+        [
+          "even",
+          "mixed",
+          "mixed",
+          "even"
+        ],
+        [
+          "even",
+          "mixed",
+          "mixed",
+          "even"
+        ]
+      ],
+      "row_totals": [
+        23,
+        13
+      ],
+      "column_totals": [
+        25,
+        0,
+        0,
+        11
+      ],
+      "covered_population": 36,
+      "outside_population": 0,
+      "walsh_coefficients": [
+        {
+          "signature": "000",
+          "contrast": "total",
+          "coefficient": 36
+        },
+        {
+          "signature": "001",
+          "contrast": "sign-zhe_4",
+          "coefficient": 14
+        },
+        {
+          "signature": "010",
+          "contrast": "sign-zhe_3",
+          "coefficient": 14
+        },
+        {
+          "signature": "011",
+          "contrast": "sign-zhe_3*sign-zhe_4",
+          "coefficient": 36
+        },
+        {
+          "signature": "100",
+          "contrast": "oscillatory-root",
+          "coefficient": 10
+        },
+        {
+          "signature": "101",
+          "contrast": "oscillatory-root*sign-zhe_4",
+          "coefficient": 16
+        },
+        {
+          "signature": "110",
+          "contrast": "oscillatory-root*sign-zhe_3",
+          "coefficient": 16
+        },
+        {
+          "signature": "111",
+          "contrast": "oscillatory-root*sign-zhe_3*sign-zhe_4",
+          "coefficient": 10
+        }
+      ],
+      "even_population_matrix": [
+        [
+          19,
+          4
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "even_walsh_coefficients": [
+        {
+          "signature": "00",
+          "contrast": "total",
+          "coefficient": 36
+        },
+        {
+          "signature": "01",
+          "contrast": "paired-sign",
+          "coefficient": 14
+        },
+        {
+          "signature": "10",
+          "contrast": "oscillatory-root",
+          "coefficient": 10
+        },
+        {
+          "signature": "11",
+          "contrast": "oscillatory-root*paired-sign",
+          "coefficient": 16
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5320 @@
+{
+  "schema": 1,
+  "baseline": {
+    "recipe_sha256": "2d6e3cc8e1c4fbf932b6279fe9c03fe61653be962facf81f15a7c2484d34114b",
+    "numerical_sha256": "d40df5d0d53380f95df388e53016268e3f2b36ab95a665cfba154619408ecd86"
+  },
+  "status": "exact-conjugation-classification",
+  "baseline_actions": [
+    {
+      "number": 1,
+      "constant_id": "Delta_nu_Cs",
+      "column": 1,
+      "expression": "zhe_theta^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 2,
+      "constant_id": "eV⋮Hz",
+      "column": 1,
+      "expression": "zhe_theta^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 3,
+      "constant_id": "J⋮Hz",
+      "column": 1,
+      "expression": "zhe_theta^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 4,
+      "constant_id": "Hz⋮J",
+      "column": 1,
+      "expression": "zhe_theta^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 5,
+      "constant_id": "Hz⋮eV",
+      "column": 1,
+      "expression": "zhe_theta^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 6,
+      "constant_id": "ℏ̇",
+      "column": 1,
+      "expression": "zhe_theta^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 7,
+      "constant_id": "ℏ",
+      "column": 1,
+      "expression": "zhe_theta^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 8,
+      "constant_id": "h",
+      "column": 1,
+      "expression": "zhe_theta^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 9,
+      "constant_id": "q_c",
+      "column": 1,
+      "expression": "zhe_theta^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 10,
+      "constant_id": "2q_c",
+      "column": 1,
+      "expression": "zhe_theta^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 11,
+      "constant_id": "μ_B/e",
+      "column": 1,
+      "expression": "zhe_theta^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 12,
+      "constant_id": "μ_N/e",
+      "column": 1,
+      "expression": "zhe_theta^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 13,
+      "constant_id": "G_0^-1",
+      "column": 1,
+      "expression": "zhe_theta^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 14,
+      "constant_id": "G_0",
+      "column": 1,
+      "expression": "zhe_theta^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 15,
+      "constant_id": "eV",
+      "column": 1,
+      "expression": "zhe_theta^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 16,
+      "constant_id": "J⋮eV",
+      "column": 1,
+      "expression": "zhe_theta^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 17,
+      "constant_id": "-e/m_e",
+      "column": 1,
+      "expression": "zhe_theta^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 18,
+      "constant_id": "e/m_+",
+      "column": 1,
+      "expression": "zhe_theta^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 19,
+      "constant_id": "μ_B/h",
+      "column": 1,
+      "expression": "zhe_theta^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 20,
+      "constant_id": "μ_N/h",
+      "column": 1,
+      "expression": "zhe_theta^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 21,
+      "constant_id": "A_90",
+      "column": 1,
+      "expression": "zhe_theta^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 22,
+      "constant_id": "C_90",
+      "column": 1,
+      "expression": "zhe_theta^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 23,
+      "constant_id": "F_90",
+      "column": 1,
+      "expression": "zhe_theta^3",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 24,
+      "constant_id": "H_90",
+      "column": 1,
+      "expression": "zhe_theta^3",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 25,
+      "constant_id": "Ω_90",
+      "column": 1,
+      "expression": "zhe_theta^3",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 26,
+      "constant_id": "ℏc ̇",
+      "column": 1,
+      "expression": "zhe_theta^3",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 27,
+      "constant_id": "1/m⋮eV",
+      "column": 1,
+      "expression": "zhe_theta^3",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 28,
+      "constant_id": "eV⋮1/m",
+      "column": 1,
+      "expression": "zhe_theta^3",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 29,
+      "constant_id": "1/m⋮J",
+      "column": 1,
+      "expression": "zhe_theta^3",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 30,
+      "constant_id": "J⋮1/m",
+      "column": 1,
+      "expression": "zhe_theta^3",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 31,
+      "constant_id": "κ",
+      "column": 1,
+      "expression": "zhe_theta^4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 32,
+      "constant_id": "A_perm",
+      "column": 1,
+      "expression": "zhe_theta^4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 33,
+      "constant_id": "ε_0",
+      "column": 1,
+      "expression": "zhe_theta^4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 34,
+      "constant_id": "σ_+'",
+      "column": 1,
+      "expression": "zhe_theta^4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 35,
+      "constant_id": "σ_he",
+      "column": 1,
+      "expression": "zhe_theta^4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 36,
+      "constant_id": "μ_0",
+      "column": 1,
+      "expression": "zhe_theta^4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 37,
+      "constant_id": "μ_n/μ_+",
+      "column": 2,
+      "expression": "zhe_r^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 38,
+      "constant_id": "μ_+/μ_n",
+      "column": 2,
+      "expression": "zhe_r^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 39,
+      "constant_id": "μ_e/μ_n",
+      "column": 2,
+      "expression": "zhe_r^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 40,
+      "constant_id": "μ_n/μ_e",
+      "column": 2,
+      "expression": "zhe_r^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 41,
+      "constant_id": "A_mdm",
+      "column": 2,
+      "expression": "zhe_r^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 42,
+      "constant_id": "μ_B",
+      "column": 2,
+      "expression": "zhe_r^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 43,
+      "constant_id": "μ_N",
+      "column": 2,
+      "expression": "zhe_r^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 44,
+      "constant_id": "μ_tri",
+      "column": 2,
+      "expression": "zhe_r^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 45,
+      "constant_id": "μ_tri/μ_+",
+      "column": 2,
+      "expression": "zhe_r^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 46,
+      "constant_id": "μ_tri/μ_N",
+      "column": 2,
+      "expression": "zhe_r^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 47,
+      "constant_id": "μ_tri/μ_B",
+      "column": 2,
+      "expression": "zhe_r^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 48,
+      "constant_id": "g_tri",
+      "column": 2,
+      "expression": "zhe_r^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 49,
+      "constant_id": "μ_e/μ_μ",
+      "column": 2,
+      "expression": "zhe_r^3",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 50,
+      "constant_id": "G",
+      "column": 2,
+      "expression": "zhe_r^3",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 51,
+      "constant_id": "G/ℏc",
+      "column": 2,
+      "expression": "zhe_r^3",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 52,
+      "constant_id": "m_n",
+      "column": 2,
+      "expression": "zhe_r^3",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 53,
+      "constant_id": "m_+",
+      "column": 2,
+      "expression": "zhe_r^3",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 54,
+      "constant_id": "m_α",
+      "column": 2,
+      "expression": "zhe_r^3",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 55,
+      "constant_id": "m_μ",
+      "column": 2,
+      "expression": "zhe_r^3",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 56,
+      "constant_id": "μ_de/μ_e",
+      "column": 2,
+      "expression": "zhe_r^3",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 57,
+      "constant_id": "μ_e/μ_de",
+      "column": 2,
+      "expression": "zhe_r^3",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 58,
+      "constant_id": "μ_de",
+      "column": 2,
+      "expression": "zhe_r^3",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 59,
+      "constant_id": "μ_de/μ_n",
+      "column": 2,
+      "expression": "zhe_r^3",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 60,
+      "constant_id": "μ_de/μ_+",
+      "column": 2,
+      "expression": "zhe_r^3",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 61,
+      "constant_id": "g_he",
+      "column": 2,
+      "expression": "zhe_r^4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 62,
+      "constant_id": "μ_he/μ_N",
+      "column": 2,
+      "expression": "zhe_r^4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 63,
+      "constant_id": "μ_he/μ_B",
+      "column": 2,
+      "expression": "zhe_r^4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 64,
+      "constant_id": "μ_he'/μ_B",
+      "column": 2,
+      "expression": "zhe_r^4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 65,
+      "constant_id": "μ_he'/μ_N",
+      "column": 2,
+      "expression": "zhe_r^4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 66,
+      "constant_id": "m_e",
+      "column": 2,
+      "expression": "zhe_r^4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 67,
+      "constant_id": "m_∆",
+      "column": 2,
+      "expression": "zhe_r^4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 68,
+      "constant_id": "m_tri",
+      "column": 2,
+      "expression": "zhe_r^4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 69,
+      "constant_id": "K_cd",
+      "column": 2,
+      "expression": "zhe_r^4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 70,
+      "constant_id": "m_de",
+      "column": 2,
+      "expression": "zhe_r^4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 71,
+      "constant_id": "m_τ",
+      "column": 2,
+      "expression": "zhe_r^4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 72,
+      "constant_id": "m_he",
+      "column": 2,
+      "expression": "zhe_r^4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 73,
+      "constant_id": "E_p ̇",
+      "column": 3,
+      "expression": "zhe_3*zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 74,
+      "constant_id": "R_K",
+      "column": 3,
+      "expression": "zhe_3*zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 75,
+      "constant_id": "Z_0",
+      "column": 3,
+      "expression": "zhe_3*zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 76,
+      "constant_id": "Z_p",
+      "column": 3,
+      "expression": "zhe_3*zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 77,
+      "constant_id": "Hz⋮1/m",
+      "column": 3,
+      "expression": "zhe_3*zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 78,
+      "constant_id": "A_vel",
+      "column": 3,
+      "expression": "zhe_3*zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 79,
+      "constant_id": "A_mom",
+      "column": 3,
+      "expression": "zhe_3*zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 80,
+      "constant_id": "N_mom",
+      "column": 3,
+      "expression": "zhe_3*zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 81,
+      "constant_id": "N_mom ̇",
+      "column": 3,
+      "expression": "zhe_3*zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 82,
+      "constant_id": "E_A_mass ̇",
+      "column": 3,
+      "expression": "zhe_3*zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 83,
+      "constant_id": "E_e ̇",
+      "column": 3,
+      "expression": "zhe_3*zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 84,
+      "constant_id": "E_μ ̇",
+      "column": 3,
+      "expression": "zhe_3*zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 85,
+      "constant_id": "E_+ ̇",
+      "column": 3,
+      "expression": "zhe_3*zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 86,
+      "constant_id": "E_n ̇",
+      "column": 3,
+      "expression": "zhe_3*zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 87,
+      "constant_id": "E_∆ ̇",
+      "column": 3,
+      "expression": "zhe_3*zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 88,
+      "constant_id": "E_τ ̇",
+      "column": 3,
+      "expression": "zhe_3*zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 89,
+      "constant_id": "E_de ̇",
+      "column": 3,
+      "expression": "zhe_3*zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 90,
+      "constant_id": "E_he ̇",
+      "column": 3,
+      "expression": "zhe_3*zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 91,
+      "constant_id": "E_tri ̇",
+      "column": 3,
+      "expression": "zhe_3*zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 92,
+      "constant_id": "E_α ̇",
+      "column": 3,
+      "expression": "zhe_3*zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 93,
+      "constant_id": "kg⋮eV",
+      "column": 3,
+      "expression": "zhe_3*zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 94,
+      "constant_id": "eV⋮kg",
+      "column": 3,
+      "expression": "zhe_3*zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 95,
+      "constant_id": "J⋮kg",
+      "column": 3,
+      "expression": "zhe_3*zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 96,
+      "constant_id": "J⋮A_mass",
+      "column": 3,
+      "expression": "zhe_3*zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 97,
+      "constant_id": "kg⋮J",
+      "column": 3,
+      "expression": "zhe_3*zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 98,
+      "constant_id": "A_mass⋮J",
+      "column": 3,
+      "expression": "zhe_3*zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 99,
+      "constant_id": "E_e",
+      "column": 3,
+      "expression": "zhe_3*zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 100,
+      "constant_id": "E_μ",
+      "column": 3,
+      "expression": "zhe_3*zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 101,
+      "constant_id": "E_+",
+      "column": 3,
+      "expression": "zhe_3*zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 102,
+      "constant_id": "E_n",
+      "column": 3,
+      "expression": "zhe_3*zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 103,
+      "constant_id": "E_∆",
+      "column": 3,
+      "expression": "zhe_3*zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 104,
+      "constant_id": "E_τ",
+      "column": 3,
+      "expression": "zhe_3*zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 105,
+      "constant_id": "E_de",
+      "column": 3,
+      "expression": "zhe_3*zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 106,
+      "constant_id": "E_he",
+      "column": 3,
+      "expression": "zhe_3*zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 107,
+      "constant_id": "E_tri",
+      "column": 3,
+      "expression": "zhe_3*zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 108,
+      "constant_id": "E_α",
+      "column": 3,
+      "expression": "zhe_3*zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 109,
+      "constant_id": "g_de",
+      "column": 4,
+      "expression": "zhe_1 * zhe_3 * zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 110,
+      "constant_id": "μ_de/μ_N",
+      "column": 4,
+      "expression": "zhe_1 * zhe_3 * zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 111,
+      "constant_id": "μ_de/μ_B",
+      "column": 4,
+      "expression": "zhe_1 * zhe_3 * zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 112,
+      "constant_id": "a_e",
+      "column": 4,
+      "expression": "zhe_1^2 * zhe_3^2 * zhe_4^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 113,
+      "constant_id": "a_μ",
+      "column": 4,
+      "expression": "zhe_1^2 * zhe_3^2 * zhe_4^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 114,
+      "constant_id": "μ_μ",
+      "column": 4,
+      "expression": "zhe_1^2 * zhe_3^2 * zhe_4^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 115,
+      "constant_id": "μ_μ/μ_B",
+      "column": 4,
+      "expression": "zhe_1^3 * zhe_3^3 * zhe_4^3",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 116,
+      "constant_id": "μ_μ/μ_N",
+      "column": 4,
+      "expression": "zhe_1^3 * zhe_3^3 * zhe_4^3",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 117,
+      "constant_id": "g_μ",
+      "column": 4,
+      "expression": "zhe_1^3 * zhe_3^3 * zhe_4^3",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 118,
+      "constant_id": "R",
+      "column": 4,
+      "expression": "zhe_1^4*zhe_3^4*zhe_4^4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 119,
+      "constant_id": "V_m_0",
+      "column": 4,
+      "expression": "zhe_1^4*zhe_3^4*zhe_4^4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 120,
+      "constant_id": "V_m_1",
+      "column": 4,
+      "expression": "zhe_1^4*zhe_3^4*zhe_4^4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 121,
+      "constant_id": "μ_e/μ_B",
+      "column": 4,
+      "expression": "zhe_1^6 * zhe_3^6 * zhe_4^6",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 122,
+      "constant_id": "μ_e/μ_N",
+      "column": 4,
+      "expression": "zhe_1^6 * zhe_3^6 * zhe_4^6",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 123,
+      "constant_id": "g_e",
+      "column": 4,
+      "expression": "zhe_1^6 * zhe_3^6 * zhe_4^6",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 124,
+      "constant_id": "μ_e",
+      "column": 4,
+      "expression": "zhe_1^8 * zhe_3^8 * zhe_4^8",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 125,
+      "constant_id": "γ_e",
+      "column": 4,
+      "expression": "zhe_1^8 * zhe_3^8 * zhe_4^8",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 126,
+      "constant_id": "γ_e ̇",
+      "column": 4,
+      "expression": "zhe_1^8*zhe_3^8*zhe_4^8",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 127,
+      "constant_id": "γ_+' ̇",
+      "column": 4,
+      "expression": "zhe_2*zhe_3*zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 128,
+      "constant_id": "γ_+'",
+      "column": 4,
+      "expression": "zhe_2*zhe_3*zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 129,
+      "constant_id": "μ_+'",
+      "column": 4,
+      "expression": "zhe_2 * zhe_3 * zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 130,
+      "constant_id": "μ_+/μ_B",
+      "column": 4,
+      "expression": "zhe_2*zhe_3*zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 131,
+      "constant_id": "μ_+/μ_N",
+      "column": 4,
+      "expression": "zhe_2*zhe_3*zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 132,
+      "constant_id": "g_+",
+      "column": 4,
+      "expression": "zhe_2*zhe_3*zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 133,
+      "constant_id": "μ_n/μ_+'",
+      "column": 4,
+      "expression": "zhe_2 * zhe_3 * zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 134,
+      "constant_id": "μ_e/μ_+",
+      "column": 4,
+      "expression": "zhe_2 * zhe_3 * zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 135,
+      "constant_id": "μ_e/μ_+'",
+      "column": 4,
+      "expression": "zhe_2^2 * zhe_3^2 * zhe_4^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 136,
+      "constant_id": "μ_μ/μ_+",
+      "column": 4,
+      "expression": "zhe_2^2 * zhe_3^2 * zhe_4^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 137,
+      "constant_id": "μ_+'/μ_N",
+      "column": 4,
+      "expression": "zhe_2^2 * zhe_3^2 * zhe_4^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 138,
+      "constant_id": "μ_+'/μ_B",
+      "column": 4,
+      "expression": "zhe_2^2 * zhe_3^2 * zhe_4^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 139,
+      "constant_id": "F",
+      "column": 4,
+      "expression": "zhe_2^2 * zhe_3^2 * zhe_4^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 140,
+      "constant_id": "M_p",
+      "column": 4,
+      "expression": "zhe_2^2 * zhe_3^2 * zhe_4^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 141,
+      "constant_id": "V_m(Si)",
+      "column": 4,
+      "expression": "zhe_2^2 * zhe_3^2 * zhe_4^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 142,
+      "constant_id": "μ_+",
+      "column": 4,
+      "expression": "zhe_2^2 * zhe_3^2 * zhe_4^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 143,
+      "constant_id": "γ_+ ̇",
+      "column": 4,
+      "expression": "zhe_2^2*zhe_3^2*zhe_4^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 144,
+      "constant_id": "γ_+",
+      "column": 4,
+      "expression": "zhe_2^2*zhe_3^2*zhe_4^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 145,
+      "constant_id": "c",
+      "column": 5,
+      "expression": "zhe_1 - zhe_2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 146,
+      "constant_id": "1/m⋮Hz",
+      "column": 5,
+      "expression": "zhe_1 - zhe_2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 147,
+      "constant_id": "r_e",
+      "column": 5,
+      "expression": "zhe_1 - zhe_2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 148,
+      "constant_id": "a_0",
+      "column": 5,
+      "expression": "zhe_1 - zhe_2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 149,
+      "constant_id": "σ_e",
+      "column": 5,
+      "expression": "zhe_1 - zhe_2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 150,
+      "constant_id": "G_F/(ℏc)^3",
+      "column": 5,
+      "expression": "zhe_1 - zhe_2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 151,
+      "constant_id": "σ",
+      "column": 5,
+      "expression": "zhe_3 - zhe_4",
+      "parity": "odd",
+      "eigenvalue": -1,
+      "required_internal_parity": "odd"
+    },
+    {
+      "number": 152,
+      "constant_id": "A_mass",
+      "column": 5,
+      "expression": "zhe_1 - zhe_2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 153,
+      "constant_id": "kg⋮A_mass",
+      "column": 5,
+      "expression": "zhe_1 - zhe_2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 154,
+      "constant_id": "A_r(e)",
+      "column": 5,
+      "expression": "zhe_1 - zhe_2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 155,
+      "constant_id": "A_r(+)",
+      "column": 5,
+      "expression": "zhe_1 - zhe_2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 156,
+      "constant_id": "A_r(n)",
+      "column": 5,
+      "expression": "zhe_1 - zhe_2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 157,
+      "constant_id": "A_r(de)",
+      "column": 5,
+      "expression": "zhe_1 - zhe_2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 158,
+      "constant_id": "A_r(he)",
+      "column": 5,
+      "expression": "zhe_1 - zhe_2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 159,
+      "constant_id": "A_r(tri)",
+      "column": 5,
+      "expression": "zhe_1 - zhe_2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 160,
+      "constant_id": "A_r(α)",
+      "column": 5,
+      "expression": "zhe_1 - zhe_2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 161,
+      "constant_id": "m_e/A_mass",
+      "column": 5,
+      "expression": "zhe_1 - zhe_2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 162,
+      "constant_id": "m_∆/A_mass",
+      "column": 5,
+      "expression": "zhe_1 - zhe_2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 163,
+      "constant_id": "m_μ/A_mass",
+      "column": 5,
+      "expression": "zhe_1 - zhe_2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 164,
+      "constant_id": "m_+/A_mass",
+      "column": 5,
+      "expression": "zhe_1 - zhe_2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 165,
+      "constant_id": "m_n/A_mass",
+      "column": 5,
+      "expression": "zhe_1 - zhe_2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 166,
+      "constant_id": "m_τ/A_mass",
+      "column": 5,
+      "expression": "zhe_1 - zhe_2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 167,
+      "constant_id": "m_de/A_mass",
+      "column": 5,
+      "expression": "zhe_1 - zhe_2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 168,
+      "constant_id": "m_he/A_mass",
+      "column": 5,
+      "expression": "zhe_1 - zhe_2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 169,
+      "constant_id": "m_tri/A_mass",
+      "column": 5,
+      "expression": "zhe_1 - zhe_2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 170,
+      "constant_id": "m_α/A_mass",
+      "column": 5,
+      "expression": "zhe_1 - zhe_2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 171,
+      "constant_id": "eV⋮A_mass",
+      "column": 5,
+      "expression": "zhe_1 - zhe_2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 172,
+      "constant_id": "A_mass⋮eV",
+      "column": 5,
+      "expression": "zhe_1 - zhe_2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 173,
+      "constant_id": "A_e_pot",
+      "column": 5,
+      "expression": "zhe_1 + zhe_2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 174,
+      "constant_id": "R_∞hc ̇",
+      "column": 5,
+      "expression": "zhe_1 + zhe_2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 175,
+      "constant_id": "E_h⋮eV",
+      "column": 5,
+      "expression": "zhe_1 + zhe_2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 176,
+      "constant_id": "eV⋮E_h",
+      "column": 5,
+      "expression": "zhe_1 + zhe_2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 177,
+      "constant_id": "E_h⋮kg",
+      "column": 5,
+      "expression": "zhe_1 + zhe_2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 178,
+      "constant_id": "kg⋮E_h",
+      "column": 5,
+      "expression": "zhe_1 + zhe_2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 179,
+      "constant_id": "E_h⋮A_mass",
+      "column": 5,
+      "expression": "zhe_1 + zhe_2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 180,
+      "constant_id": "A_mass⋮E_h",
+      "column": 5,
+      "expression": "zhe_1 + zhe_2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 181,
+      "constant_id": "K⋮kg",
+      "column": 6,
+      "expression": "zhe_1 - zhe_3 - zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 182,
+      "constant_id": "kg⋮K",
+      "column": 6,
+      "expression": "zhe_1 - zhe_3 - zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 183,
+      "constant_id": "K⋮A_mass",
+      "column": 6,
+      "expression": "zhe_1 - zhe_3 - zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 184,
+      "constant_id": "A_mass⋮K",
+      "column": 6,
+      "expression": "zhe_1 - zhe_3 - zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 185,
+      "constant_id": "ST_0",
+      "column": 6,
+      "expression": "zhe_1 - zhe_3 - zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 186,
+      "constant_id": "ST_1",
+      "column": 6,
+      "expression": "zhe_1 - zhe_3 - zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 187,
+      "constant_id": "A_ep",
+      "column": 6,
+      "expression": "zhe_1 + zhe_3 + zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 188,
+      "constant_id": "A_ef",
+      "column": 6,
+      "expression": "zhe_1 + zhe_3 + zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 189,
+      "constant_id": "A_force",
+      "column": 6,
+      "expression": "zhe_1 + zhe_3 + zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 190,
+      "constant_id": "A_cd",
+      "column": 6,
+      "expression": "zhe_1 + zhe_3 + zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 191,
+      "constant_id": "A_2^nd_hp",
+      "column": 6,
+      "expression": "zhe_1 + zhe_3 + zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 192,
+      "constant_id": "A_1^st_hp",
+      "column": 6,
+      "expression": "zhe_1 + zhe_3 + zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 193,
+      "constant_id": "A_eqm",
+      "column": 6,
+      "expression": "zhe_1 + zhe_3 + zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 194,
+      "constant_id": "A_mag",
+      "column": 6,
+      "expression": "zhe_1 + zhe_3 + zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 195,
+      "constant_id": "A_edm",
+      "column": 6,
+      "expression": "zhe_1 + zhe_3 + zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 196,
+      "constant_id": "A_mfd",
+      "column": 6,
+      "expression": "zhe_1 + zhe_3 + zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 197,
+      "constant_id": "A_current",
+      "column": 6,
+      "expression": "zhe_1 + zhe_3 + zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 198,
+      "constant_id": "A_ef∇",
+      "column": 6,
+      "expression": "zhe_1 + zhe_3 + zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 199,
+      "constant_id": "k_B",
+      "column": 6,
+      "expression": "zhe_2 - zhe_3 - zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 200,
+      "constant_id": "k_B ⃛",
+      "column": 6,
+      "expression": "zhe_2 - zhe_3 - zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 201,
+      "constant_id": "K⋮eV",
+      "column": 6,
+      "expression": "zhe_2 - zhe_3 - zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 202,
+      "constant_id": "K⋮J",
+      "column": 6,
+      "expression": "zhe_2 - zhe_3 - zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 203,
+      "constant_id": "eV⋮K",
+      "column": 6,
+      "expression": "zhe_2 - zhe_3 - zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 204,
+      "constant_id": "J⋮K",
+      "column": 6,
+      "expression": "zhe_2 - zhe_3 - zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 205,
+      "constant_id": "n_0",
+      "column": 6,
+      "expression": "zhe_2 - zhe_3 - zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 206,
+      "constant_id": "n_1",
+      "column": 6,
+      "expression": "zhe_2 - zhe_3 - zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 207,
+      "constant_id": "μ_B/k_B",
+      "column": 6,
+      "expression": "zhe_2 - zhe_3 - zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 208,
+      "constant_id": "μ_N/k_B",
+      "column": 6,
+      "expression": "zhe_2 - zhe_3 - zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 209,
+      "constant_id": "μ_B/hc",
+      "column": 6,
+      "expression": "zhe_2 - zhe_3 - zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 210,
+      "constant_id": "μ_N/hc",
+      "column": 6,
+      "expression": "zhe_2 - zhe_3 - zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 211,
+      "constant_id": "R_∞hc ̈",
+      "column": 6,
+      "expression": "zhe_2 + zhe_3 + zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 212,
+      "constant_id": "E_h",
+      "column": 6,
+      "expression": "zhe_2 + zhe_3 + zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 213,
+      "constant_id": "J⋮E_h",
+      "column": 6,
+      "expression": "zhe_2 + zhe_3 + zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 214,
+      "constant_id": "R_∞",
+      "column": 6,
+      "expression": "zhe_2 + zhe_3 + zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 215,
+      "constant_id": "E_h⋮1/m",
+      "column": 6,
+      "expression": "zhe_2 + zhe_3 + zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 216,
+      "constant_id": "1/m⋮E_h",
+      "column": 6,
+      "expression": "zhe_2 + zhe_3 + zhe_4",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 217,
+      "constant_id": "γ_he'",
+      "column": 7,
+      "expression": "zhe_1^2 + zhe_2^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 218,
+      "constant_id": "γ_he ̇'",
+      "column": 7,
+      "expression": "zhe_1^2 + zhe_2^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 219,
+      "constant_id": "μ_he",
+      "column": 7,
+      "expression": "zhe_1^2 + zhe_2^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 220,
+      "constant_id": "μ_he'",
+      "column": 7,
+      "expression": "zhe_1^2 + zhe_2^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 221,
+      "constant_id": "μ_e/μ_he'",
+      "column": 7,
+      "expression": "zhe_1^2 + zhe_2^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 222,
+      "constant_id": "μ_he'/μ_+'",
+      "column": 7,
+      "expression": "zhe_1^2 + zhe_2^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 223,
+      "constant_id": "μ_he'/μ_+",
+      "column": 7,
+      "expression": "zhe_1^2 + zhe_2^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 224,
+      "constant_id": "μ_n",
+      "column": 7,
+      "expression": "zhe_1^2 - zhe_2^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 225,
+      "constant_id": "γ_n ̇",
+      "column": 7,
+      "expression": "zhe_1^2 - zhe_2^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 226,
+      "constant_id": "γ_n",
+      "column": 7,
+      "expression": "zhe_1^2 - zhe_2^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 227,
+      "constant_id": "μ_n/μ_B",
+      "column": 7,
+      "expression": "zhe_1^2 - zhe_2^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 228,
+      "constant_id": "μ_n/μ_N",
+      "column": 7,
+      "expression": "zhe_1^2 - zhe_2^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 229,
+      "constant_id": "g_n",
+      "column": 7,
+      "expression": "zhe_1^2 - zhe_2^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 230,
+      "constant_id": "Hz⋮kg",
+      "column": 7,
+      "expression": "zhe_1^2 - zhe_2^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 231,
+      "constant_id": "Hz⋮A_mass",
+      "column": 7,
+      "expression": "zhe_1^2 - zhe_2^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 232,
+      "constant_id": "N_time",
+      "column": 7,
+      "expression": "zhe_1^2 - zhe_2^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 233,
+      "constant_id": "A_mass⋮Hz",
+      "column": 7,
+      "expression": "zhe_1^2 - zhe_2^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 234,
+      "constant_id": "kg⋮Hz",
+      "column": 7,
+      "expression": "zhe_1^2 - zhe_2^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 235,
+      "constant_id": "A_time",
+      "column": 7,
+      "expression": "zhe_3^2 + zhe_4^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 236,
+      "constant_id": "Hz⋮E_h",
+      "column": 7,
+      "expression": "zhe_3^2 + zhe_4^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 237,
+      "constant_id": "E_h⋮Hz",
+      "column": 7,
+      "expression": "zhe_3^2 + zhe_4^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 238,
+      "constant_id": "R_∞_c ̇",
+      "column": 7,
+      "expression": "zhe_3^2 + zhe_4^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 239,
+      "constant_id": "kg⋮1/m",
+      "column": 7,
+      "expression": "zhe_3^2 - zhe_4^2",
+      "parity": "odd",
+      "eigenvalue": -1,
+      "required_internal_parity": "odd"
+    },
+    {
+      "number": 240,
+      "constant_id": "A_mass⋮1/m",
+      "column": 7,
+      "expression": "zhe_3^2 - zhe_4^2",
+      "parity": "odd",
+      "eigenvalue": -1,
+      "required_internal_parity": "odd"
+    },
+    {
+      "number": 241,
+      "constant_id": "1/m⋮kg",
+      "column": 7,
+      "expression": "zhe_3^2 - zhe_4^2",
+      "parity": "odd",
+      "eigenvalue": -1,
+      "required_internal_parity": "odd"
+    },
+    {
+      "number": 242,
+      "constant_id": "1/m⋮A_mass",
+      "column": 7,
+      "expression": "zhe_3^2 - zhe_4^2",
+      "parity": "odd",
+      "eigenvalue": -1,
+      "required_internal_parity": "odd"
+    },
+    {
+      "number": 243,
+      "constant_id": "λ_C",
+      "column": 7,
+      "expression": "zhe_3^2 - zhe_4^2",
+      "parity": "odd",
+      "eigenvalue": -1,
+      "required_internal_parity": "odd"
+    },
+    {
+      "number": 244,
+      "constant_id": "λ_μ",
+      "column": 7,
+      "expression": "zhe_3^2 - zhe_4^2",
+      "parity": "odd",
+      "eigenvalue": -1,
+      "required_internal_parity": "odd"
+    },
+    {
+      "number": 245,
+      "constant_id": "λ_+",
+      "column": 7,
+      "expression": "zhe_3^2 - zhe_4^2",
+      "parity": "odd",
+      "eigenvalue": -1,
+      "required_internal_parity": "odd"
+    },
+    {
+      "number": 246,
+      "constant_id": "λ_n",
+      "column": 7,
+      "expression": "zhe_3^2 - zhe_4^2",
+      "parity": "odd",
+      "eigenvalue": -1,
+      "required_internal_parity": "odd"
+    },
+    {
+      "number": 247,
+      "constant_id": "λ_τ",
+      "column": 7,
+      "expression": "zhe_3^2 - zhe_4^2",
+      "parity": "odd",
+      "eigenvalue": -1,
+      "required_internal_parity": "odd"
+    },
+    {
+      "number": 248,
+      "constant_id": "λ_-",
+      "column": 7,
+      "expression": "zhe_3^2 - zhe_4^2",
+      "parity": "odd",
+      "eigenvalue": -1,
+      "required_internal_parity": "odd"
+    },
+    {
+      "number": 249,
+      "constant_id": "λ_μ_-",
+      "column": 7,
+      "expression": "zhe_3^2 - zhe_4^2",
+      "parity": "odd",
+      "eigenvalue": -1,
+      "required_internal_parity": "odd"
+    },
+    {
+      "number": 250,
+      "constant_id": "λ_+_-",
+      "column": 7,
+      "expression": "zhe_3^2 - zhe_4^2",
+      "parity": "odd",
+      "eigenvalue": -1,
+      "required_internal_parity": "odd"
+    },
+    {
+      "number": 251,
+      "constant_id": "λ_n_-",
+      "column": 7,
+      "expression": "zhe_3^2 - zhe_4^2",
+      "parity": "odd",
+      "eigenvalue": -1,
+      "required_internal_parity": "odd"
+    },
+    {
+      "number": 252,
+      "constant_id": "λ_τ_-",
+      "column": 7,
+      "expression": "zhe_3^2 - zhe_4^2",
+      "parity": "odd",
+      "eigenvalue": -1,
+      "required_internal_parity": "odd"
+    },
+    {
+      "number": 253,
+      "constant_id": "b'",
+      "column": 8,
+      "expression": "zhe_1^2 - zhe_3^2 - zhe_4^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 254,
+      "constant_id": "k_B ̈",
+      "column": 8,
+      "expression": "zhe_1^2 - zhe_3^2 - zhe_4^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 255,
+      "constant_id": "K⋮Hz",
+      "column": 8,
+      "expression": "zhe_1^2 - zhe_3^2 - zhe_4^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 256,
+      "constant_id": "Hz⋮K",
+      "column": 8,
+      "expression": "zhe_1^2 - zhe_3^2 - zhe_4^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 257,
+      "constant_id": "b",
+      "column": 8,
+      "expression": "zhe_1^2 + zhe_3^2 + zhe_4^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 258,
+      "constant_id": "c_2",
+      "column": 8,
+      "expression": "zhe_1^2 + zhe_3^2 + zhe_4^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 259,
+      "constant_id": "1/m⋮K",
+      "column": 8,
+      "expression": "zhe_1^2 + zhe_3^2 + zhe_4^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 260,
+      "constant_id": "K⋮1/m",
+      "column": 8,
+      "expression": "zhe_1^2 + zhe_3^2 + zhe_4^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 261,
+      "constant_id": "k_B ̇",
+      "column": 8,
+      "expression": "zhe_1^2 + zhe_3^2 + zhe_4^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 262,
+      "constant_id": "E_h⋮K",
+      "column": 8,
+      "expression": "zhe_1^2 + zhe_3^2 + zhe_4^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 263,
+      "constant_id": "K⋮E_h",
+      "column": 8,
+      "expression": "zhe_1^2 + zhe_3^2 + zhe_4^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 264,
+      "constant_id": "M_e",
+      "column": 8,
+      "expression": "zhe_1^2 + zhe_3^2 + zhe_4^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 265,
+      "constant_id": "M_μ",
+      "column": 8,
+      "expression": "zhe_1^2 + zhe_3^2 + zhe_4^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 266,
+      "constant_id": "M_+",
+      "column": 8,
+      "expression": "zhe_1^2 + zhe_3^2 + zhe_4^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 267,
+      "constant_id": "M_A_mass",
+      "column": 8,
+      "expression": "zhe_1^2 + zhe_3^2 + zhe_4^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 268,
+      "constant_id": "M_n",
+      "column": 8,
+      "expression": "zhe_1^2 + zhe_3^2 + zhe_4^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 269,
+      "constant_id": "M_τ",
+      "column": 8,
+      "expression": "zhe_1^2 + zhe_3^2 + zhe_4^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 270,
+      "constant_id": "M_de",
+      "column": 8,
+      "expression": "zhe_1^2 + zhe_3^2 + zhe_4^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 271,
+      "constant_id": "M_he",
+      "column": 8,
+      "expression": "zhe_1^2 + zhe_3^2 + zhe_4^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 272,
+      "constant_id": "M_tri",
+      "column": 8,
+      "expression": "zhe_1^2 + zhe_3^2 + zhe_4^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 273,
+      "constant_id": "M_α",
+      "column": 8,
+      "expression": "zhe_1^2 + zhe_3^2 + zhe_4^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 274,
+      "constant_id": "M_12_C",
+      "column": 8,
+      "expression": "zhe_1^2 + zhe_3^2 + zhe_4^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 275,
+      "constant_id": "N_A",
+      "column": 8,
+      "expression": "zhe_1^2 + zhe_3^2 + zhe_4^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 276,
+      "constant_id": "a",
+      "column": 8,
+      "expression": "zhe_2^2 + zhe_3^2 + zhe_4^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 277,
+      "constant_id": "d_220",
+      "column": 8,
+      "expression": "zhe_2^2 + zhe_3^2 + zhe_4^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 278,
+      "constant_id": "σ_dp",
+      "column": 8,
+      "expression": "zhe_2^2 + zhe_3^2 + zhe_4^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 279,
+      "constant_id": "σ_tp",
+      "column": 8,
+      "expression": "zhe_2^2 + zhe_3^2 + zhe_4^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 280,
+      "constant_id": "V_90",
+      "column": 8,
+      "expression": "zhe_2^2 + zhe_3^2 + zhe_4^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 281,
+      "constant_id": "W_90",
+      "column": 8,
+      "expression": "zhe_2^2 + zhe_3^2 + zhe_4^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 282,
+      "constant_id": "c_1",
+      "column": 8,
+      "expression": "zhe_2^2 - zhe_3^2 - zhe_4^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 283,
+      "constant_id": "c_1L",
+      "column": 8,
+      "expression": "zhe_2^2 - zhe_3^2 - zhe_4^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 284,
+      "constant_id": "e/ℏ",
+      "column": 8,
+      "expression": "zhe_2^2 - zhe_3^2 - zhe_4^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 285,
+      "constant_id": "K_J",
+      "column": 8,
+      "expression": "zhe_2^2 - zhe_3^2 - zhe_4^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 286,
+      "constant_id": "Φ_0",
+      "column": 8,
+      "expression": "zhe_2^2 - zhe_3^2 - zhe_4^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 287,
+      "constant_id": "ℏ¨",
+      "column": 8,
+      "expression": "zhe_2^2 - zhe_3^2 - zhe_4^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    },
+    {
+      "number": 288,
+      "constant_id": "h˙",
+      "column": 8,
+      "expression": "zhe_2^2 - zhe_3^2 - zhe_4^2",
+      "parity": "even",
+      "eigenvalue": 1,
+      "required_internal_parity": "even"
+    }
+  ],
+  "column_vocabulary": [
+    {
+      "column": 1,
+      "expression": "zhe_theta",
+      "family": "rotation",
+      "metadata": {
+        "power": 1
+      },
+      "parity": "even",
+      "eigenvalue": 1,
+      "axis_admissible": true,
+      "required_internal_parity": "even",
+      "even_component": "zhe_theta",
+      "odd_component": "0"
+    },
+    {
+      "column": 1,
+      "expression": "zhe_theta**2",
+      "family": "rotation",
+      "metadata": {
+        "power": 2
+      },
+      "parity": "even",
+      "eigenvalue": 1,
+      "axis_admissible": true,
+      "required_internal_parity": "even",
+      "even_component": "zhe_theta**2",
+      "odd_component": "0"
+    },
+    {
+      "column": 1,
+      "expression": "zhe_theta**3",
+      "family": "rotation",
+      "metadata": {
+        "power": 3
+      },
+      "parity": "even",
+      "eigenvalue": 1,
+      "axis_admissible": true,
+      "required_internal_parity": "even",
+      "even_component": "zhe_theta**3",
+      "odd_component": "0"
+    },
+    {
+      "column": 1,
+      "expression": "zhe_theta**4",
+      "family": "rotation",
+      "metadata": {
+        "power": 4
+      },
+      "parity": "even",
+      "eigenvalue": 1,
+      "axis_admissible": true,
+      "required_internal_parity": "even",
+      "even_component": "zhe_theta**4",
+      "odd_component": "0"
+    },
+    {
+      "column": 1,
+      "expression": "zhe_theta**5",
+      "family": "rotation",
+      "metadata": {
+        "power": 5
+      },
+      "parity": "even",
+      "eigenvalue": 1,
+      "axis_admissible": true,
+      "required_internal_parity": "even",
+      "even_component": "zhe_theta**5",
+      "odd_component": "0"
+    },
+    {
+      "column": 1,
+      "expression": "zhe_theta**6",
+      "family": "rotation",
+      "metadata": {
+        "power": 6
+      },
+      "parity": "even",
+      "eigenvalue": 1,
+      "axis_admissible": true,
+      "required_internal_parity": "even",
+      "even_component": "zhe_theta**6",
+      "odd_component": "0"
+    },
+    {
+      "column": 1,
+      "expression": "zhe_theta**7",
+      "family": "rotation",
+      "metadata": {
+        "power": 7
+      },
+      "parity": "even",
+      "eigenvalue": 1,
+      "axis_admissible": true,
+      "required_internal_parity": "even",
+      "even_component": "zhe_theta**7",
+      "odd_component": "0"
+    },
+    {
+      "column": 1,
+      "expression": "zhe_theta**8",
+      "family": "rotation",
+      "metadata": {
+        "power": 8
+      },
+      "parity": "even",
+      "eigenvalue": 1,
+      "axis_admissible": true,
+      "required_internal_parity": "even",
+      "even_component": "zhe_theta**8",
+      "odd_component": "0"
+    },
+    {
+      "column": 2,
+      "expression": "zhe_r",
+      "family": "dilation",
+      "metadata": {
+        "power": 1
+      },
+      "parity": "even",
+      "eigenvalue": 1,
+      "axis_admissible": true,
+      "required_internal_parity": "even",
+      "even_component": "zhe_r",
+      "odd_component": "0"
+    },
+    {
+      "column": 2,
+      "expression": "zhe_r**2",
+      "family": "dilation",
+      "metadata": {
+        "power": 2
+      },
+      "parity": "even",
+      "eigenvalue": 1,
+      "axis_admissible": true,
+      "required_internal_parity": "even",
+      "even_component": "zhe_r**2",
+      "odd_component": "0"
+    },
+    {
+      "column": 2,
+      "expression": "zhe_r**3",
+      "family": "dilation",
+      "metadata": {
+        "power": 3
+      },
+      "parity": "even",
+      "eigenvalue": 1,
+      "axis_admissible": true,
+      "required_internal_parity": "even",
+      "even_component": "zhe_r**3",
+      "odd_component": "0"
+    },
+    {
+      "column": 2,
+      "expression": "zhe_r**4",
+      "family": "dilation",
+      "metadata": {
+        "power": 4
+      },
+      "parity": "even",
+      "eigenvalue": 1,
+      "axis_admissible": true,
+      "required_internal_parity": "even",
+      "even_component": "zhe_r**4",
+      "odd_component": "0"
+    },
+    {
+      "column": 2,
+      "expression": "zhe_r**5",
+      "family": "dilation",
+      "metadata": {
+        "power": 5
+      },
+      "parity": "even",
+      "eigenvalue": 1,
+      "axis_admissible": true,
+      "required_internal_parity": "even",
+      "even_component": "zhe_r**5",
+      "odd_component": "0"
+    },
+    {
+      "column": 2,
+      "expression": "zhe_r**6",
+      "family": "dilation",
+      "metadata": {
+        "power": 6
+      },
+      "parity": "even",
+      "eigenvalue": 1,
+      "axis_admissible": true,
+      "required_internal_parity": "even",
+      "even_component": "zhe_r**6",
+      "odd_component": "0"
+    },
+    {
+      "column": 2,
+      "expression": "zhe_r**7",
+      "family": "dilation",
+      "metadata": {
+        "power": 7
+      },
+      "parity": "even",
+      "eigenvalue": 1,
+      "axis_admissible": true,
+      "required_internal_parity": "even",
+      "even_component": "zhe_r**7",
+      "odd_component": "0"
+    },
+    {
+      "column": 2,
+      "expression": "zhe_r**8",
+      "family": "dilation",
+      "metadata": {
+        "power": 8
+      },
+      "parity": "even",
+      "eigenvalue": 1,
+      "axis_admissible": true,
+      "required_internal_parity": "even",
+      "even_component": "zhe_r**8",
+      "odd_component": "0"
+    },
+    {
+      "column": 3,
+      "expression": "zhe_1*zhe_2",
+      "family": "pair-product",
+      "metadata": {
+        "selected": [
+          1,
+          2
+        ],
+        "power": 1
+      },
+      "parity": "even",
+      "eigenvalue": 1,
+      "axis_admissible": true,
+      "required_internal_parity": "even",
+      "even_component": "zhe_1*zhe_2",
+      "odd_component": "0"
+    },
+    {
+      "column": 3,
+      "expression": "zhe_1*zhe_3",
+      "family": "pair-product",
+      "metadata": {
+        "selected": [
+          1,
+          3
+        ],
+        "power": 1
+      },
+      "parity": "mixed",
+      "eigenvalue": null,
+      "axis_admissible": false,
+      "required_internal_parity": null,
+      "even_component": "zhe_1*zhe_3/2 + zhe_1*zhe_4/2",
+      "odd_component": "zhe_1*zhe_3/2 - zhe_1*zhe_4/2"
+    },
+    {
+      "column": 3,
+      "expression": "zhe_1*zhe_4",
+      "family": "pair-product",
+      "metadata": {
+        "selected": [
+          1,
+          4
+        ],
+        "power": 1
+      },
+      "parity": "mixed",
+      "eigenvalue": null,
+      "axis_admissible": false,
+      "required_internal_parity": null,
+      "even_component": "zhe_1*zhe_3/2 + zhe_1*zhe_4/2",
+      "odd_component": "-zhe_1*zhe_3/2 + zhe_1*zhe_4/2"
+    },
+    {
+      "column": 3,
+      "expression": "zhe_2*zhe_3",
+      "family": "pair-product",
+      "metadata": {
+        "selected": [
+          2,
+          3
+        ],
+        "power": 1
+      },
+      "parity": "mixed",
+      "eigenvalue": null,
+      "axis_admissible": false,
+      "required_internal_parity": null,
+      "even_component": "zhe_2*zhe_3/2 + zhe_2*zhe_4/2",
+      "odd_component": "zhe_2*zhe_3/2 - zhe_2*zhe_4/2"
+    },
+    {
+      "column": 3,
+      "expression": "zhe_2*zhe_4",
+      "family": "pair-product",
+      "metadata": {
+        "selected": [
+          2,
+          4
+        ],
+        "power": 1
+      },
+      "parity": "mixed",
+      "eigenvalue": null,
+      "axis_admissible": false,
+      "required_internal_parity": null,
+      "even_component": "zhe_2*zhe_3/2 + zhe_2*zhe_4/2",
+      "odd_component": "-zhe_2*zhe_3/2 + zhe_2*zhe_4/2"
+    },
+    {
+      "column": 3,
+      "expression": "zhe_3*zhe_4",
+      "family": "pair-product",
+      "metadata": {
+        "selected": [
+          3,
+          4
+        ],
+        "power": 1
+      },
+      "parity": "even",
+      "eigenvalue": 1,
+      "axis_admissible": true,
+      "required_internal_parity": "even",
+      "even_component": "zhe_3*zhe_4",
+      "odd_component": "0"
+    },
+    {
+      "column": 4,
+      "expression": "zhe_1*zhe_2*zhe_3",
+      "family": "triple-product",
+      "metadata": {
+        "selected": [
+          1,
+          2,
+          3
+        ],
+        "power": 1
+      },
+      "parity": "mixed",
+      "eigenvalue": null,
+      "axis_admissible": false,
+      "required_internal_parity": null,
+      "even_component": "zhe_1*zhe_2*zhe_3/2 + zhe_1*zhe_2*zhe_4/2",
+      "odd_component": "zhe_1*zhe_2*zhe_3/2 - zhe_1*zhe_2*zhe_4/2"
+    },
+    {
+      "column": 4,
+      "expression": "zhe_1**2*zhe_2**2*zhe_3**2",
+      "family": "triple-product",
+      "metadata": {
+        "selected": [
+          1,
+          2,
+          3
+        ],
+        "power": 2
+      },
+      "parity": "mixed",
+      "eigenvalue": null,
+      "axis_admissible": false,
+      "required_internal_parity": null,
+      "even_component": "zhe_1**2*zhe_2**2*zhe_3**2/2 + zhe_1**2*zhe_2**2*zhe_4**2/2",
+      "odd_component": "zhe_1**2*zhe_2**2*zhe_3**2/2 - zhe_1**2*zhe_2**2*zhe_4**2/2"
+    },
+    {
+      "column": 4,
+      "expression": "zhe_1**3*zhe_2**3*zhe_3**3",
+      "family": "triple-product",
+      "metadata": {
+        "selected": [
+          1,
+          2,
+          3
+        ],
+        "power": 3
+      },
+      "parity": "mixed",
+      "eigenvalue": null,
+      "axis_admissible": false,
+      "required_internal_parity": null,
+      "even_component": "zhe_1**3*zhe_2**3*zhe_3**3/2 + zhe_1**3*zhe_2**3*zhe_4**3/2",
+      "odd_component": "zhe_1**3*zhe_2**3*zhe_3**3/2 - zhe_1**3*zhe_2**3*zhe_4**3/2"
+    },
+    {
+      "column": 4,
+      "expression": "zhe_1**4*zhe_2**4*zhe_3**4",
+      "family": "triple-product",
+      "metadata": {
+        "selected": [
+          1,
+          2,
+          3
+        ],
+        "power": 4
+      },
+      "parity": "mixed",
+      "eigenvalue": null,
+      "axis_admissible": false,
+      "required_internal_parity": null,
+      "even_component": "zhe_1**4*zhe_2**4*zhe_3**4/2 + zhe_1**4*zhe_2**4*zhe_4**4/2",
+      "odd_component": "zhe_1**4*zhe_2**4*zhe_3**4/2 - zhe_1**4*zhe_2**4*zhe_4**4/2"
+    },
+    {
+      "column": 4,
+      "expression": "zhe_1**5*zhe_2**5*zhe_3**5",
+      "family": "triple-product",
+      "metadata": {
+        "selected": [
+          1,
+          2,
+          3
+        ],
+        "power": 5
+      },
+      "parity": "mixed",
+      "eigenvalue": null,
+      "axis_admissible": false,
+      "required_internal_parity": null,
+      "even_component": "zhe_1**5*zhe_2**5*zhe_3**5/2 + zhe_1**5*zhe_2**5*zhe_4**5/2",
+      "odd_component": "zhe_1**5*zhe_2**5*zhe_3**5/2 - zhe_1**5*zhe_2**5*zhe_4**5/2"
+    },
+    {
+      "column": 4,
+      "expression": "zhe_1**6*zhe_2**6*zhe_3**6",
+      "family": "triple-product",
+      "metadata": {
+        "selected": [
+          1,
+          2,
+          3
+        ],
+        "power": 6
+      },
+      "parity": "mixed",
+      "eigenvalue": null,
+      "axis_admissible": false,
+      "required_internal_parity": null,
+      "even_component": "zhe_1**6*zhe_2**6*zhe_3**6/2 + zhe_1**6*zhe_2**6*zhe_4**6/2",
+      "odd_component": "zhe_1**6*zhe_2**6*zhe_3**6/2 - zhe_1**6*zhe_2**6*zhe_4**6/2"
+    },
+    {
+      "column": 4,
+      "expression": "zhe_1**7*zhe_2**7*zhe_3**7",
+      "family": "triple-product",
+      "metadata": {
+        "selected": [
+          1,
+          2,
+          3
+        ],
+        "power": 7
+      },
+      "parity": "mixed",
+      "eigenvalue": null,
+      "axis_admissible": false,
+      "required_internal_parity": null,
+      "even_component": "zhe_1**7*zhe_2**7*zhe_3**7/2 + zhe_1**7*zhe_2**7*zhe_4**7/2",
+      "odd_component": "zhe_1**7*zhe_2**7*zhe_3**7/2 - zhe_1**7*zhe_2**7*zhe_4**7/2"
+    },
+    {
+      "column": 4,
+      "expression": "zhe_1**8*zhe_2**8*zhe_3**8",
+      "family": "triple-product",
+      "metadata": {
+        "selected": [
+          1,
+          2,
+          3
+        ],
+        "power": 8
+      },
+      "parity": "mixed",
+      "eigenvalue": null,
+      "axis_admissible": false,
+      "required_internal_parity": null,
+      "even_component": "zhe_1**8*zhe_2**8*zhe_3**8/2 + zhe_1**8*zhe_2**8*zhe_4**8/2",
+      "odd_component": "zhe_1**8*zhe_2**8*zhe_3**8/2 - zhe_1**8*zhe_2**8*zhe_4**8/2"
+    },
+    {
+      "column": 4,
+      "expression": "zhe_1*zhe_2*zhe_4",
+      "family": "triple-product",
+      "metadata": {
+        "selected": [
+          1,
+          2,
+          4
+        ],
+        "power": 1
+      },
+      "parity": "mixed",
+      "eigenvalue": null,
+      "axis_admissible": false,
+      "required_internal_parity": null,
+      "even_component": "zhe_1*zhe_2*zhe_3/2 + zhe_1*zhe_2*zhe_4/2",
+      "odd_component": "-zhe_1*zhe_2*zhe_3/2 + zhe_1*zhe_2*zhe_4/2"
+    },
+    {
+      "column": 4,
+      "expression": "zhe_1**2*zhe_2**2*zhe_4**2",
+      "family": "triple-product",
+      "metadata": {
+        "selected": [
+          1,
+          2,
+          4
+        ],
+        "power": 2
+      },
+      "parity": "mixed",
+      "eigenvalue": null,
+      "axis_admissible": false,
+      "required_internal_parity": null,
+      "even_component": "zhe_1**2*zhe_2**2*zhe_3**2/2 + zhe_1**2*zhe_2**2*zhe_4**2/2",
+      "odd_component": "-zhe_1**2*zhe_2**2*zhe_3**2/2 + zhe_1**2*zhe_2**2*zhe_4**2/2"
+    },
+    {
+      "column": 4,
+      "expression": "zhe_1**3*zhe_2**3*zhe_4**3",
+      "family": "triple-product",
+      "metadata": {
+        "selected": [
+          1,
+          2,
+          4
+        ],
+        "power": 3
+      },
+      "parity": "mixed",
+      "eigenvalue": null,
+      "axis_admissible": false,
+      "required_internal_parity": null,
+      "even_component": "zhe_1**3*zhe_2**3*zhe_3**3/2 + zhe_1**3*zhe_2**3*zhe_4**3/2",
+      "odd_component": "-zhe_1**3*zhe_2**3*zhe_3**3/2 + zhe_1**3*zhe_2**3*zhe_4**3/2"
+    },
+    {
+      "column": 4,
+      "expression": "zhe_1**4*zhe_2**4*zhe_4**4",
+      "family": "triple-product",
+      "metadata": {
+        "selected": [
+          1,
+          2,
+          4
+        ],
+        "power": 4
+      },
+      "parity": "mixed",
+      "eigenvalue": null,
+      "axis_admissible": false,
+      "required_internal_parity": null,
+      "even_component": "zhe_1**4*zhe_2**4*zhe_3**4/2 + zhe_1**4*zhe_2**4*zhe_4**4/2",
+      "odd_component": "-zhe_1**4*zhe_2**4*zhe_3**4/2 + zhe_1**4*zhe_2**4*zhe_4**4/2"
+    },
+    {
+      "column": 4,
+      "expression": "zhe_1**5*zhe_2**5*zhe_4**5",
+      "family": "triple-product",
+      "metadata": {
+        "selected": [
+          1,
+          2,
+          4
+        ],
+        "power": 5
+      },
+      "parity": "mixed",
+      "eigenvalue": null,
+      "axis_admissible": false,
+      "required_internal_parity": null,
+      "even_component": "zhe_1**5*zhe_2**5*zhe_3**5/2 + zhe_1**5*zhe_2**5*zhe_4**5/2",
+      "odd_component": "-zhe_1**5*zhe_2**5*zhe_3**5/2 + zhe_1**5*zhe_2**5*zhe_4**5/2"
+    },
+    {
+      "column": 4,
+      "expression": "zhe_1**6*zhe_2**6*zhe_4**6",
+      "family": "triple-product",
+      "metadata": {
+        "selected": [
+          1,
+          2,
+          4
+        ],
+        "power": 6
+      },
+      "parity": "mixed",
+      "eigenvalue": null,
+      "axis_admissible": false,
+      "required_internal_parity": null,
+      "even_component": "zhe_1**6*zhe_2**6*zhe_3**6/2 + zhe_1**6*zhe_2**6*zhe_4**6/2",
+      "odd_component": "-zhe_1**6*zhe_2**6*zhe_3**6/2 + zhe_1**6*zhe_2**6*zhe_4**6/2"
+    },
+    {
+      "column": 4,
+      "expression": "zhe_1**7*zhe_2**7*zhe_4**7",
+      "family": "triple-product",
+      "metadata": {
+        "selected": [
+          1,
+          2,
+          4
+        ],
+        "power": 7
+      },
+      "parity": "mixed",
+      "eigenvalue": null,
+      "axis_admissible": false,
+      "required_internal_parity": null,
+      "even_component": "zhe_1**7*zhe_2**7*zhe_3**7/2 + zhe_1**7*zhe_2**7*zhe_4**7/2",
+      "odd_component": "-zhe_1**7*zhe_2**7*zhe_3**7/2 + zhe_1**7*zhe_2**7*zhe_4**7/2"
+    },
+    {
+      "column": 4,
+      "expression": "zhe_1**8*zhe_2**8*zhe_4**8",
+      "family": "triple-product",
+      "metadata": {
+        "selected": [
+          1,
+          2,
+          4
+        ],
+        "power": 8
+      },
+      "parity": "mixed",
+      "eigenvalue": null,
+      "axis_admissible": false,
+      "required_internal_parity": null,
+      "even_component": "zhe_1**8*zhe_2**8*zhe_3**8/2 + zhe_1**8*zhe_2**8*zhe_4**8/2",
+      "odd_component": "-zhe_1**8*zhe_2**8*zhe_3**8/2 + zhe_1**8*zhe_2**8*zhe_4**8/2"
+    },
+    {
+      "column": 4,
+      "expression": "zhe_1*zhe_3*zhe_4",
+      "family": "triple-product",
+      "metadata": {
+        "selected": [
+          1,
+          3,
+          4
+        ],
+        "power": 1
+      },
+      "parity": "even",
+      "eigenvalue": 1,
+      "axis_admissible": true,
+      "required_internal_parity": "even",
+      "even_component": "zhe_1*zhe_3*zhe_4",
+      "odd_component": "0"
+    },
+    {
+      "column": 4,
+      "expression": "zhe_1**2*zhe_3**2*zhe_4**2",
+      "family": "triple-product",
+      "metadata": {
+        "selected": [
+          1,
+          3,
+          4
+        ],
+        "power": 2
+      },
+      "parity": "even",
+      "eigenvalue": 1,
+      "axis_admissible": true,
+      "required_internal_parity": "even",
+      "even_component": "zhe_1**2*zhe_3**2*zhe_4**2",
+      "odd_component": "0"
+    },
+    {
+      "column": 4,
+      "expression": "zhe_1**3*zhe_3**3*zhe_4**3",
+      "family": "triple-product",
+      "metadata": {
+        "selected": [
+          1,
+          3,
+          4
+        ],
+        "power": 3
+      },
+      "parity": "even",
+      "eigenvalue": 1,
+      "axis_admissible": true,
+      "required_internal_parity": "even",
+      "even_component": "zhe_1**3*zhe_3**3*zhe_4**3",
+      "odd_component": "0"
+    },
+    {
+      "column": 4,
+      "expression": "zhe_1**4*zhe_3**4*zhe_4**4",
+      "family": "triple-product",
+      "metadata": {
+        "selected": [
+          1,
+          3,
+          4
+        ],
+        "power": 4
+      },
+      "parity": "even",
+      "eigenvalue": 1,
+      "axis_admissible": true,
+      "required_internal_parity": "even",
+      "even_component": "zhe_1**4*zhe_3**4*zhe_4**4",
+      "odd_component": "0"
+    },
+    {
+      "column": 4,
+      "expression": "zhe_1**5*zhe_3**5*zhe_4**5",
+      "family": "triple-product",
+      "metadata": {
+        "selected": [
+          1,
+          3,
+          4
+        ],
+        "power": 5
+      },
+      "parity": "even",
+      "eigenvalue": 1,
+      "axis_admissible": true,
+      "required_internal_parity": "even",
+      "even_component": "zhe_1**5*zhe_3**5*zhe_4**5",
+      "odd_component": "0"
+    },
+    {
+      "column": 4,
+      "expression": "zhe_1**6*zhe_3**6*zhe_4**6",
+      "family": "triple-product",
+      "metadata": {
+        "selected": [
+          1,
+          3,
+          4
+        ],
+        "power": 6
+      },
+      "parity": "even",
+      "eigenvalue": 1,
+      "axis_admissible": true,
+      "required_internal_parity": "even",
+      "even_component": "zhe_1**6*zhe_3**6*zhe_4**6",
+      "odd_component": "0"
+    },
+    {
+      "column": 4,
+      "expression": "zhe_1**7*zhe_3**7*zhe_4**7",
+      "family": "triple-product",
+      "metadata": {
+        "selected": [
+          1,
+          3,
+          4
+        ],
+        "power": 7
+      },
+      "parity": "even",
+      "eigenvalue": 1,
+      "axis_admissible": true,
+      "required_internal_parity": "even",
+      "even_component": "zhe_1**7*zhe_3**7*zhe_4**7",
+      "odd_component": "0"
+    },
+    {
+      "column": 4,
+      "expression": "zhe_1**8*zhe_3**8*zhe_4**8",
+      "family": "triple-product",
+      "metadata": {
+        "selected": [
+          1,
+          3,
+          4
+        ],
+        "power": 8
+      },
+      "parity": "even",
+      "eigenvalue": 1,
+      "axis_admissible": true,
+      "required_internal_parity": "even",
+      "even_component": "zhe_1**8*zhe_3**8*zhe_4**8",
+      "odd_component": "0"
+    },
+    {
+      "column": 4,
+      "expression": "zhe_2*zhe_3*zhe_4",
+      "family": "triple-product",
+      "metadata": {
+        "selected": [
+          2,
+          3,
+          4
+        ],
+        "power": 1
+      },
+      "parity": "even",
+      "eigenvalue": 1,
+      "axis_admissible": true,
+      "required_internal_parity": "even",
+      "even_component": "zhe_2*zhe_3*zhe_4",
+      "odd_component": "0"
+    },
+    {
+      "column": 4,
+      "expression": "zhe_2**2*zhe_3**2*zhe_4**2",
+      "family": "triple-product",
+      "metadata": {
+        "selected": [
+          2,
+          3,
+          4
+        ],
+        "power": 2
+      },
+      "parity": "even",
+      "eigenvalue": 1,
+      "axis_admissible": true,
+      "required_internal_parity": "even",
+      "even_component": "zhe_2**2*zhe_3**2*zhe_4**2",
+      "odd_component": "0"
+    },
+    {
+      "column": 5,
+      "expression": "zhe_1 - zhe_2",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          1,
+          2
+        ],
+        "weights": [
+          1,
+          -1,
+          0,
+          0
+        ],
+        "power": 1
+      },
+      "parity": "even",
+      "eigenvalue": 1,
+      "axis_admissible": true,
+      "required_internal_parity": "even",
+      "even_component": "zhe_1 - zhe_2",
+      "odd_component": "0"
+    },
+    {
+      "column": 5,
+      "expression": "zhe_1 + zhe_2",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          1,
+          2
+        ],
+        "weights": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "power": 1
+      },
+      "parity": "even",
+      "eigenvalue": 1,
+      "axis_admissible": true,
+      "required_internal_parity": "even",
+      "even_component": "zhe_1 + zhe_2",
+      "odd_component": "0"
+    },
+    {
+      "column": 5,
+      "expression": "zhe_1 - zhe_3",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          1,
+          3
+        ],
+        "weights": [
+          1,
+          0,
+          -1,
+          0
+        ],
+        "power": 1
+      },
+      "parity": "mixed",
+      "eigenvalue": null,
+      "axis_admissible": false,
+      "required_internal_parity": null,
+      "even_component": "zhe_1 - zhe_3/2 - zhe_4/2",
+      "odd_component": "-zhe_3/2 + zhe_4/2"
+    },
+    {
+      "column": 5,
+      "expression": "zhe_1 + zhe_3",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          1,
+          3
+        ],
+        "weights": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "power": 1
+      },
+      "parity": "mixed",
+      "eigenvalue": null,
+      "axis_admissible": false,
+      "required_internal_parity": null,
+      "even_component": "zhe_1 + zhe_3/2 + zhe_4/2",
+      "odd_component": "zhe_3/2 - zhe_4/2"
+    },
+    {
+      "column": 5,
+      "expression": "zhe_1 - zhe_4",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          1,
+          4
+        ],
+        "weights": [
+          1,
+          0,
+          0,
+          -1
+        ],
+        "power": 1
+      },
+      "parity": "mixed",
+      "eigenvalue": null,
+      "axis_admissible": false,
+      "required_internal_parity": null,
+      "even_component": "zhe_1 - zhe_3/2 - zhe_4/2",
+      "odd_component": "zhe_3/2 - zhe_4/2"
+    },
+    {
+      "column": 5,
+      "expression": "zhe_1 + zhe_4",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          1,
+          4
+        ],
+        "weights": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "power": 1
+      },
+      "parity": "mixed",
+      "eigenvalue": null,
+      "axis_admissible": false,
+      "required_internal_parity": null,
+      "even_component": "zhe_1 + zhe_3/2 + zhe_4/2",
+      "odd_component": "-zhe_3/2 + zhe_4/2"
+    },
+    {
+      "column": 5,
+      "expression": "zhe_2 - zhe_3",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          2,
+          3
+        ],
+        "weights": [
+          0,
+          1,
+          -1,
+          0
+        ],
+        "power": 1
+      },
+      "parity": "mixed",
+      "eigenvalue": null,
+      "axis_admissible": false,
+      "required_internal_parity": null,
+      "even_component": "zhe_2 - zhe_3/2 - zhe_4/2",
+      "odd_component": "-zhe_3/2 + zhe_4/2"
+    },
+    {
+      "column": 5,
+      "expression": "zhe_2 + zhe_3",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          2,
+          3
+        ],
+        "weights": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "power": 1
+      },
+      "parity": "mixed",
+      "eigenvalue": null,
+      "axis_admissible": false,
+      "required_internal_parity": null,
+      "even_component": "zhe_2 + zhe_3/2 + zhe_4/2",
+      "odd_component": "zhe_3/2 - zhe_4/2"
+    },
+    {
+      "column": 5,
+      "expression": "zhe_2 - zhe_4",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          2,
+          4
+        ],
+        "weights": [
+          0,
+          1,
+          0,
+          -1
+        ],
+        "power": 1
+      },
+      "parity": "mixed",
+      "eigenvalue": null,
+      "axis_admissible": false,
+      "required_internal_parity": null,
+      "even_component": "zhe_2 - zhe_3/2 - zhe_4/2",
+      "odd_component": "zhe_3/2 - zhe_4/2"
+    },
+    {
+      "column": 5,
+      "expression": "zhe_2 + zhe_4",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          2,
+          4
+        ],
+        "weights": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "power": 1
+      },
+      "parity": "mixed",
+      "eigenvalue": null,
+      "axis_admissible": false,
+      "required_internal_parity": null,
+      "even_component": "zhe_2 + zhe_3/2 + zhe_4/2",
+      "odd_component": "-zhe_3/2 + zhe_4/2"
+    },
+    {
+      "column": 5,
+      "expression": "zhe_3 - zhe_4",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          3,
+          4
+        ],
+        "weights": [
+          0,
+          0,
+          1,
+          -1
+        ],
+        "power": 1
+      },
+      "parity": "odd",
+      "eigenvalue": -1,
+      "axis_admissible": true,
+      "required_internal_parity": "odd",
+      "even_component": "0",
+      "odd_component": "zhe_3 - zhe_4"
+    },
+    {
+      "column": 5,
+      "expression": "zhe_3 + zhe_4",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          3,
+          4
+        ],
+        "weights": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "power": 1
+      },
+      "parity": "even",
+      "eigenvalue": 1,
+      "axis_admissible": true,
+      "required_internal_parity": "even",
+      "even_component": "zhe_3 + zhe_4",
+      "odd_component": "0"
+    },
+    {
+      "column": 6,
+      "expression": "zhe_1 - zhe_2 - zhe_3",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          1,
+          2,
+          3
+        ],
+        "weights": [
+          1,
+          -1,
+          -1,
+          0
+        ],
+        "power": 1
+      },
+      "parity": "mixed",
+      "eigenvalue": null,
+      "axis_admissible": false,
+      "required_internal_parity": null,
+      "even_component": "zhe_1 - zhe_2 - zhe_3/2 - zhe_4/2",
+      "odd_component": "-zhe_3/2 + zhe_4/2"
+    },
+    {
+      "column": 6,
+      "expression": "zhe_1 - zhe_2 + zhe_3",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          1,
+          2,
+          3
+        ],
+        "weights": [
+          1,
+          -1,
+          1,
+          0
+        ],
+        "power": 1
+      },
+      "parity": "mixed",
+      "eigenvalue": null,
+      "axis_admissible": false,
+      "required_internal_parity": null,
+      "even_component": "zhe_1 - zhe_2 + zhe_3/2 + zhe_4/2",
+      "odd_component": "zhe_3/2 - zhe_4/2"
+    },
+    {
+      "column": 6,
+      "expression": "zhe_1 + zhe_2 - zhe_3",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          1,
+          2,
+          3
+        ],
+        "weights": [
+          1,
+          1,
+          -1,
+          0
+        ],
+        "power": 1
+      },
+      "parity": "mixed",
+      "eigenvalue": null,
+      "axis_admissible": false,
+      "required_internal_parity": null,
+      "even_component": "zhe_1 + zhe_2 - zhe_3/2 - zhe_4/2",
+      "odd_component": "-zhe_3/2 + zhe_4/2"
+    },
+    {
+      "column": 6,
+      "expression": "zhe_1 + zhe_2 + zhe_3",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          1,
+          2,
+          3
+        ],
+        "weights": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "power": 1
+      },
+      "parity": "mixed",
+      "eigenvalue": null,
+      "axis_admissible": false,
+      "required_internal_parity": null,
+      "even_component": "zhe_1 + zhe_2 + zhe_3/2 + zhe_4/2",
+      "odd_component": "zhe_3/2 - zhe_4/2"
+    },
+    {
+      "column": 6,
+      "expression": "zhe_1 - zhe_2 - zhe_4",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          1,
+          2,
+          4
+        ],
+        "weights": [
+          1,
+          -1,
+          0,
+          -1
+        ],
+        "power": 1
+      },
+      "parity": "mixed",
+      "eigenvalue": null,
+      "axis_admissible": false,
+      "required_internal_parity": null,
+      "even_component": "zhe_1 - zhe_2 - zhe_3/2 - zhe_4/2",
+      "odd_component": "zhe_3/2 - zhe_4/2"
+    },
+    {
+      "column": 6,
+      "expression": "zhe_1 - zhe_2 + zhe_4",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          1,
+          2,
+          4
+        ],
+        "weights": [
+          1,
+          -1,
+          0,
+          1
+        ],
+        "power": 1
+      },
+      "parity": "mixed",
+      "eigenvalue": null,
+      "axis_admissible": false,
+      "required_internal_parity": null,
+      "even_component": "zhe_1 - zhe_2 + zhe_3/2 + zhe_4/2",
+      "odd_component": "-zhe_3/2 + zhe_4/2"
+    },
+    {
+      "column": 6,
+      "expression": "zhe_1 + zhe_2 - zhe_4",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          1,
+          2,
+          4
+        ],
+        "weights": [
+          1,
+          1,
+          0,
+          -1
+        ],
+        "power": 1
+      },
+      "parity": "mixed",
+      "eigenvalue": null,
+      "axis_admissible": false,
+      "required_internal_parity": null,
+      "even_component": "zhe_1 + zhe_2 - zhe_3/2 - zhe_4/2",
+      "odd_component": "zhe_3/2 - zhe_4/2"
+    },
+    {
+      "column": 6,
+      "expression": "zhe_1 + zhe_2 + zhe_4",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          1,
+          2,
+          4
+        ],
+        "weights": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "power": 1
+      },
+      "parity": "mixed",
+      "eigenvalue": null,
+      "axis_admissible": false,
+      "required_internal_parity": null,
+      "even_component": "zhe_1 + zhe_2 + zhe_3/2 + zhe_4/2",
+      "odd_component": "-zhe_3/2 + zhe_4/2"
+    },
+    {
+      "column": 6,
+      "expression": "zhe_1 - zhe_3 - zhe_4",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          1,
+          3,
+          4
+        ],
+        "weights": [
+          1,
+          0,
+          -1,
+          -1
+        ],
+        "power": 1
+      },
+      "parity": "even",
+      "eigenvalue": 1,
+      "axis_admissible": true,
+      "required_internal_parity": "even",
+      "even_component": "zhe_1 - zhe_3 - zhe_4",
+      "odd_component": "0"
+    },
+    {
+      "column": 6,
+      "expression": "zhe_1 - zhe_3 + zhe_4",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          1,
+          3,
+          4
+        ],
+        "weights": [
+          1,
+          0,
+          -1,
+          1
+        ],
+        "power": 1
+      },
+      "parity": "mixed",
+      "eigenvalue": null,
+      "axis_admissible": false,
+      "required_internal_parity": null,
+      "even_component": "zhe_1",
+      "odd_component": "-zhe_3 + zhe_4"
+    },
+    {
+      "column": 6,
+      "expression": "zhe_1 + zhe_3 - zhe_4",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          1,
+          3,
+          4
+        ],
+        "weights": [
+          1,
+          0,
+          1,
+          -1
+        ],
+        "power": 1
+      },
+      "parity": "mixed",
+      "eigenvalue": null,
+      "axis_admissible": false,
+      "required_internal_parity": null,
+      "even_component": "zhe_1",
+      "odd_component": "zhe_3 - zhe_4"
+    },
+    {
+      "column": 6,
+      "expression": "zhe_1 + zhe_3 + zhe_4",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          1,
+          3,
+          4
+        ],
+        "weights": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "power": 1
+      },
+      "parity": "even",
+      "eigenvalue": 1,
+      "axis_admissible": true,
+      "required_internal_parity": "even",
+      "even_component": "zhe_1 + zhe_3 + zhe_4",
+      "odd_component": "0"
+    },
+    {
+      "column": 6,
+      "expression": "zhe_2 - zhe_3 - zhe_4",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          2,
+          3,
+          4
+        ],
+        "weights": [
+          0,
+          1,
+          -1,
+          -1
+        ],
+        "power": 1
+      },
+      "parity": "even",
+      "eigenvalue": 1,
+      "axis_admissible": true,
+      "required_internal_parity": "even",
+      "even_component": "zhe_2 - zhe_3 - zhe_4",
+      "odd_component": "0"
+    },
+    {
+      "column": 6,
+      "expression": "zhe_2 - zhe_3 + zhe_4",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          2,
+          3,
+          4
+        ],
+        "weights": [
+          0,
+          1,
+          -1,
+          1
+        ],
+        "power": 1
+      },
+      "parity": "mixed",
+      "eigenvalue": null,
+      "axis_admissible": false,
+      "required_internal_parity": null,
+      "even_component": "zhe_2",
+      "odd_component": "-zhe_3 + zhe_4"
+    },
+    {
+      "column": 6,
+      "expression": "zhe_2 + zhe_3 - zhe_4",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          2,
+          3,
+          4
+        ],
+        "weights": [
+          0,
+          1,
+          1,
+          -1
+        ],
+        "power": 1
+      },
+      "parity": "mixed",
+      "eigenvalue": null,
+      "axis_admissible": false,
+      "required_internal_parity": null,
+      "even_component": "zhe_2",
+      "odd_component": "zhe_3 - zhe_4"
+    },
+    {
+      "column": 6,
+      "expression": "zhe_2 + zhe_3 + zhe_4",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          2,
+          3,
+          4
+        ],
+        "weights": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "power": 1
+      },
+      "parity": "even",
+      "eigenvalue": 1,
+      "axis_admissible": true,
+      "required_internal_parity": "even",
+      "even_component": "zhe_2 + zhe_3 + zhe_4",
+      "odd_component": "0"
+    },
+    {
+      "column": 7,
+      "expression": "zhe_1**2 - zhe_2**2",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          1,
+          2
+        ],
+        "weights": [
+          1,
+          -1,
+          0,
+          0
+        ],
+        "power": 2
+      },
+      "parity": "even",
+      "eigenvalue": 1,
+      "axis_admissible": true,
+      "required_internal_parity": "even",
+      "even_component": "zhe_1**2 - zhe_2**2",
+      "odd_component": "0"
+    },
+    {
+      "column": 7,
+      "expression": "zhe_1**2 + zhe_2**2",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          1,
+          2
+        ],
+        "weights": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "power": 2
+      },
+      "parity": "even",
+      "eigenvalue": 1,
+      "axis_admissible": true,
+      "required_internal_parity": "even",
+      "even_component": "zhe_1**2 + zhe_2**2",
+      "odd_component": "0"
+    },
+    {
+      "column": 7,
+      "expression": "zhe_1**2 - zhe_3**2",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          1,
+          3
+        ],
+        "weights": [
+          1,
+          0,
+          -1,
+          0
+        ],
+        "power": 2
+      },
+      "parity": "mixed",
+      "eigenvalue": null,
+      "axis_admissible": false,
+      "required_internal_parity": null,
+      "even_component": "zhe_1**2 - zhe_3**2/2 - zhe_4**2/2",
+      "odd_component": "-zhe_3**2/2 + zhe_4**2/2"
+    },
+    {
+      "column": 7,
+      "expression": "zhe_1**2 + zhe_3**2",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          1,
+          3
+        ],
+        "weights": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "power": 2
+      },
+      "parity": "mixed",
+      "eigenvalue": null,
+      "axis_admissible": false,
+      "required_internal_parity": null,
+      "even_component": "zhe_1**2 + zhe_3**2/2 + zhe_4**2/2",
+      "odd_component": "zhe_3**2/2 - zhe_4**2/2"
+    },
+    {
+      "column": 7,
+      "expression": "zhe_1**2 - zhe_4**2",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          1,
+          4
+        ],
+        "weights": [
+          1,
+          0,
+          0,
+          -1
+        ],
+        "power": 2
+      },
+      "parity": "mixed",
+      "eigenvalue": null,
+      "axis_admissible": false,
+      "required_internal_parity": null,
+      "even_component": "zhe_1**2 - zhe_3**2/2 - zhe_4**2/2",
+      "odd_component": "zhe_3**2/2 - zhe_4**2/2"
+    },
+    {
+      "column": 7,
+      "expression": "zhe_1**2 + zhe_4**2",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          1,
+          4
+        ],
+        "weights": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "power": 2
+      },
+      "parity": "mixed",
+      "eigenvalue": null,
+      "axis_admissible": false,
+      "required_internal_parity": null,
+      "even_component": "zhe_1**2 + zhe_3**2/2 + zhe_4**2/2",
+      "odd_component": "-zhe_3**2/2 + zhe_4**2/2"
+    },
+    {
+      "column": 7,
+      "expression": "zhe_2**2 - zhe_3**2",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          2,
+          3
+        ],
+        "weights": [
+          0,
+          1,
+          -1,
+          0
+        ],
+        "power": 2
+      },
+      "parity": "mixed",
+      "eigenvalue": null,
+      "axis_admissible": false,
+      "required_internal_parity": null,
+      "even_component": "zhe_2**2 - zhe_3**2/2 - zhe_4**2/2",
+      "odd_component": "-zhe_3**2/2 + zhe_4**2/2"
+    },
+    {
+      "column": 7,
+      "expression": "zhe_2**2 + zhe_3**2",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          2,
+          3
+        ],
+        "weights": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "power": 2
+      },
+      "parity": "mixed",
+      "eigenvalue": null,
+      "axis_admissible": false,
+      "required_internal_parity": null,
+      "even_component": "zhe_2**2 + zhe_3**2/2 + zhe_4**2/2",
+      "odd_component": "zhe_3**2/2 - zhe_4**2/2"
+    },
+    {
+      "column": 7,
+      "expression": "zhe_2**2 - zhe_4**2",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          2,
+          4
+        ],
+        "weights": [
+          0,
+          1,
+          0,
+          -1
+        ],
+        "power": 2
+      },
+      "parity": "mixed",
+      "eigenvalue": null,
+      "axis_admissible": false,
+      "required_internal_parity": null,
+      "even_component": "zhe_2**2 - zhe_3**2/2 - zhe_4**2/2",
+      "odd_component": "zhe_3**2/2 - zhe_4**2/2"
+    },
+    {
+      "column": 7,
+      "expression": "zhe_2**2 + zhe_4**2",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          2,
+          4
+        ],
+        "weights": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "power": 2
+      },
+      "parity": "mixed",
+      "eigenvalue": null,
+      "axis_admissible": false,
+      "required_internal_parity": null,
+      "even_component": "zhe_2**2 + zhe_3**2/2 + zhe_4**2/2",
+      "odd_component": "-zhe_3**2/2 + zhe_4**2/2"
+    },
+    {
+      "column": 7,
+      "expression": "zhe_3**2 - zhe_4**2",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          3,
+          4
+        ],
+        "weights": [
+          0,
+          0,
+          1,
+          -1
+        ],
+        "power": 2
+      },
+      "parity": "odd",
+      "eigenvalue": -1,
+      "axis_admissible": true,
+      "required_internal_parity": "odd",
+      "even_component": "0",
+      "odd_component": "zhe_3**2 - zhe_4**2"
+    },
+    {
+      "column": 7,
+      "expression": "zhe_3**2 + zhe_4**2",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          3,
+          4
+        ],
+        "weights": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "power": 2
+      },
+      "parity": "even",
+      "eigenvalue": 1,
+      "axis_admissible": true,
+      "required_internal_parity": "even",
+      "even_component": "zhe_3**2 + zhe_4**2",
+      "odd_component": "0"
+    },
+    {
+      "column": 8,
+      "expression": "zhe_1**2 - zhe_2**2 - zhe_3**2",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          1,
+          2,
+          3
+        ],
+        "weights": [
+          1,
+          -1,
+          -1,
+          0
+        ],
+        "power": 2
+      },
+      "parity": "mixed",
+      "eigenvalue": null,
+      "axis_admissible": false,
+      "required_internal_parity": null,
+      "even_component": "zhe_1**2 - zhe_2**2 - zhe_3**2/2 - zhe_4**2/2",
+      "odd_component": "-zhe_3**2/2 + zhe_4**2/2"
+    },
+    {
+      "column": 8,
+      "expression": "zhe_1**2 - zhe_2**2 + zhe_3**2",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          1,
+          2,
+          3
+        ],
+        "weights": [
+          1,
+          -1,
+          1,
+          0
+        ],
+        "power": 2
+      },
+      "parity": "mixed",
+      "eigenvalue": null,
+      "axis_admissible": false,
+      "required_internal_parity": null,
+      "even_component": "zhe_1**2 - zhe_2**2 + zhe_3**2/2 + zhe_4**2/2",
+      "odd_component": "zhe_3**2/2 - zhe_4**2/2"
+    },
+    {
+      "column": 8,
+      "expression": "zhe_1**2 + zhe_2**2 - zhe_3**2",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          1,
+          2,
+          3
+        ],
+        "weights": [
+          1,
+          1,
+          -1,
+          0
+        ],
+        "power": 2
+      },
+      "parity": "mixed",
+      "eigenvalue": null,
+      "axis_admissible": false,
+      "required_internal_parity": null,
+      "even_component": "zhe_1**2 + zhe_2**2 - zhe_3**2/2 - zhe_4**2/2",
+      "odd_component": "-zhe_3**2/2 + zhe_4**2/2"
+    },
+    {
+      "column": 8,
+      "expression": "zhe_1**2 + zhe_2**2 + zhe_3**2",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          1,
+          2,
+          3
+        ],
+        "weights": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "power": 2
+      },
+      "parity": "mixed",
+      "eigenvalue": null,
+      "axis_admissible": false,
+      "required_internal_parity": null,
+      "even_component": "zhe_1**2 + zhe_2**2 + zhe_3**2/2 + zhe_4**2/2",
+      "odd_component": "zhe_3**2/2 - zhe_4**2/2"
+    },
+    {
+      "column": 8,
+      "expression": "zhe_1**2 - zhe_2**2 - zhe_4**2",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          1,
+          2,
+          4
+        ],
+        "weights": [
+          1,
+          -1,
+          0,
+          -1
+        ],
+        "power": 2
+      },
+      "parity": "mixed",
+      "eigenvalue": null,
+      "axis_admissible": false,
+      "required_internal_parity": null,
+      "even_component": "zhe_1**2 - zhe_2**2 - zhe_3**2/2 - zhe_4**2/2",
+      "odd_component": "zhe_3**2/2 - zhe_4**2/2"
+    },
+    {
+      "column": 8,
+      "expression": "zhe_1**2 - zhe_2**2 + zhe_4**2",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          1,
+          2,
+          4
+        ],
+        "weights": [
+          1,
+          -1,
+          0,
+          1
+        ],
+        "power": 2
+      },
+      "parity": "mixed",
+      "eigenvalue": null,
+      "axis_admissible": false,
+      "required_internal_parity": null,
+      "even_component": "zhe_1**2 - zhe_2**2 + zhe_3**2/2 + zhe_4**2/2",
+      "odd_component": "-zhe_3**2/2 + zhe_4**2/2"
+    },
+    {
+      "column": 8,
+      "expression": "zhe_1**2 + zhe_2**2 - zhe_4**2",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          1,
+          2,
+          4
+        ],
+        "weights": [
+          1,
+          1,
+          0,
+          -1
+        ],
+        "power": 2
+      },
+      "parity": "mixed",
+      "eigenvalue": null,
+      "axis_admissible": false,
+      "required_internal_parity": null,
+      "even_component": "zhe_1**2 + zhe_2**2 - zhe_3**2/2 - zhe_4**2/2",
+      "odd_component": "zhe_3**2/2 - zhe_4**2/2"
+    },
+    {
+      "column": 8,
+      "expression": "zhe_1**2 + zhe_2**2 + zhe_4**2",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          1,
+          2,
+          4
+        ],
+        "weights": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "power": 2
+      },
+      "parity": "mixed",
+      "eigenvalue": null,
+      "axis_admissible": false,
+      "required_internal_parity": null,
+      "even_component": "zhe_1**2 + zhe_2**2 + zhe_3**2/2 + zhe_4**2/2",
+      "odd_component": "-zhe_3**2/2 + zhe_4**2/2"
+    },
+    {
+      "column": 8,
+      "expression": "zhe_1**2 - zhe_3**2 - zhe_4**2",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          1,
+          3,
+          4
+        ],
+        "weights": [
+          1,
+          0,
+          -1,
+          -1
+        ],
+        "power": 2
+      },
+      "parity": "even",
+      "eigenvalue": 1,
+      "axis_admissible": true,
+      "required_internal_parity": "even",
+      "even_component": "zhe_1**2 - zhe_3**2 - zhe_4**2",
+      "odd_component": "0"
+    },
+    {
+      "column": 8,
+      "expression": "zhe_1**2 - zhe_3**2 + zhe_4**2",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          1,
+          3,
+          4
+        ],
+        "weights": [
+          1,
+          0,
+          -1,
+          1
+        ],
+        "power": 2
+      },
+      "parity": "mixed",
+      "eigenvalue": null,
+      "axis_admissible": false,
+      "required_internal_parity": null,
+      "even_component": "zhe_1**2",
+      "odd_component": "-zhe_3**2 + zhe_4**2"
+    },
+    {
+      "column": 8,
+      "expression": "zhe_1**2 + zhe_3**2 - zhe_4**2",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          1,
+          3,
+          4
+        ],
+        "weights": [
+          1,
+          0,
+          1,
+          -1
+        ],
+        "power": 2
+      },
+      "parity": "mixed",
+      "eigenvalue": null,
+      "axis_admissible": false,
+      "required_internal_parity": null,
+      "even_component": "zhe_1**2",
+      "odd_component": "zhe_3**2 - zhe_4**2"
+    },
+    {
+      "column": 8,
+      "expression": "zhe_1**2 + zhe_3**2 + zhe_4**2",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          1,
+          3,
+          4
+        ],
+        "weights": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "power": 2
+      },
+      "parity": "even",
+      "eigenvalue": 1,
+      "axis_admissible": true,
+      "required_internal_parity": "even",
+      "even_component": "zhe_1**2 + zhe_3**2 + zhe_4**2",
+      "odd_component": "0"
+    },
+    {
+      "column": 8,
+      "expression": "zhe_2**2 - zhe_3**2 - zhe_4**2",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          2,
+          3,
+          4
+        ],
+        "weights": [
+          0,
+          1,
+          -1,
+          -1
+        ],
+        "power": 2
+      },
+      "parity": "even",
+      "eigenvalue": 1,
+      "axis_admissible": true,
+      "required_internal_parity": "even",
+      "even_component": "zhe_2**2 - zhe_3**2 - zhe_4**2",
+      "odd_component": "0"
+    },
+    {
+      "column": 8,
+      "expression": "zhe_2**2 - zhe_3**2 + zhe_4**2",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          2,
+          3,
+          4
+        ],
+        "weights": [
+          0,
+          1,
+          -1,
+          1
+        ],
+        "power": 2
+      },
+      "parity": "mixed",
+      "eigenvalue": null,
+      "axis_admissible": false,
+      "required_internal_parity": null,
+      "even_component": "zhe_2**2",
+      "odd_component": "-zhe_3**2 + zhe_4**2"
+    },
+    {
+      "column": 8,
+      "expression": "zhe_2**2 + zhe_3**2 - zhe_4**2",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          2,
+          3,
+          4
+        ],
+        "weights": [
+          0,
+          1,
+          1,
+          -1
+        ],
+        "power": 2
+      },
+      "parity": "mixed",
+      "eigenvalue": null,
+      "axis_admissible": false,
+      "required_internal_parity": null,
+      "even_component": "zhe_2**2",
+      "odd_component": "zhe_3**2 - zhe_4**2"
+    },
+    {
+      "column": 8,
+      "expression": "zhe_2**2 + zhe_3**2 + zhe_4**2",
+      "family": "signed-trace",
+      "metadata": {
+        "selected": [
+          2,
+          3,
+          4
+        ],
+        "weights": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "power": 2
+      },
+      "parity": "even",
+      "eigenvalue": 1,
+      "axis_admissible": true,
+      "required_internal_parity": "even",
+      "even_component": "zhe_2**2 + zhe_3**2 + zhe_4**2",
+      "odd_component": "0"
+    }
+  ],
+  "signature_classes": [
+    {
+      "signature": "000",
+      "weights": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "power": 1,
+      "expression": "zhe_1 + zhe_2 + zhe_3 + zhe_4",
+      "conjugate": "zhe_1 + zhe_2 + zhe_3 + zhe_4",
+      "normal_form": "0",
+      "parity": "zero",
+      "even_component": "zhe_1 + zhe_2 + zhe_3 + zhe_4",
+      "odd_component": "0"
+    },
+    {
+      "signature": "001",
+      "weights": [
+        1,
+        1,
+        1,
+        -1
+      ],
+      "power": 1,
+      "expression": "zhe_1 + zhe_2 + zhe_3 - zhe_4",
+      "conjugate": "zhe_1 + zhe_2 - zhe_3 + zhe_4",
+      "normal_form": "2*zhe_1 + 2*zhe_2 + 2*zhe_3",
+      "parity": "mixed",
+      "even_component": "zhe_1 + zhe_2",
+      "odd_component": "zhe_3 - zhe_4"
+    },
+    {
+      "signature": "010",
+      "weights": [
+        1,
+        1,
+        -1,
+        1
+      ],
+      "power": 1,
+      "expression": "zhe_1 + zhe_2 - zhe_3 + zhe_4",
+      "conjugate": "zhe_1 + zhe_2 + zhe_3 - zhe_4",
+      "normal_form": "-2*zhe_3",
+      "parity": "mixed",
+      "even_component": "zhe_1 + zhe_2",
+      "odd_component": "-zhe_3 + zhe_4"
+    },
+    {
+      "signature": "011",
+      "weights": [
+        1,
+        1,
+        -1,
+        -1
+      ],
+      "power": 1,
+      "expression": "zhe_1 + zhe_2 - zhe_3 - zhe_4",
+      "conjugate": "zhe_1 + zhe_2 - zhe_3 - zhe_4",
+      "normal_form": "2*zhe_1 + 2*zhe_2",
+      "parity": "even",
+      "even_component": "zhe_1 + zhe_2 - zhe_3 - zhe_4",
+      "odd_component": "0"
+    },
+    {
+      "signature": "100",
+      "weights": [
+        1,
+        -1,
+        1,
+        1
+      ],
+      "power": 1,
+      "expression": "zhe_1 - zhe_2 + zhe_3 + zhe_4",
+      "conjugate": "zhe_1 - zhe_2 + zhe_3 + zhe_4",
+      "normal_form": "-2*zhe_2",
+      "parity": "even",
+      "even_component": "zhe_1 - zhe_2 + zhe_3 + zhe_4",
+      "odd_component": "0"
+    },
+    {
+      "signature": "101",
+      "weights": [
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "power": 1,
+      "expression": "zhe_1 - zhe_2 + zhe_3 - zhe_4",
+      "conjugate": "zhe_1 - zhe_2 - zhe_3 + zhe_4",
+      "normal_form": "2*zhe_1 + 2*zhe_3",
+      "parity": "mixed",
+      "even_component": "zhe_1 - zhe_2",
+      "odd_component": "zhe_3 - zhe_4"
+    },
+    {
+      "signature": "110",
+      "weights": [
+        1,
+        -1,
+        -1,
+        1
+      ],
+      "power": 1,
+      "expression": "zhe_1 - zhe_2 - zhe_3 + zhe_4",
+      "conjugate": "zhe_1 - zhe_2 + zhe_3 - zhe_4",
+      "normal_form": "-2*zhe_2 - 2*zhe_3",
+      "parity": "mixed",
+      "even_component": "zhe_1 - zhe_2",
+      "odd_component": "-zhe_3 + zhe_4"
+    },
+    {
+      "signature": "111",
+      "weights": [
+        1,
+        -1,
+        -1,
+        -1
+      ],
+      "power": 1,
+      "expression": "zhe_1 - zhe_2 - zhe_3 - zhe_4",
+      "conjugate": "zhe_1 - zhe_2 - zhe_3 - zhe_4",
+      "normal_form": "2*zhe_1",
+      "parity": "even",
+      "even_component": "zhe_1 - zhe_2 - zhe_3 - zhe_4",
+      "odd_component": "0"
+    },
+    {
+      "signature": "000",
+      "weights": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "power": 2,
+      "expression": "zhe_1**2 + zhe_2**2 + zhe_3**2 + zhe_4**2",
+      "conjugate": "zhe_1**2 + zhe_2**2 + zhe_3**2 + zhe_4**2",
+      "normal_form": "-4*pi",
+      "parity": "even",
+      "even_component": "zhe_1**2 + zhe_2**2 + zhe_3**2 + zhe_4**2",
+      "odd_component": "0"
+    },
+    {
+      "signature": "001",
+      "weights": [
+        1,
+        1,
+        1,
+        -1
+      ],
+      "power": 2,
+      "expression": "zhe_1**2 + zhe_2**2 + zhe_3**2 - zhe_4**2",
+      "conjugate": "zhe_1**2 + zhe_2**2 - zhe_3**2 + zhe_4**2",
+      "normal_form": "-2*zhe_1*zhe_2 - 2*zhe_1*zhe_3 - 2*zhe_2*zhe_3",
+      "parity": "mixed",
+      "even_component": "zhe_1**2 + zhe_2**2",
+      "odd_component": "zhe_3**2 - zhe_4**2"
+    },
+    {
+      "signature": "010",
+      "weights": [
+        1,
+        1,
+        -1,
+        1
+      ],
+      "power": 2,
+      "expression": "zhe_1**2 + zhe_2**2 - zhe_3**2 + zhe_4**2",
+      "conjugate": "zhe_1**2 + zhe_2**2 + zhe_3**2 - zhe_4**2",
+      "normal_form": "2*zhe_1**2 + 2*zhe_1*zhe_2 + 2*zhe_1*zhe_3 + 2*zhe_2**2 + 2*zhe_2*zhe_3",
+      "parity": "mixed",
+      "even_component": "zhe_1**2 + zhe_2**2",
+      "odd_component": "-zhe_3**2 + zhe_4**2"
+    },
+    {
+      "signature": "011",
+      "weights": [
+        1,
+        1,
+        -1,
+        -1
+      ],
+      "power": 2,
+      "expression": "zhe_1**2 + zhe_2**2 - zhe_3**2 - zhe_4**2",
+      "conjugate": "zhe_1**2 + zhe_2**2 - zhe_3**2 - zhe_4**2",
+      "normal_form": "4*pi + 2*zhe_1**2 + 2*zhe_2**2",
+      "parity": "even",
+      "even_component": "zhe_1**2 + zhe_2**2 - zhe_3**2 - zhe_4**2",
+      "odd_component": "0"
+    },
+    {
+      "signature": "100",
+      "weights": [
+        1,
+        -1,
+        1,
+        1
+      ],
+      "power": 2,
+      "expression": "zhe_1**2 - zhe_2**2 + zhe_3**2 + zhe_4**2",
+      "conjugate": "zhe_1**2 - zhe_2**2 + zhe_3**2 + zhe_4**2",
+      "normal_form": "-4*pi - 2*zhe_2**2",
+      "parity": "even",
+      "even_component": "zhe_1**2 - zhe_2**2 + zhe_3**2 + zhe_4**2",
+      "odd_component": "0"
+    },
+    {
+      "signature": "101",
+      "weights": [
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "power": 2,
+      "expression": "zhe_1**2 - zhe_2**2 + zhe_3**2 - zhe_4**2",
+      "conjugate": "zhe_1**2 - zhe_2**2 - zhe_3**2 + zhe_4**2",
+      "normal_form": "-2*zhe_1*zhe_2 - 2*zhe_1*zhe_3 - 2*zhe_2**2 - 2*zhe_2*zhe_3",
+      "parity": "mixed",
+      "even_component": "zhe_1**2 - zhe_2**2",
+      "odd_component": "zhe_3**2 - zhe_4**2"
+    },
+    {
+      "signature": "110",
+      "weights": [
+        1,
+        -1,
+        -1,
+        1
+      ],
+      "power": 2,
+      "expression": "zhe_1**2 - zhe_2**2 - zhe_3**2 + zhe_4**2",
+      "conjugate": "zhe_1**2 - zhe_2**2 + zhe_3**2 - zhe_4**2",
+      "normal_form": "2*zhe_1**2 + 2*zhe_1*zhe_2 + 2*zhe_1*zhe_3 + 2*zhe_2*zhe_3",
+      "parity": "mixed",
+      "even_component": "zhe_1**2 - zhe_2**2",
+      "odd_component": "-zhe_3**2 + zhe_4**2"
+    },
+    {
+      "signature": "111",
+      "weights": [
+        1,
+        -1,
+        -1,
+        -1
+      ],
+      "power": 2,
+      "expression": "zhe_1**2 - zhe_2**2 - zhe_3**2 - zhe_4**2",
+      "conjugate": "zhe_1**2 - zhe_2**2 - zhe_3**2 - zhe_4**2",
+      "normal_form": "4*pi + 2*zhe_1**2",
+      "parity": "even",
+      "even_component": "zhe_1**2 - zhe_2**2 - zhe_3**2 - zhe_4**2",
+      "odd_component": "0"
+    },
+    {
+      "signature": "000",
+      "weights": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "power": 3,
+      "expression": "zhe_1**3 + zhe_2**3 + zhe_3**3 + zhe_4**3",
+      "conjugate": "zhe_1**3 + zhe_2**3 + zhe_3**3 + zhe_4**3",
+      "normal_form": "6*a*pi",
+      "parity": "even",
+      "even_component": "zhe_1**3 + zhe_2**3 + zhe_3**3 + zhe_4**3",
+      "odd_component": "0"
+    },
+    {
+      "signature": "001",
+      "weights": [
+        1,
+        1,
+        1,
+        -1
+      ],
+      "power": 3,
+      "expression": "zhe_1**3 + zhe_2**3 + zhe_3**3 - zhe_4**3",
+      "conjugate": "zhe_1**3 + zhe_2**3 - zhe_3**3 + zhe_4**3",
+      "normal_form": "2*a*pi - 4*pi*zhe_1 - 4*pi*zhe_2 - 4*pi*zhe_3 + 2*zhe_1*zhe_2*zhe_3",
+      "parity": "mixed",
+      "even_component": "zhe_1**3 + zhe_2**3",
+      "odd_component": "zhe_3**3 - zhe_4**3"
+    },
+    {
+      "signature": "010",
+      "weights": [
+        1,
+        1,
+        -1,
+        1
+      ],
+      "power": 3,
+      "expression": "zhe_1**3 + zhe_2**3 - zhe_3**3 + zhe_4**3",
+      "conjugate": "zhe_1**3 + zhe_2**3 + zhe_3**3 - zhe_4**3",
+      "normal_form": "2*a*pi + 4*pi*zhe_3 - 2*zhe_1**2*zhe_2 - 2*zhe_1*zhe_2**2 - 2*zhe_1*zhe_2*zhe_3",
+      "parity": "mixed",
+      "even_component": "zhe_1**3 + zhe_2**3",
+      "odd_component": "-zhe_3**3 + zhe_4**3"
+    },
+    {
+      "signature": "011",
+      "weights": [
+        1,
+        1,
+        -1,
+        -1
+      ],
+      "power": 3,
+      "expression": "zhe_1**3 + zhe_2**3 - zhe_3**3 - zhe_4**3",
+      "conjugate": "zhe_1**3 + zhe_2**3 - zhe_3**3 - zhe_4**3",
+      "normal_form": "-2*a*pi - 4*pi*zhe_1 - 4*pi*zhe_2 - 2*zhe_1**2*zhe_2 - 2*zhe_1*zhe_2**2",
+      "parity": "even",
+      "even_component": "zhe_1**3 + zhe_2**3 - zhe_3**3 - zhe_4**3",
+      "odd_component": "0"
+    },
+    {
+      "signature": "100",
+      "weights": [
+        1,
+        -1,
+        1,
+        1
+      ],
+      "power": 3,
+      "expression": "zhe_1**3 - zhe_2**3 + zhe_3**3 + zhe_4**3",
+      "conjugate": "zhe_1**3 - zhe_2**3 + zhe_3**3 + zhe_4**3",
+      "normal_form": "2*a*pi + 4*pi*zhe_1 + 4*pi*zhe_2 + 2*zhe_1**3 + 2*zhe_1**2*zhe_2 + 2*zhe_1*zhe_2**2",
+      "parity": "even",
+      "even_component": "zhe_1**3 - zhe_2**3 + zhe_3**3 + zhe_4**3",
+      "odd_component": "0"
+    },
+    {
+      "signature": "101",
+      "weights": [
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "power": 3,
+      "expression": "zhe_1**3 - zhe_2**3 + zhe_3**3 - zhe_4**3",
+      "conjugate": "zhe_1**3 - zhe_2**3 - zhe_3**3 + zhe_4**3",
+      "normal_form": "-2*a*pi - 4*pi*zhe_3 + 2*zhe_1**3 + 2*zhe_1**2*zhe_2 + 2*zhe_1*zhe_2**2 + 2*zhe_1*zhe_2*zhe_3",
+      "parity": "mixed",
+      "even_component": "zhe_1**3 - zhe_2**3",
+      "odd_component": "zhe_3**3 - zhe_4**3"
+    },
+    {
+      "signature": "110",
+      "weights": [
+        1,
+        -1,
+        -1,
+        1
+      ],
+      "power": 3,
+      "expression": "zhe_1**3 - zhe_2**3 - zhe_3**3 + zhe_4**3",
+      "conjugate": "zhe_1**3 - zhe_2**3 + zhe_3**3 - zhe_4**3",
+      "normal_form": "-2*a*pi + 4*pi*zhe_1 + 4*pi*zhe_2 + 4*pi*zhe_3 + 2*zhe_1**3 - 2*zhe_1*zhe_2*zhe_3",
+      "parity": "mixed",
+      "even_component": "zhe_1**3 - zhe_2**3",
+      "odd_component": "-zhe_3**3 + zhe_4**3"
+    },
+    {
+      "signature": "111",
+      "weights": [
+        1,
+        -1,
+        -1,
+        -1
+      ],
+      "power": 3,
+      "expression": "zhe_1**3 - zhe_2**3 - zhe_3**3 - zhe_4**3",
+      "conjugate": "zhe_1**3 - zhe_2**3 - zhe_3**3 - zhe_4**3",
+      "normal_form": "-6*a*pi + 2*zhe_1**3",
+      "parity": "even",
+      "even_component": "zhe_1**3 - zhe_2**3 - zhe_3**3 - zhe_4**3",
+      "odd_component": "0"
+    },
+    {
+      "signature": "000",
+      "weights": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "power": 4,
+      "expression": "zhe_1**4 + zhe_2**4 + zhe_3**4 + zhe_4**4",
+      "conjugate": "zhe_1**4 + zhe_2**4 + zhe_3**4 + zhe_4**4",
+      "normal_form": "8*pi**2 - 8*pi",
+      "parity": "even",
+      "even_component": "zhe_1**4 + zhe_2**4 + zhe_3**4 + zhe_4**4",
+      "odd_component": "0"
+    },
+    {
+      "signature": "001",
+      "weights": [
+        1,
+        1,
+        1,
+        -1
+      ],
+      "power": 4,
+      "expression": "zhe_1**4 + zhe_2**4 + zhe_3**4 - zhe_4**4",
+      "conjugate": "zhe_1**4 + zhe_2**4 - zhe_3**4 + zhe_4**4",
+      "normal_form": "4*a*pi*zhe_1 + 4*a*pi*zhe_2 + 4*a*pi*zhe_3 + 4*pi*zhe_1*zhe_2 + 4*pi*zhe_1*zhe_3 + 4*pi*zhe_2*zhe_3 - 4*pi",
+      "parity": "mixed",
+      "even_component": "zhe_1**4 + zhe_2**4",
+      "odd_component": "zhe_3**4 - zhe_4**4"
+    },
+    {
+      "signature": "010",
+      "weights": [
+        1,
+        1,
+        -1,
+        1
+      ],
+      "power": 4,
+      "expression": "zhe_1**4 + zhe_2**4 - zhe_3**4 + zhe_4**4",
+      "conjugate": "zhe_1**4 + zhe_2**4 + zhe_3**4 - zhe_4**4",
+      "normal_form": "-4*a*pi*zhe_3 - 4*pi*zhe_1**2 - 4*pi*zhe_1*zhe_2 - 4*pi*zhe_1*zhe_3 - 4*pi*zhe_2**2 - 4*pi*zhe_2*zhe_3 - 4*pi",
+      "parity": "mixed",
+      "even_component": "zhe_1**4 + zhe_2**4",
+      "odd_component": "-zhe_3**4 + zhe_4**4"
+    },
+    {
+      "signature": "011",
+      "weights": [
+        1,
+        1,
+        -1,
+        -1
+      ],
+      "power": 4,
+      "expression": "zhe_1**4 + zhe_2**4 - zhe_3**4 - zhe_4**4",
+      "conjugate": "zhe_1**4 + zhe_2**4 - zhe_3**4 - zhe_4**4",
+      "normal_form": "4*a*pi*zhe_1 + 4*a*pi*zhe_2 - 8*pi**2 - 4*pi*zhe_1**2 - 4*pi*zhe_2**2",
+      "parity": "even",
+      "even_component": "zhe_1**4 + zhe_2**4 - zhe_3**4 - zhe_4**4",
+      "odd_component": "0"
+    },
+    {
+      "signature": "100",
+      "weights": [
+        1,
+        -1,
+        1,
+        1
+      ],
+      "power": 4,
+      "expression": "zhe_1**4 - zhe_2**4 + zhe_3**4 + zhe_4**4",
+      "conjugate": "zhe_1**4 - zhe_2**4 + zhe_3**4 + zhe_4**4",
+      "normal_form": "-4*a*pi*zhe_2 + 8*pi**2 + 4*pi*zhe_2**2 - 4*pi",
+      "parity": "even",
+      "even_component": "zhe_1**4 - zhe_2**4 + zhe_3**4 + zhe_4**4",
+      "odd_component": "0"
+    },
+    {
+      "signature": "101",
+      "weights": [
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "power": 4,
+      "expression": "zhe_1**4 - zhe_2**4 + zhe_3**4 - zhe_4**4",
+      "conjugate": "zhe_1**4 - zhe_2**4 - zhe_3**4 + zhe_4**4",
+      "normal_form": "4*a*pi*zhe_1 + 4*a*pi*zhe_3 + 4*pi*zhe_1*zhe_2 + 4*pi*zhe_1*zhe_3 + 4*pi*zhe_2**2 + 4*pi*zhe_2*zhe_3",
+      "parity": "mixed",
+      "even_component": "zhe_1**4 - zhe_2**4",
+      "odd_component": "zhe_3**4 - zhe_4**4"
+    },
+    {
+      "signature": "110",
+      "weights": [
+        1,
+        -1,
+        -1,
+        1
+      ],
+      "power": 4,
+      "expression": "zhe_1**4 - zhe_2**4 - zhe_3**4 + zhe_4**4",
+      "conjugate": "zhe_1**4 - zhe_2**4 + zhe_3**4 - zhe_4**4",
+      "normal_form": "-4*a*pi*zhe_2 - 4*a*pi*zhe_3 - 4*pi*zhe_1**2 - 4*pi*zhe_1*zhe_2 - 4*pi*zhe_1*zhe_3 - 4*pi*zhe_2*zhe_3",
+      "parity": "mixed",
+      "even_component": "zhe_1**4 - zhe_2**4",
+      "odd_component": "-zhe_3**4 + zhe_4**4"
+    },
+    {
+      "signature": "111",
+      "weights": [
+        1,
+        -1,
+        -1,
+        -1
+      ],
+      "power": 4,
+      "expression": "zhe_1**4 - zhe_2**4 - zhe_3**4 - zhe_4**4",
+      "conjugate": "zhe_1**4 - zhe_2**4 - zhe_3**4 - zhe_4**4",
+      "normal_form": "4*a*pi*zhe_1 - 8*pi**2 - 4*pi*zhe_1**2 + 4*pi",
+      "parity": "even",
+      "even_component": "zhe_1**4 - zhe_2**4 - zhe_3**4 - zhe_4**4",
+      "odd_component": "0"
+    }
+  ]
+}

@@ -1,0 +1,501 @@
+PASS: Exact rational exponent tests.
+PASS: Integer prime factorization.
+PASS: Explicit Planck factors preserved.
+PASS: Numerator/denominator cancellation.
+PASS: Original factor occurrences retained.
+PASS: Fractional-power branches preserved.
+PASS: Functions and additive trees preserved.
+
+=== GEOMETRY DICTIONARY ===
+Distinct written source expressions: 142
+Total written factor occurrences: 1628
+
+WRITTEN: 74 factors
+  !5
+  ((2*D_Do)+(2*pi))
+  ((4*D_Do)+(4*pi))
+  (2^11)
+  (2^7)
+  (2^8)
+  (5/2)
+  (D_Do+pi)
+  (e^(γ/3))
+  (e^pi)
+  (e^γ)
+  (pi^7)
+  (pi^8)
+  (s^8)
+  (s^9)
+  (zhe_1^12)
+  (zhe_1^14)
+  (zhe_1^6)
+  (zhe_1^8)
+  -1
+  12
+  14
+  18
+  2
+  24
+  28
+  3
+  32
+  35
+  36
+  4
+  5
+  6
+  7
+  8
+  9
+  C_CF
+  C_CFP
+  C_Q
+  C_U
+  C_d
+  D_d
+  G_Ga
+  G_Gi
+  Im(ipt)
+  Im(omega_1)
+  K
+  L
+  L_1
+  L_2
+  L_Li
+  P
+  P_up
+  Re(ipt)
+  S
+  V_5_2
+  V_6_1
+  V_7_2
+  V_9_2
+  V_fe
+  W_We
+  f_1
+  i
+  omega_2
+  pi
+  s
+  x_infinity
+  zeta(2)
+  zeta(3)
+  zhe_1
+  zhe_2
+  α_F
+  δ_F
+  φ
+
+NORMALIZED: 58 factors
+  ((2*D_Do)+(2*pi))
+  ((4*D_Do)+(4*pi))
+  (D_Do+pi)
+  (e^(γ/3))
+  (e^pi)
+  (e^γ)
+  (pi^7)
+  (pi^8)
+  (s^8)
+  (s^9)
+  (zhe_1^12)
+  (zhe_1^14)
+  (zhe_1^6)
+  (zhe_1^8)
+  -1
+  11
+  2
+  3
+  5
+  7
+  C_CF
+  C_CFP
+  C_Q
+  C_U
+  C_d
+  D_d
+  G_Ga
+  G_Gi
+  Im(ipt)
+  Im(omega_1)
+  K
+  L
+  L_1
+  L_2
+  L_Li
+  P
+  P_up
+  Re(ipt)
+  S
+  V_5_2
+  V_6_1
+  V_7_2
+  V_9_2
+  V_fe
+  W_We
+  f_1
+  i
+  omega_2
+  pi
+  s
+  x_infinity
+  zeta(2)
+  zeta(3)
+  zhe_1
+  zhe_2
+  α_F
+  δ_F
+  φ
+
+=== GEOMETRIC MATRICES ===
+written/external: 288 x 74
+written/internal: 288 x 74
+normalized/external: 288 x 58
+normalized/internal: 288 x 58
+
+=== INTERNAL GEOMETRY FAMILIES ===
+
+Population 28: Im(ipt)^(1)
+  081 | C3 | N_mom ̇ | zhe_3*zhe_4 | sign exponent: 1
+  082 | C3 | E_A_mass ̇ | zhe_3*zhe_4 | sign exponent: 1
+  083 | C3 | E_e ̇ | zhe_3*zhe_4 | sign exponent: 1
+  084 | C3 | E_μ ̇ | zhe_3*zhe_4 | sign exponent: 1
+  085 | C3 | E_+ ̇ | zhe_3*zhe_4 | sign exponent: 1
+  086 | C3 | E_n ̇ | zhe_3*zhe_4 | sign exponent: 1
+  087 | C3 | E_∆ ̇ | zhe_3*zhe_4 | sign exponent: 1
+  088 | C3 | E_τ ̇ | zhe_3*zhe_4 | sign exponent: 1
+  089 | C3 | E_de ̇ | zhe_3*zhe_4 | sign exponent: 1
+  090 | C3 | E_he ̇ | zhe_3*zhe_4 | sign exponent: 1
+  091 | C3 | E_tri ̇ | zhe_3*zhe_4 | sign exponent: 1
+  092 | C3 | E_α ̇ | zhe_3*zhe_4 | sign exponent: 1
+  093 | C3 | kg⋮eV | zhe_3*zhe_4 | sign exponent: 1
+  094 | C3 | eV⋮kg | zhe_3*zhe_4 | sign exponent: 0
+  095 | C3 | J⋮kg | zhe_3*zhe_4 | sign exponent: 0
+  096 | C3 | J⋮A_mass | zhe_3*zhe_4 | sign exponent: 0
+  097 | C3 | kg⋮J | zhe_3*zhe_4 | sign exponent: 1
+  098 | C3 | A_mass⋮J | zhe_3*zhe_4 | sign exponent: 1
+  099 | C3 | E_e | zhe_3*zhe_4 | sign exponent: 1
+  100 | C3 | E_μ | zhe_3*zhe_4 | sign exponent: 1
+  101 | C3 | E_+ | zhe_3*zhe_4 | sign exponent: 1
+  102 | C3 | E_n | zhe_3*zhe_4 | sign exponent: 1
+  103 | C3 | E_∆ | zhe_3*zhe_4 | sign exponent: 1
+  104 | C3 | E_τ | zhe_3*zhe_4 | sign exponent: 1
+  105 | C3 | E_de | zhe_3*zhe_4 | sign exponent: 1
+  106 | C3 | E_he | zhe_3*zhe_4 | sign exponent: 1
+  107 | C3 | E_tri | zhe_3*zhe_4 | sign exponent: 1
+  108 | C3 | E_α | zhe_3*zhe_4 | sign exponent: 1
+
+Population 19: L^(-1)
+  152 | C5 | A_mass | zhe_1 - zhe_2 | sign exponent: 0
+  153 | C5 | kg⋮A_mass | zhe_1 - zhe_2 | sign exponent: -1
+  154 | C5 | A_r(e) | zhe_1 - zhe_2 | sign exponent: -1
+  155 | C5 | A_r(+) | zhe_1 - zhe_2 | sign exponent: -1
+  156 | C5 | A_r(n) | zhe_1 - zhe_2 | sign exponent: -1
+  157 | C5 | A_r(de) | zhe_1 - zhe_2 | sign exponent: -1
+  158 | C5 | A_r(he) | zhe_1 - zhe_2 | sign exponent: -1
+  159 | C5 | A_r(tri) | zhe_1 - zhe_2 | sign exponent: -1
+  160 | C5 | A_r(α) | zhe_1 - zhe_2 | sign exponent: -1
+  161 | C5 | m_e/A_mass | zhe_1 - zhe_2 | sign exponent: -1
+  162 | C5 | m_∆/A_mass | zhe_1 - zhe_2 | sign exponent: -1
+  163 | C5 | m_μ/A_mass | zhe_1 - zhe_2 | sign exponent: -1
+  164 | C5 | m_+/A_mass | zhe_1 - zhe_2 | sign exponent: -1
+  165 | C5 | m_n/A_mass | zhe_1 - zhe_2 | sign exponent: -1
+  166 | C5 | m_τ/A_mass | zhe_1 - zhe_2 | sign exponent: -1
+  167 | C5 | m_de/A_mass | zhe_1 - zhe_2 | sign exponent: -1
+  168 | C5 | m_he/A_mass | zhe_1 - zhe_2 | sign exponent: -1
+  169 | C5 | m_tri/A_mass | zhe_1 - zhe_2 | sign exponent: -1
+  170 | C5 | m_α/A_mass | zhe_1 - zhe_2 | sign exponent: -1
+
+Population 14: 2^(-3) * P_up^(1) * i^(1)
+  239 | C7 | kg⋮1/m | zhe_3^2 - zhe_4^2 | sign exponent: -1
+  240 | C7 | A_mass⋮1/m | zhe_3^2 - zhe_4^2 | sign exponent: -1
+  241 | C7 | 1/m⋮kg | zhe_3^2 - zhe_4^2 | sign exponent: 0
+  242 | C7 | 1/m⋮A_mass | zhe_3^2 - zhe_4^2 | sign exponent: 0
+  243 | C7 | λ_C | zhe_3^2 - zhe_4^2 | sign exponent: 0
+  244 | C7 | λ_μ | zhe_3^2 - zhe_4^2 | sign exponent: 0
+  245 | C7 | λ_+ | zhe_3^2 - zhe_4^2 | sign exponent: 0
+  246 | C7 | λ_n | zhe_3^2 - zhe_4^2 | sign exponent: 0
+  247 | C7 | λ_τ | zhe_3^2 - zhe_4^2 | sign exponent: 0
+  248 | C7 | λ_- | zhe_3^2 - zhe_4^2 | sign exponent: 0
+  249 | C7 | λ_μ_- | zhe_3^2 - zhe_4^2 | sign exponent: 0
+  250 | C7 | λ_+_- | zhe_3^2 - zhe_4^2 | sign exponent: 0
+  251 | C7 | λ_n_- | zhe_3^2 - zhe_4^2 | sign exponent: 0
+  252 | C7 | λ_τ_- | zhe_3^2 - zhe_4^2 | sign exponent: 0
+
+Population 12: zeta(2)^(1/2)
+  007 | C1 | Delta_nu_Cs | zhe_theta^2 | sign exponent: 1
+  008 | C1 | eV⋮Hz | zhe_theta^2 | sign exponent: 1
+  009 | C1 | J⋮Hz | zhe_theta^2 | sign exponent: 1
+  010 | C1 | Hz⋮J | zhe_theta^2 | sign exponent: 0
+  011 | C1 | Hz⋮eV | zhe_theta^2 | sign exponent: 0
+  012 | C1 | ℏ̇ | zhe_theta^2 | sign exponent: 0
+  013 | C1 | ℏ | zhe_theta^2 | sign exponent: 0
+  014 | C1 | h | zhe_theta^2 | sign exponent: 0
+  015 | C1 | q_c | zhe_theta^2 | sign exponent: 0
+  016 | C1 | 2q_c | zhe_theta^2 | sign exponent: 0
+  017 | C1 | μ_B/e | zhe_theta^2 | sign exponent: 0
+  018 | C1 | μ_N/e | zhe_theta^2 | sign exponent: 0
+
+Population 12: 2^(1) * 3^(2) * C_Q^(1)
+  264 | C8 | M_e | zhe_1^2 + zhe_3^2 + zhe_4^2 | sign exponent: 0
+  265 | C8 | M_μ | zhe_1^2 + zhe_3^2 + zhe_4^2 | sign exponent: 0
+  266 | C8 | M_+ | zhe_1^2 + zhe_3^2 + zhe_4^2 | sign exponent: 0
+  267 | C8 | M_A_mass | zhe_1^2 + zhe_3^2 + zhe_4^2 | sign exponent: 0
+  268 | C8 | M_n | zhe_1^2 + zhe_3^2 + zhe_4^2 | sign exponent: 0
+  269 | C8 | M_τ | zhe_1^2 + zhe_3^2 + zhe_4^2 | sign exponent: 0
+  270 | C8 | M_de | zhe_1^2 + zhe_3^2 + zhe_4^2 | sign exponent: 0
+  271 | C8 | M_he | zhe_1^2 + zhe_3^2 + zhe_4^2 | sign exponent: 0
+  272 | C8 | M_tri | zhe_1^2 + zhe_3^2 + zhe_4^2 | sign exponent: 0
+  273 | C8 | M_α | zhe_1^2 + zhe_3^2 + zhe_4^2 | sign exponent: 0
+  274 | C8 | M_12_C | zhe_1^2 + zhe_3^2 + zhe_4^2 | sign exponent: 0
+  275 | C8 | N_A | zhe_1^2 + zhe_3^2 + zhe_4^2 | sign exponent: 0
+
+Population 8: 2^(-3/2) * K^(-1) * pi^(1) * s^(1)
+  199 | C6 | k_B | zhe_2 - zhe_3 - zhe_4 | sign exponent: 0
+  200 | C6 | k_B ⃛ | zhe_2 - zhe_3 - zhe_4 | sign exponent: 0
+  201 | C6 | K⋮eV | zhe_2 - zhe_3 - zhe_4 | sign exponent: 0
+  202 | C6 | K⋮J | zhe_2 - zhe_3 - zhe_4 | sign exponent: 0
+  203 | C6 | eV⋮K | zhe_2 - zhe_3 - zhe_4 | sign exponent: 1
+  204 | C6 | J⋮K | zhe_2 - zhe_3 - zhe_4 | sign exponent: 1
+  205 | C6 | n_0 | zhe_2 - zhe_3 - zhe_4 | sign exponent: 1
+  206 | C6 | n_1 | zhe_2 - zhe_3 - zhe_4 | sign exponent: 1
+
+Population 6: 2^(-1) * 3^(-2) * V_7_2^(1)
+  001 | C1 | eV | zhe_theta | sign exponent: 0
+  002 | C1 | J⋮eV | zhe_theta | sign exponent: 1
+  003 | C1 | -e/m_e | zhe_theta | sign exponent: 0
+  004 | C1 | e/m_+ | zhe_theta | sign exponent: 0
+  005 | C1 | μ_B/h | zhe_theta | sign exponent: 0
+  006 | C1 | μ_N/h | zhe_theta | sign exponent: 0
+
+Population 6: 2^(5) * G_Gi^(1)
+  224 | C7 | μ_n | zhe_1^2 - zhe_2^2 | sign exponent: 1
+  225 | C7 | γ_n ̇ | zhe_1^2 - zhe_2^2 | sign exponent: 1
+  226 | C7 | γ_n | zhe_1^2 - zhe_2^2 | sign exponent: 1
+  227 | C7 | μ_n/μ_B | zhe_1^2 - zhe_2^2 | sign exponent: 1
+  228 | C7 | μ_n/μ_N | zhe_1^2 - zhe_2^2 | sign exponent: 1
+  229 | C7 | g_n | zhe_1^2 - zhe_2^2 | sign exponent: 1
+
+Population 5: s^(-1)
+  026 | C1 | ℏc ̇ | zhe_theta^3 | sign exponent: 0
+  027 | C1 | 1/m⋮eV | zhe_theta^3 | sign exponent: 0
+  028 | C1 | eV⋮1/m | zhe_theta^3 | sign exponent: 1
+  029 | C1 | 1/m⋮J | zhe_theta^3 | sign exponent: 0
+  030 | C1 | J⋮1/m | zhe_theta^3 | sign exponent: 1
+
+Population 5: C_U^(1/2)
+  230 | C7 | Hz⋮kg | zhe_1^2 - zhe_2^2 | sign exponent: 1
+  231 | C7 | Hz⋮A_mass | zhe_1^2 - zhe_2^2 | sign exponent: 1
+  232 | C7 | N_time | zhe_1^2 - zhe_2^2 | sign exponent: 1
+  233 | C7 | A_mass⋮Hz | zhe_1^2 - zhe_2^2 | sign exponent: 0
+  234 | C7 | kg⋮Hz | zhe_1^2 - zhe_2^2 | sign exponent: 0
+
+Population 5: P^(2)
+  257 | C8 | b | zhe_1^2 + zhe_3^2 + zhe_4^2 | sign exponent: 0
+  258 | C8 | c_2 | zhe_1^2 + zhe_3^2 + zhe_4^2 | sign exponent: 0
+  259 | C8 | 1/m⋮K | zhe_1^2 + zhe_3^2 + zhe_4^2 | sign exponent: 0
+  260 | C8 | K⋮1/m | zhe_1^2 + zhe_3^2 + zhe_4^2 | sign exponent: 1
+  261 | C8 | k_B ̇ | zhe_1^2 + zhe_3^2 + zhe_4^2 | sign exponent: 1
+
+Population 5: 11^(1/2) * 2^(-3) * K^(1) * pi^(-1)
+  284 | C8 | e/ℏ | zhe_2^2 - zhe_3^2 - zhe_4^2 | sign exponent: -1
+  285 | C8 | K_J | zhe_2^2 - zhe_3^2 - zhe_4^2 | sign exponent: -1
+  286 | C8 | Φ_0 | zhe_2^2 - zhe_3^2 - zhe_4^2 | sign exponent: 0
+  287 | C8 | ℏ¨ | zhe_2^2 - zhe_3^2 - zhe_4^2 | sign exponent: 0
+  288 | C8 | h˙ | zhe_2^2 - zhe_3^2 - zhe_4^2 | sign exponent: 0
+
+Population 4: 2^(-1) * Re(ipt)^(1)
+  073 | C3 | E_p ̇ | zhe_3*zhe_4 | sign exponent: 1
+  074 | C3 | R_K | zhe_3*zhe_4 | sign exponent: 0
+  075 | C3 | Z_0 | zhe_3*zhe_4 | sign exponent: 0
+  076 | C3 | Z_p | zhe_3*zhe_4 | sign exponent: 0
+
+Population 4: 2^(-1) * Im(ipt)^(1)
+  077 | C3 | Hz⋮1/m | zhe_3*zhe_4 | sign exponent: 0
+  078 | C3 | A_vel | zhe_3*zhe_4 | sign exponent: 1
+  079 | C3 | A_mom | zhe_3*zhe_4 | sign exponent: 1
+  080 | C3 | N_mom | zhe_3*zhe_4 | sign exponent: 1
+
+Population 4: 2^(1) * 3^(-2) * 5^(1) * 7^(1) * δ_F^(-1)
+  173 | C5 | A_e_pot | zhe_1 + zhe_2 | sign exponent: 1
+  174 | C5 | R_∞hc ̇ | zhe_1 + zhe_2 | sign exponent: 1
+  175 | C5 | E_h⋮eV | zhe_1 + zhe_2 | sign exponent: 1
+  176 | C5 | eV⋮E_h | zhe_1 + zhe_2 | sign exponent: 0
+
+Population 4: 2^(-3/2) * G_Gi^(1)
+  177 | C5 | E_h⋮kg | zhe_3 + zhe_4 | sign exponent: 1
+  178 | C5 | kg⋮E_h | zhe_3 + zhe_4 | sign exponent: 0
+  179 | C5 | E_h⋮A_mass | zhe_3 + zhe_4 | sign exponent: 1
+  180 | C5 | A_mass⋮E_h | zhe_3 + zhe_4 | sign exponent: 0
+
+Population 4: 2^(2) * 5^(1/2) * 7^(1/2) * pi^(1) * s^(-1)
+  181 | C6 | K⋮kg | zhe_1 - zhe_3 - zhe_4 | sign exponent: 0
+  182 | C6 | kg⋮K | zhe_1 - zhe_3 - zhe_4 | sign exponent: 1
+  183 | C6 | K⋮A_mass | zhe_1 - zhe_3 - zhe_4 | sign exponent: 0
+  184 | C6 | A_mass⋮K | zhe_1 - zhe_3 - zhe_4 | sign exponent: 1
+
+Population 4: 2^(-2) * 3^(1/2) * K^(-1) * V_6_1^(1) * pi^(-1)
+  235 | C7 | A_time | zhe_3^2 + zhe_4^2 | sign exponent: -1
+  236 | C7 | Hz⋮E_h | zhe_3^2 + zhe_4^2 | sign exponent: -1
+  237 | C7 | E_h⋮Hz | zhe_3^2 + zhe_4^2 | sign exponent: 0
+  238 | C7 | R_∞_c ̇ | zhe_3^2 + zhe_4^2 | sign exponent: 0
+
+Population 4: 2^(-1) * 3^(2) * pi^(2) * s^(-2)
+  253 | C8 | b' | zhe_1^2 - zhe_3^2 - zhe_4^2 | sign exponent: 0
+  254 | C8 | k_B ̈ | zhe_1^2 - zhe_3^2 - zhe_4^2 | sign exponent: 0
+  255 | C8 | K⋮Hz | zhe_1^2 - zhe_3^2 - zhe_4^2 | sign exponent: 0
+  256 | C8 | Hz⋮K | zhe_1^2 - zhe_3^2 - zhe_4^2 | sign exponent: 1
+
+Population 3: 5^(-1) * 7^(-1) * L_2^(1/2)
+  023 | C1 | F_90 | zhe_theta^3 | sign exponent: -1
+  024 | C1 | H_90 | zhe_theta^3 | sign exponent: 0
+  025 | C1 | Ω_90 | zhe_theta^3 | sign exponent: 0
+
+Population 3: 2^(-1) * 3^(-1) * C_d^(1)
+  031 | C1 | κ | zhe_theta^4 | sign exponent: 0
+  032 | C1 | A_perm | zhe_theta^4 | sign exponent: -1
+  033 | C1 | ε_0 | zhe_theta^4 | sign exponent: -1
+
+Population 3: 2^(1) * 5^(-1) * 7^(-1) * omega_2^(1) * pi^(1)
+  041 | C2 | A_mdm | zhe_r^2 | sign exponent: 0
+  042 | C2 | μ_B | zhe_r^2 | sign exponent: 0
+  043 | C2 | μ_N | zhe_r^2 | sign exponent: 0
+
+Population 3: 3^(2) * 5^(-1) * 7^(-1) * pi^(1)
+  046 | C2 | μ_tri/μ_N | zhe_r^2 | sign exponent: 1
+  047 | C2 | μ_tri/μ_B | zhe_r^2 | sign exponent: 1
+  048 | C2 | g_tri | zhe_r^2 | sign exponent: 1
+
+Population 3: 2^(1) * 3^(-2) * pi^(1)
+  049 | C2 | μ_e/μ_μ | zhe_r^3 | sign exponent: 1
+  050 | C2 | G | zhe_r^3 | sign exponent: 1
+  051 | C2 | G/ℏc | zhe_r^3 | sign exponent: 1
+
+Population 3: 2^(-2) * 5^(3/2) * 7^(1/2) * pi^(-1)
+  061 | C2 | g_he | zhe_r^4 | sign exponent: 0
+  062 | C2 | μ_he/μ_N | zhe_r^4 | sign exponent: 0
+  063 | C2 | μ_he/μ_B | zhe_r^4 | sign exponent: 0
+
+Population 3: 2^(4) * W_We^(-1) * pi^(1)
+  109 | C4 | g_de | zhe_1 * zhe_3 * zhe_4 | sign exponent: 1
+  110 | C4 | μ_de/μ_N | zhe_1 * zhe_3 * zhe_4 | sign exponent: 1
+  111 | C4 | μ_de/μ_B | zhe_1 * zhe_3 * zhe_4 | sign exponent: 1
+
+Population 3: 5^(1) * 7^(1) * C_d^(-1) * zeta(2)^(1/3)
+  115 | C4 | μ_μ/μ_B | zhe_1^3 * zhe_3^3 * zhe_4^3 | sign exponent: 0
+  116 | C4 | μ_μ/μ_N | zhe_1^3 * zhe_3^3 * zhe_4^3 | sign exponent: 0
+  117 | C4 | g_μ | zhe_1^3 * zhe_3^3 * zhe_4^3 | sign exponent: 0
+
+Population 3: 2^(3) * C_d^(-1)
+  118 | C4 | R | zhe_1^4*zhe_3^4*zhe_4^4 | sign exponent: 1
+  119 | C4 | V_m_0 | zhe_1^4*zhe_3^4*zhe_4^4 | sign exponent: 1
+  120 | C4 | V_m_1 | zhe_1^4*zhe_3^4*zhe_4^4 | sign exponent: 1
+
+Population 3: 2^(5) * C_CFP^(2) * D_d^(-1)
+  121 | C4 | μ_e/μ_B | zhe_1^6 * zhe_3^6 * zhe_4^6 | sign exponent: 0
+  122 | C4 | μ_e/μ_N | zhe_1^6 * zhe_3^6 * zhe_4^6 | sign exponent: 0
+  123 | C4 | g_e | zhe_1^6 * zhe_3^6 * zhe_4^6 | sign exponent: 0
+
+Population 3: 2^(-3) * 3^(1) * K^(-2) * pi^(2)
+  130 | C4 | μ_+/μ_B | zhe_2*zhe_3*zhe_4 | sign exponent: 1
+  131 | C4 | μ_+/μ_N | zhe_2*zhe_3*zhe_4 | sign exponent: 1
+  132 | C4 | g_+ | zhe_2*zhe_3*zhe_4 | sign exponent: 1
+
+Population 3: 2^(1) * 5^(-1) * 7^(-1) * K^(1)
+  139 | C4 | F | zhe_2^2 * zhe_3^2 * zhe_4^2 | sign exponent: 1
+  282 | C8 | c_1 | zhe_2^2 - zhe_3^2 - zhe_4^2 | sign exponent: 1
+  283 | C8 | c_1L | zhe_2^2 - zhe_3^2 - zhe_4^2 | sign exponent: 1
+
+Population 3: 2^(3) * 5^(1/2) * 7^(1/2) * D_d^(1)
+  211 | C6 | R_∞hc ̈ | zhe_2 + zhe_3 + zhe_4 | sign exponent: 0
+  212 | C6 | E_h | zhe_2 + zhe_3 + zhe_4 | sign exponent: 0
+  213 | C6 | J⋮E_h | zhe_2 + zhe_3 + zhe_4 | sign exponent: 1
+
+Population 3: 2^(7/2) * 3^(1/2) * s^(1)
+  214 | C6 | R_∞ | zhe_2 + zhe_3 + zhe_4 | sign exponent: 0
+  215 | C6 | E_h⋮1/m | zhe_2 + zhe_3 + zhe_4 | sign exponent: 0
+  216 | C6 | 1/m⋮E_h | zhe_2 + zhe_3 + zhe_4 | sign exponent: 1
+
+Population 2: zeta(3)^(1/2)
+  019 | C1 | G_0^-1 | zhe_theta^2 | sign exponent: 0
+  020 | C1 | G_0 | zhe_theta^2 | sign exponent: 1
+
+Population 2: 5^(-1/2) * 7^(-1/2) * L_1^(1)
+  021 | C1 | A_90 | zhe_theta^2 | sign exponent: 0
+  022 | C1 | C_90 | zhe_theta^2 | sign exponent: 0
+
+Population 2: 11^(1) * K^(-1) * pi^(1)
+  037 | C2 | μ_n/μ_+ | zhe_r^2 | sign exponent: 0
+  038 | C2 | μ_+/μ_n | zhe_r^2 | sign exponent: 0
+
+Population 2: 2^(2) * 3^(2) * K^(1) * pi^(-1)
+  039 | C2 | μ_e/μ_n | zhe_r^2 | sign exponent: 0
+  040 | C2 | μ_n/μ_e | zhe_r^2 | sign exponent: 0
+
+Population 2: 2^(1) * 3^(2) * L_1^(1/2)
+  056 | C2 | μ_de/μ_e | zhe_r^3 | sign exponent: 1
+  057 | C2 | μ_e/μ_de | zhe_r^3 | sign exponent: 1
+
+Population 2: 11^(1) * 5^(1/2) * 7^(-1/2) * C_d^(1) * pi^(-1)
+  064 | C2 | μ_he'/μ_B | zhe_r^4 | sign exponent: 0
+  065 | C2 | μ_he'/μ_N | zhe_r^4 | sign exponent: 0
+
+Population 2: 2^(-1/2) * 3^(2) * 7^(-1/2) * G_Ga^(1/2) * K^(-1)
+  068 | C2 | m_tri | zhe_r^4 | sign exponent: 0
+  069 | C2 | K_cd | zhe_r^4 | sign exponent: 0
+
+Population 2: 2^(-2) * 3^(1) * 7^(1) * pi^(-1) * s^(1)
+  125 | C4 | γ_e | zhe_1^8 * zhe_3^8 * zhe_4^8 | sign exponent: 0
+  126 | C4 | γ_e ̇ | zhe_1^8*zhe_3^8*zhe_4^8 | sign exponent: 0
+
+Population 2: 5^(1/2) * 7^(3/2) * s^(-1)
+  127 | C4 | γ_+' ̇ | zhe_2*zhe_3*zhe_4 | sign exponent: 1
+  128 | C4 | γ_+' | zhe_2*zhe_3*zhe_4 | sign exponent: 1
+
+Population 2: 11^(1/2) * 3^(-2) * K^(1) * pi^(-1)
+  137 | C4 | μ_+'/μ_N | zhe_2^2 * zhe_3^2 * zhe_4^2 | sign exponent: -1
+  138 | C4 | μ_+'/μ_B | zhe_2^2 * zhe_3^2 * zhe_4^2 | sign exponent: -1
+
+Population 2: 2^(-1) * 5^(-1) * pi^(1) * s^(-1)
+  143 | C4 | γ_+ ̇ | zhe_2^2*zhe_3^2*zhe_4^2 | sign exponent: -1
+  144 | C4 | γ_+ | zhe_2^2*zhe_3^2*zhe_4^2 | sign exponent: -1
+
+Population 2: G_Gi^(1/2)
+  145 | C5 | c | zhe_1 - zhe_2 | sign exponent: 0
+  146 | C5 | 1/m⋮Hz | zhe_1 - zhe_2 | sign exponent: 0
+
+Population 2: 2^(3/2) * 3^(1) * 7^(-1/2) * L_1^(-1)
+  147 | C5 | r_e | zhe_1 - zhe_2 | sign exponent: 1
+  148 | C5 | a_0 | zhe_1 - zhe_2 | sign exponent: 1
+
+Population 2: α_F^(1)
+  171 | C5 | eV⋮A_mass | zhe_1 - zhe_2 | sign exponent: 1
+  172 | C5 | A_mass⋮eV | zhe_1 - zhe_2 | sign exponent: 0
+
+Population 2: 2^(5/2) * G_Gi^(-1/2)
+  207 | C6 | μ_B/k_B | zhe_2 - zhe_3 - zhe_4 | sign exponent: 1
+  208 | C6 | μ_N/k_B | zhe_2 - zhe_3 - zhe_4 | sign exponent: 1
+
+Population 2: 5^(-1/2) * 7^(-1/2) * V_6_1^(1)
+  209 | C6 | μ_B/hc | zhe_2 - zhe_3 - zhe_4 | sign exponent: 0
+  210 | C6 | μ_N/hc | zhe_2 - zhe_3 - zhe_4 | sign exponent: 0
+
+Population 2: K^(1) * pi^(-1)
+  217 | C7 | γ_he' | zhe_1^2 + zhe_2^2 | sign exponent: 1
+  218 | C7 | γ_he ̇' | zhe_1^2 + zhe_2^2 | sign exponent: 1
+
+Population 2: 2^(-1/2) * pi^(-1/2) * s^(1)
+  262 | C8 | E_h⋮K | zhe_1^2 + zhe_3^2 + zhe_4^2 | sign exponent: 0
+  263 | C8 | K⋮E_h | zhe_1^2 + zhe_3^2 + zhe_4^2 | sign exponent: 0
+
+Population 2: 2^(1) * 7^(1/2) * K^(-1) * pi^(1)
+  276 | C8 | a | zhe_2^2 + zhe_3^2 + zhe_4^2 | sign exponent: 0
+  277 | C8 | d_220 | zhe_2^2 + zhe_3^2 + zhe_4^2 | sign exponent: 0
+
+=== VALIDATION ===
+PASS: All 288 recipes represented.
+PASS: 36 equations per column.
+PASS: Four exact exponent matrices.
+PASS: Every factor occurrence accounted for.
+PASS: Geometry families partition all recipes.
+PASS: Canonical recipes unchanged.
+SAVED: /Users/thadroberts/physics-monastery-site/symmetry_engine/latest-geometry-decomposition.json

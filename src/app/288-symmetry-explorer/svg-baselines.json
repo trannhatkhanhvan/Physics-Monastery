@@ -1,0 +1,146 @@
+{
+  "electron_mass_symbol.svg": {
+    "width": 20.383701,
+    "height": 10.902344,
+    "ascent": 7.61,
+    "descent": 3.292344
+  },
+  "planck_charge.svg": {
+    "width": 15.410621,
+    "height": 12.933594,
+    "ascent": 7.61031,
+    "descent": 5.323284
+  },
+  "planck_length.svg": {
+    "width": 11.910663,
+    "height": 16.496094,
+    "ascent": 11.172813,
+    "descent": 5.323281
+  },
+  "planck_mass.svg": {
+    "width": 21.160818,
+    "height": 12.933594,
+    "ascent": 7.61031,
+    "descent": 5.323284
+  },
+  "planck_time.svg": {
+    "width": 13.09063,
+    "height": 14.730469,
+    "ascent": 9.40719,
+    "descent": 5.323279
+  },
+  "proton_mass_symbol.svg": {
+    "width": 22.136141,
+    "height": 10.902344,
+    "ascent": 7.61,
+    "descent": 3.292344
+  },
+  "second_symbol.svg": {
+    "width": 5.34375,
+    "height": 7.734375,
+    "ascent": 7.61,
+    "descent": 0.124375
+  },
+  "catalan_s_constant.svg": {
+    "width": 11.204722,
+    "height": 10.6725,
+    "ascent": 5.349216,
+    "descent": 5.323284
+  },
+  "domino_tiling_constant.svg": {
+    "width": 15.814962,
+    "height": 14.089844,
+    "ascent": 8.76656,
+    "descent": 5.323284
+  },
+  "omega_2_constant.svg": {
+    "width": 18.08099,
+    "height": 10.808594,
+    "ascent": 5.48531,
+    "descent": 5.323284
+  },
+  "c_cfp.svg": {
+    "width": 27.917969,
+    "height": 14.121094,
+    "ascent": 8.79781,
+    "descent": 5.323284
+  },
+  "neutron_mass_symbol.svg": {
+    "width": 21.442242,
+    "height": 10.902344,
+    "ascent": 5.57906,
+    "descent": 5.323284
+  },
+  "universal_parabolic_constant.svg": {
+    "width": 21.637802,
+    "height": 15.996094,
+    "ascent": 10.67281,
+    "descent": 5.323284
+  },
+  "triton_mass_symbol.svg": {
+    "width": 27.345131,
+    "height": 10.902344,
+    "ascent": 5.57906,
+    "descent": 5.323284
+  },
+  "d_do.svg": {
+    "width": 24.003906,
+    "height": 13.964844,
+    "ascent": 8.64156,
+    "descent": 5.323284
+  },
+  "plastic_constant.svg": {
+    "width": 9.8611679,
+    "height": 10.6725,
+    "ascent": 5.349216,
+    "descent": 5.323284
+  },
+  "g_ga.svg": {
+    "width": 23.973732,
+    "height": 14.121094,
+    "ascent": 8.79781,
+    "descent": 5.323284
+  },
+  "g_gi.svg": {
+    "width": 19.371092,
+    "height": 14.121094,
+    "ascent": 8.79781,
+    "descent": 5.323284
+  },
+  "d_d.svg": {
+    "width": 17.955721,
+    "height": 13.964844,
+    "ascent": 8.64156,
+    "descent": 5.323284
+  },
+  "deuteron_mass_symbol.svg": {
+    "width": 25.864697,
+    "height": 10.59375,
+    "ascent": 5.270466,
+    "descent": 5.323284
+  },
+  "omega_1_constant.svg": {
+    "width": 17.721781,
+    "height": 10.808594,
+    "ascent": 5.48531,
+    "descent": 5.323284
+  },
+  "helion_mass_symbol.svg": {
+    "width": 27.192444,
+    "height": 10.902344,
+    "ascent": 5.57906,
+    "descent": 5.323284
+  },
+  "v_fe.svg": {
+    "width": 17.679688,
+    "height": 13.964844,
+    "ascent": 8.64156,
+    "descent": 5.323284
+  },
+  "kilogram.svg": {
+    "width": 15.539062,
+    "height": 14.6875,
+    "ascent": 9.364216,
+    "descent": 5.323284
+  }
+}

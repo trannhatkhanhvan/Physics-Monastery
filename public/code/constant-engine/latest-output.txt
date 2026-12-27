@@ -15,55 +15,99 @@ No further constants can be built.
 
 === Constants in official order ===
 
-001. Delta_nu_Cs  —  hyperfine transition frequency of Cs-133   [built on pass 1]
+001. eV  —  electron volt   [built on pass 1]
+deps: q_p, V_7_2, coulomb, joule, zhe_1, zhe_theta, IB
+computed: 1.60217663346515 × 10^⁻¹⁹ J
+expected: 1.60217663400000 × 10^⁻¹⁹ J   (SI exact (defined))
+digits:   full match (9/10)
+
+002. J⋮eV  —  joule-electron volt relationship   [built on pass 1]
+deps: q_p, V_7_2, coulomb, zhe_1, zhe_theta, IB
+computed: 6.24150907654432 × 10^¹⁸ eV
+expected: 6.24150907400000 × 10^¹⁸ eV   (SI exact (defined))
+digits:   almost-full match (9/10)
+
+003. -e/m_e  —  electron charge to mass quotient   [built on pass 2]
+deps: q_p, V_7_2, m_e, zhe_1, zhe_theta, IB
+computed: -1.75882000851753 × 10^¹¹ C/kg
+expected: -1.75882000838(55) × 10^¹¹ C/kg   (SI measured)
+abs err:  1.37534089960072 × 10^¹ C/kg
+sigma:    -0.25
+within 5.2σ: yes
+
+004. e/m_+  —  proton charge to mass quotient   [built on pass 2]
+deps: q_p, V_7_2, m_+, zhe_1, zhe_theta, IB
+computed: 9.57883314380268 × 10^⁷ C/kg
+expected: 9.5788331430(30) × 10^⁷ C/kg   (SI measured)
+abs err:  8.02684615922999 × 10^⁻³ C/kg
+sigma:    +0.27
+within 5.2σ: yes
+
+005. μ_B/h  —  Bohr magneton in Hz/T   [built on pass 2]
+deps: q_p, V_7_2, m_e, pi, zhe_1, zhe_theta, IB
+computed: 1.39962449182248 × 10^¹⁰ Hz/T
+expected: 1.39962449171(44) × 10^¹⁰ Hz/T   (SI measured)
+abs err:  1.12475039139510 × 10^⁰ Hz/T
+sigma:    +0.26
+within 5.2σ: yes
+
+006. μ_N/h  —  nuclear magneton in MHz/T   [built on pass 2]
+deps: q_p, MHz, V_7_2, m_+, pi, second, zhe_1, zhe_theta, IB
+computed: 7.62259321944339 × 10^⁰ MHz/T
+expected: 7.6225932188(24) × 10^⁰ MHz/T   (SI measured)
+abs err:  6.43385806590310 × 10^⁻¹⁰ MHz/T
+sigma:    +0.27
+within 5.2σ: yes
+
+007. Delta_nu_Cs  —  hyperfine transition frequency of Cs-133   [built on pass 1]
 deps: l_p, t_p, m_p, E_1, pi, zeta(2), zhe_theta, IB
 computed: 9.19263177042965 × 10^⁹ Hz
 expected: 9.19263177000000 × 10^⁹ Hz   (SI exact (defined))
 digits:   full match (10/10)
 
-002. eV⋮Hz  —  electron volt-hertz relationship   [built on pass 2]
+008. eV⋮Hz  —  electron volt-hertz relationship   [built on pass 1]
 deps: l_p, t_p, m_p, eV, pi, zeta(2), zhe_theta, IB
-computed: 2.41798924253021 × 10^¹⁴ Hz
+computed: 2.41798924139075 × 10^¹⁴ Hz
 expected: 2.41798924200000 × 10^¹⁴ Hz   (SI exact (defined))
-digits:   full match (10/10)
+digits:   full match (9/10)
 
-003. J⋮Hz  —  joule-hertz relationship   [built on pass 1]
+009. J⋮Hz  —  joule-hertz relationship   [built on pass 1]
 deps: l_p, t_p, m_p, joule, pi, zeta(2), zhe_theta, IB
 computed: 1.50919017971269 × 10^³³ Hz
 expected: 1.50919017900000 × 10^³³ Hz   (SI exact (defined))
 digits:   full match (10/10)
 
-004. Hz⋮J  —  hertz-joule relationship   [built on pass 1]
+010. Hz⋮J  —  hertz-joule relationship   [built on pass 1]
 deps: l_p, t_p, m_p, pi, second, zeta(2), zhe_theta, IB
 computed: 6.62607014968854 × 10^⁻³⁴ J
 expected: 6.62607015000000 × 10^⁻³⁴ J   (SI exact (defined))
 digits:   full match (8/9)
 
-005. Hz⋮eV  —  hertz-electron volt relationship   [built on pass 2]
+011. Hz⋮eV  —  hertz-electron volt relationship   [built on pass 1]
 deps: l_p, t_p, m_p, eV, pi, second, zeta(2), zhe_theta, IB
-computed: 4.13566769616115 × 10^⁻¹⁵ eV
+computed: 4.13566769811005 × 10^⁻¹⁵ eV
 expected: 4.13566769600000 × 10^⁻¹⁵ eV   (SI exact (defined))
-digits:   full match (10/10)
+digits:   almost-full match (9/10)
 
-006. ℏ̇  —  natural unit of action in eV s   [built on pass 2]
+012. ℏ̇  —  natural unit of action in eV s   [built on pass 1]
 deps: l_p, t_p, m_p, eV, zeta(2), zhe_theta, IB
-computed: 6.58211956829518 × 10^⁻¹⁶ eV s
+computed: 6.58211957139695 × 10^⁻¹⁶ eV s
 expected: 6.58211956900000 × 10^⁻¹⁶ eV s   (SI exact (defined))
-digits:   full match (9/10)
+digits:   almost-full match (8/10)
 
-007. ℏ  —  reduced Planck constant   [built on pass 1]
+013. ℏ  —  reduced Planck constant   [built on pass 1]
 deps: l_p, t_p, m_p, zeta(2), zhe_theta, IB
 computed: 1.05457181759659 × 10^⁻³⁴ J s
 expected: 1.05457181700000 × 10^⁻³⁴ J s   (SI exact (defined))
 digits:   full match (10/10)
 
-008. h  —  Planck constant   [built on pass 1]
+014. h  —  Planck constant   [built on pass 1]
 deps: l_p, t_p, m_p, pi, zeta(2), zhe_theta, IB
 computed: 6.62607014968854 × 10^⁻³⁴ J s
 expected: 6.62607015000000 × 10^⁻³⁴ J s   (SI exact (defined))
 digits:   full match (8/9)
 
-009. q_c  —  quantum of circulation   [built on pass 2]
+015. q_c  —  quantum of circulation   [built on pass 2]
 deps: l_p, t_p, m_p, m_e, pi, zeta(2), zhe_theta, IB
 computed: 3.63694754800780 × 10^⁻⁴ m^2/s
 expected: 3.6369475467(11) × 10^⁻⁴ m^2/s   (SI measured)
@@ -71,7 +115,7 @@ abs err:  1.30780460243225 × 10^⁻¹³ m^2/s
 sigma:    +1.19
 within 5.2σ: yes
 
-010. 2q_c  —  quantum of circulation times 2   [built on pass 2]
+016. 2q_c  —  quantum of circulation times 2   [built on pass 2]
 deps: l_p, t_p, m_p, m_e, pi, zeta(2), zhe_theta, IB
 computed: 7.27389509601561 × 10^⁻⁴ m^2/s
 expected: 7.2738950934(22) × 10^⁻⁴ m^2/s   (SI measured)
@@ -79,7 +123,7 @@ abs err:  2.61560920486449 × 10^⁻¹³ m^2/s
 sigma:    +1.19
 within 5.2σ: yes
 
-011. μ_B/e  —  Bohr magneton in eV/T   [built on pass 2]
+017. μ_B/e  —  Bohr magneton in eV/T   [built on pass 2]
 deps: l_p, t_p, m_p, coulomb, m_e, zeta(2), zhe_theta, IB
 computed: 5.78838180031390 × 10^⁻⁵ eV/T
 expected: 5.7883817982(18) × 10^⁻⁵ eV/T   (SI measured)
@@ -87,7 +131,7 @@ abs err:  2.11390421153237 × 10^⁻¹⁴ eV/T
 sigma:    +1.17
 within 5.2σ: yes
 
-012. μ_N/e  —  nuclear magneton in eV/T   [built on pass 2]
+018. μ_N/e  —  nuclear magneton in eV/T   [built on pass 2]
 deps: l_p, t_p, m_p, coulomb, m_+, zeta(2), zhe_theta, IB
 computed: 3.15245125534847 × 10^⁻⁸ eV/T
 expected: 3.15245125417(98) × 10^⁻⁸ eV/T   (SI measured)
@@ -95,184 +139,124 @@ abs err:  1.17847045994894 × 10^⁻¹⁷ eV/T
 sigma:    +1.20
 within 5.2σ: yes
 
-013. G_0^-1  —  inverse of conductance quantum   [built on pass 1]
+019. G_0^-1  —  inverse of conductance quantum   [built on pass 1]
 deps: l_p, t_p, q_p, m_p, pi, zeta(3), zhe_1, zhe_theta, IB
 computed: 1.29064037306099 × 10^⁴ Ohm
 expected: 1.29064037200000 × 10^⁴ Ohm   (SI exact (defined))
 digits:   almost-full match (9/10)
 
-014. G_0  —  conductance quantum   [built on pass 1]
+020. G_0  —  conductance quantum   [built on pass 1]
 deps: l_p, t_p, q_p, m_p, pi, zeta(3), zhe_1, zhe_theta, IB
 computed: 7.74809172928724 × 10^⁻⁵ S
 expected: 7.74809172900000 × 10^⁻⁵ S   (SI exact (defined))
 digits:   full match (10/10)
 
-015. eV  —  electron volt   [built on pass 1]
-deps: q_p, coulomb, e, joule, zhe_1, zhe_theta, γ, IB
-computed: 1.60217663422017 × 10^⁻¹⁹ J
-expected: 1.60217663400000 × 10^⁻¹⁹ J   (SI exact (defined))
-digits:   full match (10/10)
+021. A_90  —  conventional value of ampere-90   [built on pass 1]
+deps: L_1, ampere, zhe_theta, IB
+computed: 1.00000008892248 × 10^⁰ A
+expected: 1.00000008887000 × 10^⁰ A   (SI exact (defined))
+digits:   almost-full match (10/12)
 
-016. J⋮eV  —  joule-electron volt relationship   [built on pass 1]
-deps: q_p, coulomb, e, zhe_1, zhe_theta, γ, IB
-computed: 6.24150907360306 × 10^¹⁸ eV
-expected: 6.24150907400000 × 10^¹⁸ eV   (SI exact (defined))
+022. C_90  —  conventional value of coulomb-90   [built on pass 1]
+deps: L_1, coulomb, zhe_theta, IB
+computed: 1.00000008892248 × 10^⁰ C
+expected: 1.00000008887000 × 10^⁰ C   (SI exact (defined))
+digits:   almost-full match (10/12)
+
+023. F_90  —  conventional value of farad-90   [built on pass 1]
+deps: L_2, farad, zhe_theta, IB
+computed: 9.99999982224533 × 10^⁻¹ F
+expected: 9.99999982200000 × 10^⁻¹ F   (SI exact (defined))
+digits:   almost-full match (10/11)
+
+024. H_90  —  conventional value of henry-90   [built on pass 1]
+deps: L_2, henry, zhe_theta, IB
+computed: 1.00000001777547 × 10^⁰ H
+expected: 1.00000001779000 × 10^⁰ H   (SI exact (defined))
+digits:   almost-full match (11/12)
+
+025. Ω_90  —  conventional value of ohm-90   [built on pass 1]
+deps: L_2, ohm, zhe_theta, IB
+computed: 1.00000001777547 × 10^⁰ Ω
+expected: 1.00000001779000 × 10^⁰ Ω   (SI exact (defined))
+digits:   almost-full match (11/12)
+
+026. σ_dp  —  shielding difference of d and p in HD   [built on pass 1]
+deps: L_2, zeta(3), zhe_theta, IB
+computed: 1.98797031152955 × 10^⁻⁸ -
+expected: 1.98770(10) × 10^⁻⁸ -   (SI measured)
+abs err:  2.70311529545986 × 10^⁻¹² -
+sigma:    +2.70
+within 5.2σ: yes
+
+027. σ_tp  —  shielding difference of t and p in HT   [built on pass 1]
+deps: !5, L_1, zhe_theta, IB
+computed: 2.39502348458361 × 10^⁻⁸ -
+expected: 2.39450(20) × 10^⁻⁸ -   (SI measured)
+abs err:  5.23484583613311 × 10^⁻¹² -
+sigma:    +2.62
+within 5.2σ: yes
+
+028. ℏc ̇  —  reduced Planck constant times c in MeV fm   [built on pass 1]
+deps: l_p, t_p, m_p, MeV, fm, s, zhe_theta, IB
+computed: 1.97326980391241 × 10^² MeV fm
+expected: 1.97326980400000 × 10^² MeV fm   (SI exact (defined))
 digits:   full match (9/10)
 
-017. -e/m_e  —  electron charge to mass quotient   [built on pass 2]
-deps: q_p, e, m_e, zhe_1, zhe_theta, γ, IB
-computed: -1.75882000934636 × 10^¹¹ C/kg
-expected: -1.75882000838(55) × 10^¹¹ C/kg   (SI measured)
-abs err:  9.66363663247235 × 10^¹ C/kg
-sigma:    -1.76
+029. 1/m⋮eV  —  inverse meter-electron volt relationship   [built on pass 1]
+deps: l_p, t_p, m_p, eV, meter, pi, s, zhe_theta, IB
+computed: 1.23984198448862 × 10^⁻⁶ eV
+expected: 1.23984198400000 × 10^⁻⁶ eV   (SI exact (defined))
+digits:   full match (10/10)
+
+030. eV⋮1/m  —  electron volt-inverse meter relationship   [built on pass 1]
+deps: l_p, t_p, m_p, eV, pi, s, zhe_theta, IB
+computed: 8.06554393633015 × 10^⁵ cycles/m
+expected: 8.06554393700000 × 10^⁵ cycles/m   (SI exact (defined))
+digits:   full match (9/10)
+
+031. 1/m⋮J  —  inverse meter-joule relationship   [built on pass 1]
+deps: l_p, t_p, m_p, meter, pi, s, zhe_theta, IB
+computed: 1.98644585673674 × 10^⁻²⁵ J
+expected: 1.98644585700000 × 10^⁻²⁵ J   (SI exact (defined))
+digits:   full match (9/10)
+
+032. J⋮1/m  —  joule-inverse meter relationship   [built on pass 1]
+deps: l_p, t_p, m_p, joule, pi, s, zhe_theta, IB
+computed: 5.03411656858717 × 10^²⁴ cycles/m
+expected: 5.03411656700000 × 10^²⁴ cycles/m   (SI exact (defined))
+digits:   almost-full match (9/10)
+
+033. κ  —  Coulomb's constant   [built on pass 1]
+deps: l_p, t_p, q_p, m_p, V_fe, s, zhe_theta, IB
+computed: 8.98755179000975 × 10^⁹ m/F
+expected: 8.9875517862(14) × 10^⁹ m/F   (SI measured)
+abs err:  3.80975216396974 × 10^⁰ m/F
+sigma:    +2.72
 within 5.2σ: yes
 
-018. e/m_+  —  proton charge to mass quotient   [built on pass 2]
-deps: q_p, e, m_+, zhe_1, zhe_theta, γ, IB
-computed: 9.57883314831663 × 10^⁷ C/kg
-expected: 9.5788331430(29) × 10^⁷ C/kg   (SI measured)
-abs err:  5.31663155120871 × 10^⁻² C/kg
-sigma:    +1.83
-within 5.2σ: yes
-
-019. μ_B/h  —  Bohr magneton in Hz/T   [built on pass 2]
-deps: q_p, e, m_e, pi, zhe_1, zhe_theta, γ, IB
-computed: 1.39962449248204 × 10^¹⁰ Hz/T
-expected: 1.39962449171(44) × 10^¹⁰ Hz/T   (SI measured)
-abs err:  7.72036656986502 × 10^⁰ Hz/T
-sigma:    +1.75
-within 5.2σ: yes
-
-020. μ_N/h  —  nuclear magneton in MHz/T   [built on pass 2]
-deps: q_p, MHz, e, m_+, pi, second, zhe_1, zhe_theta, γ, IB
-computed: 7.62259322303547 × 10^⁰ MHz/T
-expected: 7.6225932118(24) × 10^⁰ MHz/T   (SI measured)
-abs err:  1.12354706446165 × 10^⁻⁸ MHz/T
-sigma:    +4.68
-within 5.2σ: yes
-
-021. a  —  lattice parameter of silicon   [built on pass 2]
-deps: l_p, m_p, m_e, pi, s, zhe_1, zhe_theta, IB
-computed: 5.43102018763797 × 10^⁻¹⁰ m
-expected: 5.431020511(89) × 10^⁻¹⁰ m   (SI measured)
-abs err:  3.23362031573218 × 10^⁻¹⁷ m
-sigma:    -3.63
-within 5.2σ: yes
-
-022. d_220  —  lattice spacing of ideal Si (220)   [built on pass 2]
-deps: l_p, m_p, m_e, pi, s, zhe_1, zhe_theta, IB
-computed: 1.92015560171992 × 10^⁻¹⁰ m
-expected: 1.920155716(32) × 10^⁻¹⁰ m   (SI measured)
-abs err:  1.14280078390692 × 10^⁻¹⁷ m
-sigma:    -3.57
-within 5.2σ: yes
-
-023. A_90  —  conventional value of ampere-90   [built on pass 1]
-deps: S*, ampere, pi, zhe_theta, IB
-computed: 1.00000008888173 × 10^⁰ A
-expected: 1.00000008887000 × 10^⁰ A   (SI exact (defined))
-digits:   almost-full match (11/12)
-
-024. C_90  —  conventional value of coulomb-90   [built on pass 1]
-deps: S*, coulomb, pi, zhe_theta, IB
-computed: 1.00000008888173 × 10^⁰ C
-expected: 1.00000008887000 × 10^⁰ C   (SI exact (defined))
-digits:   almost-full match (11/12)
-
-025. μ_B/hc  —  Bohr magneton in inverse meter per tesla   [built on pass 2]
-deps: l_p, t_p, q_p, K, S*, m_e, pi, zhe_1, zhe_theta, IB
-computed: 4.66864477302116 × 10^¹ 1/m*T
-expected: 4.6686447719(15) × 10^¹ 1/m*T   (SI measured)
-abs err:  1.12115842442852 × 10^⁻⁸ 1/m*T
-sigma:    +0.75
-within 5.2σ: yes
-
-026. μ_N/hc  —  nuclear magneton in inverse meter per tesla   [built on pass 2]
-deps: l_p, t_p, q_p, K, S*, m_+, pi, zhe_1, zhe_theta, IB
-computed: 2.54262341068941 × 10^⁻² 1/m*T
-expected: 2.54262341009(79) × 10^⁻² 1/m*T   (SI measured)
-abs err:  5.99406426348762 × 10^⁻¹² 1/m*T
-sigma:    +0.76
-within 5.2σ: yes
-
-027. R_∞  —  Rydberg constant   [built on pass 2]
-deps: l_p, m_p, V_fe, m_e, pi, zhe_1, zhe_theta, IB
-computed: 1.09737315681100 × 10^⁷ 1/m
-expected: 1.0973731568157(12) × 10^⁷ 1/m   (SI measured)
-abs err:  4.70124151044416 × 10^⁻⁵ 1/m
-sigma:    -3.92
-within 5.2σ: yes
-
-028. E_h⋮1/m  —  hartree-inverse meter relationship   [built on pass 2]
-deps: l_p, m_p, V_fe, m_e, pi, zhe_1, zhe_theta, IB
-computed: 2.19474631362200 × 10^⁷ 1/m
-expected: 2.1947463136314(24) × 10^⁷ 1/m   (SI measured)
-abs err:  9.40248302088832 × 10^⁻⁵ 1/m
-sigma:    -3.92
-within 5.2σ: yes
-
-029. 1/m⋮E_h  —  inverse meter-hartree relationship   [built on pass 2]
-deps: l_p, m_p, V_fe, m_e, meter, pi, zhe_1, zhe_theta, IB
-computed: 4.55633525292919 × 10^⁻⁸ E_h
-expected: 4.5563352529132(50) × 10^⁻⁸ E_h   (SI measured)
-abs err:  1.59910779531341 × 10^⁻¹⁹ E_h
-sigma:    +3.20
-within 5.2σ: yes
-
-030. A_time  —  atomic unit of time   [built on pass 2]
-deps: t_p, m_p, C_U, C_d, m_e, zhe_1, zhe_theta, IB
-computed: 2.41888432657499 × 10^⁻¹⁷ s
-expected: 2.4188843265864(26) × 10^⁻¹⁷ s   (SI measured)
-abs err:  1.14133231595366 × 10^⁻²⁸ s
-sigma:    -4.39
-within 5.2σ: yes
-
-031. Hz⋮E_h  —  hertz-hartree relationship   [built on pass 2]
-deps: t_p, m_p, C_U, C_d, m_e, pi, second, zhe_1, zhe_theta, IB
-computed: 1.51982984605029 × 10^⁻¹⁶ E_h
-expected: 1.5198298460574(17) × 10^⁻¹⁶ E_h   (SI measured)
-abs err:  7.10551640558465 × 10^⁻²⁸ E_h
-sigma:    -4.18
-within 5.2σ: yes
-
-032. E_h⋮Hz  —  hartree-hertz relationship   [built on pass 2]
-deps: t_p, m_p, C_U, C_d, m_e, pi, zhe_1, zhe_theta, IB
-computed: 6.57968392052075 × 10^¹⁵ Hz
-expected: 6.5796839204999(72) × 10^¹⁵ Hz   (SI measured)
-abs err:  2.08487113174536 × 10^⁴ Hz
-sigma:    +2.90
-within 5.2σ: yes
-
-033. R_∞_c ̇  —  Rydberg constant times c in Hz   [built on pass 2]
-deps: t_p, m_p, C_U, C_d, m_e, pi, zhe_1, zhe_theta, IB
-computed: 3.28984196026037 × 10^¹⁵ Hz
-expected: 3.2898419602500(36) × 10^¹⁵ Hz   (SI measured)
-abs err:  1.03743556587268 × 10^⁴ Hz
-sigma:    +2.88
-within 5.2σ: yes
-
-034. κ  —  Coulomb's constant   [built on pass 1]
-deps: l_p, t_p, q_p, m_p, C_d, zhe_theta, IB
-computed: 8.98755179302985 × 10^⁹ m/F
-expected: 8.9875517923(14) × 10^⁹ m/F   (SI measured)
-abs err:  7.29850447566695 × 10^⁻¹ m/F
-sigma:    +0.52
-within 5.2σ: yes
-
-035. A_perm  —  atomic unit of permittivity   [built on pass 1]
-deps: l_p, t_p, q_p, m_p, C_d, zhe_theta, IB
-computed: 1.11265005535270 × 10^⁻¹⁰ F/m
+034. A_perm  —  atomic unit of permittivity   [built on pass 1]
+deps: l_p, t_p, q_p, m_p, V_fe, s, zhe_theta, IB
+computed: 1.11265005572659 × 10^⁻¹⁰ F/m
 expected: 1.11265005620(17) × 10^⁻¹⁰ F/m   (SI measured)
-abs err:  8.47298047754766 × 10^⁻²⁰ F/m
-sigma:    -4.98
+abs err:  4.73412797840296 × 10^⁻²⁰ F/m
+sigma:    -2.78
 within 5.2σ: yes
 
-036. ε_0  —  vacuum electric permittivity   [built on pass 1]
-deps: l_p, t_p, q_p, m_p, C_d, pi, zhe_theta, IB
-computed: 8.85418781204267 × 10^⁻¹² F/m
+035. ε_0  —  vacuum electric permittivity   [built on pass 1]
+deps: l_p, t_p, q_p, m_p, V_fe, pi, s, zhe_theta, IB
+computed: 8.85418781501796 × 10^⁻¹² F/m
 expected: 8.8541878188(14) × 10^⁻¹² F/m   (SI measured)
-abs err:  6.75732627322587 × 10^⁻²¹ F/m
-sigma:    -4.83
+abs err:  3.78204198957404 × 10^⁻²¹ F/m
+sigma:    -2.70
+within 5.2σ: yes
+
+036. μ_0  —  vacuum magnetic permeability   [built on pass 1]
+deps: l_p, q_p, m_p, !5, pi, s, zhe_theta, IB
+computed: 1.25663706114993 × 10^⁻⁶ N/A^2
+expected: 1.25663706127(20) × 10^⁻⁶ N/A^2   (SI measured)
+abs err:  1.20067188612488 × 10^⁻¹⁶ N/A^2
+sigma:    -0.60
 within 5.2σ: yes
 
 037. μ_n/μ_+  —  neutron-proton magnetic moment ratio   [built on pass 2]
@@ -348,7 +332,7 @@ sigma:    -3.23
 within 5.2σ: yes
 
 046. μ_tri/μ_N  —  triton magnetic moment to nuclear magneton ratio   [built on pass 2]
-deps: m_+, m_tri, pi, zhe_1, zhe_2, zhe_r, IB
+deps: D_Do, m_+, m_tri, pi, zhe_1, zhe_2, zhe_r, IB
 computed: 2.97896247563038 × 10^⁰ -
 expected: 2.9789624650(59) × 10^⁰ -   (SI measured)
 abs err:  1.06303756147574 × 10^⁻⁸ -
@@ -356,7 +340,7 @@ sigma:    +1.80
 within 5.2σ: yes
 
 047. μ_tri/μ_B  —  triton magnetic moment to Bohr magneton ratio   [built on pass 2]
-deps: m_e, m_tri, pi, zhe_1, zhe_2, zhe_r, IB
+deps: D_Do, m_e, m_tri, pi, zhe_1, zhe_2, zhe_r, IB
 computed: 1.62239367061580 × 10^⁻³ -
 expected: 1.6223936648(32) × 10^⁻³ -   (SI measured)
 abs err:  5.81579952119730 × 10^⁻¹² -
@@ -364,19 +348,19 @@ sigma:    +1.82
 within 5.2σ: yes
 
 048. g_tri  —  triton g factor   [built on pass 2]
-deps: m_+, m_tri, pi, zhe_1, zhe_2, zhe_r, IB
+deps: D_Do, m_+, m_tri, pi, zhe_1, zhe_2, zhe_r, IB
 computed: 5.95792495126075 × 10^⁰ -
 expected: 5.957924930(12) × 10^⁰ -   (SI measured)
 abs err:  2.12607512295148 × 10^⁻⁸ -
 sigma:    +1.77
 within 5.2σ: yes
 
-049. μ_e/μ_μ  —  electron-muon magnetic moment ratio   [built on pass 3]
+049. μ_e/μ_μ  —  electron-muon magnetic moment ratio   [built on pass 2]
 deps: m_e, m_μ, pi, zhe_r, IB
-computed: 2.06766985041623 × 10^² -
+computed: 2.06766996485529 × 10^² -
 expected: 2.067669881(46) × 10^² -   (SI measured)
-abs err:  3.05837693606701 × 10^⁻⁶ -
-sigma:    -0.66
+abs err:  8.38552894555537 × 10^⁻⁶ -
+sigma:    +1.82
 within 5.2σ: yes
 
 050. G  —  Newtonian constant of gravitation   [built on pass 1]
@@ -411,111 +395,103 @@ abs err:  6.98352259189495 × 10^⁻³⁷ kg
 sigma:    -1.34
 within 5.2σ: yes
 
-054. m_μ  —  muon mass   [built on pass 2]
-deps: A_mass, K_-6, pi, s, zhe_r, IB
-computed: 1.88353161502363 × 10^⁻²⁸ kg
+054. m_α  —  alpha particle mass   [built on pass 1]
+deps: l_p, t_p, C_d, GeV, P, pi, s, zhe_r, IB
+computed: 6.64465734238098 × 10^⁻²⁷ kg
+expected: 6.6446573450(21) × 10^⁻²⁷ kg   (SI measured)
+abs err:  2.61902163500320 × 10^⁻³⁶ kg
+sigma:    -1.25
+within 5.2σ: yes
+
+055. m_μ  —  muon mass   [built on pass 1]
+deps: l_p, t_p, C_d, D_d, GeV, V_fe, pi, s, zhe_r, IB
+computed: 1.88353171927121 × 10^⁻²⁸ kg
 expected: 1.883531627(42) × 10^⁻²⁸ kg   (SI measured)
-abs err:  1.19763698141403 × 10^⁻³⁶ kg
-sigma:    -0.29
+abs err:  9.22712136337275 × 10^⁻³⁶ kg
+sigma:    +2.20
 within 5.2σ: yes
 
-055. m_de  —  deuteron mass   [built on pass 2]
-deps: A_mass, Im(ipt), S*, pi, s, zhe_r, IB
-computed: 3.34358377526195 × 10^⁻²⁷ kg
-expected: 3.3435837768(10) × 10^⁻²⁷ kg   (SI measured)
-abs err:  1.53804540509222 × 10^⁻³⁶ kg
-sigma:    -1.54
-within 5.2σ: yes
-
-056. μ_de/μ_e  —  deuteron-electron magnetic moment ratio   [built on pass 2]
+056. μ_de/μ_e  —  deuteron-electron magnetic moment ratio   [built on pass 3]
 deps: L_1, P_up, m_de, m_e, pi, s, zhe_r, IB
-computed: -4.66434558986339 × 10^⁻⁴ -
+computed: -4.66434558982963 × 10^⁻⁴ -
 expected: -4.664345550(12) × 10^⁻⁴ -   (SI measured)
-abs err:  3.98633881846492 × 10^⁻¹² -
+abs err:  3.98296291421382 × 10^⁻¹² -
 sigma:    -3.32
 within 5.2σ: yes
 
-057. μ_e/μ_de  —  electron-deuteron magnetic moment ratio   [built on pass 2]
+057. μ_e/μ_de  —  electron-deuteron magnetic moment ratio   [built on pass 3]
 deps: L_1, P_up, m_de, m_e, pi, s, zhe_r, IB
-computed: -2.14392347379493 × 10^³ -
+computed: -2.14392347381045 × 10^³ -
 expected: -2.1439234921(56) × 10^³ -   (SI measured)
-abs err:  1.83050650758645 × 10^⁻⁵ -
+abs err:  1.82895480430250 × 10^⁻⁵ -
 sigma:    +3.27
 within 5.2σ: yes
 
-058. μ_de/μ_+  —  deuteron-proton magnetic moment ratio   [built on pass 2]
-deps: !5, S, m_+, m_de, pi, s, zhe_r, φ, IB
-computed: 3.07012209400154 × 10^⁻¹ -
-expected: 3.0701220930(79) × 10^⁻¹ -   (SI measured)
-abs err:  1.00154256569826 × 10^⁻¹⁰ -
-sigma:    +0.13
-within 5.2σ: yes
-
-059. μ_de/μ_n  —  deuteron-neutron magnetic moment ratio   [built on pass 2]
-deps: C_CFP, Im(omega_1), m_de, m_n, pi, s, zhe_r, IB
-computed: -4.48206589675950 × 10^⁻¹ -
-expected: -4.4820652(11) × 10^⁻¹ -   (SI measured)
-abs err:  6.96759496666860 × 10^⁻⁸ -
-sigma:    -0.63
-within 5.2σ: yes
-
-060. μ_de  —  deuteron magnetic moment   [built on pass 2]
+058. μ_de  —  deuteron magnetic moment   [built on pass 3]
 deps: l_p, t_p, q_p, m_p, m_de, omega_2, pi, s, zhe_1, zhe_2, zhe_r, IB
-computed: 4.33073506006404 × 10^⁻²⁷ J/T
+computed: 4.33073506003269 × 10^⁻²⁷ J/T
 expected: 4.330735087(11) × 10^⁻²⁷ J/T   (SI measured)
-abs err:  2.69359634069198 × 10^⁻³⁵ J/T
+abs err:  2.69673078830483 × 10^⁻³⁵ J/T
 sigma:    -2.45
 within 5.2σ: yes
 
-061. μ_he'/μ_B  —  shielded helion magnetic moment to Bohr magneton ratio   [built on pass 3]
-deps: K, m_he, m_μ, pi, s, zhe_r, IB
-computed: -1.15867149694879 × 10^⁻³ -
-expected: -1.15867149457(94) × 10^⁻³ -   (SI measured)
-abs err:  2.37879229059068 × 10^⁻¹² -
-sigma:    -2.53
+059. μ_de/μ_n  —  deuteron-neutron magnetic moment ratio   [built on pass 3]
+deps: C_CFP, Im(omega_1), m_de, m_n, pi, s, zhe_r, IB
+computed: -4.48206589672706 × 10^⁻¹ -
+expected: -4.4820652(11) × 10^⁻¹ -   (SI measured)
+abs err:  6.96727056906505 × 10^⁻⁸ -
+sigma:    -0.63
 within 5.2σ: yes
 
-062. μ_he'/μ_N  —  shielded helion magnetic moment to nuclear magneton ratio   [built on pass 3]
-deps: K, m_+, m_e, m_he, m_μ, pi, s, zhe_r, IB
-computed: -2.12749776673057 × 10^⁰ -
-expected: -2.1274977624(17) × 10^⁰ -   (SI measured)
-abs err:  4.33057124374067 × 10^⁻⁹ -
-sigma:    -2.55
+060. μ_de/μ_+  —  deuteron-proton magnetic moment ratio   [built on pass 3]
+deps: !5, S, m_+, m_de, pi, s, zhe_r, φ, IB
+computed: 3.07012209397932 × 10^⁻¹ -
+expected: 3.0701220930(79) × 10^⁻¹ -   (SI measured)
+abs err:  9.79322003287390 × 10^⁻¹¹ -
+sigma:    +0.12
 within 5.2σ: yes
 
-063. g_he  —  helion g factor   [built on pass 3]
-deps: K, m_+, m_e, m_he, m_μ, pi, s, zhe_r, IB
-computed: -4.25525070422300 × 10^⁰ -
+061. g_he  —  helion g factor   [built on pass 3]
+deps: m_+, m_e, m_he, m_μ, pi, s, zhe_r, IB
+computed: -4.25525069900370 × 10^⁰ -
 expected: -4.2552506995(34) × 10^⁰ -   (SI measured)
-abs err:  4.72300216416685 × 10^⁻⁹ -
-sigma:    -1.39
+abs err:  4.96295295352897 × 10^⁻¹⁰ -
+sigma:    +0.15
 within 5.2σ: yes
 
-064. μ_he/μ_N  —  helion magnetic moment to nuclear magneton ratio   [built on pass 3]
-deps: K, m_+, m_e, m_he, m_μ, pi, s, zhe_r, IB
-computed: -2.12762535211150 × 10^⁰ -
+062. μ_he/μ_N  —  helion magnetic moment to nuclear magneton ratio   [built on pass 3]
+deps: m_+, m_e, m_he, m_μ, pi, s, zhe_r, IB
+computed: -2.12762534950185 × 10^⁰ -
 expected: -2.1276253498(17) × 10^⁰ -   (SI measured)
-abs err:  2.31150108208342 × 10^⁻⁹ -
-sigma:    -1.36
+abs err:  2.98147647676448 × 10^⁻¹⁰ -
+sigma:    +0.18
 within 5.2σ: yes
 
-065. μ_he/μ_B  —  helion magnetic moment to Bohr magneton ratio   [built on pass 3]
-deps: K, m_he, m_μ, pi, s, zhe_r, IB
-computed: -1.15874098211894 × 10^⁻³ -
+063. μ_he/μ_B  —  helion magnetic moment to Bohr magneton ratio   [built on pass 3]
+deps: m_he, m_μ, pi, s, zhe_r, IB
+computed: -1.15874098069768 × 10^⁻³ -
 expected: -1.15874098083(94) × 10^⁻³ -   (SI measured)
-abs err:  1.28894028773893 × 10^⁻¹² -
-sigma:    -1.37
+abs err:  1.32318830604631 × 10^⁻¹³ -
+sigma:    +0.14
 within 5.2σ: yes
 
-066. μ_0  —  vacuum magnetic permeability   [built on pass 1]
-deps: l_p, q_p, m_p, G_Ga, pi, s, zhe_r, IB
-computed: 1.25663706158249 × 10^⁻⁶ N/A^2
-expected: 1.25663706127(20) × 10^⁻⁶ N/A^2   (SI measured)
-abs err:  3.12485657655087 × 10^⁻¹⁶ N/A^2
-sigma:    +1.56
+064. μ_he'/μ_B  —  shielded helion magnetic moment to Bohr magneton ratio   [built on pass 3]
+deps: !5, C_d, m_he, m_μ, pi, s, zhe_r, IB
+computed: -1.15867149414842 × 10^⁻³ -
+expected: -1.15867149457(94) × 10^⁻³ -   (SI measured)
+abs err:  4.21581513677135 × 10^⁻¹³ -
+sigma:    +0.45
 within 5.2σ: yes
 
-067. m_e  —  electron mass   [built on pass 1]
+065. μ_he'/μ_N  —  shielded helion magnetic moment to nuclear magneton ratio   [built on pass 3]
+deps: !5, C_d, m_+, m_e, m_he, m_μ, pi, s, zhe_r, IB
+computed: -2.12749776158866 × 10^⁰ -
+expected: -2.1274977624(17) × 10^⁰ -   (SI measured)
+abs err:  8.11342603522868 × 10^⁻¹⁰ -
+sigma:    +0.48
+within 5.2σ: yes
+
+066. m_e  —  electron mass   [built on pass 1]
 deps: m_p, V_fe, kilogram, s, zhe_r, IB
 computed: 9.10938371013637 × 10^⁻³¹ kg
 expected: 9.1093837139(28) × 10^⁻³¹ kg   (SI measured)
@@ -523,15 +499,15 @@ abs err:  3.76362811823937 × 10^⁻⁴⁰ kg
 sigma:    -1.34
 within 5.2σ: yes
 
-068. m_τ  —  tau mass   [built on pass 1]
-deps: m_p, L_LL, kilogram, pi, s, zhe_1, zhe_r, IB
-computed: 3.16754546668953 × 10^⁻²⁷ kg
-expected: 3.16754(21) × 10^⁻²⁷ kg   (SI measured)
-abs err:  5.46668953450149 × 10^⁻³³ kg
-sigma:    +0.03
+067. m_∆  —  neutron-proton mass difference   [built on pass 1]
+deps: m_p, G_Gi, P_up, kilogram, pi, s, zhe_r, IB
+computed: 2.30557536047741 × 10^⁻³⁰ kg
+expected: 2.30557461(67) × 10^⁻³⁰ kg   (SI measured)
+abs err:  7.50477408520075 × 10^⁻³⁷ kg
+sigma:    +1.12
 within 5.2σ: yes
 
-069. m_tri  —  triton mass   [built on pass 1]
+068. m_tri  —  triton mass   [built on pass 1]
 deps: m_p, G_Ga, K, kilogram, pi, s, zhe_1, zhe_r, IB
 computed: 5.00735674868071 × 10^⁻²⁷ kg
 expected: 5.0073567512(16) × 10^⁻²⁷ kg   (SI measured)
@@ -539,26 +515,34 @@ abs err:  2.51928629209690 × 10^⁻³⁶ kg
 sigma:    -1.57
 within 5.2σ: yes
 
-070. K_cd  —  luminous efficacy   [built on pass 2]
+069. K_cd  —  luminous efficacy   [built on pass 2]
 deps: l_p, t_p, A_mass, G_Ga, K, f_1, pi, s, zhe_1, zhe_r, IB
 computed: 6.83053688789293 × 10^² lm/W
 expected: 6.83000000000000 × 10^² lm/W   (SI exact (defined))
 digits:   full match (3/3)
 
-071. m_he  —  helion mass   [built on pass 2]
+070. m_de  —  deuteron mass   [built on pass 2]
+deps: A_mass, C_CF, G_Ga, e, pi, s, x_infinity, zhe_r, IB
+computed: 3.34358377528615 × 10^⁻²⁷ kg
+expected: 3.3435837768(10) × 10^⁻²⁷ kg   (SI measured)
+abs err:  1.51384561443899 × 10^⁻³⁶ kg
+sigma:    -1.51
+within 5.2σ: yes
+
+071. m_τ  —  tau mass   [built on pass 2]
+deps: A_mass, G_Ga, K, P, pi, s, x_infinity, zhe_r, IB
+computed: 3.16755512377027 × 10^⁻²⁷ kg
+expected: 3.16754(21) × 10^⁻²⁷ kg   (SI measured)
+abs err:  1.51237702718717 × 10^⁻³² kg
+sigma:    +0.07
+within 5.2σ: yes
+
+072. m_he  —  helion mass   [built on pass 2]
 deps: A_mass, e, pi, s, x_infinity, zhe_r, IB
 computed: 5.00641278404442 × 10^⁻²⁷ kg
 expected: 5.0064127862(16) × 10^⁻²⁷ kg   (SI measured)
 abs err:  2.15558219424346 × 10^⁻³⁶ kg
 sigma:    -1.35
-within 5.2σ: yes
-
-072. m_α  —  alpha particle mass   [built on pass 2]
-deps: A_mass, V_fe, omega_2, pi, s, x_infinity, zhe_r, IB
-computed: 6.64465734214073 × 10^⁻²⁷ kg
-expected: 6.6446573450(21) × 10^⁻²⁷ kg   (SI measured)
-abs err:  2.85927090341242 × 10^⁻³⁶ kg
-sigma:    -1.36
 within 5.2σ: yes
 
 073. E_p ̇  —  Planck mass energy equivalent in GeV   [built on pass 1]
@@ -597,13 +581,11 @@ computed: 3.33564095322874 × 10^⁻⁹ cycles/m
 expected: 3.33564095100000 × 10^⁻⁹ cycles/m   (SI exact (defined))
 digits:   almost-full match (9/10)
 
-078. A_vel  —  atomic unit of velocity   [built on pass 1]
-deps: l_p, t_p, Im(ipt), zhe_1, zhe_3, zhe_4, IB
-computed: 2.18769126392059 × 10^⁶ m/s
-expected: 2.18769126216(34) × 10^⁶ m/s   (SI measured)
-abs err:  1.76059056477354 × 10^⁻³ m/s
-sigma:    +5.18
-within 5.2σ: yes
+078. 1/m⋮Hz  —  inverse meter-hertz relationship   [built on pass 1]
+deps: l_p, t_p, Im(ipt), meter, zhe_3, zhe_4, IB
+computed: 2.99792457887866 × 10^⁸ Hz
+expected: 2.99792458000000 × 10^⁸ Hz   (SI exact (defined))
+digits:   full match (8/9)
 
 079. A_mom  —  atomic unit of momentum   [built on pass 1]
 deps: l_p, t_p, Im(ipt), m_e, zhe_1, zhe_3, zhe_4, IB
@@ -645,12 +627,12 @@ abs err:  6.61923612808745 × 10^⁻¹⁰ MeV
 sigma:    -4.14
 within 5.2σ: yes
 
-084. E_μ ̇  —  muon mass energy equivalent in MeV   [built on pass 2]
+084. E_μ ̇  —  muon mass energy equivalent in MeV   [built on pass 1]
 deps: l_p, t_p, Im(ipt), MeV, m_μ, zhe_3, zhe_4, IB
-computed: 1.05658374731846 × 10^² MeV
+computed: 1.05658380579707 × 10^² MeV
 expected: 1.056583755(23) × 10^² MeV   (SI measured)
-abs err:  7.68154042696809 × 10^⁻⁷ MeV
-sigma:    -0.33
+abs err:  5.07970651295731 × 10^⁻⁶ MeV
+sigma:    +2.21
 within 5.2σ: yes
 
 085. E_+ ̇  —  proton mass energy equivalent in MeV   [built on pass 1]
@@ -677,20 +659,20 @@ abs err:  5.56754333111869 × 10^⁻⁷ MeV
 sigma:    -1.47
 within 5.2σ: yes
 
-088. E_τ ̇  —  tau energy equivalent   [built on pass 1]
+088. E_τ ̇  —  tau energy equivalent   [built on pass 2]
 deps: l_p, t_p, Im(ipt), MeV, m_τ, zhe_3, zhe_4, IB
-computed: 1.77686269362378 × 10^³ MeV
+computed: 1.77686811084878 × 10^³ MeV
 expected: 1.77686(12) × 10^³ MeV   (SI measured)
-abs err:  2.69362377526668 × 10^⁻³ MeV
-sigma:    +0.02
+abs err:  8.11084877550621 × 10^⁻³ MeV
+sigma:    +0.07
 within 5.2σ: yes
 
 089. E_de ̇  —  deuteron mass energy equivalent in MeV   [built on pass 2]
 deps: l_p, t_p, Im(ipt), MeV, m_de, zhe_3, zhe_4, IB
-computed: 1.87561294249641 × 10^³ MeV
+computed: 1.87561294250998 × 10^³ MeV
 expected: 1.87561294500(58) × 10^³ MeV   (SI measured)
-abs err:  2.50359434690679 × 10^⁻⁶ MeV
-sigma:    -4.32
+abs err:  2.49001925993253 × 10^⁻⁶ MeV
+sigma:    -4.29
 within 5.2σ: yes
 
 090. E_he ̇  —  helion mass energy equivalent in MeV   [built on pass 2]
@@ -709,23 +691,23 @@ abs err:  3.90938220503340 × 10^⁻⁶ MeV
 sigma:    -4.44
 within 5.2σ: yes
 
-092. E_α ̇  —  alpha particle mass energy equivalent in MeV   [built on pass 2]
+092. E_α ̇  —  alpha particle mass energy equivalent in MeV   [built on pass 1]
 deps: l_p, t_p, Im(ipt), MeV, m_α, zhe_3, zhe_4, IB
-computed: 3.72737940696477 × 10^³ MeV
+computed: 3.72737940709954 × 10^³ MeV
 expected: 3.7273794118(12) × 10^³ MeV   (SI measured)
-abs err:  4.83523364424672 × 10^⁻⁶ MeV
-sigma:    -4.03
+abs err:  4.70046368855200 × 10^⁻⁶ MeV
+sigma:    -3.92
 within 5.2σ: yes
 
 093. kg⋮eV  —  kilogram-electron volt relationship   [built on pass 1]
 deps: l_p, t_p, Im(ipt), eV, kilogram, zhe_3, zhe_4, IB
-computed: 5.60958859883647 × 10^³⁵ eV
+computed: 5.60958860147994 × 10^³⁵ eV
 expected: 5.60958860300000 × 10^³⁵ eV   (SI exact (defined))
-digits:   almost-full match (7/10)
+digits:   almost-full match (9/10)
 
 094. eV⋮kg  —  electron volt-kilogram relationship   [built on pass 1]
 deps: l_p, t_p, Im(ipt), eV, zhe_3, zhe_4, IB
-computed: 1.78266192320573 × 10^⁻³⁶ kg
+computed: 1.78266192236567 × 10^⁻³⁶ kg
 expected: 1.78266192100000 × 10^⁻³⁶ kg   (SI exact (defined))
 digits:   almost-full match (9/10)
 
@@ -765,12 +747,12 @@ abs err:  9.53977441694499 × 10^⁻²³ J
 sigma:    -3.67
 within 5.2σ: yes
 
-100. E_μ  —  muon mass energy equivalent   [built on pass 2]
+100. E_μ  —  muon mass energy equivalent   [built on pass 1]
 deps: l_p, t_p, Im(ipt), m_μ, zhe_3, zhe_4, IB
-computed: 1.69283379205042 × 10^⁻¹¹ J
+computed: 1.69283388574348 × 10^⁻¹¹ J
 expected: 1.692833804(38) × 10^⁻¹¹ J   (SI measured)
-abs err:  1.19495794115380 × 10^⁻¹⁹ J
-sigma:    -0.31
+abs err:  8.17434760129299 × 10^⁻¹⁹ J
+sigma:    +2.15
 within 5.2σ: yes
 
 101. E_+  —  proton mass energy equivalent   [built on pass 1]
@@ -797,20 +779,20 @@ abs err:  8.84219463487113 × 10^⁻²⁰ J
 sigma:    -1.47
 within 5.2σ: yes
 
-104. E_τ  —  tau mass energy equivalent   [built on pass 1]
+104. E_τ  —  tau mass energy equivalent   [built on pass 2]
 deps: l_p, t_p, Im(ipt), m_τ, zhe_3, zhe_4, IB
-computed: 2.84684788994152 × 10^⁻¹⁰ J
+computed: 2.84685656929284 × 10^⁻¹⁰ J
 expected: 2.84684(19) × 10^⁻¹⁰ J   (SI measured)
-abs err:  7.88994151942521 × 10^⁻¹⁶ J
-sigma:    +0.04
+abs err:  1.65692928371223 × 10^⁻¹⁵ J
+sigma:    +0.09
 within 5.2σ: yes
 
 105. E_de  —  deuteron mass energy equivalent   [built on pass 2]
 deps: l_p, t_p, Im(ipt), m_de, zhe_3, zhe_4, IB
-computed: 3.00506323130867 × 10^⁻¹⁰ J
+computed: 3.00506323133042 × 10^⁻¹⁰ J
 expected: 3.00506323491(94) × 10^⁻¹⁰ J   (SI measured)
-abs err:  3.60132581611900 × 10^⁻¹⁹ J
-sigma:    -3.83
+abs err:  3.57957612896134 × 10^⁻¹⁹ J
+sigma:    -3.81
 within 5.2σ: yes
 
 106. E_he  —  helion mass energy equivalent   [built on pass 2]
@@ -829,12 +811,12 @@ abs err:  5.60767373234664 × 10^⁻¹⁹ J
 sigma:    -4.01
 within 5.2σ: yes
 
-108. E_α  —  alpha particle mass energy equivalent   [built on pass 2]
+108. E_α  —  alpha particle mass energy equivalent   [built on pass 1]
 deps: l_p, t_p, Im(ipt), m_α, zhe_3, zhe_4, IB
-computed: 5.97192019271237 × 10^⁻¹⁰ J
+computed: 5.97192019292830 × 10^⁻¹⁰ J
 expected: 5.9719201997(19) × 10^⁻¹⁰ J   (SI measured)
-abs err:  6.98762984769604 × 10^⁻¹⁹ J
-sigma:    -3.68
+abs err:  6.77170457368708 × 10^⁻¹⁹ J
+sigma:    -3.56
 within 5.2σ: yes
 
 109. g_de  —  deuteron g factor   [built on pass 1]
@@ -861,15 +843,7 @@ abs err:  1.38275845853207 × 10^⁻¹² -
 sigma:    +1.15
 within 5.2σ: yes
 
-112. μ_μ  —  muon magnetic moment   [built on pass 2]
-deps: l_p, t_p, q_p, m_p, G_Gi, L_Li, P_up, m_μ, zhe_1, zhe_2, zhe_3, zhe_4, IB
-computed: -4.49044831883702 × 10^⁻²⁶ J/T
-expected: -4.49044830(10) × 10^⁻²⁶ J/T   (SI measured)
-abs err:  1.88370203702933 × 10^⁻³⁴ J/T
-sigma:    -0.19
-within 5.2σ: yes
-
-113. a_e  —  electron magnetic moment anomaly   [built on pass 1]
+112. a_e  —  electron magnetic moment anomaly   [built on pass 1]
 deps: L_Li, P_up, V_fe, zhe_1, zhe_2, zhe_3, zhe_4, IB
 computed: 1.15965218025155 × 10^⁻³ -
 expected: 1.15965218046(18) × 10^⁻³ -   (SI measured)
@@ -877,36 +851,44 @@ abs err:  2.08449661758317 × 10^⁻¹³ -
 sigma:    -1.16
 within 5.2σ: yes
 
-114. a_μ  —  muon magnetic moment anomaly   [built on pass 1]
-deps: !5, K, L_Li, P_up, zhe_1, zhe_2, zhe_3, zhe_4, IB
-computed: 1.16592060110470 × 10^⁻³ -
+113. a_μ  —  muon magnetic moment anomaly   [built on pass 1]
+deps: C_U, P, P_up, zhe_1, zhe_2, zhe_3, zhe_4, IB
+computed: 1.16592158620905 × 10^⁻³ -
 expected: 1.16592062(41) × 10^⁻³ -   (SI measured)
-abs err:  1.88953010287692 × 10^⁻¹¹ -
-sigma:    -0.05
+abs err:  9.66209050743914 × 10^⁻¹⁰ -
+sigma:    +2.36
 within 5.2σ: yes
 
-115. g_μ  —  muon g factor   [built on pass 1]
+114. μ_μ  —  muon magnetic moment   [built on pass 1]
+deps: l_p, t_p, q_p, m_p, C_d, P_up, m_μ, zhe_1, zhe_2, zhe_3, zhe_4, IB
+computed: -4.49044858929245 × 10^⁻²⁶ J/T
+expected: -4.49044830(10) × 10^⁻²⁶ J/T   (SI measured)
+abs err:  2.89292448419900 × 10^⁻³³ J/T
+sigma:    -2.89
+within 5.2σ: yes
+
+115. μ_μ/μ_B  —  muon magnetic moment to Bohr magneton ratio   [built on pass 1]
+deps: C_d, P_up, m_e, m_μ, zeta(2), zhe_1, zhe_2, zhe_3, zhe_4, IB
+computed: -4.84197023992395 × 10^⁻³ -
+expected: -4.84197048(11) × 10^⁻³ -   (SI measured)
+abs err:  2.40076046484443 × 10^⁻¹⁰ -
+sigma:    +2.18
+within 5.2σ: yes
+
+116. μ_μ/μ_N  —  muon magnetic moment to nuclear magneton ratio   [built on pass 1]
+deps: C_d, P_up, m_+, m_μ, zeta(2), zhe_1, zhe_2, zhe_3, zhe_4, IB
+computed: -8.89059660062507 × 10^⁰ -
+expected: -8.89059704(20) × 10^⁰ -   (SI measured)
+abs err:  4.39374925314339 × 10^⁻⁷ -
+sigma:    +2.20
+within 5.2σ: yes
+
+117. g_μ  —  muon g factor   [built on pass 1]
 deps: C_d, P_up, zeta(2), zhe_1, zhe_2, zhe_3, zhe_4, IB
 computed: -2.00233184172840 × 10^⁰ -
 expected: -2.00233184123(82) × 10^⁰ -   (SI measured)
 abs err:  4.98398123877029 × 10^⁻¹⁰ -
 sigma:    -0.61
-within 5.2σ: yes
-
-116. μ_μ/μ_B  —  muon magnetic moment to Bohr magneton ratio   [built on pass 2]
-deps: C_d, P_up, m_e, m_μ, zeta(2), zhe_1, zhe_2, zhe_3, zhe_4, IB
-computed: -4.84197050791186 × 10^⁻³ -
-expected: -4.84197048(11) × 10^⁻³ -   (SI measured)
-abs err:  2.79118612376324 × 10^⁻¹¹ -
-sigma:    -0.25
-within 5.2σ: yes
-
-117. μ_μ/μ_N  —  muon magnetic moment to nuclear magneton ratio   [built on pass 2]
-deps: C_d, P_up, m_+, m_μ, zeta(2), zhe_1, zhe_2, zhe_3, zhe_4, IB
-computed: -8.89059709269179 × 10^⁰ -
-expected: -8.89059704(20) × 10^⁰ -   (SI measured)
-abs err:  5.26917878920461 × 10^⁻⁸ -
-sigma:    -0.26
 within 5.2σ: yes
 
 118. R  —  molar gas constant   [built on pass 1]
@@ -927,15 +909,7 @@ computed: 2.24139695494041 × 10^⁻² m^3/mol
 expected: 2.24139695400000 × 10^⁻² m^3/mol   (SI exact (defined))
 digits:   full match (10/10)
 
-121. g_e  —  electron g factor   [built on pass 1]
-deps: C_CFP, D_d, P_up, zhe_1, zhe_2, zhe_3, zhe_4, IB
-computed: -2.00231930436065 × 10^⁰ -
-expected: -2.00231930436092(36) × 10^⁰ -   (SI measured)
-abs err:  2.71601522449349 × 10^⁻¹³ -
-sigma:    +0.75
-within 5.2σ: yes
-
-122. μ_e/μ_B  —  electron magnetic moment to Bohr magneton ratio   [built on pass 1]
+121. μ_e/μ_B  —  electron magnetic moment to Bohr magneton ratio   [built on pass 1]
 deps: C_CFP, D_d, P_up, zhe_1, zhe_2, zhe_3, zhe_4, IB
 computed: -1.00115965218032 × 10^⁰ -
 expected: -1.00115965218046(18) × 10^⁰ -   (SI measured)
@@ -943,12 +917,20 @@ abs err:  1.35800761224674 × 10^⁻¹³ -
 sigma:    +0.75
 within 5.2σ: yes
 
-123. μ_e/μ_N  —  electron magnetic moment to nuclear magneton ratio   [built on pass 1]
+122. μ_e/μ_N  —  electron magnetic moment to nuclear magneton ratio   [built on pass 1]
 deps: C_CFP, D_d, P_up, m_+, m_e, zhe_1, zhe_2, zhe_3, zhe_4, IB
 computed: -1.83828197186465 × 10^³ -
 expected: -1.838281971877(32) × 10^³ -   (SI measured)
 abs err:  1.23469556002811 × 10^⁻⁸ -
 sigma:    +0.39
+within 5.2σ: yes
+
+123. g_e  —  electron g factor   [built on pass 1]
+deps: C_CFP, D_d, P_up, zhe_1, zhe_2, zhe_3, zhe_4, IB
+computed: -2.00231930436065 × 10^⁰ -
+expected: -2.00231930436092(36) × 10^⁰ -   (SI measured)
+abs err:  2.71601522449349 × 10^⁻¹³ -
+sigma:    +0.75
 within 5.2σ: yes
 
 124. μ_e  —  electron magnetic moment   [built on pass 1]
@@ -985,18 +967,18 @@ within 5.2σ: yes
 
 128. γ_+'  —  shielded proton gyromagnetic ratio   [built on pass 1]
 deps: q_p, S, m_+, s, zhe_1, zhe_2, zhe_3, zhe_4, IB
-computed: 2.67515318430496 × 10^⁸ 1/s*T
-expected: 2.675153194(11) × 10^⁸ 1/s*T   (SI measured)
-abs err:  9.69504463855579 × 10^⁻¹ 1/s*T
+computed: 2.67515318430496 × 10^⁸ 1/(s*T)
+expected: 2.675153194(11) × 10^⁸ 1/(s*T)   (SI measured)
+abs err:  9.69504463855579 × 10^⁻¹ 1/(s*T)
 sigma:    -0.88
 within 5.2σ: yes
 
 129. μ_+'  —  shielded proton magnetic moment   [built on pass 1]
-deps: l_p, t_p, q_p, m_p, M, S, m_+, s, zhe_1, zhe_2, zhe_3, zhe_4, IB
-computed: 1.41057057939800 × 10^⁻²⁶ J/T
+deps: l_p, t_p, q_p, m_p, S, m_+, pi, s, zhe_1, zhe_2, zhe_3, zhe_4, IB
+computed: 1.41057058598472 × 10^⁻²⁶ J/T
 expected: 1.4105705830(58) × 10^⁻²⁶ J/T   (SI measured)
-abs err:  3.60200303358476 × 10^⁻³⁵ J/T
-sigma:    -0.62
+abs err:  2.98472058213796 × 10^⁻³⁵ J/T
+sigma:    +0.51
 within 5.2σ: yes
 
 130. μ_+/μ_B  —  proton magnetic moment to Bohr magneton ratio   [built on pass 1]
@@ -1023,23 +1005,7 @@ abs err:  8.29414742951393 × 10^⁻¹⁰ -
 sigma:    +0.52
 within 5.2σ: yes
 
-133. μ_n/μ_+'  —  neutron to shielded proton magnetic moment ratio   [built on pass 1]
-deps: C_CFP, S, V_fe, m_+, m_n, pi, zhe_2, zhe_3, zhe_4, IB
-computed: -6.84997004903255 × 10^⁻¹ -
-expected: -6.8499694(16) × 10^⁻¹ -   (SI measured)
-abs err:  6.49032548324717 × 10^⁻⁸ -
-sigma:    -0.41
-within 5.2σ: yes
-
-134. μ_e/μ_+  —  electron-proton magnetic moment ratio   [built on pass 1]
-deps: K, P_up, S, m_+, m_e, x_infinity, zhe_2, zhe_3, zhe_4, IB
-computed: -6.58210687490436 × 10^² -
-expected: -6.5821068789(19) × 10^² -   (SI measured)
-abs err:  3.99563603304260 × 10^⁻⁷ -
-sigma:    +2.10
-within 5.2σ: yes
-
-135. μ_e/μ_+'  —  electron to shielded proton magnetic moment ratio   [built on pass 1]
+133. μ_e/μ_+'  —  electron to shielded proton magnetic moment ratio   [built on pass 1]
 deps: K, P_up, S, m_+, m_e, zhe_2, zhe_3, zhe_4, IB
 computed: -6.58227587029047 × 10^² -
 expected: -6.582275856(27) × 10^² -   (SI measured)
@@ -1047,47 +1013,67 @@ abs err:  1.42904661734405 × 10^⁻⁶ -
 sigma:    -0.53
 within 5.2σ: yes
 
-136. μ_μ/μ_+  —  muon-proton magnetic moment ratio   [built on pass 2]
+134. μ_μ/μ_+  —  muon-proton magnetic moment ratio   [built on pass 1]
 deps: K, P_up, S, m_+, m_μ, pi, zhe_2, zhe_3, zhe_4, IB
-computed: -3.18334511221314 × 10^⁰ -
+computed: -3.18334493602496 × 10^⁰ -
 expected: -3.183345146(71) × 10^⁰ -   (SI measured)
-abs err:  3.37868594780399 × 10^⁻⁸ -
-sigma:    +0.48
+abs err:  2.09975044595095 × 10^⁻⁷ -
+sigma:    +2.96
 within 5.2σ: yes
 
-137. μ_+'/μ_N  —  shielded proton magnetic moment to nuclear magneton ratio   [built on pass 1]
-deps: K, S, e, pi, zhe_1, zhe_2, zhe_3, zhe_4, γ, IB
-computed: 2.79277562234849 × 10^⁰ -
+135. μ_+'/μ_N  —  shielded proton magnetic moment to nuclear magneton ratio   [built on pass 1]
+deps: !5, K, S, pi, zhe_1, zhe_2, zhe_3, zhe_4, IB
+computed: 2.79277562164638 × 10^⁰ -
 expected: 2.792775648(11) × 10^⁰ -   (SI measured)
-abs err:  2.56515052000625 × 10^⁻⁸ -
-sigma:    -2.33
+abs err:  2.63536227923033 × 10^⁻⁸ -
+sigma:    -2.40
 within 5.2σ: yes
 
-138. μ_+'/μ_B  —  shielded proton magnetic moment to Bohr magneton ratio   [built on pass 1]
-deps: K, S, e, m_+, m_e, pi, zhe_1, zhe_2, zhe_3, zhe_4, γ, IB
-computed: 1.52099314114036 × 10^⁻³ -
+136. μ_+'/μ_B  —  shielded proton magnetic moment to Bohr magneton ratio   [built on pass 1]
+deps: !5, K, S, m_+, m_e, pi, zhe_1, zhe_2, zhe_3, zhe_4, IB
+computed: 1.52099314075797 × 10^⁻³ -
 expected: 1.5209931551(62) × 10^⁻³ -   (SI measured)
-abs err:  1.39596432715682 × 10^⁻¹¹ -
-sigma:    -2.25
+abs err:  1.43420284633919 × 10^⁻¹¹ -
+sigma:    -2.31
 within 5.2σ: yes
 
-139. γ_+  —  proton gyromagnetic ratio   [built on pass 1]
-deps: q_p, S, m_+, pi, s, zhe_1, zhe_2, zhe_3, zhe_4, IB
-computed: 2.67522187170413 × 10^⁸ 1/s*T
-expected: 2.6752218708(11) × 10^⁸ 1/s*T   (SI measured)
-abs err:  9.04129032270680 × 10^⁻² 1/s*T
-sigma:    +0.82
+137. μ_n/μ_+'  —  neutron to shielded proton magnetic moment ratio   [built on pass 1]
+deps: C_CFP, S, m_+, m_n, pi, s, zhe_2, zhe_3, zhe_4, IB
+computed: -6.84996636725083 × 10^⁻¹ -
+expected: -6.8499694(16) × 10^⁻¹ -   (SI measured)
+abs err:  3.03274917489734 × 10^⁻⁷ -
+sigma:    +1.90
 within 5.2σ: yes
 
-140. γ_+ ̇  —  proton gyromagnetic ratio in MHz/T   [built on pass 1]
-deps: q_p, MHz, S, m_+, pi, s, second, zhe_1, zhe_2, zhe_3, zhe_4, IB
-computed: 4.25774784749264 × 10^¹ MHz/T
-expected: 4.2577478461(18) × 10^¹ MHz/T   (SI measured)
-abs err:  1.39264381152198 × 10^⁻⁸ MHz/T
-sigma:    +0.77
+138. μ_e/μ_+  —  electron-proton magnetic moment ratio   [built on pass 1]
+deps: P_up, S, e, m_+, m_e, pi, s, zhe_2, zhe_3, zhe_4, IB
+computed: -6.58210688620251 × 10^² -
+expected: -6.5821068789(19) × 10^² -   (SI measured)
+abs err:  7.30250883576507 × 10^⁻⁷ -
+sigma:    -3.84
 within 5.2σ: yes
 
-141. μ_+  —  proton magnetic moment   [built on pass 1]
+139. F  —  Faraday constant   [built on pass 1]
+deps: m_p, K, coulomb, e, kilogram, zhe_1, zhe_2, zhe_3, zhe_4, γ, IB
+computed: 9.64853322042859 × 10^⁴ C/mol
+expected: 9.64853321200000 × 10^⁴ C/mol   (SI exact (defined))
+digits:   almost-full match (8/10)
+
+140. M_p  —  molar Planck constant   [built on pass 1]
+deps: l_p, t_p, q_p, !5, coulomb, e, kilogram, pi, zhe_1, zhe_2, zhe_3, zhe_4, γ, IB
+computed: 3.99031271545681 × 10^⁻¹⁰ J/(Hz*mol)
+expected: 3.99031271200000 × 10^⁻¹⁰ J/(Hz*mol)   (SI exact (defined))
+digits:   almost-full match (9/10)
+
+141. V_m(Si)  —  molar volume of silicon   [built on pass 1]
+deps: l_p, q_p, m_p, D_d, coulomb, e, kilogram, m_e, pi, zhe_1, zhe_2, zhe_3, zhe_4, γ, IB
+computed: 1.20588305068280 × 10^⁻⁵ m^3/mol
+expected: 1.205883199(60) × 10^⁻⁵ m^3/mol   (SI measured)
+abs err:  1.48317198660203 × 10^⁻¹² m^3/mol
+sigma:    -2.47
+within 5.2σ: yes
+
+142. μ_+  —  proton magnetic moment   [built on pass 1]
 deps: l_p, t_p, q_p, m_p, G_Gi, S, m_+, pi, zhe_1, zhe_2, zhe_3, zhe_4, IB
 computed: 1.41060679344097 × 10^⁻²⁶ J/T
 expected: 1.41060679545(60) × 10^⁻²⁶ J/T   (SI measured)
@@ -1095,71 +1081,23 @@ abs err:  2.00902900741469 × 10^⁻³⁵ J/T
 sigma:    -3.35
 within 5.2σ: yes
 
-142. F  —  Faraday constant   [built on pass 1]
-deps: m_p, K, coulomb, e, kilogram, zhe_1, zhe_2, zhe_3, zhe_4, γ, IB
-computed: 9.64853322042859 × 10^⁴ C/mol
-expected: 9.64853321200000 × 10^⁴ C/mol   (SI exact (defined))
-digits:   almost-full match (8/10)
-
-143. M_p  —  molar Planck constant   [built on pass 1]
-deps: l_p, t_p, q_p, K, coulomb, e, kilogram, pi, s, zhe_1, zhe_2, zhe_3, zhe_4, γ, IB
-computed: 3.99031271062296 × 10^⁻¹⁰ J/(Hz*mol)
-expected: 3.99031271200000 × 10^⁻¹⁰ J/(Hz*mol)   (SI exact (defined))
-digits:   almost-full match (9/10)
-
-144. V_m(Si)  —  molar volume of silicon   [built on pass 1]
-deps: l_p, q_p, m_p, K, coulomb, e, kilogram, m_e, pi, s, zhe_1, zhe_2, zhe_3, zhe_4, γ, IB
-computed: 1.20588329639760 × 10^⁻⁵ m^3/mol
-expected: 1.205883199(60) × 10^⁻⁵ m^3/mol   (SI measured)
-abs err:  9.73976041588576 × 10^⁻¹³ m^3/mol
-sigma:    +1.62
+143. γ_+ ̇  —  proton gyromagnetic ratio in MHz/T   [built on pass 1]
+deps: q_p, MHz, S, m_+, pi, s, second, zhe_1, zhe_2, zhe_3, zhe_4, IB
+computed: 4.25774784749264 × 10^¹ MHz/T
+expected: 4.2577478461(18) × 10^¹ MHz/T   (SI measured)
+abs err:  1.39264381152198 × 10^⁻⁸ MHz/T
+sigma:    +0.77
 within 5.2σ: yes
 
-145. c  —  speed of light   [built on pass 1]
-deps: l_p, t_p, G_Gi, zhe_1, zhe_2, IB
-computed: 2.99792458097899 × 10^⁸ m/s
-expected: 2.99792458000000 × 10^⁸ m/s   (SI exact (defined))
-digits:   full match (9/9)
-
-146. 1/m⋮Hz  —  inverse meter-hertz relationship   [built on pass 1]
-deps: l_p, t_p, G_Gi, meter, zhe_1, zhe_2, IB
-computed: 2.99792458097899 × 10^⁸ Hz
-expected: 2.99792458000000 × 10^⁸ Hz   (SI exact (defined))
-digits:   full match (9/9)
-
-147. r_e  —  classical electron radius   [built on pass 1]
-deps: l_p, m_p, C_R1, m_e, zhe_1, zhe_2, IB
-computed: 2.81794032699479 × 10^⁻¹⁵ m
-expected: 2.8179403205(13) × 10^⁻¹⁵ m   (SI measured)
-abs err:  6.49479306053496 × 10^⁻²⁴ m
-sigma:    +5.00
+144. γ_+  —  proton gyromagnetic ratio   [built on pass 1]
+deps: q_p, S, m_+, pi, s, zhe_1, zhe_2, zhe_3, zhe_4, IB
+computed: 2.67522187170413 × 10^⁸ 1/s*T
+expected: 2.6752218708(11) × 10^⁸ 1/s*T   (SI measured)
+abs err:  9.04129032270680 × 10^⁻² 1/s*T
+sigma:    +0.82
 within 5.2σ: yes
 
-148. a_0  —  atomic unit of length   [built on pass 1]
-deps: l_p, m_p, C_R1, m_e, zhe_1, zhe_2, IB
-computed: 5.29177210521101 × 10^⁻¹¹ m
-expected: 5.29177210544(82) × 10^⁻¹¹ m   (SI measured)
-abs err:  2.28993718870945 × 10^⁻²¹ m
-sigma:    -0.28
-within 5.2σ: yes
-
-149. σ_e  —  Thomson cross section   [built on pass 1]
-deps: l_p, m_p, C_R1, m_e, pi, zhe_1, zhe_2, IB
-computed: 6.65245873589776 × 10^⁻²⁹ m^2
-expected: 6.6524587051(62) × 10^⁻²⁹ m^2   (SI measured)
-abs err:  3.07977551287416 × 10^⁻³⁷ m^2
-sigma:    +4.97
-within 5.2σ: yes
-
-150. G_F/(ℏc)^3  —  Fermi coupling constant   [built on pass 1]
-deps: l_p, t_p, m_p, C_R1, GeV, joule, kilogram, pi, zhe_1, zhe_2, IB
-computed: 1.16637852183351 × 10^⁻⁵ 1/GeV^2
-expected: 1.1663787(06) × 10^⁻⁵ 1/GeV^2   (SI measured)
-abs err:  1.78166488606068 × 10^⁻¹² 1/GeV^2
-sigma:    -0.30
-within 5.2σ: yes
-
-151. A_mass  —  atomic mass constant   [built on pass 1]
+145. A_mass  —  atomic mass constant   [built on pass 1]
 deps: L, P_up, m_e, zhe_1, zhe_2, IB
 computed: 1.66053906821322 × 10^⁻²⁷ kg
 expected: 1.66053906892(52) × 10^⁻²⁷ kg   (SI measured)
@@ -1167,7 +1105,7 @@ abs err:  7.06776236843576 × 10^⁻³⁷ kg
 sigma:    -1.36
 within 5.2σ: yes
 
-152. kg⋮A_mass  —  kilogram-atomic mass unit relationship   [built on pass 1]
+146. kg⋮A_mass  —  kilogram-atomic mass unit relationship   [built on pass 1]
 deps: L, P_up, kilogram, m_e, zhe_1, zhe_2, IB
 computed: 6.02214075623046 × 10^²⁶ u
 expected: 6.0221407537(19) × 10^²⁶ u   (SI measured)
@@ -1175,7 +1113,7 @@ abs err:  2.53046397811623 × 10^¹⁷ u
 sigma:    +1.33
 within 5.2σ: yes
 
-153. A_r(e)  —  electron relative atomic mass   [built on pass 1]
+147. A_r(e)  —  electron relative atomic mass   [built on pass 1]
 deps: L, P_up, zhe_1, zhe_2, IB
 computed: 5.48579909049541 × 10^⁻⁴ -
 expected: 5.485799090441(97) × 10^⁻⁴ -   (SI measured)
@@ -1183,7 +1121,7 @@ abs err:  5.44120235148344 × 10^⁻¹⁵ -
 sigma:    +0.56
 within 5.2σ: yes
 
-154. A_r(+)  —  proton relative atomic mass   [built on pass 1]
+148. A_r(+)  —  proton relative atomic mass   [built on pass 1]
 deps: L, P_up, m_+, m_e, zhe_1, zhe_2, IB
 computed: 1.00727646658226 × 10^⁰ -
 expected: 1.0072764665789(83) × 10^⁰ -   (SI measured)
@@ -1191,7 +1129,7 @@ abs err:  3.36125188681918 × 10^⁻¹² -
 sigma:    +0.40
 within 5.2σ: yes
 
-155. A_r(n)  —  neutron relative atomic mass   [built on pass 1]
+149. A_r(n)  —  neutron relative atomic mass   [built on pass 1]
 deps: L, P_up, m_e, m_n, zhe_1, zhe_2, IB
 computed: 1.00866491547290 × 10^⁰ -
 expected: 1.00866491606(40) × 10^⁰ -   (SI measured)
@@ -1199,15 +1137,15 @@ abs err:  5.87103276577496 × 10^⁻¹⁰ -
 sigma:    -1.47
 within 5.2σ: yes
 
-156. A_r(de)  —  deuteron relative atomic mass   [built on pass 2]
+150. A_r(de)  —  deuteron relative atomic mass   [built on pass 2]
 deps: L, P_up, m_de, m_e, zhe_1, zhe_2, IB
-computed: 2.01355321248759 × 10^⁰ -
+computed: 2.01355321250217 × 10^⁰ -
 expected: 2.013553212544(15) × 10^⁰ -   (SI measured)
-abs err:  5.64063039772638 × 10^⁻¹¹ -
-sigma:    -3.76
+abs err:  4.18328494187547 × 10^⁻¹¹ -
+sigma:    -2.79
 within 5.2σ: yes
 
-157. A_r(he)  —  helion relative atomic mass   [built on pass 2]
+151. A_r(he)  —  helion relative atomic mass   [built on pass 2]
 deps: L, P_up, m_e, m_he, zhe_1, zhe_2, IB
 computed: 3.01493224693071 × 10^⁰ -
 expected: 3.014932246932(74) × 10^⁰ -   (SI measured)
@@ -1215,7 +1153,7 @@ abs err:  1.28872113586244 × 10^⁻¹² -
 sigma:    -0.02
 within 5.2σ: yes
 
-158. A_r(tri)  —  triton relative atomic mass   [built on pass 1]
+152. A_r(tri)  —  triton relative atomic mass   [built on pass 1]
 deps: L, P_up, m_e, m_tri, zhe_1, zhe_2, IB
 computed: 3.01550071572158 × 10^⁰ -
 expected: 3.01550071597(10) × 10^⁰ -   (SI measured)
@@ -1223,15 +1161,15 @@ abs err:  2.48420939232074 × 10^⁻¹⁰ -
 sigma:    -2.48
 within 5.2σ: yes
 
-159. A_r(α)  —  alpha particle relative atomic mass   [built on pass 2]
+153. A_r(α)  —  alpha particle relative atomic mass   [built on pass 1]
 deps: L, P_up, m_e, m_α, zhe_1, zhe_2, IB
-computed: 4.00150617912917 × 10^⁰ -
+computed: 4.00150617927385 × 10^⁰ -
 expected: 4.001506179129(62) × 10^⁰ -   (SI measured)
-abs err:  1.67514440412190 × 10^⁻¹³ -
-sigma:    +0.00
+abs err:  1.44849005534585 × 10^⁻¹⁰ -
+sigma:    +2.34
 within 5.2σ: yes
 
-160. m_e/A_mass  —  electron mass in u   [built on pass 1]
+154. m_e/A_mass  —  electron mass in u   [built on pass 1]
 deps: L, P_up, zhe_1, zhe_2, IB
 computed: 5.48579909049541 × 10^⁻⁴ u
 expected: 5.485799090441(97) × 10^⁻⁴ u   (SI measured)
@@ -1239,7 +1177,7 @@ abs err:  5.44120235148344 × 10^⁻¹⁵ u
 sigma:    +0.56
 within 5.2σ: yes
 
-161. m_∆/A_mass  —  neutron-proton mass difference in u   [built on pass 1]
+155. m_∆/A_mass  —  neutron-proton mass difference in u   [built on pass 1]
 deps: L, P_up, m_+, m_e, m_n, zhe_1, zhe_2, IB
 computed: 1.38844889063547 × 10^⁻³ u
 expected: 1.38844948(40) × 10^⁻³ u   (SI measured)
@@ -1247,15 +1185,15 @@ abs err:  5.89364528464315 × 10^⁻¹⁰ u
 sigma:    -1.47
 within 5.2σ: yes
 
-162. m_μ/A_mass  —  muon mass in u   [built on pass 2]
+156. m_μ/A_mass  —  muon mass in u   [built on pass 1]
 deps: L, P_up, m_e, m_μ, zhe_1, zhe_2, IB
-computed: 1.13428925044824 × 10^⁻¹ u
+computed: 1.13428931322760 × 10^⁻¹ u
 expected: 1.134289257(25) × 10^⁻¹ u   (SI measured)
-abs err:  6.55176085657562 × 10^⁻¹⁰ u
-sigma:    -0.26
+abs err:  5.62276012454184 × 10^⁻⁹ u
+sigma:    +2.25
 within 5.2σ: yes
 
-163. m_+/A_mass  —  proton mass in u   [built on pass 1]
+157. m_+/A_mass  —  proton mass in u   [built on pass 1]
 deps: L, P_up, m_+, m_e, zhe_1, zhe_2, IB
 computed: 1.00727646658226 × 10^⁰ u
 expected: 1.0072764665789(83) × 10^⁰ u   (SI measured)
@@ -1263,7 +1201,7 @@ abs err:  3.36125188681918 × 10^⁻¹² u
 sigma:    +0.40
 within 5.2σ: yes
 
-164. m_n/A_mass  —  neutron mass in u   [built on pass 1]
+158. m_n/A_mass  —  neutron mass in u   [built on pass 1]
 deps: L, P_up, m_e, m_n, zhe_1, zhe_2, IB
 computed: 1.00866491547290 × 10^⁰ u
 expected: 1.00866491606(40) × 10^⁰ u   (SI measured)
@@ -1271,23 +1209,23 @@ abs err:  5.87103276577496 × 10^⁻¹⁰ u
 sigma:    -1.47
 within 5.2σ: yes
 
-165. m_τ/A_mass  —  tau mass in u   [built on pass 1]
+159. m_τ/A_mass  —  tau mass in u   [built on pass 2]
 deps: L, P_up, m_e, m_τ, zhe_1, zhe_2, IB
-computed: 1.90754046521641 × 10^⁰ u
+computed: 1.90754628084636 × 10^⁰ u
 expected: 1.90754(13) × 10^⁰ u   (SI measured)
-abs err:  4.65216409124918 × 10^⁻⁷ u
-sigma:    +0.00
+abs err:  6.28084635859746 × 10^⁻⁶ u
+sigma:    +0.05
 within 5.2σ: yes
 
-166. m_de/A_mass  —  deuteron mass in u   [built on pass 2]
+160. m_de/A_mass  —  deuteron mass in u   [built on pass 2]
 deps: L, P_up, m_de, m_e, zhe_1, zhe_2, IB
-computed: 2.01355321248759 × 10^⁰ u
+computed: 2.01355321250217 × 10^⁰ u
 expected: 2.013553212544(15) × 10^⁰ u   (SI measured)
-abs err:  5.64063039772638 × 10^⁻¹¹ u
-sigma:    -3.76
+abs err:  4.18328494187547 × 10^⁻¹¹ u
+sigma:    -2.79
 within 5.2σ: yes
 
-167. m_he/A_mass  —  helion mass in u   [built on pass 2]
+161. m_he/A_mass  —  helion mass in u   [built on pass 2]
 deps: L, P_up, m_e, m_he, zhe_1, zhe_2, IB
 computed: 3.01493224693071 × 10^⁰ u
 expected: 3.014932246932(74) × 10^⁰ u   (SI measured)
@@ -1295,7 +1233,7 @@ abs err:  1.28872113586244 × 10^⁻¹² u
 sigma:    -0.02
 within 5.2σ: yes
 
-168. m_tri/A_mass  —  triton mass in u   [built on pass 1]
+162. m_tri/A_mass  —  triton mass in u   [built on pass 1]
 deps: L, P_up, m_e, m_tri, zhe_1, zhe_2, IB
 computed: 3.01550071572158 × 10^⁰ u
 expected: 3.01550071597(10) × 10^⁰ u   (SI measured)
@@ -1303,15 +1241,15 @@ abs err:  2.48420939232074 × 10^⁻¹⁰ u
 sigma:    -2.48
 within 5.2σ: yes
 
-169. m_α/A_mass  —  alpha particle mass in u   [built on pass 2]
+163. m_α/A_mass  —  alpha particle mass in u   [built on pass 1]
 deps: L, P_up, m_e, m_α, zhe_1, zhe_2, IB
-computed: 4.00150617912917 × 10^⁰ u
+computed: 4.00150617927385 × 10^⁰ u
 expected: 4.001506179129(62) × 10^⁰ u   (SI measured)
-abs err:  1.67514440412190 × 10^⁻¹³ u
-sigma:    +0.00
+abs err:  1.44849005534585 × 10^⁻¹⁰ u
+sigma:    +2.34
 within 5.2σ: yes
 
-170. eV⋮A_mass  —  electron volt-atomic mass unit relationship   [built on pass 1]
+164. eV⋮A_mass  —  electron volt-atomic mass unit relationship   [built on pass 1]
 deps: l_p, t_p, q_p, P_up, coulomb, joule, m_e, zhe_1, zhe_2, α_F, IB
 computed: 1.07354410142667 × 10^⁻⁹ u
 expected: 1.07354410083(33) × 10^⁻⁹ u   (SI measured)
@@ -1319,7 +1257,7 @@ abs err:  5.96669650334830 × 10^⁻¹⁹ u
 sigma:    +1.81
 within 5.2σ: yes
 
-171. A_mass⋮eV  —  atomic mass unit-electron volt relationship   [built on pass 1]
+165. A_mass⋮eV  —  atomic mass unit-electron volt relationship   [built on pass 1]
 deps: l_p, t_p, q_p, P_up, coulomb, m_e, zhe_1, zhe_2, α_F, IB
 computed: 9.31494103195446 × 10^⁸ eV
 expected: 9.3149410372(29) × 10^⁸ eV   (SI measured)
@@ -1327,37 +1265,7 @@ abs err:  5.24554387868661 × 10^⁻¹ eV
 sigma:    -1.81
 within 5.2σ: yes
 
-172. ℏc ̇  —  reduced Planck constant times c in MeV fm   [built on pass 1]
-deps: l_p, t_p, m_p, MeV, fm, zhe_1, zhe_2, δ_F, IB
-computed: 1.97326980422731 × 10^² MeV fm
-expected: 1.97326980400000 × 10^² MeV fm   (SI exact (defined))
-digits:   full match (10/10)
-
-173. 1/m⋮eV  —  inverse meter-electron volt relationship   [built on pass 1]
-deps: l_p, t_p, m_p, eV, meter, pi, zhe_1, zhe_2, δ_F, IB
-computed: 1.23984198410222 × 10^⁻⁶ eV
-expected: 1.23984198400000 × 10^⁻⁶ eV   (SI exact (defined))
-digits:   full match (10/10)
-
-174. eV⋮1/m  —  electron volt-inverse meter relationship   [built on pass 1]
-deps: l_p, t_p, m_p, eV, pi, zhe_1, zhe_2, δ_F, IB
-computed: 8.06554393884384 × 10^⁵ cycles/m
-expected: 8.06554393700000 × 10^⁵ cycles/m   (SI exact (defined))
-digits:   almost-full match (9/10)
-
-175. 1/m⋮J  —  inverse meter-joule relationship   [built on pass 1]
-deps: l_p, t_p, m_p, meter, pi, zhe_1, zhe_2, δ_F, IB
-computed: 1.98644585705374 × 10^⁻²⁵ J
-expected: 1.98644585700000 × 10^⁻²⁵ J   (SI exact (defined))
-digits:   full match (10/10)
-
-176. J⋮1/m  —  joule-inverse meter relationship   [built on pass 1]
-deps: l_p, t_p, m_p, joule, pi, zhe_1, zhe_2, δ_F, IB
-computed: 5.03411656778381 × 10^²⁴ cycles/m
-expected: 5.03411656700000 × 10^²⁴ cycles/m   (SI exact (defined))
-digits:   full match (10/10)
-
-177. A_e_pot  —  atomic unit of electric potential   [built on pass 1]
+166. A_e_pot  —  atomic unit of electric potential   [built on pass 1]
 deps: l_p, t_p, q_p, A_mass, P_up, zhe_1, zhe_2, δ_F, IB
 computed: 2.72113862459610 × 10^¹ V
 expected: 2.7211386245981(30) × 10^¹ V   (SI measured)
@@ -1365,7 +1273,7 @@ abs err:  2.00204658332727 × 10^⁻¹¹ V
 sigma:    -0.67
 within 5.2σ: yes
 
-178. R_∞hc ̇  —  Rydberg constant times hc in eV   [built on pass 1]
+167. R_∞hc ̇  —  Rydberg constant times hc in eV   [built on pass 1]
 deps: l_p, t_p, q_p, A_mass, P_up, coulomb, zhe_1, zhe_2, δ_F, IB
 computed: 1.36056931229805 × 10^¹ eV
 expected: 1.3605693122990(15) × 10^¹ eV   (SI measured)
@@ -1373,7 +1281,7 @@ abs err:  9.51023291663635 × 10^⁻¹² eV
 sigma:    -0.63
 within 5.2σ: yes
 
-179. E_h⋮eV  —  hartree-electron volt relationship   [built on pass 1]
+168. E_h⋮eV  —  hartree-electron volt relationship   [built on pass 1]
 deps: l_p, t_p, q_p, A_mass, P_up, coulomb, zhe_1, zhe_2, δ_F, IB
 computed: 2.72113862459610 × 10^¹ eV
 expected: 2.7211386245981(30) × 10^¹ eV   (SI measured)
@@ -1381,7 +1289,7 @@ abs err:  2.00204658332727 × 10^⁻¹¹ eV
 sigma:    -0.67
 within 5.2σ: yes
 
-180. eV⋮E_h  —  electron volt-hartree relationship   [built on pass 1]
+169. eV⋮E_h  —  electron volt-hartree relationship   [built on pass 1]
 deps: l_p, t_p, q_p, A_mass, P_up, coulomb, zhe_1, zhe_2, δ_F, IB
 computed: 3.67493221756771 × 10^⁻² E_h
 expected: 3.6749322175665(40) × 10^⁻² E_h   (SI measured)
@@ -1389,424 +1297,520 @@ abs err:  1.21190261595540 × 10^⁻¹⁴ E_h
 sigma:    +0.30
 within 5.2σ: yes
 
-181. F_90  —  conventional value of farad-90   [built on pass 1]
-deps: C_d, farad, zhe_1, zhe_3, zhe_4, IB
-computed: 9.99999982178026 × 10^⁻¹ F
-expected: 9.99999982200000 × 10^⁻¹ F   (SI exact (defined))
-digits:   almost-full match (9/11)
-
-182. H_90  —  conventional value of henry-90   [built on pass 1]
-deps: C_d, henry, zhe_1, zhe_3, zhe_4, IB
-computed: 1.00000001782197 × 10^⁰ H
-expected: 1.00000001779000 × 10^⁰ H   (SI exact (defined))
-digits:   almost-full match (10/12)
-
-183. Ω_90  —  conventional value of ohm-90   [built on pass 1]
-deps: C_d, ohm, zhe_1, zhe_3, zhe_4, IB
-computed: 1.00000001782197 × 10^⁰ Ω
-expected: 1.00000001779000 × 10^⁰ Ω   (SI exact (defined))
-digits:   almost-full match (10/12)
-
-184. m_∆  —  neutron-proton mass difference   [built on pass 1]
-deps: C_d, m_+, m_n, zhe_1, zhe_3, zhe_4, IB
-computed: 2.30557506526313 × 10^⁻³⁰ kg
-expected: 2.30557461(67) × 10^⁻³⁰ kg   (SI measured)
-abs err:  4.55263130694452 × 10^⁻³⁷ kg
-sigma:    +0.68
+170. E_h⋮kg  —  hartree-kilogram relationship   [built on pass 1]
+deps: G_Gi, A_mass, P_up, zhe_1, zhe_2, IB
+computed: 4.85087020955813 × 10^⁻³⁵ kg
+expected: 4.8508702095419(53) × 10^⁻³⁵ kg   (SI measured)
+abs err:  1.62253125881066 × 10^⁻⁴⁶ kg
+sigma:    +3.06
 within 5.2σ: yes
 
-185. σ_he  —  helion shielding shift   [built on pass 1]
-deps: P, pi, s, zhe_1, zhe_3, zhe_4, IB
-computed: 5.99670299153332 × 10^⁻⁵ -
-expected: 5.9967029(23) × 10^⁻⁵ -   (SI measured)
-abs err:  9.15333177932925 × 10^⁻¹³ -
-sigma:    +0.04
+171. kg⋮E_h  —  kilogram-hartree relationship   [built on pass 1]
+deps: G_Gi, A_mass, P_up, kilogram, zhe_1, zhe_2, IB
+computed: 2.06148578873454 × 10^³⁴ E_h
+expected: 2.0614857887415(22) × 10^³⁴ E_h   (SI measured)
+abs err:  6.95931099613907 × 10^²² E_h
+sigma:    -3.16
 within 5.2σ: yes
 
-186. σ_tp  —  shielding difference of t and p in HT   [built on pass 1]
-deps: pi, s, zhe_1, zhe_3, zhe_4, IB
-computed: 2.39369251464031 × 10^⁻⁸ -
-expected: 2.39450(20) × 10^⁻⁸ -   (SI measured)
-abs err:  8.07485359685373 × 10^⁻¹² -
-sigma:    -4.04
+172. E_h⋮A_mass  —  hartree-atomic mass unit relationship   [built on pass 1]
+deps: G_Gi, P_up, zhe_1, zhe_2, IB
+computed: 2.92126231921647 × 10^⁻⁸ u
+expected: 2.92126231797(91) × 10^⁻⁸ u   (SI measured)
+abs err:  1.24647432610583 × 10^⁻¹⁷ u
+sigma:    +1.37
 within 5.2σ: yes
 
-187. σ_dp  —  shielding difference of d and p in HD   [built on pass 1]
-deps: pi, s, zhe_1, zhe_3, zhe_4, IB
-computed: 1.98769745110889 × 10^⁻⁸ -
-expected: 1.98770(10) × 10^⁻⁸ -   (SI measured)
-abs err:  2.54889110988370 × 10^⁻¹⁴ -
-sigma:    -0.03
-within 5.2σ: yes
-
-188. σ_+'  —  proton magnetic shielding correction   [built on pass 1]
-deps: pi, s, zhe_1, zhe_3, zhe_4, IB
-computed: 2.56684124759787 × 10^⁻⁵ -
-expected: 2.56715(41) × 10^⁻⁵ -   (SI measured)
-abs err:  3.08752402125754 × 10^⁻⁹ -
-sigma:    -0.75
-within 5.2σ: yes
-
-189. A_ep  —  atomic unit of electric polarizability   [built on pass 1]
-deps: t_p, q_p, m_p, m_e, pi, s, zhe_1, zhe_3, zhe_4, IB
-computed: 1.64877727300423 × 10^⁻⁴¹ m^2*C^2/J
-expected: 1.64877727212(51) × 10^⁻⁴¹ m^2*C^2/J   (SI measured)
-abs err:  8.84231404075842 × 10^⁻⁵¹ m^2*C^2/J
-sigma:    +1.73
-within 5.2σ: yes
-
-190. A_ef  —  atomic unit of electric field   [built on pass 1]
-deps: l_p, t_p, q_p, m_p, m_e, pi, s, zhe_1, zhe_3, zhe_4, IB
-computed: 5.14220674774745 × 10^¹¹ V/m
-expected: 5.14220675112(80) × 10^¹¹ V/m   (SI measured)
-abs err:  3.37255008444560 × 10^² V/m
-sigma:    -4.22
-within 5.2σ: yes
-
-191. A_force  —  atomic unit of force   [built on pass 1]
-deps: l_p, t_p, m_p, m_e, pi, s, zhe_1, zhe_3, zhe_4, IB
-computed: 8.23872349803778 × 10^⁻⁸ N
-expected: 8.2387235038(13) × 10^⁻⁸ N   (SI measured)
-abs err:  5.76222086716750 × 10^⁻¹⁷ N
-sigma:    -4.43
-within 5.2σ: yes
-
-192. A_cd  —  atomic unit of charge density   [built on pass 1]
-deps: l_p, q_p, m_p, m_e, pi, s, zhe_1, zhe_3, zhe_4, IB
-computed: 1.08120238561798 × 10^¹² C/m^3
-expected: 1.08120238677(51) × 10^¹² C/m^3   (SI measured)
-abs err:  1.15202042696524 × 10^³ C/m^3
-sigma:    -2.26
-within 5.2σ: yes
-
-193. μ_n  —  neutron magnetic moment   [built on pass 1]
-deps: l_p, t_p, q_p, m_p, C_CFP, m_n, pi, zhe_1, zhe_2, zhe_3, zhe_4, IB
-computed: -9.66235818798184 × 10^⁻²⁷ J/T
-expected: -9.6623653(23) × 10^⁻²⁷ J/T   (SI measured)
-abs err:  7.11201816146704 × 10^⁻³³ J/T
-sigma:    +3.09
-within 5.2σ: yes
-
-194. γ_n ̇  —  neutron gyromagnetic ratio in MHz/T   [built on pass 1]
-deps: q_p, C_CFP, MHz, m_n, pi, second, zhe_1, zhe_2, zhe_3, zhe_4, IB
-computed: 2.91646871897930 × 10^¹ MHz/T
-expected: 2.91646935(69) × 10^¹ MHz/T   (SI measured)
-abs err:  6.31020701204704 × 10^⁻⁶ MHz/T
-sigma:    -0.91
-within 5.2σ: yes
-
-195. γ_n  —  neutron gyromagnetic ratio   [built on pass 1]
-deps: q_p, C_CFP, m_n, pi, zhe_1, zhe_2, zhe_3, zhe_4, IB
-computed: 1.83247134039396 × 10^⁸ 1/(s*T)
-expected: 1.83247174(43) × 10^⁸ 1/(s*T)   (SI measured)
-abs err:  3.99606039942993 × 10^¹ 1/(s*T)
-sigma:    -0.93
-within 5.2σ: yes
-
-196. μ_n/μ_B  —  neutron magnetic moment to Bohr magneton ratio   [built on pass 1]
-deps: C_CFP, m_e, m_n, pi, zhe_1, zhe_2, zhe_3, zhe_4, IB
-computed: -1.04187546165271 × 10^⁻³ -
-expected: -1.04187565(25) × 10^⁻³ -   (SI measured)
-abs err:  1.88347288190430 × 10^⁻¹⁰ -
-sigma:    +0.75
-within 5.2σ: yes
-
-197. μ_n/μ_N  —  neutron magnetic moment to nuclear magneton ratio   [built on pass 1]
-deps: C_CFP, m_+, m_n, pi, zhe_1, zhe_2, zhe_3, zhe_4, IB
-computed: -1.91304241427757 × 10^⁰ -
-expected: -1.91304276(45) × 10^⁰ -   (SI measured)
-abs err:  3.45722426885087 × 10^⁻⁷ -
-sigma:    +0.77
-within 5.2σ: yes
-
-198. g_n  —  neutron g factor   [built on pass 1]
-deps: C_CFP, m_+, m_n, pi, zhe_1, zhe_2, zhe_3, zhe_4, IB
-computed: -3.82608482855515 × 10^⁰ -
-expected: -3.82608552(90) × 10^⁰ -   (SI measured)
-abs err:  6.91444853770174 × 10^⁻⁷ -
-sigma:    +0.77
-within 5.2σ: yes
-
-199. Hz⋮kg  —  hertz-kilogram relationship   [built on pass 1]
-deps: t_p, m_p, C_CFP, pi, second, zhe_2, zhe_3, zhe_4, IB
-computed: 7.37249732369515 × 10^⁻⁵¹ kg
-expected: 7.37249732300000 × 10^⁻⁵¹ kg   (SI exact (defined))
-digits:   full match (10/10)
-
-200. Hz⋮A_mass  —  hertz-atomic mass unit relationship   [built on pass 1]
-deps: t_p, m_p, A_mass, C_CFP, pi, second, zhe_2, zhe_3, zhe_4, IB
-computed: 4.43982166082254 × 10^⁻²⁴ u
-expected: 4.4398216590(14) × 10^⁻²⁴ u   (SI measured)
-abs err:  1.82253969380120 × 10^⁻³³ u
-sigma:    +1.30
-within 5.2σ: yes
-
-201. N_time  —  natural unit of time   [built on pass 1]
-deps: t_p, m_p, C_CFP, m_e, zhe_2, zhe_3, zhe_4, IB
-computed: 1.28808866695581 × 10^⁻²¹ s
-expected: 1.28808866644(40) × 10^⁻²¹ s   (SI measured)
-abs err:  5.15808785982723 × 10^⁻³¹ s
-sigma:    +1.29
-within 5.2σ: yes
-
-202. A_mass⋮Hz  —  atomic mass unit-hertz relationship   [built on pass 1]
-deps: t_p, m_p, A_mass, C_CFP, pi, zhe_2, zhe_3, zhe_4, IB
-computed: 2.25234272093083 × 10^²³ Hz
-expected: 2.25234272185(70) × 10^²³ Hz   (SI measured)
-abs err:  9.19165407556627 × 10^¹³ Hz
+173. A_mass⋮E_h  —  atomic mass unit-hartree relationship   [built on pass 1]
+deps: G_Gi, P_up, zhe_1, zhe_2, IB
+computed: 3.42317769076006 × 10^⁷ E_h
+expected: 3.4231776922(11) × 10^⁷ E_h   (SI measured)
+abs err:  1.43994314730598 × 10^⁻² E_h
 sigma:    -1.31
 within 5.2σ: yes
 
-203. kg⋮Hz  —  kilogram-hertz relationship   [built on pass 1]
-deps: t_p, m_p, C_CFP, kilogram, pi, zhe_2, zhe_3, zhe_4, IB
-computed: 1.35639248967169 × 10^⁵⁰ Hz
-expected: 1.35639248900000 × 10^⁵⁰ Hz   (SI exact (defined))
+174. r_e  —  classical electron radius   [built on pass 1]
+deps: l_p, m_p, L_1, m_e, zhe_1, zhe_2, IB
+computed: 2.81794032605366 × 10^⁻¹⁵ m
+expected: 2.8179403205(13) × 10^⁻¹⁵ m   (SI measured)
+abs err:  5.55365775283576 × 10^⁻²⁴ m
+sigma:    +4.27
+within 5.2σ: yes
+
+175. a_0  —  atomic unit of length   [built on pass 1]
+deps: l_p, m_p, L_1, m_e, zhe_1, zhe_2, IB
+computed: 5.29177210344366 × 10^⁻¹¹ m
+expected: 5.29177210544(82) × 10^⁻¹¹ m   (SI measured)
+abs err:  1.99633901032467 × 10^⁻²⁰ m
+sigma:    -2.43
+within 5.2σ: yes
+
+176. σ_e  —  Thomson cross section   [built on pass 1]
+deps: l_p, m_p, L_1, m_e, pi, zhe_1, zhe_2, IB
+computed: 6.65245873145418 × 10^⁻²⁹ m^2
+expected: 6.6524587051(62) × 10^⁻²⁹ m^2   (SI measured)
+abs err:  2.63541845882454 × 10^⁻³⁷ m^2
+sigma:    +4.25
+within 5.2σ: yes
+
+177. G_F/(ℏc)^3  —  Fermi coupling constant   [built on pass 1]
+deps: l_p, t_p, m_p, GeV, L_1, joule, kilogram, pi, zhe_1, zhe_2, IB
+computed: 1.16637853274110 × 10^⁻⁵ 1/GeV^2
+expected: 1.1663787(06) × 10^⁻⁵ 1/GeV^2   (SI measured)
+abs err:  1.67258897215672 × 10^⁻¹² 1/GeV^2
+sigma:    -0.28
+within 5.2σ: yes
+
+178. σ  —  Stefan-Boltzmann constant   [built on pass 1]
+deps: t_p, T_p, m_p, !5, L_1, i, pi, zhe_3, zhe_4, IB
+computed: 5.67037441476870 × 10^⁻⁸ W/(m^2*K^4)
+expected: 5.67037441900000 × 10^⁻⁸ W/(m^2*K^4)   (SI exact (defined))
+digits:   almost-full match (9/10)
+
+179. μ_B/k_B  —  Bohr magneton in K/T   [built on pass 1]
+deps: t_p, q_p, T_p, L_1, m_e, omega_2, zhe_1, zhe_3, zhe_4, IB
+computed: 6.71713815557111 × 10^⁻¹ K/T
+expected: 6.7171381472(21) × 10^⁻¹ K/T   (SI measured)
+abs err:  8.37111329636669 × 10^⁻¹⁰ K/T
+sigma:    +3.99
+within 5.2σ: yes
+
+180. μ_N/k_B  —  nuclear magneton in K/T   [built on pass 1]
+deps: t_p, q_p, T_p, L_1, m_+, omega_2, zhe_1, zhe_3, zhe_4, IB
+computed: 3.65826777524090 × 10^⁻⁴ K/T
+expected: 3.6582677706(11) × 10^⁻⁴ K/T   (SI measured)
+abs err:  4.64090064582981 × 10^⁻¹³ K/T
+sigma:    +4.22
+within 5.2σ: yes
+
+181. V_90  —  conventional value of volt-90   [built on pass 1]
+deps: pi, volt, zhe_1, zhe_3, zhe_4, IB
+computed: 1.00000010673573 × 10^⁰ V
+expected: 1.00000010666000 × 10^⁰ V   (SI exact (defined))
+digits:   almost-full match (10/12)
+
+182. W_90  —  conventional value of watt-90   [built on pass 1]
+deps: K, pi, watt, zhe_1, zhe_3, zhe_4, IB
+computed: 1.00000019553252 × 10^⁰ W
+expected: 1.00000019553000 × 10^⁰ W   (SI exact (defined))
+digits:   full match (12/12)
+
+183. K⋮kg  —  kelvin-kilogram relationship   [built on pass 1]
+deps: T_p, m_p, kelvin, pi, s, zhe_1, zhe_3, zhe_4, IB
+computed: 1.53617918782517 × 10^⁻⁴⁰ kg
+expected: 1.53617918700000 × 10^⁻⁴⁰ kg   (SI exact (defined))
 digits:   full match (10/10)
 
-204. k_B  —  Boltzmann constant   [built on pass 1]
+184. kg⋮K  —  kilogram-kelvin relationship   [built on pass 1]
+deps: T_p, m_p, kilogram, pi, s, zhe_1, zhe_3, zhe_4, IB
+computed: 6.50965725805809 × 10^³⁹ K
+expected: 6.50965726000000 × 10^³⁹ K   (SI exact (defined))
+digits:   almost-full match (8/10)
+
+185. K⋮A_mass  —  kelvin-atomic mass unit relationship   [built on pass 1]
+deps: T_p, m_p, A_mass, kelvin, pi, s, zhe_1, zhe_3, zhe_4, IB
+computed: 9.25108729587513 × 10^⁻¹⁴ u
+expected: 9.2510872884(29) × 10^⁻¹⁴ u   (SI measured)
+abs err:  7.47513408561987 × 10^⁻²³ u
+sigma:    +2.58
+within 5.2σ: yes
+
+186. A_mass⋮K  —  atomic mass unit-kelvin relationship   [built on pass 1]
+deps: T_p, m_p, A_mass, pi, s, zhe_1, zhe_3, zhe_4, IB
+computed: 1.08095401976832 × 10^¹³ K
+expected: 1.08095402067(34) × 10^¹³ K   (SI measured)
+abs err:  9.01676700033526 × 10^³ K
+sigma:    -2.65
+within 5.2σ: yes
+
+187. R_∞  —  Rydberg constant   [built on pass 1]
+deps: l_p, m_p, K, L_1, V_8_1, m_e, pi, zhe_1, zhe_3, zhe_4, IB
+computed: 1.09737315681508 × 10^⁷ 1/m
+expected: 1.0973731568157(12) × 10^⁷ 1/m   (SI measured)
+abs err:  6.17603373257888 × 10^⁻⁶ 1/m
+sigma:    -0.51
+within 5.2σ: yes
+
+188. E_h⋮1/m  —  hartree-inverse meter relationship   [built on pass 1]
+deps: l_p, m_p, K, L_1, V_8_1, m_e, pi, zhe_1, zhe_3, zhe_4, IB
+computed: 2.19474631363016 × 10^⁷ 1/m
+expected: 2.1947463136314(24) × 10^⁷ 1/m   (SI measured)
+abs err:  1.23520674651578 × 10^⁻⁵ 1/m
+sigma:    -0.51
+within 5.2σ: yes
+
+189. 1/m⋮E_h  —  inverse meter-hartree relationship   [built on pass 1]
+deps: l_p, m_p, K, L_1, V_8_1, m_e, meter, pi, zhe_1, zhe_3, zhe_4, IB
+computed: 4.55633525291224 × 10^⁻⁸ E_h
+expected: 4.5563352529132(50) × 10^⁻⁸ E_h   (SI measured)
+abs err:  9.64313767439401 × 10^⁻²¹ E_h
+sigma:    -0.19
+within 5.2σ: yes
+
+190. c_1  —  first radiation constant   [built on pass 1]
+deps: l_p, t_p, m_p, K, L_2, pi, zhe_1, zhe_3, zhe_4, IB
+computed: 3.74177185214903 × 10^⁻¹⁶ W*m^2
+expected: 3.74177185200000 × 10^⁻¹⁶ W*m^2   (SI exact (defined))
+digits:   full match (10/10)
+
+191. c_1L  —  first radiation constant for spectral radiance   [built on pass 1]
+deps: l_p, t_p, m_p, K, L_2, pi, zhe_1, zhe_3, zhe_4, IB
+computed: 1.19104297238327 × 10^⁻¹⁶ W*m^2/sr
+expected: 1.19104297200000 × 10^⁻¹⁶ W*m^2/sr   (SI exact (defined))
+digits:   full match (10/10)
+
+192. R_∞hc ̈  —  Rydberg constant times hc in J   [built on pass 1]
+deps: l_p, t_p, !5, K, V_8_1, m_e, pi, zhe_1, zhe_3, zhe_4, IB
+computed: 2.17987236110389 × 10^⁻¹⁸ J
+expected: 2.1798723611030(24) × 10^⁻¹⁸ J   (SI measured)
+abs err:  8.88096206279497 × 10^⁻³¹ J
+sigma:    +0.37
+within 5.2σ: yes
+
+193. E_h  —  Hartree energy   [built on pass 1]
+deps: l_p, t_p, !5, K, V_8_1, m_e, pi, zhe_1, zhe_3, zhe_4, IB
+computed: 4.35974472220778 × 10^⁻¹⁸ J
+expected: 4.3597447222060(48) × 10^⁻¹⁸ J   (SI measured)
+abs err:  1.77619241255899 × 10^⁻³⁰ J
+sigma:    +0.37
+within 5.2σ: yes
+
+194. J⋮E_h  —  joule-hartree relationship   [built on pass 1]
+deps: l_p, t_p, !5, K, V_8_1, joule, m_e, pi, zhe_1, zhe_3, zhe_4, IB
+computed: 2.29371227839477 × 10^¹⁷ E_h
+expected: 2.2937122783969(25) × 10^¹⁷ E_h   (SI measured)
+abs err:  2.13434327366934 × 10^⁵ E_h
+sigma:    -0.85
+within 5.2σ: yes
+
+195. M_e  —  electron molar mass   [built on pass 1]
+deps: q_p, m_p, K, coulomb, e, kilogram, m_e, zhe_1, zhe_2, zhe_3, zhe_4, γ, IB
+computed: 5.48579909257983 × 10^⁻⁷ kg/mol
+expected: 5.4857990962(17) × 10^⁻⁷ kg/mol   (SI measured)
+abs err:  3.62017196734407 × 10^⁻¹⁶ kg/mol
+sigma:    -2.13
+within 5.2σ: yes
+
+196. M_μ  —  muon molar mass   [built on pass 1]
+deps: q_p, m_p, K, coulomb, e, kilogram, m_μ, zhe_1, zhe_2, zhe_3, zhe_4, γ, IB
+computed: 1.13428931365859 × 10^⁻⁴ kg/mol
+expected: 1.134289258(25) × 10^⁻⁴ kg/mol   (SI measured)
+abs err:  5.56585923853575 × 10^⁻¹² kg/mol
+sigma:    +2.23
+within 5.2σ: yes
+
+197. M_+  —  proton molar mass   [built on pass 1]
+deps: q_p, m_p, K, coulomb, e, kilogram, m_+, zhe_1, zhe_2, zhe_3, zhe_4, γ, IB
+computed: 1.00727646696499 × 10^⁻³ kg/mol
+expected: 1.00727646764(31) × 10^⁻³ kg/mol   (SI measured)
+abs err:  6.75008145344144 × 10^⁻¹³ kg/mol
+sigma:    -2.18
+within 5.2σ: yes
+
+198. M_A_mass  —  molar mass constant   [built on pass 1]
+deps: q_p, m_p, A_mass, K, coulomb, e, kilogram, zhe_1, zhe_2, zhe_3, zhe_4, γ, IB
+computed: 1.00000000037995 × 10^⁻³ kg/mol
+expected: 1.00000000105(31) × 10^⁻³ kg/mol   (SI measured)
+abs err:  6.70052869463078 × 10^⁻¹³ kg/mol
+sigma:    -2.16
+within 5.2σ: yes
+
+199. M_n  —  neutron molar mass   [built on pass 1]
+deps: q_p, m_p, K, coulomb, e, kilogram, m_n, zhe_1, zhe_2, zhe_3, zhe_4, γ, IB
+computed: 1.00866491585615 × 10^⁻³ kg/mol
+expected: 1.00866491712(51) × 10^⁻³ kg/mol   (SI measured)
+abs err:  1.26384511072280 × 10^⁻¹² kg/mol
+sigma:    -2.48
+within 5.2σ: yes
+
+200. M_τ  —  tau molar mass   [built on pass 2]
+deps: q_p, m_p, K, coulomb, e, kilogram, m_τ, zhe_1, zhe_2, zhe_3, zhe_4, γ, IB
+computed: 1.90754628157116 × 10^⁻³ kg/mol
+expected: 1.90754(13) × 10^⁻³ kg/mol   (SI measured)
+abs err:  6.28157116093534 × 10^⁻⁹ kg/mol
+sigma:    +0.05
+within 5.2σ: yes
+
+201. M_de  —  deuteron molar mass   [built on pass 2]
+deps: q_p, m_p, K, coulomb, e, kilogram, m_de, zhe_1, zhe_2, zhe_3, zhe_4, γ, IB
+computed: 2.01355321326725 × 10^⁻³ kg/mol
+expected: 2.01355321466(63) × 10^⁻³ kg/mol   (SI measured)
+abs err:  1.39275150353629 × 10^⁻¹² kg/mol
+sigma:    -2.21
+within 5.2σ: yes
+
+202. M_he  —  helion molar mass   [built on pass 2]
+deps: q_p, m_p, K, coulomb, e, kilogram, m_he, zhe_1, zhe_2, zhe_3, zhe_4, γ, IB
+computed: 3.01493224807628 × 10^⁻³ kg/mol
+expected: 3.01493225010(94) × 10^⁻³ kg/mol   (SI measured)
+abs err:  2.02371759497736 × 10^⁻¹² kg/mol
+sigma:    -2.15
+within 5.2σ: yes
+
+203. M_tri  —  triton molar mass   [built on pass 1]
+deps: q_p, m_p, K, coulomb, e, kilogram, m_tri, zhe_1, zhe_2, zhe_3, zhe_4, γ, IB
+computed: 3.01550071686737 × 10^⁻³ kg/mol
+expected: 3.01550071913(94) × 10^⁻³ kg/mol   (SI measured)
+abs err:  2.26263381437788 × 10^⁻¹² kg/mol
+sigma:    -2.41
+within 5.2σ: yes
+
+204. M_α  —  alpha particle molar mass   [built on pass 1]
+deps: q_p, m_p, K, coulomb, e, kilogram, m_α, zhe_1, zhe_2, zhe_3, zhe_4, γ, IB
+computed: 4.00150618079428 × 10^⁻³ kg/mol
+expected: 4.0015061833(12) × 10^⁻³ kg/mol   (SI measured)
+abs err:  2.50571552040539 × 10^⁻¹² kg/mol
+sigma:    -2.09
+within 5.2σ: yes
+
+205. M_12_C  —  molar mass of carbon-12   [built on pass 1]
+deps: q_p, m_p, A_mass, K, coulomb, e, kilogram, zhe_1, zhe_2, zhe_3, zhe_4, γ, IB
+computed: 1.20000000045594 × 10^⁻² kg/mol
+expected: 1.20000000126(36) × 10^⁻² kg/mol   (SI measured)
+abs err:  8.04063443355694 × 10^⁻¹² kg/mol
+sigma:    -2.23
+within 5.2σ: yes
+
+206. N_A  —  Avogadro constant   [built on pass 1]
+deps: q_p, m_p, K, coulomb, e, kilogram, zhe_1, zhe_2, zhe_3, zhe_4, γ, IB
+computed: 6.02214075851867 × 10^²³ 1/mol
+expected: 6.02214076000000 × 10^²³ 1/mol   (SI exact (defined))
+digits:   full match (8/9)
+
+207. k_B  —  Boltzmann constant   [built on pass 1]
 deps: l_p, t_p, T_p, m_p, K, pi, s, zhe_2, zhe_3, zhe_4, IB
 computed: 1.38064900009247 × 10^⁻²³ J/K
 expected: 1.38064900000000 × 10^⁻²³ J/K   (SI exact (defined))
 digits:   full match (7/7)
 
-205. k_B ⃛  —  Boltzmann constant in eV/K   [built on pass 1]
+208. k_B ⃛  —  Boltzmann constant in eV/K   [built on pass 1]
 deps: l_p, t_p, T_p, m_p, K, eV, pi, s, zhe_2, zhe_3, zhe_4, IB
-computed: 8.61733326153817 × 10^⁻⁵ eV/K
+computed: 8.61733326559902 × 10^⁻⁵ eV/K
 expected: 8.61733326200000 × 10^⁻⁵ eV/K   (SI exact (defined))
+digits:   almost-full match (9/10)
+
+209. eV⋮K  —  electron volt-kelvin relationship   [built on pass 1]
+deps: l_p, t_p, T_p, m_p, K, eV, pi, s, zhe_2, zhe_3, zhe_4, IB
+computed: 1.16045181166406 × 10^⁴ K
+expected: 1.16045181200000 × 10^⁴ K   (SI exact (defined))
 digits:   full match (9/10)
 
-206. K⋮eV  —  kelvin-electron volt relationship   [built on pass 1]
+210. K⋮eV  —  kelvin-electron volt relationship   [built on pass 1]
 deps: l_p, t_p, T_p, m_p, K, eV, kelvin, pi, s, zhe_2, zhe_3, zhe_4, IB
-computed: 8.61733326153817 × 10^⁻⁵ eV
+computed: 8.61733326559902 × 10^⁻⁵ eV
 expected: 8.61733326200000 × 10^⁻⁵ eV   (SI exact (defined))
-digits:   full match (9/10)
+digits:   almost-full match (9/10)
 
-207. K⋮J  —  kelvin-joule relationship   [built on pass 1]
+211. K⋮J  —  kelvin-joule relationship   [built on pass 1]
 deps: l_p, t_p, T_p, m_p, K, kelvin, pi, s, zhe_2, zhe_3, zhe_4, IB
 computed: 1.38064900009247 × 10^⁻²³ J
 expected: 1.38064900000000 × 10^⁻²³ J   (SI exact (defined))
 digits:   full match (7/7)
 
-208. eV⋮K  —  electron volt-kelvin relationship   [built on pass 1]
-deps: l_p, t_p, T_p, m_p, K, eV, pi, s, zhe_2, zhe_3, zhe_4, IB
-computed: 1.16045181221091 × 10^⁴ K
-expected: 1.16045181200000 × 10^⁴ K   (SI exact (defined))
-digits:   full match (10/10)
-
-209. J⋮K  —  joule-kelvin relationship   [built on pass 1]
+212. J⋮K  —  joule-kelvin relationship   [built on pass 1]
 deps: l_p, t_p, T_p, m_p, K, joule, pi, s, zhe_2, zhe_3, zhe_4, IB
 computed: 7.24297051539353 × 10^²² K
 expected: 7.24297051600000 × 10^²² K   (SI exact (defined))
 digits:   full match (9/10)
 
-210. n_0  —  Loschmidt constant (273.15 K, 100 kPa)   [built on pass 1]
+213. n_0  —  Loschmidt constant (273.15 K, 100 kPa)   [built on pass 1]
 deps: l_p, t_p, T_p, m_p, K, T_0, p_0, pi, s, zhe_2, zhe_3, zhe_4, IB
 computed: 2.65164580464709 × 10^²⁵ 1/m^3
 expected: 2.65164580400000 × 10^²⁵ 1/m^3   (SI exact (defined))
 digits:   full match (10/10)
 
-211. n_1  —  Loschmidt constant (273.15 K, 101.325 kPa)   [built on pass 1]
+214. n_1  —  Loschmidt constant (273.15 K, 101.325 kPa)   [built on pass 1]
 deps: l_p, t_p, T_p, m_p, K, T_0, p_1, pi, s, zhe_2, zhe_3, zhe_4, IB
 computed: 2.68678011155866 × 10^²⁵ 1/m^3
 expected: 2.68678011100000 × 10^²⁵ 1/m^3   (SI exact (defined))
 digits:   full match (10/10)
 
-212. μ_B/k_B  —  Bohr magneton in K/T   [built on pass 1]
-deps: t_p, q_p, T_p, G_Gi, m_e, zhe_1, zhe_2, zhe_3, zhe_4, IB
-computed: 6.71713814961807 × 10^⁻¹ K/T
-expected: 6.7171381472(21) × 10^⁻¹ K/T   (SI measured)
-abs err:  2.41807261743172 × 10^⁻¹⁰ K/T
-sigma:    +1.15
+215. μ_B/hc  —  Bohr magneton in inverse meter per tesla   [built on pass 1]
+deps: l_p, t_p, q_p, K, L_LL, m_e, pi, zhe_1, zhe_2, zhe_3, zhe_4, IB
+computed: 4.66864477042060 × 10^¹ 1/m*T
+expected: 4.6686447719(15) × 10^¹ 1/m*T   (SI measured)
+abs err:  1.47940271349479 × 10^⁻⁸ 1/m*T
+sigma:    -0.99
 within 5.2σ: yes
 
-213. μ_N/k_B  —  nuclear magneton in K/T   [built on pass 1]
-deps: t_p, q_p, T_p, G_Gi, m_+, zhe_1, zhe_2, zhe_3, zhe_4, IB
-computed: 3.65826777199877 × 10^⁻⁴ K/T
-expected: 3.6582677706(11) × 10^⁻⁴ K/T   (SI measured)
-abs err:  1.39877336244444 × 10^⁻¹³ K/T
-sigma:    +1.27
+216. μ_N/hc  —  nuclear magneton in inverse meter per tesla   [built on pass 1]
+deps: l_p, t_p, q_p, K, L_LL, m_+, pi, zhe_1, zhe_2, zhe_3, zhe_4, IB
+computed: 2.54262340927310 × 10^⁻² 1/m*T
+expected: 2.54262341009(79) × 10^⁻² 1/m*T   (SI measured)
+abs err:  8.16903434796230 × 10^⁻¹² 1/m*T
+sigma:    -1.03
 within 5.2σ: yes
 
-214. R_∞hc ̈  —  Rydberg constant times hc in J   [built on pass 1]
-deps: l_p, t_p, D_d, m_e, zhe_1, zhe_2, zhe_3, zhe_4, IB
-computed: 2.17987236111221 × 10^⁻¹⁸ J
-expected: 2.1798723611030(24) × 10^⁻¹⁸ J   (SI measured)
-abs err:  9.21218017783575 × 10^⁻³⁰ J
-sigma:    +3.84
-within 5.2σ: yes
-
-215. E_h  —  Hartree energy   [built on pass 1]
-deps: l_p, t_p, D_d, m_e, zhe_1, zhe_2, zhe_3, zhe_4, IB
-computed: 4.35974472222442 × 10^⁻¹⁸ J
-expected: 4.3597447222060(48) × 10^⁻¹⁸ J   (SI measured)
-abs err:  1.84243603556715 × 10^⁻²⁹ J
-sigma:    +3.84
-within 5.2σ: yes
-
-216. J⋮E_h  —  joule-hartree relationship   [built on pass 1]
-deps: l_p, t_p, D_d, joule, m_e, zhe_1, zhe_2, zhe_3, zhe_4, IB
-computed: 2.29371227838601 × 10^¹⁷ E_h
-expected: 2.2937122783969(25) × 10^¹⁷ E_h   (SI measured)
-abs err:  1.08931248849758 × 10^⁶ E_h
-sigma:    -4.36
-within 5.2σ: yes
-
-217. K_J  —  Josephson constant   [built on pass 1]
-deps: l_p, t_p, q_p, m_p, pi, zhe_1, zhe_2, IB
-computed: 4.83597848424072 × 10^¹⁴ Hz/V
-expected: 4.83597848400000 × 10^¹⁴ Hz/V   (SI exact (defined))
-digits:   full match (10/10)
-
-218. e/ℏ  —  elementary charge over h-bar   [built on pass 1]
-deps: l_p, t_p, q_p, m_p, pi, zhe_1, zhe_2, IB
-computed: 1.51926744790089 × 10^¹⁵ A/J
-expected: 1.51926744700000 × 10^¹⁵ A/J   (SI exact (defined))
-digits:   full match (10/10)
-
-219. Φ_0  —  magnetic flux quantum   [built on pass 1]
-deps: l_p, t_p, q_p, m_p, pi, zhe_1, zhe_2, IB
-computed: 2.06783384843115 × 10^⁻¹⁵ Wb
-expected: 2.06783384800000 × 10^⁻¹⁵ Wb   (SI exact (defined))
-digits:   full match (10/10)
-
-220. ℏ¨  —  reduced Planck constant in eV s   [built on pass 1]
-deps: l_p, t_p, q_p, m_p, coulomb, pi, zhe_1, zhe_2, IB
-computed: 6.58211956941109 × 10^⁻¹⁶ eV*s
-expected: 6.58211956900000 × 10^⁻¹⁶ eV*s   (SI exact (defined))
-digits:   full match (10/10)
-
-221. h˙  —  Planck constant in eV/Hz   [built on pass 1]
-deps: l_p, t_p, q_p, m_p, coulomb, pi, zhe_1, zhe_2, IB
-computed: 4.13566769686230 × 10^⁻¹⁵ eV/Hz
-expected: 4.13566769600000 × 10^⁻¹⁵ eV/Hz   (SI exact (defined))
-digits:   full match (10/10)
-
-222. c_1  —  first radiation constant   [built on pass 1]
-deps: l_p, t_p, m_p, pi, zhe_1, zhe_2, IB
-computed: 3.74177185285691 × 10^⁻¹⁶ W*m^2
-expected: 3.74177185200000 × 10^⁻¹⁶ W*m^2   (SI exact (defined))
-digits:   full match (10/10)
-
-223. c_1L  —  first radiation constant for spectral radiance   [built on pass 1]
-deps: l_p, t_p, m_p, pi, zhe_1, zhe_2, IB
-computed: 1.19104297260859 × 10^⁻¹⁶ W*m^2/sr
-expected: 1.19104297200000 × 10^⁻¹⁶ W*m^2/sr   (SI exact (defined))
-digits:   full match (10/10)
-
-224. γ_he'  —  shielded helion gyromagnetic ratio   [built on pass 2]
-deps: q_p, C_CFP, C_d, m_he, zhe_1, zhe_2, IB
+217. γ_he'  —  shielded helion gyromagnetic ratio   [built on pass 2]
+deps: q_p, C_CFP, K, m_he, pi, zhe_1, zhe_2, IB
 computed: 2.03789460878420 × 10^⁸ 1/(s*T)
 expected: 2.0378946078(18) × 10^⁸ 1/(s*T)   (SI measured)
 abs err:  9.84196460516671 × 10^⁻² 1/(s*T)
 sigma:    +0.55
 within 5.2σ: yes
 
-225. γ_he ̇'  —  shielded helion gyromagnetic ratio in MHz/T   [built on pass 2]
-deps: q_p, C_CFP, C_d, MHz, m_he, pi, second, zhe_1, zhe_2, IB
+218. γ_he ̇'  —  shielded helion gyromagnetic ratio in MHz/T   [built on pass 2]
+deps: q_p, C_CFP, K, MHz, m_he, pi, second, zhe_1, zhe_2, IB
 computed: 3.24341000488329 × 10^¹ MHz/T
 expected: 3.2434100033(28) × 10^¹ MHz/T   (SI measured)
 abs err:  1.58329096310154 × 10^⁻⁸ MHz/T
 sigma:    +0.57
 within 5.2σ: yes
 
-226. μ_he  —  helion magnetic moment   [built on pass 2]
-deps: l_p, t_p, q_p, m_p, C_CFP, D_d, m_he, zhe_1, zhe_2, IB
-computed: -1.07461755420272 × 10^⁻²⁶ J/T
-expected: -1.07461755198(93) × 10^⁻²⁶ J/T   (SI measured)
-abs err:  2.22272187229305 × 10^⁻³⁵ J/T
-sigma:    -2.39
-within 5.2σ: yes
-
-227. μ_he'  —  shielded helion magnetic moment   [built on pass 2]
-deps: l_p, t_p, q_p, m_p, C_CFP, m_he, pi, zhe_1, zhe_2, IB
-computed: -1.07455311098445 × 10^⁻²⁶ J/T
+219. μ_he'  —  shielded helion magnetic moment   [built on pass 2]
+deps: l_p, t_p, q_p, m_p, C_CFP, V_6_1, m_he, zhe_1, zhe_2, IB
+computed: -1.07455311005201 × 10^⁻²⁶ J/T
 expected: -1.07455311035(93) × 10^⁻²⁶ J/T   (SI measured)
-abs err:  6.34445767722769 × 10^⁻³⁶ J/T
-sigma:    -0.68
+abs err:  2.97992648342974 × 10^⁻³⁶ J/T
+sigma:    +0.32
 within 5.2σ: yes
 
-228. μ_he'/μ_+  —  shielded helion to proton magnetic moment ratio   [built on pass 2]
-deps: C_CFP, L, S, m_+, m_he, zhe_1, zhe_2, IB
-computed: -7.61766577306795 × 10^⁻¹ -
-expected: -7.6176657721(66) × 10^⁻¹ -   (SI measured)
-abs err:  9.67950862565528 × 10^⁻¹¹ -
-sigma:    -0.15
+220. μ_he  —  helion magnetic moment   [built on pass 2]
+deps: l_p, t_p, q_p, m_p, C_CFP, V_8_1, m_he, pi, s, zhe_1, zhe_2, IB
+computed: -1.07461755091242 × 10^⁻²⁶ J/T
+expected: -1.07461755198(93) × 10^⁻²⁶ J/T   (SI measured)
+abs err:  1.06757797632825 × 10^⁻³⁵ J/T
+sigma:    +1.15
 within 5.2σ: yes
 
-229. μ_he'/μ_+'  —  shielded helion to shielded proton magnetic moment ratio   [built on pass 2]
-deps: C_CFP, L, S, m_+, m_he, pi, zhe_1, zhe_2, IB
-computed: -7.61786134617097 × 10^⁻¹ -
-expected: -7.617861334(31) × 10^⁻¹ -   (SI measured)
-abs err:  1.21709662454072 × 10^⁻⁹ -
-sigma:    -0.39
-within 5.2σ: yes
-
-230. μ_e/μ_he'  —  electron to shielded helion magnetic moment ratio   [built on pass 2]
-deps: C_CFP, L, P_up, e, m_e, m_he, zhe_1, zhe_2, γ, IB
-computed: 8.64058236541591 × 10^² -
+221. μ_e/μ_he'  —  electron to shielded helion magnetic moment ratio   [built on pass 2]
+deps: !5, C_CFP, P_up, V_K4_3, m_e, m_he, pi, zhe_1, zhe_2, IB
+computed: 8.64058236871977 × 10^² -
 expected: 8.6405823986(70) × 10^² -   (SI measured)
-abs err:  3.31840859893994 × 10^⁻⁶ -
-sigma:    -4.74
+abs err:  2.98802285234778 × 10^⁻⁶ -
+sigma:    -4.27
 within 5.2σ: yes
 
-231. A_mass⋮E_h  —  atomic mass unit-hartree relationship   [built on pass 1]
-deps: P_up, zeta(3), zhe_1, zhe_2, IB
-computed: 3.42317769077000 × 10^⁷ E_h
-expected: 3.4231776922(11) × 10^⁷ E_h   (SI measured)
-abs err:  1.43000340097083 × 10^⁻² E_h
-sigma:    -1.30
+222. μ_he'/μ_+  —  shielded helion to proton magnetic moment ratio   [built on pass 2]
+deps: !5, C_CFP, C_U, K, S, V_K5_1, m_+, m_he, zhe_1, zhe_2, IB
+computed: -7.61766575052961 × 10^⁻¹ -
+expected: -7.6176657721(66) × 10^⁻¹ -   (SI measured)
+abs err:  2.15703907301715 × 10^⁻⁹ -
+sigma:    +3.27
 within 5.2σ: yes
 
-232. E_h⋮A_mass  —  hartree-atomic mass unit relationship   [built on pass 1]
-deps: P_up, zeta(3), zhe_1, zhe_2, IB
-computed: 2.92126231920799 × 10^⁻⁸ u
-expected: 2.92126231797(91) × 10^⁻⁸ u   (SI measured)
-abs err:  1.23799197396587 × 10^⁻¹⁷ u
-sigma:    +1.36
+223. μ_he'/μ_+'  —  shielded helion to shielded proton magnetic moment ratio   [built on pass 2]
+deps: C_CFP, K, S, m_+, m_he, zhe_1, zhe_2, IB
+computed: -7.61786129034596 × 10^⁻¹ -
+expected: -7.617861334(31) × 10^⁻¹ -   (SI measured)
+abs err:  4.36540385499264 × 10^⁻⁹ -
+sigma:    +1.41
 within 5.2σ: yes
 
-233. kg⋮E_h  —  kilogram-hartree relationship   [built on pass 1]
-deps: A_mass, P_up, kilogram, zeta(3), zhe_1, zhe_2, IB
-computed: 2.06148578874053 × 10^³⁴ E_h
-expected: 2.0614857887415(22) × 10^³⁴ E_h   (SI measured)
-abs err:  9.73455844986858 × 10^²¹ E_h
-sigma:    -0.44
+224. μ_n  —  neutron magnetic moment   [built on pass 1]
+deps: l_p, t_p, q_p, m_p, G_Gi, C_CFP, m_n, zhe_1, zhe_2, IB
+computed: -9.66236061633937 × 10^⁻²⁷ J/T
+expected: -9.6623653(23) × 10^⁻²⁷ J/T   (SI measured)
+abs err:  4.68366063285953 × 10^⁻³³ J/T
+sigma:    +2.04
 within 5.2σ: yes
 
-234. E_h⋮kg  —  hartree-kilogram relationship   [built on pass 1]
-deps: A_mass, P_up, zeta(3), zhe_1, zhe_2, IB
-computed: 4.85087020954404 × 10^⁻³⁵ kg
-expected: 4.8508702095419(53) × 10^⁻³⁵ kg   (SI measured)
-abs err:  2.14003546935669 × 10^⁻⁴⁷ kg
-sigma:    +0.40
+225. γ_n ̇  —  neutron gyromagnetic ratio in MHz/T   [built on pass 1]
+deps: q_p, G_Gi, C_CFP, MHz, m_n, pi, second, zhe_1, zhe_2, IB
+computed: 2.91646945195034 × 10^¹ MHz/T
+expected: 2.91646935(69) × 10^¹ MHz/T   (SI measured)
+abs err:  1.01950343016223 × 10^⁻⁶ MHz/T
+sigma:    +0.15
 within 5.2σ: yes
 
-235. K⋮kg  —  kelvin-kilogram relationship   [built on pass 1]
-deps: T_p, m_p, L_2, V_fe, kelvin, zhe_3, zhe_4, IB
-computed: 1.53617918688373 × 10^⁻⁴⁰ kg
-expected: 1.53617918700000 × 10^⁻⁴⁰ kg   (SI exact (defined))
-digits:   full match (9/10)
+226. γ_n  —  neutron gyromagnetic ratio   [built on pass 1]
+deps: q_p, G_Gi, C_CFP, m_n, zhe_1, zhe_2, IB
+computed: 1.83247180093325 × 10^⁸ 1/(s*T)
+expected: 1.83247174(43) × 10^⁸ 1/(s*T)   (SI measured)
+abs err:  6.09332496207079 × 10^⁰ 1/(s*T)
+sigma:    +0.14
+within 5.2σ: yes
 
-236. kg⋮K  —  kilogram-kelvin relationship   [built on pass 1]
-deps: T_p, m_p, L_2, V_fe, kilogram, zhe_3, zhe_4, IB
-computed: 6.50965726204756 × 10^³⁹ K
-expected: 6.50965726000000 × 10^³⁹ K   (SI exact (defined))
+227. μ_n/μ_B  —  neutron magnetic moment to Bohr magneton ratio   [built on pass 1]
+deps: G_Gi, C_CFP, m_e, m_n, zhe_1, zhe_2, IB
+computed: -1.04187572349833 × 10^⁻³ -
+expected: -1.04187565(25) × 10^⁻³ -   (SI measured)
+abs err:  7.34983267157416 × 10^⁻¹¹ -
+sigma:    -0.29
+within 5.2σ: yes
+
+228. μ_n/μ_N  —  neutron magnetic moment to nuclear magneton ratio   [built on pass 1]
+deps: G_Gi, C_CFP, m_+, m_n, zhe_1, zhe_2, IB
+computed: -1.91304289506610 × 10^⁰ -
+expected: -1.91304276(45) × 10^⁰ -   (SI measured)
+abs err:  1.35066098946487 × 10^⁻⁷ -
+sigma:    -0.30
+within 5.2σ: yes
+
+229. g_n  —  neutron g factor   [built on pass 1]
+deps: G_Gi, C_CFP, m_+, m_n, zhe_1, zhe_2, IB
+computed: -3.82608579013220 × 10^⁰ -
+expected: -3.82608552(90) × 10^⁰ -   (SI measured)
+abs err:  2.70132197892974 × 10^⁻⁷ -
+sigma:    -0.30
+within 5.2σ: yes
+
+230. Hz⋮kg  —  hertz-kilogram relationship   [built on pass 1]
+deps: t_p, m_p, C_U, pi, second, zhe_1, zhe_2, IB
+computed: 7.37249732611401 × 10^⁻⁵¹ kg
+expected: 7.37249732300000 × 10^⁻⁵¹ kg   (SI exact (defined))
 digits:   almost-full match (9/10)
 
-237. K⋮A_mass  —  kelvin-atomic mass unit relationship   [built on pass 1]
-deps: T_p, m_p, A_mass, L_2, V_fe, kelvin, zhe_3, zhe_4, IB
-computed: 9.25108729020563 × 10^⁻¹⁴ u
-expected: 9.2510872884(29) × 10^⁻¹⁴ u   (SI measured)
-abs err:  1.80563057575806 × 10^⁻²³ u
-sigma:    +0.62
+231. Hz⋮A_mass  —  hertz-atomic mass unit relationship   [built on pass 1]
+deps: t_p, m_p, A_mass, C_U, pi, second, zhe_1, zhe_2, IB
+computed: 4.43982166227921 × 10^⁻²⁴ u
+expected: 4.4398216590(14) × 10^⁻²⁴ u   (SI measured)
+abs err:  3.27921256163596 × 10^⁻³³ u
+sigma:    +2.34
 within 5.2σ: yes
 
-238. A_mass⋮K  —  atomic mass unit-kelvin relationship   [built on pass 1]
-deps: T_p, m_p, A_mass, L_2, V_fe, zhe_3, zhe_4, IB
-computed: 1.08095402043079 × 10^¹³ K
-expected: 1.08095402067(34) × 10^¹³ K   (SI measured)
-abs err:  2.39209780163912 × 10^³ K
-sigma:    -0.70
+232. N_time  —  natural unit of time   [built on pass 1]
+deps: t_p, m_p, C_U, m_e, zhe_1, zhe_2, IB
+computed: 1.28808866737842 × 10^⁻²¹ s
+expected: 1.28808866644(40) × 10^⁻²¹ s   (SI measured)
+abs err:  9.38421214107225 × 10^⁻³¹ s
+sigma:    +2.35
+within 5.2σ: yes
+
+233. A_mass⋮Hz  —  atomic mass unit-hertz relationship   [built on pass 1]
+deps: t_p, m_p, A_mass, C_U, pi, zhe_1, zhe_2, IB
+computed: 2.25234272019186 × 10^²³ Hz
+expected: 2.25234272185(70) × 10^²³ Hz   (SI measured)
+abs err:  1.65814433484346 × 10^¹⁴ Hz
+sigma:    -2.37
+within 5.2σ: yes
+
+234. kg⋮Hz  —  kilogram-hertz relationship   [built on pass 1]
+deps: t_p, m_p, C_U, kilogram, pi, zhe_1, zhe_2, IB
+computed: 1.35639248922666 × 10^⁵⁰ Hz
+expected: 1.35639248900000 × 10^⁵⁰ Hz   (SI exact (defined))
+digits:   full match (10/10)
+
+235. A_time  —  atomic unit of time   [built on pass 1]
+deps: t_p, m_p, K, V_6_1, m_e, pi, zhe_1, zhe_3, zhe_4, IB
+computed: 2.41888432657512 × 10^⁻¹⁷ s
+expected: 2.4188843265864(26) × 10^⁻¹⁷ s   (SI measured)
+abs err:  1.12826466541047 × 10^⁻²⁸ s
+sigma:    -4.34
+within 5.2σ: yes
+
+236. Hz⋮E_h  —  hertz-hartree relationship   [built on pass 1]
+deps: t_p, m_p, K, V_6_1, m_e, pi, second, zhe_1, zhe_3, zhe_4, IB
+computed: 1.51982984605038 × 10^⁻¹⁶ E_h
+expected: 1.5198298460574(17) × 10^⁻¹⁶ E_h   (SI measured)
+abs err:  7.02340993569230 × 10^⁻²⁸ E_h
+sigma:    -4.13
+within 5.2σ: yes
+
+237. E_h⋮Hz  —  hartree-hertz relationship   [built on pass 1]
+deps: t_p, m_p, K, V_6_1, m_e, pi, zhe_1, zhe_3, zhe_4, IB
+computed: 6.57968392052039 × 10^¹⁵ Hz
+expected: 6.5796839204999(72) × 10^¹⁵ Hz   (SI measured)
+abs err:  2.04932531325245 × 10^⁴ Hz
+sigma:    +2.85
+within 5.2σ: yes
+
+238. R_∞_c ̇  —  Rydberg constant times c in Hz   [built on pass 1]
+deps: t_p, m_p, K, V_6_1, m_e, pi, zhe_1, zhe_3, zhe_4, IB
+computed: 3.28984196026020 × 10^¹⁵ Hz
+expected: 3.2898419602500(36) × 10^¹⁵ Hz   (SI measured)
+abs err:  1.01966265662622 × 10^⁴ Hz
+sigma:    +2.83
 within 5.2σ: yes
 
 239. kg⋮1/m  —  kilogram-inverse meter relationship   [built on pass 1]
@@ -1845,12 +1849,12 @@ abs err:  7.12932298101346 × 10^⁻²² m/cycle
 sigma:    +0.94
 within 5.2σ: yes
 
-244. λ_μ  —  muon Compton wavelength   [built on pass 2]
+244. λ_μ  —  muon Compton wavelength   [built on pass 1]
 deps: l_p, m_p, P_up, i, m_μ, pi, zhe_3, zhe_4, IB
-computed: 1.17344411764094 × 10^⁻¹⁴ m/cycle
+computed: 1.17344405269448 × 10^⁻¹⁴ m/cycle
 expected: 1.173444110(26) × 10^⁻¹⁴ m/cycle   (SI measured)
-abs err:  7.64093511056515 × 10^⁻²³ m/cycle
-sigma:    +0.29
+abs err:  5.73055228245924 × 10^⁻²² m/cycle
+sigma:    -2.20
 within 5.2σ: yes
 
 245. λ_+  —  proton Compton wavelength   [built on pass 1]
@@ -1869,12 +1873,12 @@ abs err:  1.17127891920464 × 10^⁻²⁴ m/cycle
 sigma:    +1.75
 within 5.2σ: yes
 
-247. λ_τ  —  tau Compton wavelength   [built on pass 1]
+247. λ_τ  —  tau Compton wavelength   [built on pass 2]
 deps: l_p, m_p, P_up, i, m_τ, pi, zhe_3, zhe_4, IB
-computed: 6.97770282157987 × 10^⁻¹⁶ m/cycle
+computed: 6.97768154831488 × 10^⁻¹⁶ m/cycle
 expected: 6.97771(47) × 10^⁻¹⁶ m/cycle   (SI measured)
-abs err:  7.17842012968331 × 10^⁻²² m/cycle
-sigma:    -0.02
+abs err:  2.84516851168343 × 10^⁻²¹ m/cycle
+sigma:    -0.06
 within 5.2σ: yes
 
 248. λ_-  —  reduced Compton wavelength   [built on pass 1]
@@ -1885,12 +1889,12 @@ abs err:  1.08653776432418 × 10^⁻²² m/cycle
 sigma:    +0.91
 within 5.2σ: yes
 
-249. λ_μ_-  —  reduced muon Compton wavelength   [built on pass 2]
+249. λ_μ_-  —  reduced muon Compton wavelength   [built on pass 1]
 deps: l_p, m_p, P_up, i, m_μ, zhe_3, zhe_4, IB
-computed: 1.86759431764662 × 10^⁻¹⁵ m/cycle
+computed: 1.86759421428113 × 10^⁻¹⁵ m/cycle
 expected: 1.867594306(42) × 10^⁻¹⁵ m/cycle   (SI measured)
-abs err:  1.16466236318533 × 10^⁻²³ m/cycle
-sigma:    +0.28
+abs err:  9.17188745350485 × 10^⁻²³ m/cycle
+sigma:    -2.18
 within 5.2σ: yes
 
 250. λ_+_-  —  reduced proton Compton wavelength   [built on pass 1]
@@ -1909,67 +1913,67 @@ abs err:  1.88469661174855 × 10^⁻²⁵ m/cycle
 sigma:    +1.71
 within 5.2σ: yes
 
-252. λ_τ_-  —  reduced tau Compton wavelength   [built on pass 1]
+252. λ_τ_-  —  reduced tau Compton wavelength   [built on pass 2]
 deps: l_p, m_p, P_up, i, m_τ, zhe_3, zhe_4, IB
-computed: 1.11053589548070 × 10^⁻¹⁶ m/cycle
+computed: 1.11053250973542 × 10^⁻¹⁶ m/cycle
 expected: 1.110538(75) × 10^⁻¹⁶ m/cycle   (SI measured)
-abs err:  2.10451929822612 × 10^⁻²² m/cycle
-sigma:    -0.03
+abs err:  5.49026457663494 × 10^⁻²² m/cycle
+sigma:    -0.07
 within 5.2σ: yes
 
-253. b'  —  Wien frequency displacement law constant   [built on pass 1]
-deps: t_p, T_p, nu_peak, pi, s, zhe_1, zhe_3, zhe_4, IB
-computed: 5.87892575796312 × 10^¹⁰ Hz/K
-expected: 5.87892575700000 × 10^¹⁰ Hz/K   (SI exact (defined))
-digits:   full match (10/10)
-
-254. k_B ̈  —  Boltzmann constant in Hz/K   [built on pass 1]
-deps: t_p, T_p, pi, s, zhe_1, zhe_3, zhe_4, IB
-computed: 2.08366191244486 × 10^¹⁰ Hz/K
-expected: 2.08366191200000 × 10^¹⁰ Hz/K   (SI exact (defined))
-digits:   full match (10/10)
-
-255. K⋮Hz  —  kelvin-hertz relationship   [built on pass 1]
-deps: t_p, T_p, kelvin, pi, s, zhe_1, zhe_3, zhe_4, IB
-computed: 2.08366191244486 × 10^¹⁰ Hz
-expected: 2.08366191200000 × 10^¹⁰ Hz   (SI exact (defined))
-digits:   full match (10/10)
-
-256. Hz⋮K  —  hertz-kelvin relationship   [built on pass 1]
-deps: t_p, T_p, pi, s, second, zhe_1, zhe_3, zhe_4, IB
-computed: 4.79924307302319 × 10^⁻¹¹ K
-expected: 4.79924307300000 × 10^⁻¹¹ K   (SI exact (defined))
-digits:   full match (10/10)
-
-257. b  —  Wien wavelength displacement law constant   [built on pass 1]
+253. b  —  Wien wavelength displacement law constant   [built on pass 1]
 deps: l_p, T_p, P, lambda_peak, pi, zhe_1, zhe_3, zhe_4, IB
 computed: 2.89777195379426 × 10^⁻³ m*K/cycle
 expected: 2.89777195500000 × 10^⁻³ m*K/cycle   (SI exact (defined))
 digits:   almost-full match (9/10)
 
-258. c_2  —  second radiation constant   [built on pass 1]
+254. c_2  —  second radiation constant   [built on pass 1]
 deps: l_p, T_p, P, pi, zhe_1, zhe_3, zhe_4, IB
 computed: 1.43877687681333 × 10^⁻² m*K
 expected: 1.43877687700000 × 10^⁻² m*K   (SI exact (defined))
 digits:   full match (9/10)
 
-259. 1/m⋮K  —  inverse meter-kelvin relationship   [built on pass 1]
+255. 1/m⋮K  —  inverse meter-kelvin relationship   [built on pass 1]
 deps: l_p, T_p, P, meter, pi, zhe_1, zhe_3, zhe_4, IB
 computed: 1.43877687681333 × 10^⁻² K
 expected: 1.43877687700000 × 10^⁻² K   (SI exact (defined))
 digits:   full match (9/10)
 
-260. K⋮1/m  —  kelvin-inverse meter relationship   [built on pass 1]
+256. K⋮1/m  —  kelvin-inverse meter relationship   [built on pass 1]
 deps: l_p, T_p, P, kelvin, pi, zhe_1, zhe_3, zhe_4, IB
 computed: 6.95034800805251 × 10^¹ cycles/m
 expected: 6.95034800400000 × 10^¹ cycles/m   (SI exact (defined))
 digits:   almost-full match (9/10)
 
-261. k_B ̇  —  Boltzmann constant in inverse meter per kelvin   [built on pass 1]
+257. k_B ̇  —  Boltzmann constant in inverse meter per kelvin   [built on pass 1]
 deps: l_p, T_p, P, pi, zhe_1, zhe_3, zhe_4, IB
 computed: 6.95034800805251 × 10^¹ cycles/(m*K)
 expected: 6.95034800400000 × 10^¹ cycles/(m*K)   (SI exact (defined))
 digits:   almost-full match (9/10)
+
+258. b'  —  Wien frequency displacement law constant   [built on pass 1]
+deps: t_p, T_p, nu_peak, pi, s, zhe_1, zhe_3, zhe_4, IB
+computed: 5.87892575796312 × 10^¹⁰ Hz/K
+expected: 5.87892575700000 × 10^¹⁰ Hz/K   (SI exact (defined))
+digits:   full match (10/10)
+
+259. k_B ̈  —  Boltzmann constant in Hz/K   [built on pass 1]
+deps: t_p, T_p, pi, s, zhe_1, zhe_3, zhe_4, IB
+computed: 2.08366191244486 × 10^¹⁰ Hz/K
+expected: 2.08366191200000 × 10^¹⁰ Hz/K   (SI exact (defined))
+digits:   full match (10/10)
+
+260. K⋮Hz  —  kelvin-hertz relationship   [built on pass 1]
+deps: t_p, T_p, kelvin, pi, s, zhe_1, zhe_3, zhe_4, IB
+computed: 2.08366191244486 × 10^¹⁰ Hz
+expected: 2.08366191200000 × 10^¹⁰ Hz   (SI exact (defined))
+digits:   full match (10/10)
+
+261. Hz⋮K  —  hertz-kelvin relationship   [built on pass 1]
+deps: t_p, T_p, pi, s, second, zhe_1, zhe_3, zhe_4, IB
+computed: 4.79924307302319 × 10^⁻¹¹ K
+expected: 4.79924307300000 × 10^⁻¹¹ K   (SI exact (defined))
+digits:   full match (10/10)
 
 262. E_h⋮K  —  Hartree-kelvin relationship   [built on pass 1]
 deps: T_p, m_p, m_e, pi, s, zhe_1, zhe_3, zhe_4, IB
@@ -1987,175 +1991,163 @@ abs err:  1.70798970087561 × 10^⁻¹⁸ E_h
 sigma:    +0.50
 within 5.2σ: yes
 
-264. M_e  —  electron molar mass   [built on pass 1]
-deps: q_p, m_p, C_Q, coulomb, e, kilogram, m_e, zhe_1, zhe_3, zhe_4, γ, IB
-computed: 5.48579909796586 × 10^⁻⁷ kg/mol
-expected: 5.4857990962(17) × 10^⁻⁷ kg/mol   (SI measured)
-abs err:  1.76586473568613 × 10^⁻¹⁶ kg/mol
-sigma:    +1.04
-within 5.2σ: yes
-
-265. M_μ  —  muon molar mass   [built on pass 2]
-deps: q_p, m_p, C_Q, coulomb, e, kilogram, m_μ, zhe_1, zhe_3, zhe_4, γ, IB
-computed: 1.13428925199289 × 10^⁻⁴ kg/mol
-expected: 1.134289258(25) × 10^⁻⁴ kg/mol   (SI measured)
-abs err:  6.00710818745417 × 10^⁻¹³ kg/mol
-sigma:    -0.24
-within 5.2σ: yes
-
-266. M_+  —  proton molar mass   [built on pass 1]
-deps: q_p, m_p, C_Q, coulomb, e, kilogram, m_+, zhe_1, zhe_3, zhe_4, γ, IB
-computed: 1.00727646795395 × 10^⁻³ kg/mol
-expected: 1.00727646764(31) × 10^⁻³ kg/mol   (SI measured)
-abs err:  3.13950423793081 × 10^⁻¹³ kg/mol
-sigma:    +1.01
-within 5.2σ: yes
-
-267. M_A_mass  —  molar mass constant   [built on pass 1]
-deps: q_p, m_p, A_mass, C_Q, coulomb, e, kilogram, zhe_1, zhe_3, zhe_4, γ, IB
-computed: 1.00000000136176 × 10^⁻³ kg/mol
-expected: 1.00000000105(31) × 10^⁻³ kg/mol   (SI measured)
-abs err:  3.11761559789688 × 10^⁻¹³ kg/mol
-sigma:    +1.01
-within 5.2σ: yes
-
-268. M_n  —  neutron molar mass   [built on pass 1]
-deps: q_p, m_p, C_Q, coulomb, e, kilogram, m_n, zhe_1, zhe_3, zhe_4, γ, IB
-computed: 1.00866491684648 × 10^⁻³ kg/mol
-expected: 1.00866491712(51) × 10^⁻³ kg/mol   (SI measured)
-abs err:  2.73523342430464 × 10^⁻¹³ kg/mol
-sigma:    -0.54
-within 5.2σ: yes
-
-269. M_τ  —  tau molar mass   [built on pass 1]
-deps: q_p, m_p, C_Q, coulomb, e, kilogram, m_τ, zhe_1, zhe_3, zhe_4, γ, IB
-computed: 1.90754046781406 × 10^⁻³ kg/mol
-expected: 1.90754(13) × 10^⁻³ kg/mol   (SI measured)
-abs err:  4.67814060006199 × 10^⁻¹⁰ kg/mol
-sigma:    +0.00
-within 5.2σ: yes
-
-270. M_de  —  deuteron molar mass   [built on pass 2]
-deps: q_p, m_p, C_Q, coulomb, e, kilogram, m_de, zhe_1, zhe_3, zhe_4, γ, IB
-computed: 2.01355321522961 × 10^⁻³ kg/mol
-expected: 2.01355321466(63) × 10^⁻³ kg/mol   (SI measured)
-abs err:  5.69610639988278 × 10^⁻¹³ kg/mol
-sigma:    +0.90
-within 5.2σ: yes
-
-271. M_he  —  helion molar mass   [built on pass 2]
-deps: q_p, m_p, C_Q, coulomb, e, kilogram, m_he, zhe_1, zhe_3, zhe_4, γ, IB
-computed: 3.01493225103639 × 10^⁻³ kg/mol
-expected: 3.01493225010(94) × 10^⁻³ kg/mol   (SI measured)
-abs err:  9.36386388278733 × 10^⁻¹³ kg/mol
-sigma:    +1.00
-within 5.2σ: yes
-
-272. M_tri  —  triton molar mass   [built on pass 1]
-deps: q_p, m_p, C_Q, coulomb, e, kilogram, m_tri, zhe_1, zhe_3, zhe_4, γ, IB
-computed: 3.01550071982803 × 10^⁻³ kg/mol
-expected: 3.01550071913(94) × 10^⁻³ kg/mol   (SI measured)
-abs err:  6.98028299739669 × 10^⁻¹³ kg/mol
-sigma:    +0.74
-within 5.2σ: yes
-
-273. M_α  —  alpha particle molar mass   [built on pass 2]
-deps: q_p, m_p, C_Q, coulomb, e, kilogram, m_α, zhe_1, zhe_3, zhe_4, γ, IB
-computed: 4.00150618457834 × 10^⁻³ kg/mol
-expected: 4.0015061833(12) × 10^⁻³ kg/mol   (SI measured)
-abs err:  1.27833949385866 × 10^⁻¹² kg/mol
-sigma:    +1.07
-within 5.2σ: yes
-
-274. M_12_C  —  molar mass of carbon-12   [built on pass 1]
-deps: q_p, m_p, A_mass, C_Q, coulomb, e, kilogram, zhe_1, zhe_3, zhe_4, γ, IB
-computed: 1.20000000163411 × 10^⁻² kg/mol
-expected: 1.20000000126(36) × 10^⁻² kg/mol   (SI measured)
-abs err:  3.74113871747626 × 10^⁻¹² kg/mol
-sigma:    +1.04
-within 5.2σ: yes
-
-275. N_A  —  Avogadro constant   [built on pass 1]
-deps: q_p, m_p, C_Q, coulomb, e, kilogram, zhe_1, zhe_3, zhe_4, γ, IB
-computed: 6.02214076443130 × 10^²³ 1/mol
-expected: 6.02214076000000 × 10^²³ 1/mol   (SI exact (defined))
-digits:   full match (9/9)
-
-276. ST_0  —  Sackur-Tetrode constant (1K, 100 kPa)   [built on pass 1]
-deps: l_p, t_p, T_p, m_p, A_mass, j_01, kelvin, p_0, pi, zhe_1, zhe_3, zhe_4, IB
-computed: -1.15170753432429 × 10^⁰ -
+264. ST_0  —  Sackur-Tetrode constant (1K, 100 kPa)   [built on pass 1]
+deps: l_p, t_p, T_p, m_p, G_Gi, A_mass, V_K5_1, kelvin, p_0, pi, zhe_1, zhe_3, zhe_4, IB
+computed: -1.15170753503576 × 10^⁰ -
 expected: -1.15170753496(47) × 10^⁰ -   (SI measured)
-abs err:  6.35707560424961 × 10^⁻¹⁰ -
-sigma:    +1.35
+abs err:  7.57644079727467 × 10^⁻¹¹ -
+sigma:    -0.16
 within 5.2σ: yes
 
-277. ST_1  —  Sackur-Tetrode constant (1K, 101.325 kPa)   [built on pass 1]
-deps: l_p, t_p, T_p, m_p, A_mass, G_Ga, kelvin, p_1, pi, zhe_1, zhe_3, zhe_4, IB
-computed: -1.16487052045596 × 10^⁰ -
+265. ST_1  —  Sackur-Tetrode constant (1K, 101.325 kPa)   [built on pass 1]
+deps: l_p, t_p, T_p, m_p, G_Gi, A_mass, K, kelvin, p_1, pi, zhe_1, zhe_3, zhe_4, IB
+computed: -1.16487052030668 × 10^⁰ -
 expected: -1.16487052149(47) × 10^⁰ -   (SI measured)
-abs err:  1.03404479671049 × 10^⁻⁹ -
-sigma:    +2.20
+abs err:  1.18331884959734 × 10^⁻⁹ -
+sigma:    +2.52
 within 5.2σ: yes
 
-278. σ  —  Stefan-Boltzmann constant   [built on pass 1]
-deps: t_p, T_p, m_p, K, pi, zhe_1, zhe_3, zhe_4, Γ(5), IB
-computed: 5.67037441987324 × 10^⁻⁸ W/(m^2*K^4)
-expected: 5.67037441900000 × 10^⁻⁸ W/(m^2*K^4)   (SI exact (defined))
+266. a  —  lattice parameter of silicon   [built on pass 1]
+deps: l_p, m_p, D_d, K, m_e, pi, zhe_1, zhe_2, zhe_3, zhe_4, IB
+computed: 5.43102084829472 × 10^⁻¹⁰ m
+expected: 5.431020511(89) × 10^⁻¹⁰ m   (SI measured)
+abs err:  3.37294720219018 × 10^⁻¹⁷ m
+sigma:    +3.79
+within 5.2σ: yes
+
+267. d_220  —  lattice spacing of ideal Si (220)   [built on pass 1]
+deps: l_p, m_p, D_d, K, m_e, pi, zhe_1, zhe_2, zhe_3, zhe_4, IB
+computed: 1.92015583529736 × 10^⁻¹⁰ m
+expected: 1.920155716(32) × 10^⁻¹⁰ m   (SI measured)
+abs err:  1.19297356223792 × 10^⁻¹⁷ m
+sigma:    +3.73
+within 5.2σ: yes
+
+268. c  —  speed of light in vacuum   [built on pass 1]
+deps: l_p, t_p, K, V_5_2, pi, zhe_2, zhe_3, zhe_4, IB
+computed: 2.99792457860454 × 10^⁸ m/s
+expected: 2.99792458000000 × 10^⁸ m/s   (SI exact (defined))
+digits:   full match (8/9)
+
+269. A_vel  —  atomic unit of velocity   [built on pass 1]
+deps: l_p, t_p, K, V_5_2, pi, zhe_1, zhe_2, zhe_3, zhe_4, IB
+computed: 2.18769126372055 × 10^⁶ m/s
+expected: 2.18769126216(34) × 10^⁶ m/s   (SI measured)
+abs err:  1.56055277277969 × 10^⁻³ m/s
+sigma:    +4.59
+within 5.2σ: yes
+
+270. σ_+'  —  proton magnetic shielding correction   [built on pass 1]
+deps: K, pi, zhe_2, zhe_3, zhe_4, IB
+computed: 2.56553948368153 × 10^⁻⁵ -
+expected: 2.56715(41) × 10^⁻⁵ -   (SI measured)
+abs err:  1.61051631847105 × 10^⁻⁸ -
+sigma:    -3.93
+within 5.2σ: yes
+
+271. σ_he  —  helion shielding shift   [built on pass 1]
+deps: K, L_LL, pi, zhe_2, zhe_3, zhe_4, IB
+computed: 5.99669899681705 × 10^⁻⁵ -
+expected: 5.9967029(23) × 10^⁻⁵ -   (SI measured)
+abs err:  3.90318295121468 × 10^⁻¹¹ -
+sigma:    -1.70
+within 5.2σ: yes
+
+272. e/ℏ  —  elementary charge over h-bar   [built on pass 1]
+deps: l_p, t_p, q_p, m_p, !5, K, pi, zhe_1, zhe_2, zhe_3, zhe_4, IB
+computed: 1.51926744805751 × 10^¹⁵ A/J
+expected: 1.51926744700000 × 10^¹⁵ A/J   (SI exact (defined))
+digits:   almost-full match (9/10)
+
+273. K_J  —  Josephson constant   [built on pass 1]
+deps: l_p, t_p, q_p, m_p, !5, K, pi, zhe_1, zhe_2, zhe_3, zhe_4, IB
+computed: 4.83597848473926 × 10^¹⁴ Hz/V
+expected: 4.83597848400000 × 10^¹⁴ Hz/V   (SI exact (defined))
 digits:   full match (10/10)
 
-279. V_90  —  conventional value of volt-90   [built on pass 1]
-deps: L_1, volt, zhe_1, zhe_3, zhe_4, IB
-computed: 1.00000010665218 × 10^⁰ V
-expected: 1.00000010666000 × 10^⁰ V   (SI exact (defined))
-digits:   full match (11/12)
+274. Φ_0  —  magnetic flux quantum   [built on pass 1]
+deps: l_p, t_p, q_p, m_p, !5, K, pi, zhe_1, zhe_2, zhe_3, zhe_4, IB
+computed: 2.06783384821798 × 10^⁻¹⁵ Wb
+expected: 2.06783384800000 × 10^⁻¹⁵ Wb   (SI exact (defined))
+digits:   full match (10/10)
 
-280. W_90  —  conventional value of watt-90   [built on pass 1]
-deps: j_01, watt, zhe_1, zhe_3, zhe_4, IB
-computed: 1.00000019552285 × 10^⁰ W
-expected: 1.00000019553000 × 10^⁰ W   (SI exact (defined))
-digits:   full match (11/12)
+275. ℏ¨  —  reduced Planck constant in eV s   [built on pass 1]
+deps: l_p, t_p, q_p, m_p, !5, K, coulomb, pi, zhe_1, zhe_2, zhe_3, zhe_4, IB
+computed: 6.58211956873255 × 10^⁻¹⁶ eV*s
+expected: 6.58211956900000 × 10^⁻¹⁶ eV*s   (SI exact (defined))
+digits:   full match (9/10)
 
-281. A_ef∇  —  atomic unit of electric field gradient   [built on pass 1]
-deps: t_p, q_p, m_p, V_fe, m_e, zhe_1, zhe_2, zhe_3, zhe_4, IB
-computed: 9.71736242779307 × 10^²¹ V/m^2
+276. h˙  —  Planck constant in eV/Hz   [built on pass 1]
+deps: l_p, t_p, q_p, m_p, !5, K, coulomb, pi, zhe_1, zhe_2, zhe_3, zhe_4, IB
+computed: 4.13566769643596 × 10^⁻¹⁵ eV/Hz
+expected: 4.13566769600000 × 10^⁻¹⁵ eV/Hz   (SI exact (defined))
+digits:   full match (10/10)
+
+277. A_cd  —  atomic unit of charge density   [built on pass 1]
+deps: l_p, q_p, m_p, C_U, C_d, m_e, pi, zhe_1, zhe_2, zhe_3, zhe_4, IB
+computed: 1.08120238460078 × 10^¹² C/m^3
+expected: 1.08120238677(51) × 10^¹² C/m^3   (SI measured)
+abs err:  2.16922382860002 × 10^³ C/m^3
+sigma:    -4.25
+within 5.2σ: yes
+
+278. A_ef∇  —  atomic unit of electric field gradient   [built on pass 1]
+deps: t_p, q_p, m_p, C_d, L_1, m_e, pi, zhe_1, zhe_2, zhe_3, zhe_4, IB
+computed: 9.71736244330070 × 10^²¹ V/m^2
 expected: 9.7173624424(30) × 10^²¹ V/m^2   (SI measured)
-abs err:  1.46069257304486 × 10^¹³ V/m^2
-sigma:    -4.87
+abs err:  9.00703439293972 × 10^¹¹ V/m^2
+sigma:    +0.30
 within 5.2σ: yes
 
-282. A_current  —  atomic unit of current   [built on pass 1]
-deps: t_p, q_p, m_p, C_CFP, V_fe, m_e, zhe_1, zhe_2, zhe_3, zhe_4, IB
-computed: 6.62361823748097 × 10^⁻³ A
+279. A_force  —  atomic unit of force   [built on pass 1]
+deps: l_p, t_p, m_p, L_1, m_e, pi, zhe_1, zhe_2, zhe_3, zhe_4, IB
+computed: 8.23872349899490 × 10^⁻⁸ N
+expected: 8.2387235038(13) × 10^⁻⁸ N   (SI measured)
+abs err:  4.80509505769403 × 10^⁻¹⁷ N
+sigma:    -3.70
+within 5.2σ: yes
+
+280. A_current  —  atomic unit of current   [built on pass 1]
+deps: t_p, q_p, m_p, K, L_2, m_e, pi, zhe_1, zhe_2, zhe_3, zhe_4, IB
+computed: 6.62361823750655 × 10^⁻³ A
 expected: 6.6236182375082(72) × 10^⁻³ A   (SI measured)
-abs err:  2.72277329797713 × 10^⁻¹⁴ A
-sigma:    -3.78
+abs err:  1.64950400554349 × 10^⁻¹⁵ A
+sigma:    -0.23
 within 5.2σ: yes
 
-283. A_mfd  —  atomic unit of magnetic flux density   [built on pass 1]
-deps: t_p, q_p, m_p, K, m_e, pi, zhe_1, zhe_2, zhe_3, zhe_4, IB
-computed: 2.35051756920560 × 10^⁵ T
+281. A_ef  —  atomic unit of electric field   [built on pass 1]
+deps: l_p, t_p, q_p, m_p, C_U, K, m_e, pi, zhe_1, zhe_2, zhe_3, zhe_4, IB
+computed: 5.14220674985055 × 10^¹¹ V/m
+expected: 5.14220675112(80) × 10^¹¹ V/m   (SI measured)
+abs err:  1.26945313799831 × 10^² V/m
+sigma:    -1.59
+within 5.2σ: yes
+
+282. A_mfd  —  atomic unit of magnetic flux density   [built on pass 1]
+deps: t_p, q_p, m_p, C_U, K, m_e, pi, zhe_1, zhe_2, zhe_3, zhe_4, IB
+computed: 2.35051757434031 × 10^⁵ T
 expected: 2.35051757077(73) × 10^⁵ T   (SI measured)
-abs err:  1.56439643738174 × 10^⁻⁴ T
-sigma:    -2.14
+abs err:  3.57030732587548 × 10^⁻⁴ T
+sigma:    +4.89
 within 5.2σ: yes
 
-284. A_edm  —  atomic unit of electric dipole moment   [built on pass 1]
-deps: l_p, q_p, m_p, m_e, pi, zhe_1, zhe_2, zhe_3, zhe_4, IB
-computed: 8.47835361829680 × 10^⁻³⁰ m*C
+283. A_edm  —  atomic unit of electric dipole moment   [built on pass 1]
+deps: l_p, q_p, m_p, !5, m_e, pi, zhe_1, zhe_2, zhe_3, zhe_4, IB
+computed: 8.47835361790150 × 10^⁻³⁰ m*C
 expected: 8.4783536198(13) × 10^⁻³⁰ m*C   (SI measured)
-abs err:  1.50320430121983 × 10^⁻³⁹ m*C
-sigma:    -1.16
+abs err:  1.89849963203215 × 10^⁻³⁹ m*C
+sigma:    -1.46
 within 5.2σ: yes
 
-285. A_mag  —  atomic unit of magnetizability   [built on pass 1]
-deps: l_p, q_p, m_p, m_e, pi, zhe_1, zhe_2, zhe_3, zhe_4, IB
-computed: 7.89103657987750 × 10^⁻²⁹ J/T^2
+284. A_mag  —  atomic unit of magnetizability   [built on pass 1]
+deps: l_p, q_p, m_p, !5, m_e, pi, zhe_1, zhe_2, zhe_3, zhe_4, IB
+computed: 7.89103657914168 × 10^⁻²⁹ J/T^2
 expected: 7.8910365794(49) × 10^⁻²⁹ J/T^2   (SI measured)
-abs err:  4.77500272201038 × 10^⁻³⁹ J/T^2
-sigma:    +0.10
+abs err:  2.58323498546522 × 10^⁻³⁹ J/T^2
+sigma:    -0.05
 within 5.2σ: yes
 
-286. A_eqm  —  atomic unit of electric quadrupole moment   [built on pass 1]
+285. A_eqm  —  atomic unit of electric quadrupole moment   [built on pass 1]
 deps: l_p, q_p, m_p, K, m_e, pi, zhe_1, zhe_2, zhe_3, zhe_4, IB
 computed: 4.48655151688122 × 10^⁻⁴⁰ m^2*C
 expected: 4.4865515185(14) × 10^⁻⁴⁰ m^2*C   (SI measured)
@@ -2163,20 +2155,34 @@ abs err:  1.61878200945371 × 10^⁻⁴⁹ m^2*C
 sigma:    -1.16
 within 5.2σ: yes
 
+286. A_ep  —  atomic unit of electric polarizability   [built on pass 1]
+deps: t_p, q_p, m_p, K, m_e, zhe_1, zhe_2, zhe_3, zhe_4, IB
+computed: 1.64877727442667 × 10^⁻⁴¹ m^2*C^2/J
+expected: 1.64877727212(51) × 10^⁻⁴¹ m^2*C^2/J   (SI measured)
+abs err:  2.30667195016242 × 10^⁻⁵⁰ m^2*C^2/J
+sigma:    +4.52
+within 5.2σ: yes
+
 287. A_1^st_hp  —  atomic unit of 1st hyperpolarizability   [built on pass 1]
-deps: l_p, t_p, q_p, m_p, !5, m_e, pi, zhe_1, zhe_2, zhe_3, zhe_4, IB
-computed: 3.20636129236964 × 10^⁻⁵³ m^3*C^3/J^2
+deps: l_p, t_p, q_p, m_p, m_e, pi, zhe_1, zhe_2, zhe_3, zhe_4, IB
+computed: 3.20636130458485 × 10^⁻⁵³ m^3*C^3/J^2
 expected: 3.2063612996(15) × 10^⁻⁵³ m^3*C^3/J^2   (SI measured)
-abs err:  7.23035877155678 × 10^⁻⁶² m^3*C^3/J^2
-sigma:    -4.82
+abs err:  4.98484537130594 × 10^⁻⁶² m^3*C^3/J^2
+sigma:    +3.32
 within 5.2σ: yes
 
 288. A_2^nd_hp  —  atomic unit of 2nd hyperpolarizability   [built on pass 1]
-deps: l_p, t_p, q_p, m_p, m_e, pi, zhe_1, zhe_2, zhe_3, zhe_4, IB
-computed: 6.23537998272850 × 10^⁻⁶⁵ m^4*C^4/J^3
+deps: l_p, t_p, q_p, m_p, K, m_e, zhe_1, zhe_2, zhe_3, zhe_4, IB
+computed: 6.23537996367612 × 10^⁻⁶⁵ m^4*C^4/J^3
 expected: 6.2353799735(39) × 10^⁻⁶⁵ m^4*C^4/J^3   (SI measured)
-abs err:  9.22850264535000 × 10^⁻⁷⁴ m^4*C^4/J^3
-sigma:    +2.37
+abs err:  9.82387721532942 × 10^⁻⁷⁴ m^4*C^4/J^3
+sigma:    -2.52
 within 5.2σ: yes
+
+PASS: 288 unique numerical constant identities.
+PASS: Recipe positions verified.
+PASS: 288 CODATA 2018 references exported.
+PASS: Recipe source SHA-256: a74be53857cf5982fa53f9b8eaefbf29f7b6abd1aec939aeefde6a8d4361b55b
+SUCCESS: regenerated 288 Explorer numerical records indexed by constant identity.
 
 Build complete.

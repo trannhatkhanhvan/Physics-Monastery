@@ -1,0 +1,169 @@
+PASS: Closed-Forms projection dictionary verified.
+PASS: 24 projected scalar identities.
+PASS: All 12 complex parents exactly reconstructed.
+PASS: Exact exterior-product projection identities.
+PASS: Exact additive projection reductions.
+PASS: Model alpha identification retained.
+
+=== EXPANDED ROOT VOCABULARY ===
+Column 1: 8 direct + 0 projected = 8 families | 36 equations
+Column 2: 8 direct + 0 projected = 8 families | 36 equations
+Column 3: 2 direct + 0 projected = 2 families | 36 equations
+Column 4: 10 direct + 16 projected = 26 families | 36 equations
+Column 5: 4 direct + 0 projected = 4 families | 36 equations
+Column 6: 4 direct + 4 projected = 8 families | 36 equations
+Column 7: 4 direct + 0 projected = 4 families | 36 equations
+Column 8: 4 direct + 4 projected = 8 families | 36 equations
+
+=== PROJECTED ROOT REDUCTIONS ===
+Column 4 | Re(zhe_1*zhe_2*zhe_3)
+  Reduced: zhe_1*zhe_2*(zhe_3 + zhe_4)/2
+  Spectral origin: even
+  Complement: Im(zhe_1*zhe_2*zhe_3)
+Column 4 | Im(zhe_1*zhe_2*zhe_3)
+  Reduced: -I*zhe_1*zhe_2*(zhe_3 - zhe_4)/2
+  Spectral origin: odd
+  Complement: Re(zhe_1*zhe_2*zhe_3)
+Column 4 | Re(zhe_1^2*zhe_2^2*zhe_3^2)
+  Reduced: zhe_1**2*zhe_2**2*(zhe_3**2 + zhe_4**2)/2
+  Spectral origin: even
+  Complement: Im(zhe_1^2*zhe_2^2*zhe_3^2)
+Column 4 | Im(zhe_1^2*zhe_2^2*zhe_3^2)
+  Reduced: -I*zhe_1**2*zhe_2**2*(zhe_3 - zhe_4)*(zhe_3 + zhe_4)/2
+  Spectral origin: odd
+  Complement: Re(zhe_1^2*zhe_2^2*zhe_3^2)
+Column 4 | Re(zhe_1^3*zhe_2^3*zhe_3^3)
+  Reduced: zhe_1**3*zhe_2**3*(zhe_3 + zhe_4)*(zhe_3**2 - zhe_3*zhe_4 + zhe_4**2)/2
+  Spectral origin: even
+  Complement: Im(zhe_1^3*zhe_2^3*zhe_3^3)
+Column 4 | Im(zhe_1^3*zhe_2^3*zhe_3^3)
+  Reduced: -I*zhe_1**3*zhe_2**3*(zhe_3 - zhe_4)*(zhe_3**2 + zhe_3*zhe_4 + zhe_4**2)/2
+  Spectral origin: odd
+  Complement: Re(zhe_1^3*zhe_2^3*zhe_3^3)
+Column 4 | Re(zhe_1^4*zhe_2^4*zhe_3^4)
+  Reduced: zhe_1**4*zhe_2**4*(zhe_3**4 + zhe_4**4)/2
+  Spectral origin: even
+  Complement: Im(zhe_1^4*zhe_2^4*zhe_3^4)
+Column 4 | Im(zhe_1^4*zhe_2^4*zhe_3^4)
+  Reduced: -I*zhe_1**4*zhe_2**4*(zhe_3 - zhe_4)*(zhe_3 + zhe_4)*(zhe_3**2 + zhe_4**2)/2
+  Spectral origin: odd
+  Complement: Re(zhe_1^4*zhe_2^4*zhe_3^4)
+Column 4 | Re(zhe_1^5*zhe_2^5*zhe_3^5)
+  Reduced: zhe_1**5*zhe_2**5*(zhe_3 + zhe_4)*(zhe_3**4 - zhe_3**3*zhe_4 + zhe_3**2*zhe_4**2 - zhe_3*zhe_4**3 + zhe_4**4)/2
+  Spectral origin: even
+  Complement: Im(zhe_1^5*zhe_2^5*zhe_3^5)
+Column 4 | Im(zhe_1^5*zhe_2^5*zhe_3^5)
+  Reduced: -I*zhe_1**5*zhe_2**5*(zhe_3 - zhe_4)*(zhe_3**4 + zhe_3**3*zhe_4 + zhe_3**2*zhe_4**2 + zhe_3*zhe_4**3 + zhe_4**4)/2
+  Spectral origin: odd
+  Complement: Re(zhe_1^5*zhe_2^5*zhe_3^5)
+Column 4 | Re(zhe_1^6*zhe_2^6*zhe_3^6)
+  Reduced: zhe_1**6*zhe_2**6*(zhe_3**2 + zhe_4**2)*(zhe_3**4 - zhe_3**2*zhe_4**2 + zhe_4**4)/2
+  Spectral origin: even
+  Complement: Im(zhe_1^6*zhe_2^6*zhe_3^6)
+Column 4 | Im(zhe_1^6*zhe_2^6*zhe_3^6)
+  Reduced: -I*zhe_1**6*zhe_2**6*(zhe_3 - zhe_4)*(zhe_3 + zhe_4)*(zhe_3**2 - zhe_3*zhe_4 + zhe_4**2)*(zhe_3**2 + zhe_3*zhe_4 + zhe_4**2)/2
+  Spectral origin: odd
+  Complement: Re(zhe_1^6*zhe_2^6*zhe_3^6)
+Column 4 | Re(zhe_1^7*zhe_2^7*zhe_3^7)
+  Reduced: zhe_1**7*zhe_2**7*(zhe_3 + zhe_4)*(zhe_3**6 - zhe_3**5*zhe_4 + zhe_3**4*zhe_4**2 - zhe_3**3*zhe_4**3 + zhe_3**2*zhe_4**4 - zhe_3*zhe_4**5 + zhe_4**6)/2
+  Spectral origin: even
+  Complement: Im(zhe_1^7*zhe_2^7*zhe_3^7)
+Column 4 | Im(zhe_1^7*zhe_2^7*zhe_3^7)
+  Reduced: -I*zhe_1**7*zhe_2**7*(zhe_3 - zhe_4)*(zhe_3**6 + zhe_3**5*zhe_4 + zhe_3**4*zhe_4**2 + zhe_3**3*zhe_4**3 + zhe_3**2*zhe_4**4 + zhe_3*zhe_4**5 + zhe_4**6)/2
+  Spectral origin: odd
+  Complement: Re(zhe_1^7*zhe_2^7*zhe_3^7)
+Column 4 | Re(zhe_1^8*zhe_2^8*zhe_3^8)
+  Reduced: zhe_1**8*zhe_2**8*(zhe_3**8 + zhe_4**8)/2
+  Spectral origin: even
+  Complement: Im(zhe_1^8*zhe_2^8*zhe_3^8)
+Column 4 | Im(zhe_1^8*zhe_2^8*zhe_3^8)
+  Reduced: -I*zhe_1**8*zhe_2**8*(zhe_3 - zhe_4)*(zhe_3 + zhe_4)*(zhe_3**2 + zhe_4**2)*(zhe_3**4 + zhe_4**4)/2
+  Spectral origin: odd
+  Complement: Re(zhe_1^8*zhe_2^8*zhe_3^8)
+Column 6 | Re(zhe_1+zhe_3-zhe_4)
+  Reduced: zhe_1
+  Spectral origin: even
+  Complement: Im(zhe_1+zhe_3-zhe_4)
+Column 6 | Im(zhe_1+zhe_3-zhe_4)
+  Reduced: -I*(zhe_3 - zhe_4)
+  Spectral origin: odd
+  Complement: Re(zhe_1+zhe_3-zhe_4)
+Column 6 | Re(zhe_2+zhe_3-zhe_4)
+  Reduced: zhe_2
+  Spectral origin: even
+  Complement: Im(zhe_2+zhe_3-zhe_4)
+Column 6 | Im(zhe_2+zhe_3-zhe_4)
+  Reduced: -I*(zhe_3 - zhe_4)
+  Spectral origin: odd
+  Complement: Re(zhe_2+zhe_3-zhe_4)
+Column 8 | Re(zhe_1^2+zhe_3^2-zhe_4^2)
+  Reduced: zhe_1**2
+  Spectral origin: even
+  Complement: Im(zhe_1^2+zhe_3^2-zhe_4^2)
+  Model identification: alpha
+Column 8 | Im(zhe_1^2+zhe_3^2-zhe_4^2)
+  Reduced: -I*(zhe_3 - zhe_4)*(zhe_3 + zhe_4)
+  Spectral origin: odd
+  Complement: Re(zhe_1^2+zhe_3^2-zhe_4^2)
+Column 8 | Re(zhe_2^2+zhe_3^2-zhe_4^2)
+  Reduced: zhe_2**2
+  Spectral origin: even
+  Complement: Im(zhe_2^2+zhe_3^2-zhe_4^2)
+Column 8 | Im(zhe_2^2+zhe_3^2-zhe_4^2)
+  Reduced: -I*(zhe_3 - zhe_4)*(zhe_3 + zhe_4)
+  Spectral origin: odd
+  Complement: Re(zhe_2^2+zhe_3^2-zhe_4^2)
+
+=== EXACT EQUIVALENCE GROUPS ===
+
+Representative: zhe_r**2
+  Column 2 | sign=+1 | zhe_r**2
+  Column 3 | sign=+1 | zhe_3*zhe_4
+
+Representative: zhe_1 + zhe_2
+  Column 5 | sign=+1 | zhe_1 + zhe_2
+  Column 5 | sign=-1 | zhe_3 + zhe_4
+
+Representative: zhe_1 + zhe_3 + zhe_4
+  Column 6 | sign=+1 | zhe_1 + zhe_3 + zhe_4
+  Column 6 | sign=-1 | Re(zhe_2+zhe_3-zhe_4)
+
+Representative: zhe_2 + zhe_3 + zhe_4
+  Column 6 | sign=+1 | zhe_2 + zhe_3 + zhe_4
+  Column 6 | sign=-1 | Re(zhe_1+zhe_3-zhe_4)
+
+Representative: Im(zhe_1+zhe_3-zhe_4)
+  Column 6 | sign=+1 | Im(zhe_1+zhe_3-zhe_4)
+  Column 6 | sign=+1 | Im(zhe_2+zhe_3-zhe_4)
+
+Representative: Im(zhe_1^2+zhe_3^2-zhe_4^2)
+  Column 8 | sign=+1 | Im(zhe_1^2+zhe_3^2-zhe_4^2)
+  Column 8 | sign=+1 | Im(zhe_2^2+zhe_3^2-zhe_4^2)
+
+=== PROJECTION PAIR POPULATIONS ===
+Column 4 | Re=0 | Im=0 | unoccupied | zhe_1*zhe_2*zhe_3
+Column 4 | Re=0 | Im=0 | unoccupied | zhe_1**2*zhe_2**2*zhe_3**2
+Column 4 | Re=0 | Im=0 | unoccupied | zhe_1**3*zhe_2**3*zhe_3**3
+Column 4 | Re=0 | Im=0 | unoccupied | zhe_1**4*zhe_2**4*zhe_3**4
+Column 4 | Re=0 | Im=0 | unoccupied | zhe_1**5*zhe_2**5*zhe_3**5
+Column 4 | Re=0 | Im=0 | unoccupied | zhe_1**6*zhe_2**6*zhe_3**6
+Column 4 | Re=0 | Im=0 | unoccupied | zhe_1**7*zhe_2**7*zhe_3**7
+Column 4 | Re=0 | Im=0 | unoccupied | zhe_1**8*zhe_2**8*zhe_3**8
+Column 6 | Re=0 | Im=0 | unoccupied | zhe_1 + zhe_3 - zhe_4
+Column 6 | Re=0 | Im=0 | unoccupied | zhe_2 + zhe_3 - zhe_4
+Column 8 | Re=0 | Im=0 | unoccupied | zhe_1**2 + zhe_3**2 - zhe_4**2
+Column 8 | Re=0 | Im=0 | unoccupied | zhe_2**2 + zhe_3**2 - zhe_4**2
+
+=== FINAL SUMMARY ===
+Structural representations: 68
+Signed algebraic classes: 65
+Algebraic classes modulo sign: 62
+Occupied structural representations: 31
+Column-constrained assignments: 2448
+PASS: Projection-pair population test.
+
+SAVED: /Users/thadroberts/physics-monastery-site/symmetry_engine/latest-root-projections.json
+PASS: Canonical recipes unchanged.
+PASS: Numerical snapshot unchanged.
+PASS: Closed-Forms dictionary unchanged.
+PASS: Projection census complete.

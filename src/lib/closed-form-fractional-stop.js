@@ -13,6 +13,7 @@ import {
 // Certifies retained group membership, not exhaustive equivalents.
 export function certifyFractionalTop1000({
   candidates,
+  topCount = 1000,
   matches,
   factorCount,
   hasCustomNumbers,
@@ -23,9 +24,12 @@ export function certifyFractionalTop1000({
   if (
     hasCustomNumbers ||
     !Number.isSafeInteger(matches) ||
-    matches < 2000 ||
+    !Number.isSafeInteger(topCount) ||
+    topCount < 1 ||
+    topCount > 1000 ||
+    matches < 2 * topCount ||
     !Array.isArray(candidates) ||
-    candidates.length !== 1000 ||
+    candidates.length !== topCount ||
     !Number.isSafeInteger(factorCount) ||
     factorCount < 1 ||
     factorCount > 68 ||
@@ -49,7 +53,7 @@ export function certifyFractionalTop1000({
     total < 1
   ) return null;
 
-  const cutoff = fractionalGroupRank(candidates[999]);
+  const cutoff = fractionalGroupRank(candidates[topCount - 1]);
 
   if (!Number.isFinite(cutoff)) return null;
 
@@ -128,6 +132,6 @@ export function certifyFractionalTop1000({
         ? omittedFloor : null,
     qualifyingMatches: matches,
     scope:
-      'Top-1000 groups; equivalents may be incomplete'
+      `Top-${topCount} groups; equivalents may be incomplete`
   };
 }

@@ -1,0 +1,210 @@
+PASS: Walsh reconstruction and conjugation, power 1.
+PASS: Walsh reconstruction and conjugation, power 2.
+PASS: Walsh reconstruction and conjugation, power 3.
+PASS: Walsh reconstruction and conjugation, power 4.
+PASS: Structural identities preserved across algebraic equivalences.
+
+=== COMPLETE ROOT POPULATION ===
+
+COLUMN 1
+   6 | OCCUPIED | even  | zhe_theta
+  16 | OCCUPIED | even  | zhe_theta**2
+   8 | OCCUPIED | even  | zhe_theta**3
+   6 | OCCUPIED | even  | zhe_theta**4
+   0 | UNUSED   | even  | zhe_theta**5
+   0 | UNUSED   | even  | zhe_theta**6
+   0 | UNUSED   | even  | zhe_theta**7
+   0 | UNUSED   | even  | zhe_theta**8
+  TOTAL: 36
+
+COLUMN 2
+   0 | UNUSED   | even  | zhe_r
+  12 | OCCUPIED | even  | zhe_r**2
+  12 | OCCUPIED | even  | zhe_r**3
+  12 | OCCUPIED | even  | zhe_r**4
+   0 | UNUSED   | even  | zhe_r**5
+   0 | UNUSED   | even  | zhe_r**6
+   0 | UNUSED   | even  | zhe_r**7
+   0 | UNUSED   | even  | zhe_r**8
+  TOTAL: 36
+
+COLUMN 3
+   0 | UNUSED   | even  | zhe_1*zhe_2
+   0 | EXCLUDED | mixed | zhe_1*zhe_3
+   0 | EXCLUDED | mixed | zhe_1*zhe_4
+   0 | EXCLUDED | mixed | zhe_2*zhe_3
+   0 | EXCLUDED | mixed | zhe_2*zhe_4
+  36 | OCCUPIED | even  | zhe_3*zhe_4
+  TOTAL: 36
+
+COLUMN 4
+   0 | EXCLUDED | mixed | zhe_1*zhe_2*zhe_3
+   0 | EXCLUDED | mixed | zhe_1**2*zhe_2**2*zhe_3**2
+   0 | EXCLUDED | mixed | zhe_1**3*zhe_2**3*zhe_3**3
+   0 | EXCLUDED | mixed | zhe_1**4*zhe_2**4*zhe_3**4
+   0 | EXCLUDED | mixed | zhe_1**5*zhe_2**5*zhe_3**5
+   0 | EXCLUDED | mixed | zhe_1**6*zhe_2**6*zhe_3**6
+   0 | EXCLUDED | mixed | zhe_1**7*zhe_2**7*zhe_3**7
+   0 | EXCLUDED | mixed | zhe_1**8*zhe_2**8*zhe_3**8
+   0 | EXCLUDED | mixed | zhe_1*zhe_2*zhe_4
+   0 | EXCLUDED | mixed | zhe_1**2*zhe_2**2*zhe_4**2
+   0 | EXCLUDED | mixed | zhe_1**3*zhe_2**3*zhe_4**3
+   0 | EXCLUDED | mixed | zhe_1**4*zhe_2**4*zhe_4**4
+   0 | EXCLUDED | mixed | zhe_1**5*zhe_2**5*zhe_4**5
+   0 | EXCLUDED | mixed | zhe_1**6*zhe_2**6*zhe_4**6
+   0 | EXCLUDED | mixed | zhe_1**7*zhe_2**7*zhe_4**7
+   0 | EXCLUDED | mixed | zhe_1**8*zhe_2**8*zhe_4**8
+   3 | OCCUPIED | even  | zhe_1*zhe_3*zhe_4
+   3 | OCCUPIED | even  | zhe_1**2*zhe_3**2*zhe_4**2
+   3 | OCCUPIED | even  | zhe_1**3*zhe_3**3*zhe_4**3
+   3 | OCCUPIED | even  | zhe_1**4*zhe_3**4*zhe_4**4
+   0 | UNUSED   | even  | zhe_1**5*zhe_3**5*zhe_4**5
+   3 | OCCUPIED | even  | zhe_1**6*zhe_3**6*zhe_4**6
+   0 | UNUSED   | even  | zhe_1**7*zhe_3**7*zhe_4**7
+   3 | OCCUPIED | even  | zhe_1**8*zhe_3**8*zhe_4**8
+   8 | OCCUPIED | even  | zhe_2*zhe_3*zhe_4
+  10 | OCCUPIED | even  | zhe_2**2*zhe_3**2*zhe_4**2
+  TOTAL: 36
+
+COLUMN 5
+  27 | OCCUPIED | even  | zhe_1 - zhe_2
+   4 | OCCUPIED | even  | zhe_1 + zhe_2
+   0 | EXCLUDED | mixed | zhe_1 - zhe_3
+   0 | EXCLUDED | mixed | zhe_1 + zhe_3
+   0 | EXCLUDED | mixed | zhe_1 - zhe_4
+   0 | EXCLUDED | mixed | zhe_1 + zhe_4
+   0 | EXCLUDED | mixed | zhe_2 - zhe_3
+   0 | EXCLUDED | mixed | zhe_2 + zhe_3
+   0 | EXCLUDED | mixed | zhe_2 - zhe_4
+   0 | EXCLUDED | mixed | zhe_2 + zhe_4
+   1 | OCCUPIED | odd   | zhe_3 - zhe_4
+   4 | OCCUPIED | even  | zhe_3 + zhe_4
+  TOTAL: 36
+
+COLUMN 6
+   0 | EXCLUDED | mixed | zhe_1 - zhe_2 - zhe_3
+   0 | EXCLUDED | mixed | zhe_1 - zhe_2 + zhe_3
+   0 | EXCLUDED | mixed | zhe_1 + zhe_2 - zhe_3
+   0 | EXCLUDED | mixed | zhe_1 + zhe_2 + zhe_3
+   0 | EXCLUDED | mixed | zhe_1 - zhe_2 - zhe_4
+   0 | EXCLUDED | mixed | zhe_1 - zhe_2 + zhe_4
+   0 | EXCLUDED | mixed | zhe_1 + zhe_2 - zhe_4
+   0 | EXCLUDED | mixed | zhe_1 + zhe_2 + zhe_4
+   6 | OCCUPIED | even  | zhe_1 - zhe_3 - zhe_4
+   0 | EXCLUDED | mixed | zhe_1 - zhe_3 + zhe_4
+   0 | EXCLUDED | mixed | zhe_1 + zhe_3 - zhe_4
+  12 | OCCUPIED | even  | zhe_1 + zhe_3 + zhe_4
+  12 | OCCUPIED | even  | zhe_2 - zhe_3 - zhe_4
+   0 | EXCLUDED | mixed | zhe_2 - zhe_3 + zhe_4
+   0 | EXCLUDED | mixed | zhe_2 + zhe_3 - zhe_4
+   6 | OCCUPIED | even  | zhe_2 + zhe_3 + zhe_4
+  TOTAL: 36
+
+COLUMN 7
+  11 | OCCUPIED | even  | zhe_1**2 - zhe_2**2
+   7 | OCCUPIED | even  | zhe_1**2 + zhe_2**2
+   0 | EXCLUDED | mixed | zhe_1**2 - zhe_3**2
+   0 | EXCLUDED | mixed | zhe_1**2 + zhe_3**2
+   0 | EXCLUDED | mixed | zhe_1**2 - zhe_4**2
+   0 | EXCLUDED | mixed | zhe_1**2 + zhe_4**2
+   0 | EXCLUDED | mixed | zhe_2**2 - zhe_3**2
+   0 | EXCLUDED | mixed | zhe_2**2 + zhe_3**2
+   0 | EXCLUDED | mixed | zhe_2**2 - zhe_4**2
+   0 | EXCLUDED | mixed | zhe_2**2 + zhe_4**2
+  14 | OCCUPIED | odd   | zhe_3**2 - zhe_4**2
+   4 | OCCUPIED | even  | zhe_3**2 + zhe_4**2
+  TOTAL: 36
+
+COLUMN 8
+   0 | EXCLUDED | mixed | zhe_1**2 - zhe_2**2 - zhe_3**2
+   0 | EXCLUDED | mixed | zhe_1**2 - zhe_2**2 + zhe_3**2
+   0 | EXCLUDED | mixed | zhe_1**2 + zhe_2**2 - zhe_3**2
+   0 | EXCLUDED | mixed | zhe_1**2 + zhe_2**2 + zhe_3**2
+   0 | EXCLUDED | mixed | zhe_1**2 - zhe_2**2 - zhe_4**2
+   0 | EXCLUDED | mixed | zhe_1**2 - zhe_2**2 + zhe_4**2
+   0 | EXCLUDED | mixed | zhe_1**2 + zhe_2**2 - zhe_4**2
+   0 | EXCLUDED | mixed | zhe_1**2 + zhe_2**2 + zhe_4**2
+   4 | OCCUPIED | even  | zhe_1**2 - zhe_3**2 - zhe_4**2
+   0 | EXCLUDED | mixed | zhe_1**2 - zhe_3**2 + zhe_4**2
+   0 | EXCLUDED | mixed | zhe_1**2 + zhe_3**2 - zhe_4**2
+  19 | OCCUPIED | even  | zhe_1**2 + zhe_3**2 + zhe_4**2
+   7 | OCCUPIED | even  | zhe_2**2 - zhe_3**2 - zhe_4**2
+   0 | EXCLUDED | mixed | zhe_2**2 - zhe_3**2 + zhe_4**2
+   0 | EXCLUDED | mixed | zhe_2**2 + zhe_3**2 - zhe_4**2
+   6 | OCCUPIED | even  | zhe_2**2 + zhe_3**2 + zhe_4**2
+  TOTAL: 36
+
+=== WALSH POPULATION MATRICES ===
+
+COLUMN 5 | pair
+  Signature columns: ['trace', 'difference']
+  [4, 27]
+  [4, 1]
+  Row totals: [31, 5]
+  Column totals: [8, 28]
+  Outside natural sector: 0
+  W[00] total: +36
+  W[01] trace-difference: -20
+  W[10] spectral-sector: +26
+  W[11] spectral-sector*trace-difference: -26
+
+COLUMN 6 | triple
+  Signature columns: ['++', '+-', '-+', '--']
+  [12, 0, 0, 6]
+  [6, 0, 0, 12]
+  Row totals: [18, 18]
+  Column totals: [18, 0, 0, 18]
+  Outside natural sector: 0
+  W[000] total: +36
+  W[001] sign-zhe_4: +0
+  W[010] sign-zhe_3: +0
+  W[011] sign-zhe_3*sign-zhe_4: +36
+  W[100] oscillatory-root: +0
+  W[101] oscillatory-root*sign-zhe_4: +12
+  W[110] oscillatory-root*sign-zhe_3: +12
+  W[111] oscillatory-root*sign-zhe_3*sign-zhe_4: +0
+
+COLUMN 7 | pair
+  Signature columns: ['trace', 'difference']
+  [7, 11]
+  [4, 14]
+  Row totals: [18, 18]
+  Column totals: [11, 25]
+  Outside natural sector: 0
+  W[00] total: +36
+  W[01] trace-difference: -14
+  W[10] spectral-sector: +0
+  W[11] spectral-sector*trace-difference: +6
+
+COLUMN 8 | triple
+  Signature columns: ['++', '+-', '-+', '--']
+  [19, 0, 0, 4]
+  [6, 0, 0, 7]
+  Row totals: [23, 13]
+  Column totals: [25, 0, 0, 11]
+  Outside natural sector: 0
+  W[000] total: +36
+  W[001] sign-zhe_4: +14
+  W[010] sign-zhe_3: +14
+  W[011] sign-zhe_3*sign-zhe_4: +36
+  W[100] oscillatory-root: +10
+  W[101] oscillatory-root*sign-zhe_4: +16
+  W[110] oscillatory-root*sign-zhe_3: +16
+  W[111] oscillatory-root*sign-zhe_3*sign-zhe_4: +10
+
+PASS: Candidate population delta test.
+PASS: Baseline population unchanged by candidate test.
+PASS: Mixed-signature candidate rejected.
+
+=== POPULATION SUMMARY ===
+Total equations: 288
+Occupied structural actions: 32
+Occupied algebraic classes: 31
+Occupied unsigned classes: 30
+Unused admissible templates: 12
+Excluded templates: 60
+
+SAVED: /Users/thadroberts/physics-monastery-site/symmetry_engine/latest-root-population.json
+PASS: Canonical recipes unchanged.
+PASS: Numerical snapshot unchanged.
+PASS: Root population analysis complete.

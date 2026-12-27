@@ -134,7 +134,15 @@ export default function LayoutWrapper({ children }) {
 >
         <div
   className={`sidebar ${sidebarCollapsed ? "sidebar-collapsed" : ""}`}
-  style={{ width: `${sidebarWidth}px` }}
+  style={{
+    width: `${sidebarWidth}px`,
+    scrollbarWidth: "none"
+  }}
+  ref={(node) => {
+    if (node) {
+      node.style.setProperty("scrollbar-width", "none", "important");
+    }
+  }}
 >
             <button
   type="button"
@@ -212,6 +220,7 @@ export default function LayoutWrapper({ children }) {
 </div>
           <a href="/closed-forms" className="menu-text-link">Closed-Forms</a>
           <a href="/graphs" className="menu-text-link">Graphs</a>
+          <a href="/288-symmetry-explorer" className="menu-text-link">Symmetry Explorer</a>
           <div className="separator"></div>
 
           <a href="/constants-of-nature" className="menu-text-link">Constants of Nature</a>

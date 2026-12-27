@@ -1,0 +1,4622 @@
+{
+  "schema_version": 3,
+  "identity_count": 288,
+  "entries": [
+    {
+      "source_id": "mvolsil",
+      "target_identity": "V_m(Si)",
+      "expression": "v275 * v276**3 / 8",
+      "references": {
+        "v275": "N_A",
+        "v276": "a"
+      },
+      "family": "Silicon crystallography",
+      "provenance": "NIST equation",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "d220sil",
+      "target_identity": "d_220",
+      "expression": "v276 / sqrt(8)",
+      "references": {
+        "v276": "a"
+      },
+      "family": "Silicon crystallography",
+      "provenance": "NIST equation",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "mme",
+      "target_identity": "M_e",
+      "expression": "v275 * v66",
+      "references": {
+        "v275": "N_A",
+        "v66": "m_e"
+      },
+      "family": "Molar masses",
+      "provenance": "NIST equation",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "mmmu",
+      "target_identity": "M_μ",
+      "expression": "v275 * v55",
+      "references": {
+        "v275": "N_A",
+        "v55": "m_μ"
+      },
+      "family": "Molar masses",
+      "provenance": "NIST equation",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "mmp",
+      "target_identity": "M_+",
+      "expression": "v275 * v53",
+      "references": {
+        "v275": "N_A",
+        "v53": "m_+"
+      },
+      "family": "Molar masses",
+      "provenance": "NIST equation",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "mmn",
+      "target_identity": "M_n",
+      "expression": "v275 * v52",
+      "references": {
+        "v275": "N_A",
+        "v52": "m_n"
+      },
+      "family": "Molar masses",
+      "provenance": "NIST equation",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "mmtau",
+      "target_identity": "M_τ",
+      "expression": "v275 * v71",
+      "references": {
+        "v275": "N_A",
+        "v71": "m_τ"
+      },
+      "family": "Molar masses",
+      "provenance": "NIST equation",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "mmd",
+      "target_identity": "M_de",
+      "expression": "v275 * v70",
+      "references": {
+        "v275": "N_A",
+        "v70": "m_de"
+      },
+      "family": "Molar masses",
+      "provenance": "NIST equation",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "mmh",
+      "target_identity": "M_he",
+      "expression": "v275 * v72",
+      "references": {
+        "v275": "N_A",
+        "v72": "m_he"
+      },
+      "family": "Molar masses",
+      "provenance": "NIST equation",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "mmt",
+      "target_identity": "M_tri",
+      "expression": "v275 * v68",
+      "references": {
+        "v275": "N_A",
+        "v68": "m_tri"
+      },
+      "family": "Molar masses",
+      "provenance": "NIST equation",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "mmal",
+      "target_identity": "M_α",
+      "expression": "v275 * v54",
+      "references": {
+        "v275": "N_A",
+        "v54": "m_α"
+      },
+      "family": "Molar masses",
+      "provenance": "NIST equation",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "mu",
+      "target_identity": "M_A_mass",
+      "expression": "v274 / 12",
+      "references": {
+        "v274": "M_12_C"
+      },
+      "family": "Molar masses",
+      "provenance": "NIST equation",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "r",
+      "target_identity": "R",
+      "expression": "v275 * v205",
+      "references": {
+        "v275": "N_A",
+        "v205": "k_B"
+      },
+      "family": "Thermodynamics",
+      "provenance": "NIST equation",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "mvol",
+      "target_identity": "V_m_0",
+      "expression": "v118 * 273.15 / 100000",
+      "references": {
+        "v118": "R"
+      },
+      "family": "Thermodynamics",
+      "provenance": "NIST equation",
+      "note": "Temperature in K; pressure in Pa.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "mvolstd",
+      "target_identity": "V_m_1",
+      "expression": "v118 * 273.15 / 101325",
+      "references": {
+        "v118": "R"
+      },
+      "family": "Thermodynamics",
+      "provenance": "NIST equation",
+      "note": "Temperature in K; pressure in Pa.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "z0",
+      "target_identity": "Z_0",
+      "expression": "sqrt(v36 / v33)",
+      "references": {
+        "v36": "μ_0",
+        "v33": "ε_0"
+      },
+      "family": "Electromagnetism",
+      "provenance": "NIST equation",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "z0",
+      "target_identity": "Z_0",
+      "expression": "v36 * v145",
+      "references": {
+        "v36": "μ_0",
+        "v145": "c"
+      },
+      "family": "Electromagnetism",
+      "provenance": "NIST equation",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "ep0",
+      "target_identity": "ε_0",
+      "expression": "1 / (v36 * v145**2)",
+      "references": {
+        "v36": "μ_0",
+        "v145": "c"
+      },
+      "family": "Electromagnetism",
+      "provenance": "NIST equation",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "f",
+      "target_identity": "F",
+      "expression": "v275 * v1",
+      "references": {
+        "v275": "N_A",
+        "v1": "eV"
+      },
+      "family": "Electromagnetism",
+      "provenance": "NIST equation",
+      "note": "Electron-volt conversion supplies the numerical SI elementary charge; no separate charge node.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "rk",
+      "target_identity": "R_K",
+      "expression": "2*pi*v13 / v1**2",
+      "references": {
+        "v13": "ℏ",
+        "v1": "eV"
+      },
+      "family": "Electromagnetism",
+      "provenance": "NIST equation",
+      "note": "Electron-volt conversion supplies the numerical SI elementary charge; no separate charge node.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "kjos",
+      "target_identity": "K_J",
+      "expression": "2*v1 / v14",
+      "references": {
+        "v1": "eV",
+        "v14": "h"
+      },
+      "family": "Electromagnetism",
+      "provenance": "NIST equation",
+      "note": "Electron-volt conversion supplies the numerical SI elementary charge; no separate charge node.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "flxquhs2e",
+      "target_identity": "Φ_0",
+      "expression": "pi*v13 / v1",
+      "references": {
+        "v13": "ℏ",
+        "v1": "eV"
+      },
+      "family": "Electromagnetism",
+      "provenance": "NIST equation",
+      "note": "Electron-volt conversion supplies the numerical SI elementary charge; no separate charge node.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "conqu2e2sh",
+      "target_identity": "G_0",
+      "expression": "v1**2 / (pi*v13)",
+      "references": {
+        "v1": "eV",
+        "v13": "ℏ"
+      },
+      "family": "Electromagnetism",
+      "provenance": "NIST equation",
+      "note": "Electron-volt conversion supplies the numerical SI elementary charge; no separate charge node.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "invconqu",
+      "target_identity": "G_0^-1",
+      "expression": "pi*v13 / v1**2",
+      "references": {
+        "v13": "ℏ",
+        "v1": "eV"
+      },
+      "family": "Electromagnetism",
+      "provenance": "NIST equation",
+      "note": "Electron-volt conversion supplies the numerical SI elementary charge; no separate charge node.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "mub",
+      "target_identity": "μ_B",
+      "expression": "v1*v13 / (2*v66)",
+      "references": {
+        "v1": "eV",
+        "v13": "ℏ",
+        "v66": "m_e"
+      },
+      "family": "Magnetic moments",
+      "provenance": "NIST equation",
+      "note": "Electron-volt conversion supplies the numerical SI elementary charge; no separate charge node.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "mun",
+      "target_identity": "μ_N",
+      "expression": "v1*v13 / (2*v53)",
+      "references": {
+        "v1": "eV",
+        "v13": "ℏ",
+        "v53": "m_+"
+      },
+      "family": "Magnetic moments",
+      "provenance": "NIST equation",
+      "note": "Electron-volt conversion supplies the numerical SI elementary charge; no separate charge node.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "aumdm",
+      "target_identity": "A_mdm",
+      "expression": "2*v42",
+      "references": {
+        "v42": "μ_B"
+      },
+      "family": "Magnetic moments",
+      "provenance": "NIST equation",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "mubev",
+      "target_identity": "μ_B/e",
+      "expression": "v42 / v1",
+      "references": {
+        "v42": "μ_B",
+        "v1": "eV"
+      },
+      "family": "Magnetic moments",
+      "provenance": "NIST equation",
+      "note": "Electron-volt conversion supplies the numerical SI elementary charge; no separate charge node.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "munev",
+      "target_identity": "μ_N/e",
+      "expression": "v43 / v1",
+      "references": {
+        "v43": "μ_N",
+        "v1": "eV"
+      },
+      "family": "Magnetic moments",
+      "provenance": "NIST equation",
+      "note": "Electron-volt conversion supplies the numerical SI elementary charge; no separate charge node.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "mubskk",
+      "target_identity": "μ_B/k_B",
+      "expression": "v1*v13 / (2*v66*v205)",
+      "references": {
+        "v1": "eV",
+        "v13": "ℏ",
+        "v66": "m_e",
+        "v205": "k_B"
+      },
+      "family": "Magnetic moments",
+      "provenance": "NIST equation",
+      "note": "Electron-volt conversion supplies the numerical SI elementary charge; no separate charge node.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "munskk",
+      "target_identity": "μ_N/k_B",
+      "expression": "v1*v13 / (2*v53*v205)",
+      "references": {
+        "v1": "eV",
+        "v13": "ℏ",
+        "v53": "m_+",
+        "v205": "k_B"
+      },
+      "family": "Magnetic moments",
+      "provenance": "NIST equation",
+      "note": "Electron-volt conversion supplies the numerical SI elementary charge; no separate charge node.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "mudsmub",
+      "target_identity": "μ_de/μ_B",
+      "expression": "v58 / (v1*v13/(2*v66))",
+      "references": {
+        "v58": "μ_de",
+        "v1": "eV",
+        "v13": "ℏ",
+        "v66": "m_e"
+      },
+      "family": "Magnetic moment ratios",
+      "provenance": "NIST equation",
+      "note": "Electron-volt conversion supplies the numerical SI elementary charge; no separate charge node.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "mudsmub",
+      "target_identity": "μ_de/μ_B",
+      "expression": "v58 / v42",
+      "references": {
+        "v58": "μ_de",
+        "v42": "μ_B"
+      },
+      "family": "Magnetic moment ratios",
+      "provenance": "NIST definition",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "mudsmun",
+      "target_identity": "μ_de/μ_N",
+      "expression": "v58 / (v1*v13/(2*v53))",
+      "references": {
+        "v58": "μ_de",
+        "v1": "eV",
+        "v13": "ℏ",
+        "v53": "m_+"
+      },
+      "family": "Magnetic moment ratios",
+      "provenance": "NIST equation",
+      "note": "Electron-volt conversion supplies the numerical SI elementary charge; no separate charge node.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "mudsmun",
+      "target_identity": "μ_de/μ_N",
+      "expression": "v58 / v43",
+      "references": {
+        "v58": "μ_de",
+        "v43": "μ_N"
+      },
+      "family": "Magnetic moment ratios",
+      "provenance": "NIST definition",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "muemsmub",
+      "target_identity": "μ_e/μ_B",
+      "expression": "v124 / (v1*v13/(2*v66))",
+      "references": {
+        "v124": "μ_e",
+        "v1": "eV",
+        "v13": "ℏ",
+        "v66": "m_e"
+      },
+      "family": "Magnetic moment ratios",
+      "provenance": "NIST equation",
+      "note": "Electron-volt conversion supplies the numerical SI elementary charge; no separate charge node.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "muemsmub",
+      "target_identity": "μ_e/μ_B",
+      "expression": "v124 / v42",
+      "references": {
+        "v124": "μ_e",
+        "v42": "μ_B"
+      },
+      "family": "Magnetic moment ratios",
+      "provenance": "NIST definition",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "muemsmun",
+      "target_identity": "μ_e/μ_N",
+      "expression": "v124 / (v1*v13/(2*v53))",
+      "references": {
+        "v124": "μ_e",
+        "v1": "eV",
+        "v13": "ℏ",
+        "v53": "m_+"
+      },
+      "family": "Magnetic moment ratios",
+      "provenance": "NIST equation",
+      "note": "Electron-volt conversion supplies the numerical SI elementary charge; no separate charge node.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "muemsmun",
+      "target_identity": "μ_e/μ_N",
+      "expression": "v124 / v43",
+      "references": {
+        "v124": "μ_e",
+        "v43": "μ_N"
+      },
+      "family": "Magnetic moment ratios",
+      "provenance": "NIST definition",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "munsmub",
+      "target_identity": "μ_n/μ_B",
+      "expression": "v224 / (v1*v13/(2*v66))",
+      "references": {
+        "v224": "μ_n",
+        "v1": "eV",
+        "v13": "ℏ",
+        "v66": "m_e"
+      },
+      "family": "Magnetic moment ratios",
+      "provenance": "NIST equation",
+      "note": "Electron-volt conversion supplies the numerical SI elementary charge; no separate charge node.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "munsmub",
+      "target_identity": "μ_n/μ_B",
+      "expression": "v224 / v42",
+      "references": {
+        "v224": "μ_n",
+        "v42": "μ_B"
+      },
+      "family": "Magnetic moment ratios",
+      "provenance": "NIST definition",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "munsmun",
+      "target_identity": "μ_n/μ_N",
+      "expression": "v224 / (v1*v13/(2*v53))",
+      "references": {
+        "v224": "μ_n",
+        "v1": "eV",
+        "v13": "ℏ",
+        "v53": "m_+"
+      },
+      "family": "Magnetic moment ratios",
+      "provenance": "NIST equation",
+      "note": "Electron-volt conversion supplies the numerical SI elementary charge; no separate charge node.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "munsmun",
+      "target_identity": "μ_n/μ_N",
+      "expression": "v224 / v43",
+      "references": {
+        "v224": "μ_n",
+        "v43": "μ_N"
+      },
+      "family": "Magnetic moment ratios",
+      "provenance": "NIST definition",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "mupsmub",
+      "target_identity": "μ_+/μ_B",
+      "expression": "v142 / (v1*v13/(2*v66))",
+      "references": {
+        "v142": "μ_+",
+        "v1": "eV",
+        "v13": "ℏ",
+        "v66": "m_e"
+      },
+      "family": "Magnetic moment ratios",
+      "provenance": "NIST equation",
+      "note": "Electron-volt conversion supplies the numerical SI elementary charge; no separate charge node.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "mupsmub",
+      "target_identity": "μ_+/μ_B",
+      "expression": "v142 / v42",
+      "references": {
+        "v142": "μ_+",
+        "v42": "μ_B"
+      },
+      "family": "Magnetic moment ratios",
+      "provenance": "NIST definition",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "mupsmun",
+      "target_identity": "μ_+/μ_N",
+      "expression": "v142 / (v1*v13/(2*v53))",
+      "references": {
+        "v142": "μ_+",
+        "v1": "eV",
+        "v13": "ℏ",
+        "v53": "m_+"
+      },
+      "family": "Magnetic moment ratios",
+      "provenance": "NIST equation",
+      "note": "Electron-volt conversion supplies the numerical SI elementary charge; no separate charge node.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "mupsmun",
+      "target_identity": "μ_+/μ_N",
+      "expression": "v142 / v43",
+      "references": {
+        "v142": "μ_+",
+        "v43": "μ_N"
+      },
+      "family": "Magnetic moment ratios",
+      "provenance": "NIST definition",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "muhpsmub",
+      "target_identity": "μ_he'/μ_B",
+      "expression": "v219 / (v1*v13/(2*v66))",
+      "references": {
+        "v219": "μ_he'",
+        "v1": "eV",
+        "v13": "ℏ",
+        "v66": "m_e"
+      },
+      "family": "Magnetic moment ratios",
+      "provenance": "NIST equation",
+      "note": "Electron-volt conversion supplies the numerical SI elementary charge; no separate charge node.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "muhpsmub",
+      "target_identity": "μ_he'/μ_B",
+      "expression": "v219 / v42",
+      "references": {
+        "v219": "μ_he'",
+        "v42": "μ_B"
+      },
+      "family": "Magnetic moment ratios",
+      "provenance": "NIST definition",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "muhpsmun",
+      "target_identity": "μ_he'/μ_N",
+      "expression": "v219 / (v1*v13/(2*v53))",
+      "references": {
+        "v219": "μ_he'",
+        "v1": "eV",
+        "v13": "ℏ",
+        "v53": "m_+"
+      },
+      "family": "Magnetic moment ratios",
+      "provenance": "NIST equation",
+      "note": "Electron-volt conversion supplies the numerical SI elementary charge; no separate charge node.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "muhpsmun",
+      "target_identity": "μ_he'/μ_N",
+      "expression": "v219 / v43",
+      "references": {
+        "v219": "μ_he'",
+        "v43": "μ_N"
+      },
+      "family": "Magnetic moment ratios",
+      "provenance": "NIST definition",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "muppsmub",
+      "target_identity": "μ_+'/μ_B",
+      "expression": "v129 / (v1*v13/(2*v66))",
+      "references": {
+        "v129": "μ_+'",
+        "v1": "eV",
+        "v13": "ℏ",
+        "v66": "m_e"
+      },
+      "family": "Magnetic moment ratios",
+      "provenance": "NIST equation",
+      "note": "Electron-volt conversion supplies the numerical SI elementary charge; no separate charge node.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "muppsmub",
+      "target_identity": "μ_+'/μ_B",
+      "expression": "v129 / v42",
+      "references": {
+        "v129": "μ_+'",
+        "v42": "μ_B"
+      },
+      "family": "Magnetic moment ratios",
+      "provenance": "NIST definition",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "muppsmun",
+      "target_identity": "μ_+'/μ_N",
+      "expression": "v129 / (v1*v13/(2*v53))",
+      "references": {
+        "v129": "μ_+'",
+        "v1": "eV",
+        "v13": "ℏ",
+        "v53": "m_+"
+      },
+      "family": "Magnetic moment ratios",
+      "provenance": "NIST equation",
+      "note": "Electron-volt conversion supplies the numerical SI elementary charge; no separate charge node.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "muppsmun",
+      "target_identity": "μ_+'/μ_N",
+      "expression": "v129 / v43",
+      "references": {
+        "v129": "μ_+'",
+        "v43": "μ_N"
+      },
+      "family": "Magnetic moment ratios",
+      "provenance": "NIST definition",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "gem",
+      "target_identity": "g_e",
+      "expression": "-2*(1+v112)",
+      "references": {
+        "v112": "a_e"
+      },
+      "family": "Magnetic anomalies",
+      "provenance": "NIST equation",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "gem",
+      "target_identity": "g_e",
+      "expression": "2*v121",
+      "references": {
+        "v121": "μ_e/μ_B"
+      },
+      "family": "Magnetic anomalies",
+      "provenance": "Derived from NIST equation",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "derived"
+    },
+    {
+      "source_id": "ae",
+      "target_identity": "a_e",
+      "expression": "abs(v124)/v42 - 1",
+      "references": {
+        "v124": "μ_e",
+        "v42": "μ_B"
+      },
+      "family": "Magnetic anomalies",
+      "provenance": "NIST equation",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "amu",
+      "target_identity": "a_μ",
+      "expression": "abs(v114)/(v1*v13/(2*v55)) - 1",
+      "references": {
+        "v114": "μ_μ",
+        "v1": "eV",
+        "v13": "ℏ",
+        "v55": "m_μ"
+      },
+      "family": "Magnetic anomalies",
+      "provenance": "NIST equation",
+      "note": "Electron-volt conversion supplies the numerical SI elementary charge; no separate charge node.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "gp",
+      "target_identity": "g_+",
+      "expression": "2*v142/v43",
+      "references": {
+        "v142": "μ_+",
+        "v43": "μ_N"
+      },
+      "family": "Magnetic anomalies",
+      "provenance": "NIST equation",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "gnn",
+      "target_identity": "g_n",
+      "expression": "2*v224/(v1*v13/(2*v53))",
+      "references": {
+        "v224": "μ_n",
+        "v1": "eV",
+        "v13": "ℏ",
+        "v53": "m_+"
+      },
+      "family": "Magnetic anomalies",
+      "provenance": "NIST equation",
+      "note": "Electron-volt conversion supplies the numerical SI elementary charge; no separate charge node.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "sigmapp",
+      "target_identity": "σ_+'",
+      "expression": "1-v129/v142",
+      "references": {
+        "v129": "μ_+'",
+        "v142": "μ_+"
+      },
+      "family": "Magnetic shielding",
+      "provenance": "NIST equation",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "gammae",
+      "target_identity": "γ_e",
+      "expression": "2*abs(v124)/v13",
+      "references": {
+        "v124": "μ_e",
+        "v13": "ℏ"
+      },
+      "family": "Gyromagnetic ratios",
+      "provenance": "NIST equation",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "gamman",
+      "target_identity": "γ_n",
+      "expression": "2*abs(v224)/v13",
+      "references": {
+        "v224": "μ_n",
+        "v13": "ℏ"
+      },
+      "family": "Gyromagnetic ratios",
+      "provenance": "NIST equation",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "gammap",
+      "target_identity": "γ_+",
+      "expression": "2*abs(v142)/v13",
+      "references": {
+        "v142": "μ_+",
+        "v13": "ℏ"
+      },
+      "family": "Gyromagnetic ratios",
+      "provenance": "NIST equation",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "gammahp",
+      "target_identity": "γ_he'",
+      "expression": "2*abs(v219)/v13",
+      "references": {
+        "v219": "μ_he'",
+        "v13": "ℏ"
+      },
+      "family": "Gyromagnetic ratios",
+      "provenance": "NIST equation",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "gammapp",
+      "target_identity": "γ_+'",
+      "expression": "2*abs(v129)/v13",
+      "references": {
+        "v129": "μ_+'",
+        "v13": "ℏ"
+      },
+      "family": "Gyromagnetic ratios",
+      "provenance": "NIST equation",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "gammaebar",
+      "target_identity": "γ_e ̇",
+      "expression": "v125/(2*pi*10**6)",
+      "references": {
+        "v125": "γ_e"
+      },
+      "family": "Gyromagnetic ratios",
+      "provenance": "NIST definition",
+      "note": "Angular rate converted to MHz/T.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "gammanbar",
+      "target_identity": "γ_n ̇",
+      "expression": "v226/(2*pi*10**6)",
+      "references": {
+        "v226": "γ_n"
+      },
+      "family": "Gyromagnetic ratios",
+      "provenance": "NIST definition",
+      "note": "Angular rate converted to MHz/T.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "gammapbar",
+      "target_identity": "γ_+ ̇",
+      "expression": "v144/(2*pi*10**6)",
+      "references": {
+        "v144": "γ_+"
+      },
+      "family": "Gyromagnetic ratios",
+      "provenance": "NIST definition",
+      "note": "Angular rate converted to MHz/T.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "gammahpbar",
+      "target_identity": "γ_he ̇'",
+      "expression": "v217/(2*pi*10**6)",
+      "references": {
+        "v217": "γ_he'"
+      },
+      "family": "Gyromagnetic ratios",
+      "provenance": "NIST definition",
+      "note": "Angular rate converted to MHz/T.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "gammappbar",
+      "target_identity": "γ_+' ̇",
+      "expression": "v128/(2*pi*10**6)",
+      "references": {
+        "v128": "γ_+'"
+      },
+      "family": "Gyromagnetic ratios",
+      "provenance": "NIST definition",
+      "note": "Angular rate converted to MHz/T.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "ecomwlbar",
+      "target_identity": "λ_-",
+      "expression": "v13/(v66*v145)",
+      "references": {
+        "v13": "ℏ",
+        "v66": "m_e",
+        "v145": "c"
+      },
+      "family": "Compton wavelengths",
+      "provenance": "NIST equation",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "mcomwlbar",
+      "target_identity": "λ_μ_-",
+      "expression": "v13/(v55*v145)",
+      "references": {
+        "v13": "ℏ",
+        "v55": "m_μ",
+        "v145": "c"
+      },
+      "family": "Compton wavelengths",
+      "provenance": "NIST equation",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "pcomwlbar",
+      "target_identity": "λ_+_-",
+      "expression": "v13/(v53*v145)",
+      "references": {
+        "v13": "ℏ",
+        "v53": "m_+",
+        "v145": "c"
+      },
+      "family": "Compton wavelengths",
+      "provenance": "NIST equation",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "ncomwlbar",
+      "target_identity": "λ_n_-",
+      "expression": "v13/(v52*v145)",
+      "references": {
+        "v13": "ℏ",
+        "v52": "m_n",
+        "v145": "c"
+      },
+      "family": "Compton wavelengths",
+      "provenance": "NIST equation",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "tcomwlbar",
+      "target_identity": "λ_τ_-",
+      "expression": "v13/(v71*v145)",
+      "references": {
+        "v13": "ℏ",
+        "v71": "m_τ",
+        "v145": "c"
+      },
+      "family": "Compton wavelengths",
+      "provenance": "NIST equation",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "ecomwl",
+      "target_identity": "λ_C",
+      "expression": "2*pi*v248",
+      "references": {
+        "v248": "λ_-"
+      },
+      "family": "Compton wavelengths",
+      "provenance": "NIST definition",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "mcomwl",
+      "target_identity": "λ_μ",
+      "expression": "2*pi*v249",
+      "references": {
+        "v249": "λ_μ_-"
+      },
+      "family": "Compton wavelengths",
+      "provenance": "NIST definition",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "pcomwl",
+      "target_identity": "λ_+",
+      "expression": "2*pi*v250",
+      "references": {
+        "v250": "λ_+_-"
+      },
+      "family": "Compton wavelengths",
+      "provenance": "NIST definition",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "ncomwl",
+      "target_identity": "λ_n",
+      "expression": "2*pi*v251",
+      "references": {
+        "v251": "λ_n_-"
+      },
+      "family": "Compton wavelengths",
+      "provenance": "NIST definition",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "tcomwl",
+      "target_identity": "λ_τ",
+      "expression": "2*pi*v252",
+      "references": {
+        "v252": "λ_τ_-"
+      },
+      "family": "Compton wavelengths",
+      "provenance": "NIST definition",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "hr",
+      "target_identity": "E_h",
+      "expression": "2*v14*v145*v187",
+      "references": {
+        "v14": "h",
+        "v145": "c",
+        "v187": "R_∞"
+      },
+      "family": "Atomic physics",
+      "provenance": "NIST equation",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "hr",
+      "target_identity": "E_h",
+      "expression": "v1**2/(4*pi*v33*v148)",
+      "references": {
+        "v1": "eV",
+        "v33": "ε_0",
+        "v148": "a_0"
+      },
+      "family": "Atomic physics",
+      "provenance": "NIST equation",
+      "note": "Electron-volt conversion supplies the numerical SI elementary charge; no separate charge node.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "Abohrrada0",
+      "target_identity": "a_0",
+      "expression": "4*pi*v33*v13**2/(v66*v1**2)",
+      "references": {
+        "v33": "ε_0",
+        "v13": "ℏ",
+        "v66": "m_e",
+        "v1": "eV"
+      },
+      "family": "Atomic physics",
+      "provenance": "NIST equation",
+      "note": "Electron-volt conversion supplies the numerical SI elementary charge; no separate charge node.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "auvel",
+      "target_identity": "A_vel",
+      "expression": "v148*v191/v13",
+      "references": {
+        "v148": "a_0",
+        "v191": "E_h",
+        "v13": "ℏ"
+      },
+      "family": "Atomic physics",
+      "provenance": "NIST equation",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "sigmae",
+      "target_identity": "σ_e",
+      "expression": "(8*pi/3)*v147**2",
+      "references": {
+        "v147": "r_e"
+      },
+      "family": "Atomic physics",
+      "provenance": "NIST equation",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "mec2",
+      "target_identity": "E_e",
+      "expression": "v66*v145**2",
+      "references": {
+        "v66": "m_e",
+        "v145": "c"
+      },
+      "family": "Mass-energy equivalents",
+      "provenance": "NIST definition",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "mmuc2",
+      "target_identity": "E_μ",
+      "expression": "v55*v145**2",
+      "references": {
+        "v55": "m_μ",
+        "v145": "c"
+      },
+      "family": "Mass-energy equivalents",
+      "provenance": "NIST definition",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "mpc2",
+      "target_identity": "E_+",
+      "expression": "v53*v145**2",
+      "references": {
+        "v53": "m_+",
+        "v145": "c"
+      },
+      "family": "Mass-energy equivalents",
+      "provenance": "NIST definition",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "mnc2",
+      "target_identity": "E_n",
+      "expression": "v52*v145**2",
+      "references": {
+        "v52": "m_n",
+        "v145": "c"
+      },
+      "family": "Mass-energy equivalents",
+      "provenance": "NIST definition",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "mnmmpc2",
+      "target_identity": "E_∆",
+      "expression": "v67*v145**2",
+      "references": {
+        "v67": "m_∆",
+        "v145": "c"
+      },
+      "family": "Mass-energy equivalents",
+      "provenance": "NIST definition",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "mtauc2",
+      "target_identity": "E_τ",
+      "expression": "v71*v145**2",
+      "references": {
+        "v71": "m_τ",
+        "v145": "c"
+      },
+      "family": "Mass-energy equivalents",
+      "provenance": "NIST definition",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "mdc2",
+      "target_identity": "E_de",
+      "expression": "v70*v145**2",
+      "references": {
+        "v70": "m_de",
+        "v145": "c"
+      },
+      "family": "Mass-energy equivalents",
+      "provenance": "NIST definition",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "mhc2",
+      "target_identity": "E_he",
+      "expression": "v72*v145**2",
+      "references": {
+        "v72": "m_he",
+        "v145": "c"
+      },
+      "family": "Mass-energy equivalents",
+      "provenance": "NIST definition",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "mtc2",
+      "target_identity": "E_tri",
+      "expression": "v68*v145**2",
+      "references": {
+        "v68": "m_tri",
+        "v145": "c"
+      },
+      "family": "Mass-energy equivalents",
+      "provenance": "NIST definition",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "malc2",
+      "target_identity": "E_α",
+      "expression": "v54*v145**2",
+      "references": {
+        "v54": "m_α",
+        "v145": "c"
+      },
+      "family": "Mass-energy equivalents",
+      "provenance": "NIST definition",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "Nmec2mev",
+      "target_identity": "E_e ̇",
+      "expression": "v99/(10**6*v1)",
+      "references": {
+        "v99": "E_e",
+        "v1": "eV"
+      },
+      "family": "Mass-energy equivalents",
+      "provenance": "Derived from NIST equation",
+      "note": "Use the external electron-volt conversion, not an inserted SI value.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "derived"
+    },
+    {
+      "source_id": "mmuc2mev",
+      "target_identity": "E_μ ̇",
+      "expression": "v100/(10**6*v1)",
+      "references": {
+        "v100": "E_μ",
+        "v1": "eV"
+      },
+      "family": "Mass-energy equivalents",
+      "provenance": "Derived from NIST equation",
+      "note": "Use the external electron-volt conversion, not an inserted SI value.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "derived"
+    },
+    {
+      "source_id": "mpc2mev",
+      "target_identity": "E_+ ̇",
+      "expression": "v101/(10**6*v1)",
+      "references": {
+        "v101": "E_+",
+        "v1": "eV"
+      },
+      "family": "Mass-energy equivalents",
+      "provenance": "Derived from NIST equation",
+      "note": "Use the external electron-volt conversion, not an inserted SI value.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "derived"
+    },
+    {
+      "source_id": "mnc2mev",
+      "target_identity": "E_n ̇",
+      "expression": "v102/(10**6*v1)",
+      "references": {
+        "v102": "E_n",
+        "v1": "eV"
+      },
+      "family": "Mass-energy equivalents",
+      "provenance": "Derived from NIST equation",
+      "note": "Use the external electron-volt conversion, not an inserted SI value.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "derived"
+    },
+    {
+      "source_id": "mnmmpc2mev",
+      "target_identity": "E_∆ ̇",
+      "expression": "v103/(10**6*v1)",
+      "references": {
+        "v103": "E_∆",
+        "v1": "eV"
+      },
+      "family": "Mass-energy equivalents",
+      "provenance": "NIST definition",
+      "note": "Use the external electron-volt conversion, not an inserted SI value.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "mtauc2mev",
+      "target_identity": "E_τ ̇",
+      "expression": "v104/(10**6*v1)",
+      "references": {
+        "v104": "E_τ",
+        "v1": "eV"
+      },
+      "family": "Mass-energy equivalents",
+      "provenance": "Derived from NIST equation",
+      "note": "Use the external electron-volt conversion, not an inserted SI value.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "derived"
+    },
+    {
+      "source_id": "mdc2mev",
+      "target_identity": "E_de ̇",
+      "expression": "v105/(10**6*v1)",
+      "references": {
+        "v105": "E_de",
+        "v1": "eV"
+      },
+      "family": "Mass-energy equivalents",
+      "provenance": "Derived from NIST equation",
+      "note": "Use the external electron-volt conversion, not an inserted SI value.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "derived"
+    },
+    {
+      "source_id": "mhc2mev",
+      "target_identity": "E_he ̇",
+      "expression": "v106/(10**6*v1)",
+      "references": {
+        "v106": "E_he",
+        "v1": "eV"
+      },
+      "family": "Mass-energy equivalents",
+      "provenance": "NIST definition",
+      "note": "Use the external electron-volt conversion, not an inserted SI value.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "mtc2mev",
+      "target_identity": "E_tri ̇",
+      "expression": "v107/(10**6*v1)",
+      "references": {
+        "v107": "E_tri",
+        "v1": "eV"
+      },
+      "family": "Mass-energy equivalents",
+      "provenance": "NIST definition",
+      "note": "Use the external electron-volt conversion, not an inserted SI value.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "malc2mev",
+      "target_identity": "E_α ̇",
+      "expression": "v108/(10**6*v1)",
+      "references": {
+        "v108": "E_α",
+        "v1": "eV"
+      },
+      "family": "Mass-energy equivalents",
+      "provenance": "NIST definition",
+      "note": "Use the external electron-volt conversion, not an inserted SI value.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "mnmmp",
+      "target_identity": "m_∆",
+      "expression": "v52-v53",
+      "references": {
+        "v52": "m_n",
+        "v53": "m_+"
+      },
+      "family": "Mass differences",
+      "provenance": "NIST definition",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "meu",
+      "target_identity": "m_e/A_mass",
+      "expression": "v66/v152",
+      "references": {
+        "v66": "m_e",
+        "v152": "A_mass"
+      },
+      "family": "Atomic mass units",
+      "provenance": "NIST equation",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "mnmmpu",
+      "target_identity": "m_∆/A_mass",
+      "expression": "v67/v152",
+      "references": {
+        "v67": "m_∆",
+        "v152": "A_mass"
+      },
+      "family": "Atomic mass units",
+      "provenance": "NIST definition",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "mmuu",
+      "target_identity": "m_μ/A_mass",
+      "expression": "v55/v152",
+      "references": {
+        "v55": "m_μ",
+        "v152": "A_mass"
+      },
+      "family": "Atomic mass units",
+      "provenance": "NIST equation",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "mpu",
+      "target_identity": "m_+/A_mass",
+      "expression": "v53/v152",
+      "references": {
+        "v53": "m_+",
+        "v152": "A_mass"
+      },
+      "family": "Atomic mass units",
+      "provenance": "NIST equation",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "mnu",
+      "target_identity": "m_n/A_mass",
+      "expression": "v52/v152",
+      "references": {
+        "v52": "m_n",
+        "v152": "A_mass"
+      },
+      "family": "Atomic mass units",
+      "provenance": "NIST equation",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "mtauu",
+      "target_identity": "m_τ/A_mass",
+      "expression": "v71/v152",
+      "references": {
+        "v71": "m_τ",
+        "v152": "A_mass"
+      },
+      "family": "Atomic mass units",
+      "provenance": "NIST equation",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "mdu",
+      "target_identity": "m_de/A_mass",
+      "expression": "v70/v152",
+      "references": {
+        "v70": "m_de",
+        "v152": "A_mass"
+      },
+      "family": "Atomic mass units",
+      "provenance": "NIST equation",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "mhu",
+      "target_identity": "m_he/A_mass",
+      "expression": "v72/v152",
+      "references": {
+        "v72": "m_he",
+        "v152": "A_mass"
+      },
+      "family": "Atomic mass units",
+      "provenance": "NIST definition",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "mtu",
+      "target_identity": "m_tri/A_mass",
+      "expression": "v68/v152",
+      "references": {
+        "v68": "m_tri",
+        "v152": "A_mass"
+      },
+      "family": "Atomic mass units",
+      "provenance": "NIST definition",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "malu",
+      "target_identity": "m_α/A_mass",
+      "expression": "v54/v152",
+      "references": {
+        "v54": "m_α",
+        "v152": "A_mass"
+      },
+      "family": "Atomic mass units",
+      "provenance": "NIST definition",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "c11strc",
+      "target_identity": "c_1",
+      "expression": "2*pi*v14*v145**2",
+      "references": {
+        "v14": "h",
+        "v145": "c"
+      },
+      "family": "Radiation constants",
+      "provenance": "NIST equation",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "c11strc",
+      "target_identity": "c_1",
+      "expression": "pi*v283",
+      "references": {
+        "v283": "c_1L"
+      },
+      "family": "Radiation constants",
+      "provenance": "NIST equation",
+      "note": "Steradian treated as the SI solid-angle unit.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "c1l",
+      "target_identity": "c_1L",
+      "expression": "2*v14*v145**2",
+      "references": {
+        "v14": "h",
+        "v145": "c"
+      },
+      "family": "Radiation constants",
+      "provenance": "NIST equation",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "c22ndrc",
+      "target_identity": "c_2",
+      "expression": "v14*v145/v205",
+      "references": {
+        "v14": "h",
+        "v145": "c",
+        "v205": "k_B"
+      },
+      "family": "Radiation constants",
+      "provenance": "NIST equation",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "sigma",
+      "target_identity": "σ",
+      "expression": "pi**2*v205**4/(60*v13**3*v145**2)",
+      "references": {
+        "v205": "k_B",
+        "v13": "ℏ",
+        "v145": "c"
+      },
+      "family": "Radiation constants",
+      "provenance": "NIST equation",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "jev",
+      "target_identity": "J⋮eV",
+      "expression": "1/v1",
+      "references": {
+        "v1": "eV"
+      },
+      "family": "Energy conversions",
+      "provenance": "Derived from NIST equation",
+      "note": "Numerical conversion in the stated SI or energy units; equivalent physical quantities substituted where applicable.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "derived"
+    },
+    {
+      "source_id": "evhz",
+      "target_identity": "eV⋮Hz",
+      "expression": "v1/v14",
+      "references": {
+        "v1": "eV",
+        "v14": "h"
+      },
+      "family": "Energy conversions",
+      "provenance": "Derived from NIST equation",
+      "note": "Numerical conversion in the stated SI or energy units; equivalent physical quantities substituted where applicable.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "derived"
+    },
+    {
+      "source_id": "jhz",
+      "target_identity": "J⋮Hz",
+      "expression": "1/v14",
+      "references": {
+        "v14": "h"
+      },
+      "family": "Energy conversions",
+      "provenance": "Derived from NIST equation",
+      "note": "Numerical conversion in the stated SI or energy units; equivalent physical quantities substituted where applicable.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "derived"
+    },
+    {
+      "source_id": "hzj",
+      "target_identity": "Hz⋮J",
+      "expression": "v14",
+      "references": {
+        "v14": "h"
+      },
+      "family": "Energy conversions",
+      "provenance": "Derived from NIST equation",
+      "note": "Numerical conversion in the stated SI or energy units; equivalent physical quantities substituted where applicable.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "derived"
+    },
+    {
+      "source_id": "hzev",
+      "target_identity": "Hz⋮eV",
+      "expression": "v14/v1",
+      "references": {
+        "v14": "h",
+        "v1": "eV"
+      },
+      "family": "Energy conversions",
+      "provenance": "Derived from NIST equation",
+      "note": "Numerical conversion in the stated SI or energy units; equivalent physical quantities substituted where applicable.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "derived"
+    },
+    {
+      "source_id": "Nhbarev",
+      "target_identity": "ℏ̇",
+      "expression": "v13/v1",
+      "references": {
+        "v13": "ℏ",
+        "v1": "eV"
+      },
+      "family": "Energy conversions",
+      "provenance": "Derived from NIST equation",
+      "note": "Numerical conversion in the stated SI or energy units; equivalent physical quantities substituted where applicable.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "derived"
+    },
+    {
+      "source_id": "minvev",
+      "target_identity": "1/m⋮eV",
+      "expression": "v14*v145/v1",
+      "references": {
+        "v14": "h",
+        "v145": "c",
+        "v1": "eV"
+      },
+      "family": "Energy conversions",
+      "provenance": "Derived from NIST equation",
+      "note": "Numerical conversion in the stated SI or energy units; equivalent physical quantities substituted where applicable.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "derived"
+    },
+    {
+      "source_id": "evminv",
+      "target_identity": "eV⋮1/m",
+      "expression": "v1/(v14*v145)",
+      "references": {
+        "v1": "eV",
+        "v14": "h",
+        "v145": "c"
+      },
+      "family": "Energy conversions",
+      "provenance": "Derived from NIST equation",
+      "note": "Numerical conversion in the stated SI or energy units; equivalent physical quantities substituted where applicable.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "derived"
+    },
+    {
+      "source_id": "minvj",
+      "target_identity": "1/m⋮J",
+      "expression": "v14*v145",
+      "references": {
+        "v14": "h",
+        "v145": "c"
+      },
+      "family": "Energy conversions",
+      "provenance": "Derived from NIST equation",
+      "note": "Numerical conversion in the stated SI or energy units; equivalent physical quantities substituted where applicable.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "derived"
+    },
+    {
+      "source_id": "jminv",
+      "target_identity": "J⋮1/m",
+      "expression": "1/(v14*v145)",
+      "references": {
+        "v14": "h",
+        "v145": "c"
+      },
+      "family": "Energy conversions",
+      "provenance": "Derived from NIST equation",
+      "note": "Numerical conversion in the stated SI or energy units; equivalent physical quantities substituted where applicable.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "derived"
+    },
+    {
+      "source_id": "hzminv",
+      "target_identity": "Hz⋮1/m",
+      "expression": "1/v145",
+      "references": {
+        "v145": "c"
+      },
+      "family": "Energy conversions",
+      "provenance": "Derived from NIST equation",
+      "note": "Numerical conversion in the stated SI or energy units; equivalent physical quantities substituted where applicable.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "derived"
+    },
+    {
+      "source_id": "minvhz",
+      "target_identity": "1/m⋮Hz",
+      "expression": "v145",
+      "references": {
+        "v145": "c"
+      },
+      "family": "Energy conversions",
+      "provenance": "Derived from NIST equation",
+      "note": "Numerical conversion in the stated SI or energy units; equivalent physical quantities substituted where applicable.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "derived"
+    },
+    {
+      "source_id": "kgev",
+      "target_identity": "kg⋮eV",
+      "expression": "v145**2/v1",
+      "references": {
+        "v145": "c",
+        "v1": "eV"
+      },
+      "family": "Energy conversions",
+      "provenance": "Derived from NIST equation",
+      "note": "Numerical conversion in the stated SI or energy units; equivalent physical quantities substituted where applicable.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "derived"
+    },
+    {
+      "source_id": "evkg",
+      "target_identity": "eV⋮kg",
+      "expression": "v1/v145**2",
+      "references": {
+        "v1": "eV",
+        "v145": "c"
+      },
+      "family": "Energy conversions",
+      "provenance": "Derived from NIST equation",
+      "note": "Numerical conversion in the stated SI or energy units; equivalent physical quantities substituted where applicable.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "derived"
+    },
+    {
+      "source_id": "jkg",
+      "target_identity": "J⋮kg",
+      "expression": "1/v145**2",
+      "references": {
+        "v145": "c"
+      },
+      "family": "Energy conversions",
+      "provenance": "Derived from NIST equation",
+      "note": "Numerical conversion in the stated SI or energy units; equivalent physical quantities substituted where applicable.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "derived"
+    },
+    {
+      "source_id": "kgj",
+      "target_identity": "kg⋮J",
+      "expression": "v145**2",
+      "references": {
+        "v145": "c"
+      },
+      "family": "Energy conversions",
+      "provenance": "Derived from NIST equation",
+      "note": "Numerical conversion in the stated SI or energy units; equivalent physical quantities substituted where applicable.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "derived"
+    },
+    {
+      "source_id": "ju",
+      "target_identity": "J⋮A_mass",
+      "expression": "1/(v152*v145**2)",
+      "references": {
+        "v152": "A_mass",
+        "v145": "c"
+      },
+      "family": "Energy conversions",
+      "provenance": "Derived from NIST equation",
+      "note": "Numerical conversion in the stated SI or energy units; equivalent physical quantities substituted where applicable.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "derived"
+    },
+    {
+      "source_id": "uj",
+      "target_identity": "A_mass⋮J",
+      "expression": "v152*v145**2",
+      "references": {
+        "v152": "A_mass",
+        "v145": "c"
+      },
+      "family": "Energy conversions",
+      "provenance": "Derived from NIST equation",
+      "note": "Numerical conversion in the stated SI or energy units; equivalent physical quantities substituted where applicable.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "derived"
+    },
+    {
+      "source_id": "kgu",
+      "target_identity": "kg⋮A_mass",
+      "expression": "1/v152",
+      "references": {
+        "v152": "A_mass"
+      },
+      "family": "Energy conversions",
+      "provenance": "Derived from NIST equation",
+      "note": "Numerical conversion in the stated SI or energy units; equivalent physical quantities substituted where applicable.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "derived"
+    },
+    {
+      "source_id": "evu",
+      "target_identity": "eV⋮A_mass",
+      "expression": "v1/(v152*v145**2)",
+      "references": {
+        "v1": "eV",
+        "v152": "A_mass",
+        "v145": "c"
+      },
+      "family": "Energy conversions",
+      "provenance": "Derived from NIST equation",
+      "note": "Numerical conversion in the stated SI or energy units; equivalent physical quantities substituted where applicable.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "derived"
+    },
+    {
+      "source_id": "uev",
+      "target_identity": "A_mass⋮eV",
+      "expression": "v152*v145**2/v1",
+      "references": {
+        "v152": "A_mass",
+        "v145": "c",
+        "v1": "eV"
+      },
+      "family": "Energy conversions",
+      "provenance": "Derived from NIST equation",
+      "note": "Numerical conversion in the stated SI or energy units; equivalent physical quantities substituted where applicable.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "derived"
+    },
+    {
+      "source_id": "Rhrev",
+      "target_identity": "E_h⋮eV",
+      "expression": "v191/v1",
+      "references": {
+        "v191": "E_h",
+        "v1": "eV"
+      },
+      "family": "Energy conversions",
+      "provenance": "Derived from NIST equation",
+      "note": "Numerical conversion in the stated SI or energy units; equivalent physical quantities substituted where applicable.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "derived"
+    },
+    {
+      "source_id": "evhr",
+      "target_identity": "eV⋮E_h",
+      "expression": "v1/v191",
+      "references": {
+        "v1": "eV",
+        "v191": "E_h"
+      },
+      "family": "Energy conversions",
+      "provenance": "Derived from NIST equation",
+      "note": "Numerical conversion in the stated SI or energy units; equivalent physical quantities substituted where applicable.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "derived"
+    },
+    {
+      "source_id": "hrkg",
+      "target_identity": "E_h⋮kg",
+      "expression": "v191/v145**2",
+      "references": {
+        "v191": "E_h",
+        "v145": "c"
+      },
+      "family": "Energy conversions",
+      "provenance": "Derived from NIST equation",
+      "note": "Numerical conversion in the stated SI or energy units; equivalent physical quantities substituted where applicable.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "derived"
+    },
+    {
+      "source_id": "kghr",
+      "target_identity": "kg⋮E_h",
+      "expression": "v145**2/v191",
+      "references": {
+        "v145": "c",
+        "v191": "E_h"
+      },
+      "family": "Energy conversions",
+      "provenance": "Derived from NIST equation",
+      "note": "Numerical conversion in the stated SI or energy units; equivalent physical quantities substituted where applicable.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "derived"
+    },
+    {
+      "source_id": "hru",
+      "target_identity": "E_h⋮A_mass",
+      "expression": "v191/(v152*v145**2)",
+      "references": {
+        "v191": "E_h",
+        "v152": "A_mass",
+        "v145": "c"
+      },
+      "family": "Energy conversions",
+      "provenance": "Derived from NIST equation",
+      "note": "Numerical conversion in the stated SI or energy units; equivalent physical quantities substituted where applicable.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "derived"
+    },
+    {
+      "source_id": "uhr",
+      "target_identity": "A_mass⋮E_h",
+      "expression": "v152*v145**2/v191",
+      "references": {
+        "v152": "A_mass",
+        "v145": "c",
+        "v191": "E_h"
+      },
+      "family": "Energy conversions",
+      "provenance": "Derived from NIST equation",
+      "note": "Numerical conversion in the stated SI or energy units; equivalent physical quantities substituted where applicable.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "derived"
+    },
+    {
+      "source_id": "kkg",
+      "target_identity": "K⋮kg",
+      "expression": "v205/v145**2",
+      "references": {
+        "v205": "k_B",
+        "v145": "c"
+      },
+      "family": "Energy conversions",
+      "provenance": "Derived from NIST equation",
+      "note": "Numerical conversion in the stated SI or energy units; equivalent physical quantities substituted where applicable.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "derived"
+    },
+    {
+      "source_id": "kgk",
+      "target_identity": "kg⋮K",
+      "expression": "v145**2/v205",
+      "references": {
+        "v145": "c",
+        "v205": "k_B"
+      },
+      "family": "Energy conversions",
+      "provenance": "Derived from NIST equation",
+      "note": "Numerical conversion in the stated SI or energy units; equivalent physical quantities substituted where applicable.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "derived"
+    },
+    {
+      "source_id": "ku",
+      "target_identity": "K⋮A_mass",
+      "expression": "v205/(v152*v145**2)",
+      "references": {
+        "v205": "k_B",
+        "v152": "A_mass",
+        "v145": "c"
+      },
+      "family": "Energy conversions",
+      "provenance": "Derived from NIST equation",
+      "note": "Numerical conversion in the stated SI or energy units; equivalent physical quantities substituted where applicable.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "derived"
+    },
+    {
+      "source_id": "uk",
+      "target_identity": "A_mass⋮K",
+      "expression": "v152*v145**2/v205",
+      "references": {
+        "v152": "A_mass",
+        "v145": "c",
+        "v205": "k_B"
+      },
+      "family": "Energy conversions",
+      "provenance": "Derived from NIST equation",
+      "note": "Numerical conversion in the stated SI or energy units; equivalent physical quantities substituted where applicable.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "derived"
+    },
+    {
+      "source_id": "hrminv",
+      "target_identity": "E_h⋮1/m",
+      "expression": "v191/(v14*v145)",
+      "references": {
+        "v191": "E_h",
+        "v14": "h",
+        "v145": "c"
+      },
+      "family": "Energy conversions",
+      "provenance": "Derived from NIST equation",
+      "note": "Numerical conversion in the stated SI or energy units; equivalent physical quantities substituted where applicable.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "derived"
+    },
+    {
+      "source_id": "minvhr",
+      "target_identity": "1/m⋮E_h",
+      "expression": "v14*v145/v191",
+      "references": {
+        "v14": "h",
+        "v145": "c",
+        "v191": "E_h"
+      },
+      "family": "Energy conversions",
+      "provenance": "Derived from NIST equation",
+      "note": "Numerical conversion in the stated SI or energy units; equivalent physical quantities substituted where applicable.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "derived"
+    },
+    {
+      "source_id": "jhr",
+      "target_identity": "J⋮E_h",
+      "expression": "1/v191",
+      "references": {
+        "v191": "E_h"
+      },
+      "family": "Energy conversions",
+      "provenance": "Derived from NIST equation",
+      "note": "Numerical conversion in the stated SI or energy units; equivalent physical quantities substituted where applicable.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "derived"
+    },
+    {
+      "source_id": "Rkev",
+      "target_identity": "K⋮eV",
+      "expression": "v205/v1",
+      "references": {
+        "v205": "k_B",
+        "v1": "eV"
+      },
+      "family": "Energy conversions",
+      "provenance": "Derived from NIST equation",
+      "note": "Numerical conversion in the stated SI or energy units; equivalent physical quantities substituted where applicable.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "derived"
+    },
+    {
+      "source_id": "kj",
+      "target_identity": "K⋮J",
+      "expression": "v205",
+      "references": {
+        "v205": "k_B"
+      },
+      "family": "Energy conversions",
+      "provenance": "Derived from NIST equation",
+      "note": "Numerical conversion in the stated SI or energy units; equivalent physical quantities substituted where applicable.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "derived"
+    },
+    {
+      "source_id": "evk",
+      "target_identity": "eV⋮K",
+      "expression": "v1/v205",
+      "references": {
+        "v1": "eV",
+        "v205": "k_B"
+      },
+      "family": "Energy conversions",
+      "provenance": "Derived from NIST equation",
+      "note": "Numerical conversion in the stated SI or energy units; equivalent physical quantities substituted where applicable.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "derived"
+    },
+    {
+      "source_id": "jk",
+      "target_identity": "J⋮K",
+      "expression": "1/v205",
+      "references": {
+        "v205": "k_B"
+      },
+      "family": "Energy conversions",
+      "provenance": "Derived from NIST equation",
+      "note": "Numerical conversion in the stated SI or energy units; equivalent physical quantities substituted where applicable.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "derived"
+    },
+    {
+      "source_id": "hzkg",
+      "target_identity": "Hz⋮kg",
+      "expression": "v14/v145**2",
+      "references": {
+        "v14": "h",
+        "v145": "c"
+      },
+      "family": "Energy conversions",
+      "provenance": "Derived from NIST equation",
+      "note": "Numerical conversion in the stated SI or energy units; equivalent physical quantities substituted where applicable.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "derived"
+    },
+    {
+      "source_id": "uhz",
+      "target_identity": "A_mass⋮Hz",
+      "expression": "v152*v145**2/v14",
+      "references": {
+        "v152": "A_mass",
+        "v145": "c",
+        "v14": "h"
+      },
+      "family": "Energy conversions",
+      "provenance": "Derived from NIST equation",
+      "note": "Numerical conversion in the stated SI or energy units; equivalent physical quantities substituted where applicable.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "derived"
+    },
+    {
+      "source_id": "kghz",
+      "target_identity": "kg⋮Hz",
+      "expression": "v145**2/v14",
+      "references": {
+        "v145": "c",
+        "v14": "h"
+      },
+      "family": "Energy conversions",
+      "provenance": "Derived from NIST equation",
+      "note": "Numerical conversion in the stated SI or energy units; equivalent physical quantities substituted where applicable.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "derived"
+    },
+    {
+      "source_id": "hzhr",
+      "target_identity": "Hz⋮E_h",
+      "expression": "v14/v191",
+      "references": {
+        "v14": "h",
+        "v191": "E_h"
+      },
+      "family": "Energy conversions",
+      "provenance": "Derived from NIST equation",
+      "note": "Numerical conversion in the stated SI or energy units; equivalent physical quantities substituted where applicable.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "derived"
+    },
+    {
+      "source_id": "hrhz",
+      "target_identity": "E_h⋮Hz",
+      "expression": "v191/v14",
+      "references": {
+        "v191": "E_h",
+        "v14": "h"
+      },
+      "family": "Energy conversions",
+      "provenance": "Derived from NIST equation",
+      "note": "Numerical conversion in the stated SI or energy units; equivalent physical quantities substituted where applicable.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "derived"
+    },
+    {
+      "source_id": "kgminv",
+      "target_identity": "kg⋮1/m",
+      "expression": "v145/v14",
+      "references": {
+        "v145": "c",
+        "v14": "h"
+      },
+      "family": "Energy conversions",
+      "provenance": "Derived from NIST equation",
+      "note": "Numerical conversion in the stated SI or energy units; equivalent physical quantities substituted where applicable.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "derived"
+    },
+    {
+      "source_id": "uminv",
+      "target_identity": "A_mass⋮1/m",
+      "expression": "v152*v145/v14",
+      "references": {
+        "v152": "A_mass",
+        "v145": "c",
+        "v14": "h"
+      },
+      "family": "Energy conversions",
+      "provenance": "Derived from NIST equation",
+      "note": "Numerical conversion in the stated SI or energy units; equivalent physical quantities substituted where applicable.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "derived"
+    },
+    {
+      "source_id": "minvkg",
+      "target_identity": "1/m⋮kg",
+      "expression": "v14/v145",
+      "references": {
+        "v14": "h",
+        "v145": "c"
+      },
+      "family": "Energy conversions",
+      "provenance": "Derived from NIST equation",
+      "note": "Numerical conversion in the stated SI or energy units; equivalent physical quantities substituted where applicable.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "derived"
+    },
+    {
+      "source_id": "khz",
+      "target_identity": "K⋮Hz",
+      "expression": "v205/v14",
+      "references": {
+        "v205": "k_B",
+        "v14": "h"
+      },
+      "family": "Energy conversions",
+      "provenance": "Derived from NIST equation",
+      "note": "Numerical conversion in the stated SI or energy units; equivalent physical quantities substituted where applicable.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "derived"
+    },
+    {
+      "source_id": "hzk",
+      "target_identity": "Hz⋮K",
+      "expression": "v14/v205",
+      "references": {
+        "v14": "h",
+        "v205": "k_B"
+      },
+      "family": "Energy conversions",
+      "provenance": "Derived from NIST equation",
+      "note": "Numerical conversion in the stated SI or energy units; equivalent physical quantities substituted where applicable.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "derived"
+    },
+    {
+      "source_id": "minvk",
+      "target_identity": "1/m⋮K",
+      "expression": "v14*v145/v205",
+      "references": {
+        "v14": "h",
+        "v145": "c",
+        "v205": "k_B"
+      },
+      "family": "Energy conversions",
+      "provenance": "Derived from NIST equation",
+      "note": "Numerical conversion in the stated SI or energy units; equivalent physical quantities substituted where applicable.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "derived"
+    },
+    {
+      "source_id": "kminv",
+      "target_identity": "K⋮1/m",
+      "expression": "v205/(v14*v145)",
+      "references": {
+        "v205": "k_B",
+        "v14": "h",
+        "v145": "c"
+      },
+      "family": "Energy conversions",
+      "provenance": "Derived from NIST equation",
+      "note": "Numerical conversion in the stated SI or energy units; equivalent physical quantities substituted where applicable.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "derived"
+    },
+    {
+      "source_id": "hrk",
+      "target_identity": "E_h⋮K",
+      "expression": "v191/v205",
+      "references": {
+        "v191": "E_h",
+        "v205": "k_B"
+      },
+      "family": "Energy conversions",
+      "provenance": "Derived from NIST equation",
+      "note": "Numerical conversion in the stated SI or energy units; equivalent physical quantities substituted where applicable.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "derived"
+    },
+    {
+      "source_id": "khr",
+      "target_identity": "K⋮E_h",
+      "expression": "v205/v191",
+      "references": {
+        "v205": "k_B",
+        "v191": "E_h"
+      },
+      "family": "Energy conversions",
+      "provenance": "Derived from NIST equation",
+      "note": "Numerical conversion in the stated SI or energy units; equivalent physical quantities substituted where applicable.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "derived"
+    },
+    {
+      "source_id": "hbarev",
+      "target_identity": "ℏ¨",
+      "expression": "v13/v1",
+      "references": {
+        "v13": "ℏ",
+        "v1": "eV"
+      },
+      "family": "Energy conversions",
+      "provenance": "Derived from NIST equation",
+      "note": "Numerical conversion in the stated SI or energy units; equivalent physical quantities substituted where applicable.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "derived"
+    },
+    {
+      "source_id": "hev",
+      "target_identity": "h˙",
+      "expression": "v14/v1",
+      "references": {
+        "v14": "h",
+        "v1": "eV"
+      },
+      "family": "Energy conversions",
+      "provenance": "Derived from NIST equation",
+      "note": "Numerical conversion in the stated SI or energy units; equivalent physical quantities substituted where applicable.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "derived"
+    },
+    {
+      "source_id": "munsmup",
+      "target_identity": "μ_n/μ_+",
+      "expression": "v224/v142",
+      "references": {
+        "v224": "μ_n",
+        "v142": "μ_+"
+      },
+      "family": "Magnetic moment ratios",
+      "provenance": "NIST definition",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "mupsmunn",
+      "target_identity": "μ_+/μ_n",
+      "expression": "v142/v224",
+      "references": {
+        "v142": "μ_+",
+        "v224": "μ_n"
+      },
+      "family": "Magnetic moment ratios",
+      "provenance": "NIST definition",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "muemsmunn",
+      "target_identity": "μ_e/μ_n",
+      "expression": "v124/v224",
+      "references": {
+        "v124": "μ_e",
+        "v224": "μ_n"
+      },
+      "family": "Magnetic moment ratios",
+      "provenance": "NIST definition",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "munsmue",
+      "target_identity": "μ_n/μ_e",
+      "expression": "v224/v124",
+      "references": {
+        "v224": "μ_n",
+        "v124": "μ_e"
+      },
+      "family": "Magnetic moment ratios",
+      "provenance": "NIST definition",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "mutsmup",
+      "target_identity": "μ_tri/μ_+",
+      "expression": "v44/v142",
+      "references": {
+        "v44": "μ_tri",
+        "v142": "μ_+"
+      },
+      "family": "Magnetic moment ratios",
+      "provenance": "NIST definition",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "mutsmun",
+      "target_identity": "μ_tri/μ_N",
+      "expression": "v44/v43",
+      "references": {
+        "v44": "μ_tri",
+        "v43": "μ_N"
+      },
+      "family": "Magnetic moment ratios",
+      "provenance": "NIST definition",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "mutsmub",
+      "target_identity": "μ_tri/μ_B",
+      "expression": "v44/v42",
+      "references": {
+        "v44": "μ_tri",
+        "v42": "μ_B"
+      },
+      "family": "Magnetic moment ratios",
+      "provenance": "NIST definition",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "muemsmumum",
+      "target_identity": "μ_e/μ_μ",
+      "expression": "v124/v114",
+      "references": {
+        "v124": "μ_e",
+        "v114": "μ_μ"
+      },
+      "family": "Magnetic moment ratios",
+      "provenance": "NIST definition",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "mudsmuem",
+      "target_identity": "μ_de/μ_e",
+      "expression": "v58/v124",
+      "references": {
+        "v58": "μ_de",
+        "v124": "μ_e"
+      },
+      "family": "Magnetic moment ratios",
+      "provenance": "NIST definition",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "muemsmud",
+      "target_identity": "μ_e/μ_de",
+      "expression": "v124/v58",
+      "references": {
+        "v124": "μ_e",
+        "v58": "μ_de"
+      },
+      "family": "Magnetic moment ratios",
+      "provenance": "NIST definition",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "mudsmunn",
+      "target_identity": "μ_de/μ_n",
+      "expression": "v58/v224",
+      "references": {
+        "v58": "μ_de",
+        "v224": "μ_n"
+      },
+      "family": "Magnetic moment ratios",
+      "provenance": "NIST definition",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "mudsmup",
+      "target_identity": "μ_de/μ_+",
+      "expression": "v58/v142",
+      "references": {
+        "v58": "μ_de",
+        "v142": "μ_+"
+      },
+      "family": "Magnetic moment ratios",
+      "provenance": "NIST definition",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "muhsmun",
+      "target_identity": "μ_he/μ_N",
+      "expression": "v220/v43",
+      "references": {
+        "v220": "μ_he",
+        "v43": "μ_N"
+      },
+      "family": "Magnetic moment ratios",
+      "provenance": "NIST definition",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "muhsmub",
+      "target_identity": "μ_he/μ_B",
+      "expression": "v220/v42",
+      "references": {
+        "v220": "μ_he",
+        "v42": "μ_B"
+      },
+      "family": "Magnetic moment ratios",
+      "provenance": "NIST definition",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "mumumsmub",
+      "target_identity": "μ_μ/μ_B",
+      "expression": "v114/v42",
+      "references": {
+        "v114": "μ_μ",
+        "v42": "μ_B"
+      },
+      "family": "Magnetic moment ratios",
+      "provenance": "NIST definition",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "mumumsmun",
+      "target_identity": "μ_μ/μ_N",
+      "expression": "v114/v43",
+      "references": {
+        "v114": "μ_μ",
+        "v43": "μ_N"
+      },
+      "family": "Magnetic moment ratios",
+      "provenance": "NIST definition",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "munsmupp",
+      "target_identity": "μ_n/μ_+'",
+      "expression": "v224/v129",
+      "references": {
+        "v224": "μ_n",
+        "v129": "μ_+'"
+      },
+      "family": "Magnetic moment ratios",
+      "provenance": "NIST definition",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "muemsmup",
+      "target_identity": "μ_e/μ_+",
+      "expression": "v124/v142",
+      "references": {
+        "v124": "μ_e",
+        "v142": "μ_+"
+      },
+      "family": "Magnetic moment ratios",
+      "provenance": "NIST definition",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "muemsmupp",
+      "target_identity": "μ_e/μ_+'",
+      "expression": "v124/v129",
+      "references": {
+        "v124": "μ_e",
+        "v129": "μ_+'"
+      },
+      "family": "Magnetic moment ratios",
+      "provenance": "NIST definition",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "mumumsmup",
+      "target_identity": "μ_μ/μ_+",
+      "expression": "v114/v142",
+      "references": {
+        "v114": "μ_μ",
+        "v142": "μ_+"
+      },
+      "family": "Magnetic moment ratios",
+      "provenance": "NIST definition",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "muemsmuhp",
+      "target_identity": "μ_e/μ_he'",
+      "expression": "v124/v219",
+      "references": {
+        "v124": "μ_e",
+        "v219": "μ_he'"
+      },
+      "family": "Magnetic moment ratios",
+      "provenance": "NIST definition",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "muhpsmupp",
+      "target_identity": "μ_he'/μ_+'",
+      "expression": "v219/v129",
+      "references": {
+        "v219": "μ_he'",
+        "v129": "μ_+'"
+      },
+      "family": "Magnetic moment ratios",
+      "provenance": "NIST definition",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "muhpsmup",
+      "target_identity": "μ_he'/μ_+",
+      "expression": "v219/v142",
+      "references": {
+        "v219": "μ_he'",
+        "v142": "μ_+"
+      },
+      "family": "Magnetic moment ratios",
+      "provenance": "NIST definition",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "gtn",
+      "target_identity": "g_tri",
+      "expression": "2*v44/v43",
+      "references": {
+        "v44": "μ_tri",
+        "v43": "μ_N"
+      },
+      "family": "Magnetic anomalies",
+      "provenance": "NIST definition",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "ghn",
+      "target_identity": "g_he",
+      "expression": "2*v220/v43",
+      "references": {
+        "v220": "μ_he",
+        "v43": "μ_N"
+      },
+      "family": "Magnetic anomalies",
+      "provenance": "NIST definition",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "gdn",
+      "target_identity": "g_de",
+      "expression": "v58/v43",
+      "references": {
+        "v58": "μ_de",
+        "v43": "μ_N"
+      },
+      "family": "Magnetic anomalies",
+      "provenance": "NIST definition",
+      "note": "Deuteron spin J=1. g_de = mu_de/mu_N. No spin-1/2 factor of two.",
+      "supporting_sources": [
+        "mudsmun"
+      ],
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "gmum",
+      "target_identity": "g_μ",
+      "expression": "-2*(1+v113)",
+      "references": {
+        "v113": "a_μ"
+      },
+      "family": "Magnetic anomalies",
+      "provenance": "NIST definition",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "are",
+      "target_identity": "A_r(e)",
+      "expression": "v66/v152",
+      "references": {
+        "v66": "m_e",
+        "v152": "A_mass"
+      },
+      "family": "Relative atomic masses",
+      "provenance": "NIST definition",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "arp",
+      "target_identity": "A_r(+)",
+      "expression": "v53/v152",
+      "references": {
+        "v53": "m_+",
+        "v152": "A_mass"
+      },
+      "family": "Relative atomic masses",
+      "provenance": "NIST definition",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "arn",
+      "target_identity": "A_r(n)",
+      "expression": "v52/v152",
+      "references": {
+        "v52": "m_n",
+        "v152": "A_mass"
+      },
+      "family": "Relative atomic masses",
+      "provenance": "NIST definition",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "ard",
+      "target_identity": "A_r(de)",
+      "expression": "v70/v152",
+      "references": {
+        "v70": "m_de",
+        "v152": "A_mass"
+      },
+      "family": "Relative atomic masses",
+      "provenance": "NIST definition",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "arh",
+      "target_identity": "A_r(he)",
+      "expression": "v72/v152",
+      "references": {
+        "v72": "m_he",
+        "v152": "A_mass"
+      },
+      "family": "Relative atomic masses",
+      "provenance": "NIST definition",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "art",
+      "target_identity": "A_r(tri)",
+      "expression": "v68/v152",
+      "references": {
+        "v68": "m_tri",
+        "v152": "A_mass"
+      },
+      "family": "Relative atomic masses",
+      "provenance": "NIST definition",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "aral",
+      "target_identity": "A_r(α)",
+      "expression": "v54/v152",
+      "references": {
+        "v54": "m_α",
+        "v152": "A_mass"
+      },
+      "family": "Relative atomic masses",
+      "provenance": "NIST definition",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "mu",
+      "target_identity": "M_A_mass",
+      "expression": "v275*v152",
+      "references": {
+        "v275": "N_A",
+        "v152": "A_mass"
+      },
+      "family": "Molar masses",
+      "provenance": "Derived from NIST definition",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "derived"
+    },
+    {
+      "source_id": "nah",
+      "target_identity": "M_p",
+      "expression": "v275*v14",
+      "references": {
+        "v275": "N_A",
+        "v14": "h"
+      },
+      "family": "Molar masses",
+      "provenance": "NIST definition",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "esme",
+      "target_identity": "-e/m_e",
+      "expression": "-v1/v66",
+      "references": {
+        "v1": "eV",
+        "v66": "m_e"
+      },
+      "family": "Physical conversions",
+      "provenance": "NIST definition",
+      "note": "The external electron-volt conversion represents the numerical SI elementary charge.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "esmp",
+      "target_identity": "e/m_+",
+      "expression": "v1/v53",
+      "references": {
+        "v1": "eV",
+        "v53": "m_+"
+      },
+      "family": "Physical conversions",
+      "provenance": "NIST definition",
+      "note": "The external electron-volt conversion represents the numerical SI elementary charge.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "mubshhz",
+      "target_identity": "μ_B/h",
+      "expression": "v42/v14",
+      "references": {
+        "v42": "μ_B",
+        "v14": "h"
+      },
+      "family": "Physical conversions",
+      "provenance": "NIST definition",
+      "note": "The external electron-volt conversion represents the numerical SI elementary charge.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "munshhz",
+      "target_identity": "μ_N/h",
+      "expression": "v43/(v14*10**6)",
+      "references": {
+        "v43": "μ_N",
+        "v14": "h"
+      },
+      "family": "Physical conversions",
+      "provenance": "NIST definition",
+      "note": "The external electron-volt conversion represents the numerical SI elementary charge.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "qucirchs2me",
+      "target_identity": "q_c",
+      "expression": "v14/(2*v66)",
+      "references": {
+        "v14": "h",
+        "v66": "m_e"
+      },
+      "family": "Physical conversions",
+      "provenance": "NIST definition",
+      "note": "The external electron-volt conversion represents the numerical SI elementary charge.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "hsme",
+      "target_identity": "2q_c",
+      "expression": "v14/v66",
+      "references": {
+        "v14": "h",
+        "v66": "m_e"
+      },
+      "family": "Physical conversions",
+      "provenance": "NIST definition",
+      "note": "The external electron-volt conversion represents the numerical SI elementary charge.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "eshbar",
+      "target_identity": "e/ℏ",
+      "expression": "v1/v13",
+      "references": {
+        "v1": "eV",
+        "v13": "ℏ"
+      },
+      "family": "Physical conversions",
+      "provenance": "NIST definition",
+      "note": "The external electron-volt conversion represents the numerical SI elementary charge.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "mubshcminv",
+      "target_identity": "μ_B/hc",
+      "expression": "v42/(v14*v145)",
+      "references": {
+        "v42": "μ_B",
+        "v14": "h",
+        "v145": "c"
+      },
+      "family": "Physical conversions",
+      "provenance": "NIST definition",
+      "note": "The external electron-volt conversion represents the numerical SI elementary charge.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "munshcminv",
+      "target_identity": "μ_N/hc",
+      "expression": "v43/(v14*v145)",
+      "references": {
+        "v43": "μ_N",
+        "v14": "h",
+        "v145": "c"
+      },
+      "family": "Physical conversions",
+      "provenance": "NIST definition",
+      "note": "The external electron-volt conversion represents the numerical SI elementary charge.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "bgspu",
+      "target_identity": "G/ℏc",
+      "expression": "10**18*v50*v1**2/(v13*v145**5)",
+      "references": {
+        "v50": "G",
+        "v1": "eV",
+        "v13": "ℏ",
+        "v145": "c"
+      },
+      "family": "Gravitation",
+      "provenance": "NIST definition",
+      "note": "G/(hbar*c) converted from inverse kg squared to inverse (GeV/c^2) squared. Uses the external electron-volt conversion.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "hbcmevf",
+      "target_identity": "ℏc ̇",
+      "expression": "10**9*v13*v145/v1",
+      "references": {
+        "v13": "ℏ",
+        "v145": "c",
+        "v1": "eV"
+      },
+      "family": "Physical conversions",
+      "provenance": "NIST definition",
+      "note": "J m converted to MeV fm.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "auperm",
+      "target_identity": "A_perm",
+      "expression": "v1**2/(v191*v148)",
+      "references": {
+        "v1": "eV",
+        "v191": "E_h",
+        "v148": "a_0"
+      },
+      "family": "Atomic units",
+      "provenance": "NIST definition",
+      "note": "Standard atomic-unit definition expressed using canonical quantities.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "aumom",
+      "target_identity": "A_mom",
+      "expression": "v13/v148",
+      "references": {
+        "v13": "ℏ",
+        "v148": "a_0"
+      },
+      "family": "Atomic units",
+      "provenance": "NIST definition",
+      "note": "Standard atomic-unit definition expressed using canonical quantities.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "auep",
+      "target_identity": "A_e_pot",
+      "expression": "v191/v1",
+      "references": {
+        "v191": "E_h",
+        "v1": "eV"
+      },
+      "family": "Atomic units",
+      "provenance": "NIST definition",
+      "note": "Standard atomic-unit definition expressed using canonical quantities.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "auepol",
+      "target_identity": "A_ep",
+      "expression": "v1**2*v148**2/v191",
+      "references": {
+        "v1": "eV",
+        "v148": "a_0",
+        "v191": "E_h"
+      },
+      "family": "Atomic units",
+      "provenance": "NIST definition",
+      "note": "Standard atomic-unit definition expressed using canonical quantities.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "auefld",
+      "target_identity": "A_ef",
+      "expression": "v191/(v1*v148)",
+      "references": {
+        "v191": "E_h",
+        "v1": "eV",
+        "v148": "a_0"
+      },
+      "family": "Atomic units",
+      "provenance": "NIST definition",
+      "note": "Standard atomic-unit definition expressed using canonical quantities.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "auforce",
+      "target_identity": "A_force",
+      "expression": "v191/v148",
+      "references": {
+        "v191": "E_h",
+        "v148": "a_0"
+      },
+      "family": "Atomic units",
+      "provenance": "NIST definition",
+      "note": "Standard atomic-unit definition expressed using canonical quantities.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "aucd",
+      "target_identity": "A_cd",
+      "expression": "v1/v148**3",
+      "references": {
+        "v1": "eV",
+        "v148": "a_0"
+      },
+      "family": "Atomic units",
+      "provenance": "NIST definition",
+      "note": "Standard atomic-unit definition expressed using canonical quantities.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "au2hypol",
+      "target_identity": "A_2^nd_hp",
+      "expression": "v1**4*v148**4/v191**3",
+      "references": {
+        "v1": "eV",
+        "v148": "a_0",
+        "v191": "E_h"
+      },
+      "family": "Atomic units",
+      "provenance": "NIST definition",
+      "note": "Standard atomic-unit definition expressed using canonical quantities.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "auhypol",
+      "target_identity": "A_1^st_hp",
+      "expression": "v1**3*v148**3/v191**2",
+      "references": {
+        "v1": "eV",
+        "v148": "a_0",
+        "v191": "E_h"
+      },
+      "family": "Atomic units",
+      "provenance": "NIST definition",
+      "note": "Standard atomic-unit definition expressed using canonical quantities.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "aueqm",
+      "target_identity": "A_eqm",
+      "expression": "v1*v148**2",
+      "references": {
+        "v1": "eV",
+        "v148": "a_0"
+      },
+      "family": "Atomic units",
+      "provenance": "NIST definition",
+      "note": "Standard atomic-unit definition expressed using canonical quantities.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "aumag",
+      "target_identity": "A_mag",
+      "expression": "v1**2*v148**2/v66",
+      "references": {
+        "v1": "eV",
+        "v148": "a_0",
+        "v66": "m_e"
+      },
+      "family": "Atomic units",
+      "provenance": "NIST definition",
+      "note": "Standard atomic-unit definition expressed using canonical quantities.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "auedm",
+      "target_identity": "A_edm",
+      "expression": "v1*v148",
+      "references": {
+        "v1": "eV",
+        "v148": "a_0"
+      },
+      "family": "Atomic units",
+      "provenance": "NIST definition",
+      "note": "Standard atomic-unit definition expressed using canonical quantities.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "aumfd",
+      "target_identity": "A_mfd",
+      "expression": "v13/(v1*v148**2)",
+      "references": {
+        "v13": "ℏ",
+        "v1": "eV",
+        "v148": "a_0"
+      },
+      "family": "Atomic units",
+      "provenance": "NIST definition",
+      "note": "Standard atomic-unit definition expressed using canonical quantities.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "aucur",
+      "target_identity": "A_current",
+      "expression": "v1*v191/v13",
+      "references": {
+        "v1": "eV",
+        "v191": "E_h",
+        "v13": "ℏ"
+      },
+      "family": "Atomic units",
+      "provenance": "NIST definition",
+      "note": "Standard atomic-unit definition expressed using canonical quantities.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "auefg",
+      "target_identity": "A_ef∇",
+      "expression": "v191/(v1*v148**2)",
+      "references": {
+        "v191": "E_h",
+        "v1": "eV",
+        "v148": "a_0"
+      },
+      "family": "Atomic units",
+      "provenance": "NIST definition",
+      "note": "Standard atomic-unit definition expressed using canonical quantities.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "aut",
+      "target_identity": "A_time",
+      "expression": "v13/v191",
+      "references": {
+        "v13": "ℏ",
+        "v191": "E_h"
+      },
+      "family": "Atomic units",
+      "provenance": "NIST definition",
+      "note": "Standard atomic-unit definition expressed using canonical quantities.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "mec",
+      "target_identity": "N_mom",
+      "expression": "v66*v145",
+      "references": {
+        "v66": "m_e",
+        "v145": "c"
+      },
+      "family": "Natural units",
+      "provenance": "NIST definition",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "mecmevsc",
+      "target_identity": "N_mom ̇",
+      "expression": "v99/(10**6*v1)",
+      "references": {
+        "v99": "E_e",
+        "v1": "eV"
+      },
+      "family": "Natural units",
+      "provenance": "Derived from NIST equation",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "derived"
+    },
+    {
+      "source_id": "nut",
+      "target_identity": "N_time",
+      "expression": "v13/(v66*v145**2)",
+      "references": {
+        "v13": "ℏ",
+        "v66": "m_e",
+        "v145": "c"
+      },
+      "family": "Natural units",
+      "provenance": "NIST definition",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "muc2mev",
+      "target_identity": "E_A_mass ̇",
+      "expression": "v152*v145**2/(10**6*v1)",
+      "references": {
+        "v152": "A_mass",
+        "v145": "c",
+        "v1": "eV"
+      },
+      "family": "Energy conversions",
+      "provenance": "Derived from NIST definition",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "derived"
+    },
+    {
+      "source_id": "rydhcev",
+      "target_identity": "R_∞hc ̇",
+      "expression": "v14*v145*v187/v1",
+      "references": {
+        "v14": "h",
+        "v145": "c",
+        "v187": "R_∞",
+        "v1": "eV"
+      },
+      "family": "Energy conversions",
+      "provenance": "Derived from NIST definition",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "derived"
+    },
+    {
+      "source_id": "rydhcj",
+      "target_identity": "R_∞hc ̈",
+      "expression": "v14*v145*v187",
+      "references": {
+        "v14": "h",
+        "v145": "c",
+        "v187": "R_∞"
+      },
+      "family": "Energy conversions",
+      "provenance": "Derived from NIST definition",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "derived"
+    },
+    {
+      "source_id": "kev",
+      "target_identity": "k_B ⃛",
+      "expression": "v205/v1",
+      "references": {
+        "v205": "k_B",
+        "v1": "eV"
+      },
+      "family": "Energy conversions",
+      "provenance": "Derived from NIST definition",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "derived"
+    },
+    {
+      "source_id": "hzu",
+      "target_identity": "Hz⋮A_mass",
+      "expression": "v14/(v152*v145**2)",
+      "references": {
+        "v14": "h",
+        "v152": "A_mass",
+        "v145": "c"
+      },
+      "family": "Energy conversions",
+      "provenance": "Derived from NIST definition",
+      "note": "Original equation description has an inconsistent terminal unit. Mapped using the quantity's stated atomic-mass-unit conversion definition.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "derived"
+    },
+    {
+      "source_id": "rydchz",
+      "target_identity": "R_∞_c ̇",
+      "expression": "v145*v187",
+      "references": {
+        "v145": "c",
+        "v187": "R_∞"
+      },
+      "family": "Energy conversions",
+      "provenance": "Derived from NIST definition",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "derived"
+    },
+    {
+      "source_id": "minvu",
+      "target_identity": "1/m⋮A_mass",
+      "expression": "v14/(v152*v145)",
+      "references": {
+        "v14": "h",
+        "v152": "A_mass",
+        "v145": "c"
+      },
+      "family": "Energy conversions",
+      "provenance": "Derived from NIST definition",
+      "note": "Original equation description has an inconsistent terminal unit. Mapped using the quantity's stated atomic-mass-unit conversion definition.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "derived"
+    },
+    {
+      "source_id": "kshhz",
+      "target_identity": "k_B ̈",
+      "expression": "v205/v14",
+      "references": {
+        "v205": "k_B",
+        "v14": "h"
+      },
+      "family": "Energy conversions",
+      "provenance": "Derived from NIST definition",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "derived"
+    },
+    {
+      "source_id": "kshcminv",
+      "target_identity": "k_B ̇",
+      "expression": "v205/(v14*v145)",
+      "references": {
+        "v205": "k_B",
+        "v14": "h",
+        "v145": "c"
+      },
+      "family": "Energy conversions",
+      "provenance": "Derived from NIST definition",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "derived"
+    },
+    {
+      "source_id": "ampere90",
+      "target_identity": "A_90",
+      "expression": "(483597900000000*25812.807)/(v285*v74)",
+      "references": {
+        "v285": "K_J",
+        "v74": "R_K"
+      },
+      "family": "Conventional electrical units",
+      "provenance": "NIST equation",
+      "note": "Uses fixed 1990 conventional Josephson and von Klitzing coefficients in SI units.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "charge90",
+      "target_identity": "C_90",
+      "expression": "(483597900000000*25812.807)/(v285*v74)",
+      "references": {
+        "v285": "K_J",
+        "v74": "R_K"
+      },
+      "family": "Conventional electrical units",
+      "provenance": "NIST equation",
+      "note": "Uses fixed 1990 conventional Josephson and von Klitzing coefficients in SI units.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "capacitance90",
+      "target_identity": "F_90",
+      "expression": "25812.807/v74",
+      "references": {
+        "v74": "R_K"
+      },
+      "family": "Conventional electrical units",
+      "provenance": "NIST equation",
+      "note": "Uses fixed 1990 conventional Josephson and von Klitzing coefficients in SI units.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "inductance90",
+      "target_identity": "H_90",
+      "expression": "v74/25812.807",
+      "references": {
+        "v74": "R_K"
+      },
+      "family": "Conventional electrical units",
+      "provenance": "NIST equation",
+      "note": "Uses fixed 1990 conventional Josephson and von Klitzing coefficients in SI units.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "ohm90",
+      "target_identity": "Ω_90",
+      "expression": "v74/25812.807",
+      "references": {
+        "v74": "R_K"
+      },
+      "family": "Conventional electrical units",
+      "provenance": "NIST equation",
+      "note": "Uses fixed 1990 conventional Josephson and von Klitzing coefficients in SI units.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "volt90",
+      "target_identity": "V_90",
+      "expression": "483597900000000/v285",
+      "references": {
+        "v285": "K_J"
+      },
+      "family": "Conventional electrical units",
+      "provenance": "NIST equation",
+      "note": "Uses fixed 1990 conventional Josephson and von Klitzing coefficients in SI units.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "power90",
+      "target_identity": "W_90",
+      "expression": "(483597900000000**2*25812.807)/(v285**2*v74)",
+      "references": {
+        "v285": "K_J",
+        "v74": "R_K"
+      },
+      "family": "Conventional electrical units",
+      "provenance": "NIST equation",
+      "note": "Uses fixed 1990 conventional Josephson and von Klitzing coefficients in SI units.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "n0",
+      "target_identity": "n_0",
+      "expression": "v275/v119",
+      "references": {
+        "v275": "N_A",
+        "v119": "V_m_0"
+      },
+      "family": "Thermodynamics",
+      "provenance": "Derived from NIST definition",
+      "note": "Uses the entry's 100 kPa condition. The original equation description has a conflicting pressure label.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "derived"
+    },
+    {
+      "source_id": "n0std",
+      "target_identity": "n_1",
+      "expression": "v275/v120",
+      "references": {
+        "v275": "N_A",
+        "v120": "V_m_1"
+      },
+      "family": "Thermodynamics",
+      "provenance": "NIST definition",
+      "note": null,
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "s0sr",
+      "target_identity": "ST_0",
+      "expression": "5/2+log((v152*v205/(2*pi*v13**2))**(3/2)*v205/100000)",
+      "references": {
+        "v152": "A_mass",
+        "v205": "k_B",
+        "v13": "ℏ"
+      },
+      "family": "Thermodynamics",
+      "provenance": "NIST equation",
+      "note": "Temperature is 1 K; pressure in Pa.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "s0srstd",
+      "target_identity": "ST_1",
+      "expression": "5/2+log((v152*v205/(2*pi*v13**2))**(3/2)*v205/101325)",
+      "references": {
+        "v152": "A_mass",
+        "v205": "k_B",
+        "v13": "ℏ"
+      },
+      "family": "Thermodynamics",
+      "provenance": "NIST equation",
+      "note": "Temperature is 1 K; pressure in Pa.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "bwien",
+      "target_identity": "b",
+      "expression": "v14*v145/(v205*4.965114231744276)",
+      "references": {
+        "v14": "h",
+        "v145": "c",
+        "v205": "k_B"
+      },
+      "family": "Radiation constants",
+      "provenance": "NIST equation",
+      "note": "Coefficient is the positive nonzero root of 5*(1-exp(-x))=x.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "bpwien",
+      "target_identity": "b'",
+      "expression": "2.821439372122079*v205/v14",
+      "references": {
+        "v205": "k_B",
+        "v14": "h"
+      },
+      "family": "Radiation constants",
+      "provenance": "Derived from NIST definition",
+      "note": "Coefficient is the positive nonzero root of 3*(1-exp(-x))=x.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "derived"
+    },
+    {
+      "source_id": "alph",
+      "target_identity": "R_∞",
+      "expression": "v1**4*v66/(32*pi**2*v33**2*v13**2*v14*v145)",
+      "references": {
+        "v1": "eV",
+        "v66": "m_e",
+        "v33": "ε_0",
+        "v13": "ℏ",
+        "v14": "h",
+        "v145": "c"
+      },
+      "family": "Atomic physics",
+      "provenance": "Derived from NIST equation",
+      "note": "Eliminate alpha between its electromagnetic definition and Rydberg's relation. The denominator retains one factor of c.",
+      "supporting_sources": [
+        "ryd"
+      ],
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "derived"
+    },
+    {
+      "source_id": "re",
+      "target_identity": "r_e",
+      "expression": "v1**2/(4*pi*v33*v66*v145**2)",
+      "references": {
+        "v1": "eV",
+        "v33": "ε_0",
+        "v66": "m_e",
+        "v145": "c"
+      },
+      "family": "Atomic physics",
+      "provenance": "Derived from NIST equation",
+      "note": "Fine-structure constant eliminated.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "derived"
+    },
+    {
+      "source_id": "mu0",
+      "target_identity": "μ_0",
+      "expression": "1/(v33*v145**2)",
+      "references": {
+        "v33": "ε_0",
+        "v145": "c"
+      },
+      "family": "Electromagnetism",
+      "provenance": "Derived from NIST equation",
+      "note": "Rearranged vacuum permittivity relation.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "derived"
+    },
+    {
+      "source_id": "mm12c",
+      "target_identity": "M_12_C",
+      "expression": "12*v275*v152",
+      "references": {
+        "v275": "N_A",
+        "v152": "A_mass"
+      },
+      "family": "Molar masses",
+      "provenance": "Derived from NIST equation",
+      "supporting_sources": [
+        "u",
+        "mu"
+      ],
+      "note": "Eliminate the individual carbon-12 atomic mass using m(12C)=12*m_u. No supplementary node introduced.",
+      "geometric_references": {},
+      "boundary_references": {},
+      "relation_role": "derived"
+    },
+    {
+      "source_id": "ryd",
+      "target_identity": "R_∞",
+      "expression": "alpha**2*v66*v145/(2*v14)",
+      "references": {
+        "v66": "m_e",
+        "v145": "c",
+        "v14": "h"
+      },
+      "geometric_references": {
+        "alpha": "alpha"
+      },
+      "boundary_references": {},
+      "family": "Atomic physics",
+      "provenance": "NIST equation",
+      "relation_role": "direct",
+      "note": "Preserve the fine-structure constant as a geometric factor. Model interpretation: alpha = zhe_1^2."
+    },
+    {
+      "source_id": "hr",
+      "target_identity": "E_h",
+      "expression": "alpha**2*v66*v145**2",
+      "references": {
+        "v66": "m_e",
+        "v145": "c"
+      },
+      "geometric_references": {
+        "alpha": "alpha"
+      },
+      "boundary_references": {},
+      "family": "Atomic physics",
+      "provenance": "NIST equation",
+      "relation_role": "direct",
+      "note": "Preserve the fine-structure constant as a geometric factor. Model interpretation: alpha = zhe_1^2."
+    },
+    {
+      "source_id": "Abohrrada0",
+      "target_identity": "a_0",
+      "expression": "v13/(alpha*v66*v145)",
+      "references": {
+        "v13": "ℏ",
+        "v66": "m_e",
+        "v145": "c"
+      },
+      "geometric_references": {
+        "alpha": "alpha"
+      },
+      "boundary_references": {},
+      "family": "Atomic physics",
+      "provenance": "NIST equation",
+      "relation_role": "direct",
+      "note": "Preserve the fine-structure constant as a geometric factor. Model interpretation: alpha = zhe_1^2."
+    },
+    {
+      "source_id": "re",
+      "target_identity": "r_e",
+      "expression": "alpha**2*v148",
+      "references": {
+        "v148": "a_0"
+      },
+      "geometric_references": {
+        "alpha": "alpha"
+      },
+      "boundary_references": {},
+      "family": "Atomic physics",
+      "provenance": "NIST equation",
+      "relation_role": "direct",
+      "note": "Preserve the fine-structure constant as a geometric factor. Model interpretation: alpha = zhe_1^2."
+    },
+    {
+      "source_id": "re",
+      "target_identity": "r_e",
+      "expression": "alpha*v248",
+      "references": {
+        "v248": "λ_-"
+      },
+      "geometric_references": {
+        "alpha": "alpha"
+      },
+      "boundary_references": {},
+      "family": "Atomic physics",
+      "provenance": "NIST equation",
+      "relation_role": "direct",
+      "note": "Preserve the fine-structure constant as a geometric factor. Model interpretation: alpha = zhe_1^2."
+    },
+    {
+      "source_id": "ecomwlbar",
+      "target_identity": "λ_-",
+      "expression": "alpha*v148",
+      "references": {
+        "v148": "a_0"
+      },
+      "geometric_references": {
+        "alpha": "alpha"
+      },
+      "boundary_references": {},
+      "family": "Compton wavelengths",
+      "provenance": "NIST equation",
+      "relation_role": "direct",
+      "note": "Preserve the fine-structure constant as a geometric factor. Model interpretation: alpha = zhe_1^2."
+    },
+    {
+      "source_id": "auvel",
+      "target_identity": "A_vel",
+      "expression": "alpha*v145",
+      "references": {
+        "v145": "c"
+      },
+      "geometric_references": {
+        "alpha": "alpha"
+      },
+      "boundary_references": {},
+      "family": "Atomic physics",
+      "provenance": "NIST equation",
+      "relation_role": "direct",
+      "note": "Preserve the fine-structure constant as a geometric factor. Model interpretation: alpha = zhe_1^2."
+    },
+    {
+      "source_id": "sigmae",
+      "target_identity": "σ_e",
+      "expression": "(8*pi/3)*alpha**4*v148**2",
+      "references": {
+        "v148": "a_0"
+      },
+      "geometric_references": {
+        "alpha": "alpha"
+      },
+      "boundary_references": {},
+      "family": "Atomic physics",
+      "provenance": "NIST equation",
+      "relation_role": "direct",
+      "note": "Preserve the fine-structure constant as a geometric factor. Model interpretation: alpha = zhe_1^2."
+    },
+    {
+      "source_id": "mu0",
+      "target_identity": "μ_0",
+      "expression": "4*pi*alpha*v13/(v1**2*v145)",
+      "references": {
+        "v13": "ℏ",
+        "v1": "eV",
+        "v145": "c"
+      },
+      "geometric_references": {
+        "alpha": "alpha"
+      },
+      "boundary_references": {},
+      "family": "Electromagnetism",
+      "provenance": "NIST equation",
+      "relation_role": "direct",
+      "note": "Preserve the fine-structure constant as a geometric factor. Model interpretation: alpha = zhe_1^2."
+    },
+    {
+      "source_id": "rk",
+      "target_identity": "R_K",
+      "expression": "v36*v145/(2*alpha)",
+      "references": {
+        "v36": "μ_0",
+        "v145": "c"
+      },
+      "geometric_references": {
+        "alpha": "alpha"
+      },
+      "boundary_references": {},
+      "family": "Electromagnetism",
+      "provenance": "NIST equation",
+      "relation_role": "direct",
+      "note": "Preserve the fine-structure constant as a geometric factor. Model interpretation: alpha = zhe_1^2."
+    },
+    {
+      "source_id": "rydchz",
+      "target_identity": "R_∞_c ̇",
+      "expression": "alpha**2*v66*v145**2/(2*v14)",
+      "references": {
+        "v66": "m_e",
+        "v145": "c",
+        "v14": "h"
+      },
+      "geometric_references": {
+        "alpha": "alpha"
+      },
+      "boundary_references": {},
+      "family": "Atomic physics",
+      "provenance": "NIST equation",
+      "relation_role": "direct",
+      "note": "Preserve the fine-structure constant as a geometric factor. Model interpretation: alpha = zhe_1^2."
+    },
+    {
+      "source_id": "rydhcj",
+      "target_identity": "R_∞hc ̈",
+      "expression": "alpha**2*v66*v145**2/2",
+      "references": {
+        "v66": "m_e",
+        "v145": "c"
+      },
+      "geometric_references": {
+        "alpha": "alpha"
+      },
+      "boundary_references": {},
+      "family": "Atomic physics",
+      "provenance": "NIST equation",
+      "relation_role": "direct",
+      "note": "Preserve the fine-structure constant as a geometric factor. Model interpretation: alpha = zhe_1^2."
+    },
+    {
+      "source_id": "rydhcev",
+      "target_identity": "R_∞hc ̇",
+      "expression": "alpha**2*v66*v145**2/(2*v1)",
+      "references": {
+        "v66": "m_e",
+        "v145": "c",
+        "v1": "eV"
+      },
+      "geometric_references": {
+        "alpha": "alpha"
+      },
+      "boundary_references": {},
+      "family": "Atomic physics",
+      "provenance": "NIST equation",
+      "relation_role": "direct",
+      "note": "Preserve the fine-structure constant as a geometric factor. Model interpretation: alpha = zhe_1^2."
+    },
+    {
+      "source_id": "hrev",
+      "target_identity": "E_h⋮eV",
+      "expression": "alpha**2*v66*v145**2/v1",
+      "references": {
+        "v66": "m_e",
+        "v145": "c",
+        "v1": "eV"
+      },
+      "geometric_references": {
+        "alpha": "alpha"
+      },
+      "boundary_references": {},
+      "family": "Energy conversions",
+      "provenance": "NIST equation",
+      "relation_role": "direct",
+      "note": "Preserve the fine-structure constant as a geometric factor. Model interpretation: alpha = zhe_1^2."
+    }
+  ],
+  "source_dispositions": {
+    "asil": {
+      "status": "equivalent-source",
+      "related_source": "d220sil",
+      "reason": "Inverse silicon lattice-spacing rule."
+    },
+    "Ahr": {
+      "status": "equivalent-source",
+      "related_source": "hr",
+      "reason": "Atomic unit of energy is Hartree energy."
+    },
+    "bohrrada0": {
+      "status": "equivalent-source",
+      "related_source": "Abohrrada0",
+      "reason": "Bohr radius is the atomic unit of length."
+    },
+    "Necomwlbar": {
+      "status": "equivalent-source",
+      "related_source": "ecomwlbar",
+      "reason": "Natural unit of length."
+    },
+    "hrev": {
+      "status": "equivalent-source",
+      "related_source": "Rhrev",
+      "reason": "Hartree energy expressed in eV."
+    },
+    "alphinv": {
+      "status": "geometric-definition",
+      "related_source": "alph",
+      "reason": "Inverse of the preserved geometric fine-structure constraint."
+    },
+    "evj": {
+      "status": "boundary-definition",
+      "reason": "Defines the numerical charge/eV conversion already represented by eV."
+    },
+    "Revj": {
+      "status": "equivalent-source",
+      "related_source": "evj",
+      "reason": "Electron-volt to joule conversion."
+    },
+    "Rukg": {
+      "status": "boundary-definition",
+      "related_source": "u",
+      "reason": "Atomic mass unit definition. Original NIST equation description contains inconsistent terminal units. Preserved without adding a new node."
+    },
+    "u": {
+      "status": "outside-node-set",
+      "reason": "Individual carbon-12 atomic mass is not a canonical node."
+    },
+    "ukg": {
+      "status": "equivalent-source",
+      "related_source": "u",
+      "reason": "Unified atomic mass unit definition."
+    },
+    "sin2th": {
+      "status": "outside-node-set",
+      "reason": "Weak mixing angle and W/Z masses are not canonical nodes."
+    },
+    "plkl": {
+      "status": "boundary-definition",
+      "reason": "Planck boundary quantity, not an additional canonical constant node."
+    },
+    "plkm": {
+      "status": "boundary-definition",
+      "reason": "Planck boundary quantity, not an additional canonical constant node."
+    },
+    "plkt": {
+      "status": "boundary-definition",
+      "reason": "Planck boundary quantity, not an additional canonical constant node."
+    },
+    "plktmp": {
+      "status": "boundary-definition",
+      "reason": "Planck boundary quantity, not an additional canonical constant node."
+    },
+    "mec2mev": {
+      "status": "equivalent-source",
+      "related_source": "Nmec2mev",
+      "reason": "Same electron rest-energy conversion already represented in the registry."
+    },
+    "hrj": {
+      "status": "equivalent-source",
+      "related_source": "hr",
+      "reason": "Hartree energy in joules is already represented by the canonical E_h node."
+    },
+    "ryd": {
+      "status": "direct-geometric-relation",
+      "reason": "Original alpha-dependent Rydberg relationship restored."
+    }
+  },
+  "geometric_factors": {
+    "alpha": {
+      "symbol": "α",
+      "classification": "geometric",
+      "model_expression": "zhe_1**2",
+      "reference_value": "0.0072973525643",
+      "reference_uncertainty": "0.0000000000011",
+      "reference_source": "CODATA 2022 fine-structure constant",
+      "canonical_node": false
+    },
+    "zhe_1": {
+      "symbol": "ж_1",
+      "classification": "geometric",
+      "model_symbol": "zhe_1",
+      "canonical_node": false
+    },
+    "pi": {
+      "symbol": "π",
+      "classification": "mathematical",
+      "model_expression": "pi",
+      "canonical_node": false
+    }
+  },
+  "boundary_factors": {
+    "l_p": {
+      "symbol": "l_p",
+      "classification": "boundary",
+      "name": "Planck length",
+      "canonical_node": false
+    },
+    "t_p": {
+      "symbol": "t_p",
+      "classification": "boundary",
+      "name": "Planck time",
+      "canonical_node": false
+    },
+    "q_p": {
+      "symbol": "q_p",
+      "classification": "boundary",
+      "name": "Planck charge",
+      "canonical_node": false
+    },
+    "T_p": {
+      "symbol": "T_p",
+      "classification": "boundary",
+      "name": "Planck temperature",
+      "canonical_node": false
+    },
+    "m_p": {
+      "symbol": "m_p",
+      "classification": "boundary",
+      "name": "Planck mass",
+      "canonical_node": false
+    },
+    "kilogram": {
+      "symbol": "kilogram",
+      "classification": "boundary",
+      "name": "Kilogram",
+      "canonical_node": false
+    },
+    "second": {
+      "symbol": "second",
+      "classification": "boundary",
+      "name": "Second",
+      "canonical_node": false
+    },
+    "meter": {
+      "symbol": "meter",
+      "classification": "boundary",
+      "name": "Meter",
+      "canonical_node": false
+    },
+    "coulomb": {
+      "symbol": "coulomb",
+      "classification": "boundary",
+      "name": "Coulomb",
+      "canonical_node": false
+    },
+    "kelvin": {
+      "symbol": "kelvin",
+      "classification": "boundary",
+      "name": "Kelvin",
+      "canonical_node": false
+    },
+    "mol": {
+      "symbol": "mol",
+      "classification": "boundary",
+      "name": "Mole",
+      "canonical_node": false
+    },
+    "steradian": {
+      "symbol": "steradian",
+      "classification": "boundary",
+      "name": "Steradian",
+      "canonical_node": false
+    }
+  },
+  "geometric_constraints": [
+    {
+      "id": "alpha-electromagnetic-definition",
+      "source_id": "alph",
+      "geometric_target": "alpha",
+      "expression": "v1**2/(4*pi*v33*v13*v145)",
+      "references": {
+        "v1": "eV",
+        "v33": "ε_0",
+        "v13": "ℏ",
+        "v145": "c"
+      },
+      "model_target": "zhe_1**2",
+      "layer": "external-only",
+      "target_digits": 7,
+      "canonical_node": false,
+      "relation_role": "direct"
+    }
+  ],
+  "boundary_constraints": [
+    {
+      "source_id": "plkl",
+      "boundary_target": "l_p",
+      "expression": "sqrt(v13*v50/v145**3)",
+      "references": {
+        "v13": "ℏ",
+        "v50": "G",
+        "v145": "c"
+      },
+      "layer": "external-only",
+      "target_digits": 7,
+      "canonical_node": false,
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "plkm",
+      "boundary_target": "m_p",
+      "expression": "sqrt(v13*v145/v50)",
+      "references": {
+        "v13": "ℏ",
+        "v50": "G",
+        "v145": "c"
+      },
+      "layer": "external-only",
+      "target_digits": 7,
+      "canonical_node": false,
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "plkt",
+      "boundary_target": "t_p",
+      "expression": "sqrt(v13*v50/v145**5)",
+      "references": {
+        "v13": "ℏ",
+        "v50": "G",
+        "v145": "c"
+      },
+      "layer": "external-only",
+      "target_digits": 7,
+      "canonical_node": false,
+      "relation_role": "direct"
+    },
+    {
+      "source_id": "plktmp",
+      "boundary_target": "T_p",
+      "expression": "sqrt(v13*v145**5/v50)/v205",
+      "references": {
+        "v13": "ℏ",
+        "v50": "G",
+        "v145": "c",
+        "v205": "k_B"
+      },
+      "layer": "external-only",
+      "target_digits": 7,
+      "canonical_node": false,
+      "relation_role": "direct"
+    }
+  ],
+  "supplementary_definitions": {
+    "carbon12_atomic_mass": {
+      "original_symbol": "m(12C)",
+      "expression": "12*v152",
+      "references": {
+        "v152": "A_mass"
+      },
+      "source_id": "u",
+      "canonical_node": false,
+      "note": "The canonical atomic mass constant A_mass is retained."
+    }
+  }
+}

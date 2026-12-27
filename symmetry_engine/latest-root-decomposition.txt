@@ -1,0 +1,91 @@
+
+=== PLANCK POPULATION: COMBINED ===
+Divisors: [44, 35, 18, 32, 8]
+Column 1: [1, 6, 6, 2, 1] | complete | missing: []
+Column 2: [5, 14, 15, 6, 9] | complete | missing: []
+Column 3: [0, 0, 0, 0, 0] | none | missing: []
+Column 4: [3, 13, 4, 3, 12] | complete | missing: []
+Column 5: [1, 4, 32, 32, 4] | complete | missing: []
+Column 6: [2, 9, 4, 5, 9] | complete | missing: []
+Column 7: [1, 1, 1, 7, 14] | complete | missing: []
+Column 8: [6, 5, 17, 6, 1] | complete | missing: []
+Support rank: 1
+Completeness deficit: 0
+
+=== PLANCK POPULATION: EXTERNAL ===
+Divisors: [44, 35, 18, 32, 8]
+Column 1: [0, 0, 0, 0, 0] | none | missing: []
+Column 2: [0, 0, 1, 0, 0] | incomplete | missing: [44, 35, 32, 8]
+Column 3: [0, 0, 0, 0, 0] | none | missing: []
+Column 4: [0, 0, 0, 0, 4] | incomplete | missing: [44, 35, 18, 32]
+Column 5: [0, 0, 32, 32, 0] | incomplete | missing: [44, 35, 8]
+Column 6: [0, 0, 0, 0, 0] | none | missing: []
+Column 7: [0, 0, 0, 0, 0] | none | missing: []
+Column 8: [0, 0, 0, 0, 1] | incomplete | missing: [44, 35, 18, 32]
+Support rank: 3
+Completeness deficit: 15
+
+=== PLANCK POPULATION: INTERNAL ===
+Divisors: [44, 35, 18, 32, 8]
+Column 1: [1, 6, 6, 2, 1] | complete | missing: []
+Column 2: [5, 14, 15, 6, 9] | complete | missing: []
+Column 3: [0, 0, 0, 0, 0] | none | missing: []
+Column 4: [3, 13, 4, 3, 11] | complete | missing: []
+Column 5: [1, 4, 4, 1, 4] | complete | missing: []
+Column 6: [2, 9, 4, 5, 9] | complete | missing: []
+Column 7: [1, 1, 1, 7, 14] | complete | missing: []
+Column 8: [6, 5, 17, 6, 0] | incomplete | missing: [8]
+Support rank: 2
+Completeness deficit: 1
+
+PASS: Joint divisor marginals verified.
+PASS: Distinct equation incidences counted.
+PASS: Factor positions preserved.
+
+=== ROOT DECOMPOSITION ===
+
+N_1 | Angular powers
+[6, 16, 8, 6, 0, 0, 0, 0]
+Total: 36
+
+N_2 | Radial powers
+[0, 12, 12, 12, 0, 0, 0, 0]
+Total: 36
+
+N_3 | Pair products
+[0, 36]
+Total: 36
+
+N_4 | Triple products
+[3, 3, 3, 3, 0, 3, 0, 3]
+[8, 10, None, None, None, None, None, None]
+Total: 36
+
+N_5 | Pair traces
+[4, 27]
+[4, 1]
+Total: 36
+
+N_6 | Triple traces
+[12, None, None, 6]
+[6, None, None, 12]
+Total: 36
+
+N_7 | Pair quadrances
+[7, 11]
+[4, 14]
+Total: 36
+
+N_8 | Triple quadrances
+[19, None, None, 4]
+[6, None, None, 7]
+Total: 36
+
+PASS: All 44 admissible roots represented.
+PASS: All 288 equation memberships verified.
+PASS: Eight population matrices.
+PASS: Each column contains 36 equations.
+PASS: Existing Walsh matrices matched.
+PASS: Canonical recipes unchanged.
+PASS: Numerical snapshot unchanged.
+SAVED: /Users/thadroberts/physics-monastery-site/symmetry_engine/latest-root-decomposition.json

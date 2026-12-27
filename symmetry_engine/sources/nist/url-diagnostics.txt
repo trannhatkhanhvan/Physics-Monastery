@@ -1,0 +1,207 @@
+
+======================================================================
+CONSTANT: mal alpha particle mass
+======================================================================
+
+METHOD: index-original
+REQUEST: https://physics.nist.gov/cgi-bin/cuu/Value?mal|search_for=all!
+FINAL URL: https://physics.nist.gov/cgi-bin/cuu/Value?mal|search_for=all!
+TITLE: Search Results
+BYTES: 443
+PAGE TEXT: ['Search Results', 'Your browser does not support frames, therefore you must', 'click here', '.']
+VALID VALUE PAGE: False
+
+METHOD: direct
+REQUEST: https://physics.nist.gov/cgi-bin/cuu/Value?mal
+FINAL URL: https://physics.nist.gov/cgi-bin/cuu/Value?mal
+TITLE: CODATA Value: alpha particle mass
+BYTES: 8395
+SYMBOL: {'url': 'https://physics.nist.gov/cuu/Constants/Value/gif/mal.gif', 'alt': ' $m_{\\rm \\alpha}$ '}
+PAGE TEXT: ['CODATA Value: alpha particle mass', 'Constants', 'Topics:', 'Values', 'Energy', 'Equivalents', 'Searchable', 'Bibliography', 'Background', 'Constants', 'Bibliography', 'Constants,', 'Units &', 'Uncertainty', 'home page', 'alpha particle mass', 'Numerical value', '6.644 657 3450 x 10', '-27', 'kg', 'Standard uncertainty', '0.000 000 0021 x 10', '-27', 'kg', 'Relative standard uncertainty', '3.1 x 10', '-10', 'Concise form', '6.644 657 3450(21) x 10', '-27', 'kg', 'Click', 'here', 'for', 'correlation coefficient']
+VALID VALUE PAGE: True
+
+METHOD: search-context
+REQUEST: https://physics.nist.gov/cgi-bin/cuu/Value?mal|search_for=alpha%20particle%20mass
+FINAL URL: https://physics.nist.gov/cgi-bin/cuu/Value?mal|search_for=alpha%20particle%20mass
+TITLE: 
+BYTES: 25
+PAGE TEXT: ['Invalid input characters']
+VALID VALUE PAGE: False
+
+METHOD: encoded-separator
+REQUEST: https://physics.nist.gov/cgi-bin/cuu/Value?mal%7Csearch_for=alpha%20particle%20mass
+FINAL URL: https://physics.nist.gov/cgi-bin/cuu/Value?mal%7Csearch_for=alpha%20particle%20mass
+TITLE: 
+BYTES: 25
+PAGE TEXT: ['Invalid input characters']
+VALID VALUE PAGE: False
+
+======================================================================
+CONSTANT: me electron mass
+======================================================================
+
+METHOD: index-original
+REQUEST: https://physics.nist.gov/cgi-bin/cuu/Value?me|search_for=all!
+FINAL URL: https://physics.nist.gov/cgi-bin/cuu/Value?me|search_for=all!
+TITLE: Search Results
+BYTES: 440
+PAGE TEXT: ['Search Results', 'Your browser does not support frames, therefore you must', 'click here', '.']
+VALID VALUE PAGE: False
+
+METHOD: direct
+REQUEST: https://physics.nist.gov/cgi-bin/cuu/Value?me
+FINAL URL: https://physics.nist.gov/cgi-bin/cuu/Value?me
+TITLE: CODATA Value: electron mass
+BYTES: 8375
+SYMBOL: {'url': 'https://physics.nist.gov/cuu/Constants/Value/gif/me.gif', 'alt': ' $m_{\\rm e}$ '}
+PAGE TEXT: ['CODATA Value: electron mass', 'Constants', 'Topics:', 'Values', 'Energy', 'Equivalents', 'Searchable', 'Bibliography', 'Background', 'Constants', 'Bibliography', 'Constants,', 'Units &', 'Uncertainty', 'home page', 'electron mass', 'Numerical value', '9.109 383 7139 x 10', '-31', 'kg', 'Standard uncertainty', '0.000 000 0028 x 10', '-31', 'kg', 'Relative standard uncertainty', '3.1 x 10', '-10', 'Concise form', '9.109 383 7139(28) x 10', '-31', 'kg', 'Click', 'here', 'for', 'correlation coefficient']
+VALID VALUE PAGE: True
+
+METHOD: search-context
+REQUEST: https://physics.nist.gov/cgi-bin/cuu/Value?me|search_for=electron%20mass
+FINAL URL: https://physics.nist.gov/cgi-bin/cuu/Value?me|search_for=electron%20mass
+TITLE: 
+BYTES: 25
+PAGE TEXT: ['Invalid input characters']
+VALID VALUE PAGE: False
+
+METHOD: encoded-separator
+REQUEST: https://physics.nist.gov/cgi-bin/cuu/Value?me%7Csearch_for=electron%20mass
+FINAL URL: https://physics.nist.gov/cgi-bin/cuu/Value?me%7Csearch_for=electron%20mass
+TITLE: 
+BYTES: 25
+PAGE TEXT: ['Invalid input characters']
+VALID VALUE PAGE: False
+
+======================================================================
+CONSTANT: na Avogadro constant
+======================================================================
+
+METHOD: index-original
+REQUEST: https://physics.nist.gov/cgi-bin/cuu/Value?na|search_for=all!
+FINAL URL: https://physics.nist.gov/cgi-bin/cuu/Value?na|search_for=all!
+TITLE: Search Results
+BYTES: 440
+PAGE TEXT: ['Search Results', 'Your browser does not support frames, therefore you must', 'click here', '.']
+VALID VALUE PAGE: False
+
+METHOD: direct
+REQUEST: https://physics.nist.gov/cgi-bin/cuu/Value?na
+FINAL URL: https://physics.nist.gov/cgi-bin/cuu/Value?na
+TITLE: CODATA Value: Avogadro constant
+BYTES: 8324
+SYMBOL: {'url': 'https://physics.nist.gov/cuu/Constants/Value/gif/na.gif', 'alt': ' $N_{\\rm A}$ '}
+PAGE TEXT: ['CODATA Value: Avogadro constant', 'Constants', 'Topics:', 'Values', 'Energy', 'Equivalents', 'Searchable', 'Bibliography', 'Background', 'Constants', 'Bibliography', 'Constants,', 'Units &', 'Uncertainty', 'home page', 'Avogadro constant', 'Numerical value', '6.022 140 76 x 10', '23', 'mol', '-1', 'Standard uncertainty', '(exact)', 'Relative standard uncertainty', '(exact)', 'Concise form', '6.022 140 76 x 10', '23', 'mol', '-1', 'Click', 'here', 'for', 'correlation coefficient', 'of this constant with other constants']
+VALID VALUE PAGE: True
+
+METHOD: search-context
+REQUEST: https://physics.nist.gov/cgi-bin/cuu/Value?na|search_for=Avogadro
+FINAL URL: https://physics.nist.gov/cgi-bin/cuu/Value?na|search_for=Avogadro
+TITLE: CODATA Value: Avogadro constant
+BYTES: 8475
+SYMBOL: {'url': 'https://physics.nist.gov/cuu/Constants/Value/gif/na.gif', 'alt': ' $N_{\\rm A}$ '}
+PAGE TEXT: ['CODATA Value: Avogadro constant', 'Constants', 'Topics:', 'Values', 'Energy', 'Equivalents', 'Searchable', 'Bibliography', 'Background', 'Constants', 'Bibliography', 'Constants,', 'Units &', 'Uncertainty', 'home page', 'Avogadro constant', 'Numerical value', '6.022 140 76 x 10', '23', 'mol', '-1', 'Standard uncertainty', '(exact)', 'Relative standard uncertainty', '(exact)', 'Concise form', '6.022 140 76 x 10', '23', 'mol', '-1', 'Click', 'here', 'for', 'correlation coefficient', 'of this constant with other constants']
+VALID VALUE PAGE: True
+
+METHOD: encoded-separator
+REQUEST: https://physics.nist.gov/cgi-bin/cuu/Value?na%7Csearch_for=Avogadro
+FINAL URL: https://physics.nist.gov/cgi-bin/cuu/Value?na%7Csearch_for=Avogadro
+TITLE: 
+BYTES: 25
+PAGE TEXT: ['Invalid input characters']
+VALID VALUE PAGE: False
+
+======================================================================
+CONSTANT: mvolsil molar volume of silicon
+======================================================================
+
+METHOD: index-original
+REQUEST: https://physics.nist.gov/cgi-bin/cuu/Value?mvolsil|search_for=all!
+FINAL URL: https://physics.nist.gov/cgi-bin/cuu/Value?mvolsil|search_for=all!
+TITLE: Search Results
+BYTES: 455
+PAGE TEXT: ['Search Results', 'Your browser does not support frames, therefore you must', 'click here', '.']
+VALID VALUE PAGE: False
+
+METHOD: direct
+REQUEST: https://physics.nist.gov/cgi-bin/cuu/Value?mvolsil
+FINAL URL: https://physics.nist.gov/cgi-bin/cuu/Value?mvolsil
+TITLE: CODATA Value: molar volume of silicon
+BYTES: 8587
+SYMBOL: {'url': 'https://physics.nist.gov/cuu/Constants/Value/gif/mvolsil.gif', 'alt': ' $V_{\\rm m}$(Si) '}
+PAGE TEXT: ['CODATA Value: molar volume of silicon', 'Constants', 'Topics:', 'Values', 'Energy', 'Equivalents', 'Searchable', 'Bibliography', 'Background', 'Constants', 'Bibliography', 'Constants,', 'Units &', 'Uncertainty', 'home page', 'Click symbol for equation', 'molar volume of silicon', 'Numerical value', '1.205 883 199 x 10', '-5', 'm', '3', 'mol', '-1', 'Standard uncertainty', '0.000 000 060 x 10', '-5', 'm', '3', 'mol', '-1', 'Relative standard uncertainty', '4.9 x 10', '-8', 'Concise form']
+VALID VALUE PAGE: True
+
+METHOD: search-context
+REQUEST: https://physics.nist.gov/cgi-bin/cuu/Value?mvolsil|search_for=molar
+FINAL URL: https://physics.nist.gov/cgi-bin/cuu/Value?mvolsil|search_for=molar
+TITLE: CODATA Value: molar volume of silicon
+BYTES: 8737
+SYMBOL: {'url': 'https://physics.nist.gov/cuu/Constants/Value/gif/mvolsil.gif', 'alt': ' $V_{\\rm m}$(Si) '}
+PAGE TEXT: ['CODATA Value: molar volume of silicon', 'Constants', 'Topics:', 'Values', 'Energy', 'Equivalents', 'Searchable', 'Bibliography', 'Background', 'Constants', 'Bibliography', 'Constants,', 'Units &', 'Uncertainty', 'home page', 'Click symbol for equation', 'molar volume of silicon', 'Numerical value', '1.205 883 199 x 10', '-5', 'm', '3', 'mol', '-1', 'Standard uncertainty', '0.000 000 060 x 10', '-5', 'm', '3', 'mol', '-1', 'Relative standard uncertainty', '4.9 x 10', '-8', 'Concise form']
+VALID VALUE PAGE: True
+
+METHOD: encoded-separator
+REQUEST: https://physics.nist.gov/cgi-bin/cuu/Value?mvolsil%7Csearch_for=molar
+FINAL URL: https://physics.nist.gov/cgi-bin/cuu/Value?mvolsil%7Csearch_for=molar
+TITLE: 
+BYTES: 25
+PAGE TEXT: ['Invalid input characters']
+VALID VALUE PAGE: False
+
+======================================================================
+CONSTANT: r molar gas constant
+======================================================================
+
+METHOD: index-original
+REQUEST: https://physics.nist.gov/cgi-bin/cuu/Value?r|search_for=all!
+FINAL URL: https://physics.nist.gov/cgi-bin/cuu/Value?r|search_for=all!
+TITLE: Search Results
+BYTES: 437
+PAGE TEXT: ['Search Results', 'Your browser does not support frames, therefore you must', 'click here', '.']
+VALID VALUE PAGE: False
+
+METHOD: direct
+REQUEST: https://physics.nist.gov/cgi-bin/cuu/Value?r
+FINAL URL: https://physics.nist.gov/cgi-bin/cuu/Value?r
+TITLE: CODATA Value: molar gas constant
+BYTES: 8395
+SYMBOL: {'url': 'https://physics.nist.gov/cuu/Constants/Value/gif/r.gif', 'alt': ' $R$ '}
+PAGE TEXT: ['CODATA Value: molar gas constant', 'Constants', 'Topics:', 'Values', 'Energy', 'Equivalents', 'Searchable', 'Bibliography', 'Background', 'Constants', 'Bibliography', 'Constants,', 'Units &', 'Uncertainty', 'home page', 'Click symbol for equation', 'molar gas constant', 'Numerical value', '8.314 462 618... J mol', '-1', 'K', '-1', 'Standard uncertainty', '(exact)', 'Relative standard uncertainty', '(exact)', 'Concise form', '8.314 462 618... J mol', '-1', 'K', '-1', 'Click', 'here', 'for', 'correlation coefficient']
+VALID VALUE PAGE: True
+
+METHOD: search-context
+REQUEST: https://physics.nist.gov/cgi-bin/cuu/Value?r|search_for=molar
+FINAL URL: https://physics.nist.gov/cgi-bin/cuu/Value?r|search_for=molar
+TITLE: CODATA Value: molar gas constant
+BYTES: 8545
+SYMBOL: {'url': 'https://physics.nist.gov/cuu/Constants/Value/gif/r.gif', 'alt': ' $R$ '}
+PAGE TEXT: ['CODATA Value: molar gas constant', 'Constants', 'Topics:', 'Values', 'Energy', 'Equivalents', 'Searchable', 'Bibliography', 'Background', 'Constants', 'Bibliography', 'Constants,', 'Units &', 'Uncertainty', 'home page', 'Click symbol for equation', 'molar gas constant', 'Numerical value', '8.314 462 618... J mol', '-1', 'K', '-1', 'Standard uncertainty', '(exact)', 'Relative standard uncertainty', '(exact)', 'Concise form', '8.314 462 618... J mol', '-1', 'K', '-1', 'Click', 'here', 'for', 'correlation coefficient']
+VALID VALUE PAGE: True
+
+METHOD: encoded-separator
+REQUEST: https://physics.nist.gov/cgi-bin/cuu/Value?r%7Csearch_for=molar
+FINAL URL: https://physics.nist.gov/cgi-bin/cuu/Value?r%7Csearch_for=molar
+TITLE: 
+BYTES: 25
+PAGE TEXT: ['Invalid input characters']
+VALID VALUE PAGE: False
+
+=== SUCCESSFUL URL FORMATS ===
+mal | direct | https://physics.nist.gov/cgi-bin/cuu/Value?mal
+me | direct | https://physics.nist.gov/cgi-bin/cuu/Value?me
+na | direct | https://physics.nist.gov/cgi-bin/cuu/Value?na
+na | search-context | https://physics.nist.gov/cgi-bin/cuu/Value?na|search_for=Avogadro
+mvolsil | direct | https://physics.nist.gov/cgi-bin/cuu/Value?mvolsil
+mvolsil | search-context | https://physics.nist.gov/cgi-bin/cuu/Value?mvolsil|search_for=molar
+r | direct | https://physics.nist.gov/cgi-bin/cuu/Value?r
+r | search-context | https://physics.nist.gov/cgi-bin/cuu/Value?r|search_for=molar
+
+=== METHOD SUCCESS COUNTS ===
+index-original : 0 / 5
+direct : 5 / 5
+search-context : 3 / 5
+encoded-separator : 0 / 5
+
+PASS: Existing catalogue preserved.
+PASS: Canonical recipes unchanged.

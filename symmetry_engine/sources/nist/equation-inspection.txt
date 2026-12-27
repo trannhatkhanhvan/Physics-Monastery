@@ -1,0 +1,316 @@
+
+======================================================================
+SOURCE: silicon-equation
+URL: https://physics.nist.gov/cgi-bin/cuu/Value?eqmvolsil|search_for=molar
+======================================================================
+SAVED: symmetry_engine/sources/nist/silicon-equation.html
+BYTES: 8893
+TEXT: CODATA Value: molar volume of silicon
+LINK: https://physics.nist.gov/cuu/index.html
+IMAGE: {'src': '/cuu/Images/HEAD-OvalTitle.gif', 'align': 'top', 'border': '0', 'width': '388', 'height': '83', 'naturalsizeflag': '3', 'alt': 'The NIST Reference on Constants, Units and Uncertainty', 'hspace': '15'}
+LINK: https://physics.nist.gov/cuu/Constants/index.html
+IMAGE: {'src': '/cuu/Images/HEAD-FundCon2.gif', 'width': '550', 'height': '30', 'naturalsizeflag': '3', 'alt': 'Fundamental Physical Constants', 'border': '0', 'hspace': '15', 'vspace': '3'}
+TEXT: Constants
+TEXT: Topics:
+LINK: https://physics.nist.gov/cuu/Constants/index.html
+TEXT: Values
+LINK: https://physics.nist.gov/cuu/Constants/energy.html
+TEXT: Energy
+TEXT: Equivalents
+LINK: https://physics.nist.gov/cuu/Constants/Citations/Search.html
+TEXT: Searchable
+TEXT: Bibliography
+LINK: https://physics.nist.gov/cuu/Constants/background.html
+TEXT: Background
+LINK: https://physics.nist.gov/cuu/Constants/bibliography.html
+TEXT: Constants
+TEXT: Bibliography
+LINK: https://physics.nist.gov/cuu/index.html
+TEXT: Constants,
+TEXT: Units &
+TEXT: Uncertainty
+TEXT: home page
+IMAGE: {'src': '/cuu/Images/space.gif', 'alt': '[skip navigation]', 'width': '141', 'height': '1'}
+TEXT: Click equation to show only symbol
+TEXT: molar volume of silicon
+LINK: https://physics.nist.gov/cgi-bin/cuu/Value?mvolsil|search_for=molar
+IMAGE: {'src': '/cuu/Constants/Value/gif/eqmvolsil.gif', 'alt': ' $  V_{\\rm m}({\\rm Si}) = N_{\\rm A} a^3/8 $', 'border': '0', 'vspace': '4'}
+IMAGE: {'src': '/cuu/Images/space126.gif', 'alt': '', 'width': '20', 'height': '1'}
+TEXT: Numerical value
+TEXT: 1.205 883 199 x 10
+TEXT: -5
+TEXT: m
+TEXT: 3
+TEXT: mol
+TEXT: -1
+IMAGE: {'src': '/cuu/Images/space126.gif', 'alt': '', 'width': '20', 'height': '1'}
+TEXT: Standard uncertainty
+TEXT: 0.000 000 060 x 10
+TEXT: -5
+TEXT: m
+TEXT: 3
+TEXT: mol
+TEXT: -1
+IMAGE: {'src': '/cuu/Images/space126.gif', 'alt': '', 'width': '20', 'height': '1'}
+TEXT: Relative standard uncertainty
+TEXT: 4.9 x 10
+TEXT: -8
+IMAGE: {'src': '/cuu/Images/space126.gif', 'alt': '', 'width': '20', 'height': '3'}
+TEXT: Concise form
+TEXT: 1.205 883 199(60) x 10
+TEXT: -5
+TEXT: m
+TEXT: 3
+TEXT: mol
+TEXT: -1
+IMAGE: {'src': '/cuu/Images/space.gif', 'width': '1', 'height': '20'}
+TEXT: Click
+LINK: https://physics.nist.gov/cgi-bin/cuu/CCValue?eqmvolsil|ShowFirst=Browse
+TEXT: here
+TEXT: for
+TEXT: correlation coefficient
+TEXT: of this constant with other constants
+LINK: https://physics.nist.gov/cuu/Constants/bibliography.html
+TEXT: Source: 2022 CODATA
+LINK: https://physics.nist.gov/cuu/Constants/bibliography.html
+TEXT: recommended values
+LINK: https://physics.nist.gov/cgi-bin/cuu/Info/Constants/definitions.html
+TEXT: Definition of
+TEXT: uncertainty
+LINK: https://physics.nist.gov/cgi-bin/cuu/CCValue?mvolsil|ShowFirst=Browse
+TEXT: Correlation coefficient with
+TEXT: any other constant
+LINK: https://physics.nist.gov/cgi-bin/cuu/Results?search_for=molar
+IMAGE: {'src': '/cuu/Images/NAV-ReturnList.gif', 'width': '112', 'height': '18', 'naturalsizeflag': '3', 'border': '0'}
+TEXT: or
+LINK: https://physics.nist.gov/cuu/Constants/index.html
+IMAGE: {'src': '/cuu/Images/NAV-GoSearch.gif', 'alt': 'Go to a new search', 'border': '0', 'hspace': '8', 'width': '150', 'height': '18'}
+
+======================================================================
+SOURCE: gas-constant-equation
+URL: https://physics.nist.gov/cgi-bin/cuu/Value?eqr|search_for=molar
+======================================================================
+SAVED: symmetry_engine/sources/nist/gas-constant-equation.html
+BYTES: 8688
+TEXT: CODATA Value: molar gas constant
+LINK: https://physics.nist.gov/cuu/index.html
+IMAGE: {'src': '/cuu/Images/HEAD-OvalTitle.gif', 'align': 'top', 'border': '0', 'width': '388', 'height': '83', 'naturalsizeflag': '3', 'alt': 'The NIST Reference on Constants, Units and Uncertainty', 'hspace': '15'}
+LINK: https://physics.nist.gov/cuu/Constants/index.html
+IMAGE: {'src': '/cuu/Images/HEAD-FundCon2.gif', 'width': '550', 'height': '30', 'naturalsizeflag': '3', 'alt': 'Fundamental Physical Constants', 'border': '0', 'hspace': '15', 'vspace': '3'}
+TEXT: Constants
+TEXT: Topics:
+LINK: https://physics.nist.gov/cuu/Constants/index.html
+TEXT: Values
+LINK: https://physics.nist.gov/cuu/Constants/energy.html
+TEXT: Energy
+TEXT: Equivalents
+LINK: https://physics.nist.gov/cuu/Constants/Citations/Search.html
+TEXT: Searchable
+TEXT: Bibliography
+LINK: https://physics.nist.gov/cuu/Constants/background.html
+TEXT: Background
+LINK: https://physics.nist.gov/cuu/Constants/bibliography.html
+TEXT: Constants
+TEXT: Bibliography
+LINK: https://physics.nist.gov/cuu/index.html
+TEXT: Constants,
+TEXT: Units &
+TEXT: Uncertainty
+TEXT: home page
+IMAGE: {'src': '/cuu/Images/space.gif', 'alt': '[skip navigation]', 'width': '141', 'height': '1'}
+TEXT: Click equation to show only symbol
+TEXT: molar gas constant
+LINK: https://physics.nist.gov/cgi-bin/cuu/Value?r|search_for=molar
+IMAGE: {'src': '/cuu/Constants/Value/gif/eqr.gif', 'alt': ' $ R = N_{\\rm A}k$', 'border': '0', 'vspace': '4'}
+IMAGE: {'src': '/cuu/Images/space126.gif', 'alt': '', 'width': '20', 'height': '1'}
+TEXT: Numerical value
+TEXT: 8.314 462 618... J mol
+TEXT: -1
+TEXT: K
+TEXT: -1
+IMAGE: {'src': '/cuu/Images/space126.gif', 'alt': '', 'width': '20', 'height': '1'}
+TEXT: Standard uncertainty
+TEXT: (exact)
+IMAGE: {'src': '/cuu/Images/space126.gif', 'alt': '', 'width': '20', 'height': '1'}
+TEXT: Relative standard uncertainty
+TEXT: (exact)
+IMAGE: {'src': '/cuu/Images/space126.gif', 'alt': '', 'width': '20', 'height': '3'}
+TEXT: Concise form
+TEXT: 8.314 462 618... J mol
+TEXT: -1
+TEXT: K
+TEXT: -1
+IMAGE: {'src': '/cuu/Images/space.gif', 'width': '1', 'height': '20'}
+TEXT: Click
+LINK: https://physics.nist.gov/cgi-bin/cuu/CCValue?eqr|ShowFirst=Browse
+TEXT: here
+TEXT: for
+TEXT: correlation coefficient
+TEXT: of this constant with other constants
+LINK: https://physics.nist.gov/cuu/Constants/bibliography.html
+TEXT: Source: 2022 CODATA
+LINK: https://physics.nist.gov/cuu/Constants/bibliography.html
+TEXT: recommended values
+LINK: https://physics.nist.gov/cgi-bin/cuu/Info/Constants/definitions.html
+TEXT: Definition of
+TEXT: uncertainty
+LINK: https://physics.nist.gov/cgi-bin/cuu/CCValue?r|ShowFirst=Browse
+TEXT: Correlation coefficient with
+TEXT: any other constant
+LINK: https://physics.nist.gov/cgi-bin/cuu/Results?search_for=molar
+IMAGE: {'src': '/cuu/Images/NAV-ReturnList.gif', 'width': '112', 'height': '18', 'naturalsizeflag': '3', 'border': '0'}
+TEXT: or
+LINK: https://physics.nist.gov/cuu/Constants/index.html
+IMAGE: {'src': '/cuu/Images/NAV-GoSearch.gif', 'alt': 'Go to a new search', 'border': '0', 'hspace': '8', 'width': '150', 'height': '18'}
+
+======================================================================
+SOURCE: constants-index
+URL: https://physics.nist.gov/cuu/Constants/index.html
+======================================================================
+SAVED: symmetry_engine/sources/nist/constants-index.html
+BYTES: 13736
+TEXT: Fundamental Physical Constants from NIST
+LINK: https://physics.nist.gov/cuu/Constants/index.html#start
+IMAGE: {'src': '/cuu/Images/space.gif', 'alt': '[skip navigation]', 'width': '1', 'height': '1', 'border': '0'}
+LINK: https://physics.nist.gov/cuu/index.html
+IMAGE: {'src': '/cuu/Images/cuu.gif', 'align': 'left', 'border': '0', 'width': '388', 'height': '80', 'hspace': '12', 'alt': 'The NIST Reference on Constants, Units and Uncertainty'}
+TEXT: Information at the foundation of modern science and technology from the
+LINK: https://www.nist.gov/pml
+TEXT: Physical Measurement Laboratory
+TEXT: of
+LINK: http://www.nist.gov
+TEXT: NIST
+TEXT: CODATA Internationally recommended
+LINK: https://physics.nist.gov/cuu/Constants/bibliography.html
+TEXT: 2022 values
+TEXT: of the
+IMAGE: {'src': '/cuu/Images/HEAD-FundCon2.gif', 'width': '550', 'height': '30', 'alt': 'Fundamental Physical Constants', 'hspace': '15'}
+TEXT: Constants
+TEXT: Topics:
+LINK: https://physics.nist.gov/cuu/Constants/index.html
+TEXT: Values
+LINK: https://physics.nist.gov/cuu/Constants/energy.html
+TEXT: Energy
+TEXT: Equivalents
+LINK: https://physics.nist.gov/cuu/Constants/Citations/Search.html
+TEXT: Searchable
+TEXT: Bibliography
+LINK: https://physics.nist.gov/cuu/Constants/background.html
+TEXT: Background
+LINK: https://physics.nist.gov/cuu/Constants/bibliography.html
+TEXT: Constants
+TEXT: Bibliography
+LINK: https://physics.nist.gov/cuu/index.html
+TEXT: Constants,
+TEXT: Units &
+TEXT: Uncertainty
+TEXT: home page
+IMAGE: {'src': '/cuu/Images/space.gif', 'alt': '', 'width': '142', 'height': '1'}
+LINK: https://physics.nist.gov/cuu/Reference/versioncon.shtml
+TEXT: Version history
+TEXT: and
+LINK: http://www.nist.gov/pml/data/disclaimer.cfm
+TEXT: disclaimer
+IMAGE: {'src': '/cuu/Images/space.gif', 'alt': '', 'width': '10', 'height': '15'}
+TEXT: (e.g.,
+TEXT: electron mass
+TEXT: , most misspellings okay)
+FORM: {'name': 'Form of Group display', 'action': '/cgi-bin/cuu/Results', 'method': 'get'}
+TEXT: Search
+TEXT: by name
+INPUT: {'type': 'text', 'name': 'search_for', 'size': '24', 'maxlength': '50'}
+INPUT: {'type': 'submit', 'value': 'Search'}
+FORM: {'name': 'Category FORM', 'action': '/cgi-bin/cuu/Category', 'method': 'get'}
+TEXT: Display
+INPUT: {'type': 'radio', 'value': 'html', 'selected': None, 'name': 'view', 'checked': None}
+TEXT: alphabetical list,
+INPUT: {'type': 'radio', 'value': 'gif', 'name': 'view'}
+TEXT: table (image), or
+INPUT: {'type': 'radio', 'value': 'pdf', 'name': 'view'}
+TEXT: table (pdf)
+TEXT: by clicking a category below
+INPUT: {'src': '/cuu/Images/universal.gif', 'width': '148', 'height': '27', 'type': 'image', 'name': 'Universal', 'alt': 'Universal', 'border': '0'}
+INPUT: {'src': '/cuu/Images/electromag.gif', 'width': '148', 'height': '28', 'type': 'image', 'name': 'Electromagnetic', 'alt': 'Electromagnetic', 'border': '0'}
+INPUT: {'src': '/cuu/Images/atomic-nucl.gif', 'width': '148', 'height': '28', 'type': 'image', 'name': 'Atomic and nuclear', 'alt': 'Atomic and nuclear', 'border': '0'}
+INPUT: {'src': '/cuu/Images/phys-chem.gif', 'width': '148', 'height': '25', 'type': 'image', 'name': 'Physico-chemical', 'alt': 'Physico-chemical', 'border': '0'}
+INPUT: {'src': '/cuu/Images/adopted.gif', 'width': '151', 'height': '25', 'type': 'image', 'name': 'Adopted values', 'alt': 'Adopted values', 'border': '0'}
+INPUT: {'src': '/cuu/Images/non-si.gif', 'width': '151', 'height': '23', 'type': 'image', 'name': 'Non-SI units', 'alt': 'Non-SI units', 'border': '0'}
+INPUT: {'src': '/cuu/Images/conv-factors.gif', 'width': '151', 'height': '36', 'type': 'image', 'name': 'Conversion factors for energy equivalents', 'alt': 'Conversion factors for energy equivalents', 'border': '0'}
+INPUT: {'src': '/cuu/Images/x-ray.gif', 'width': '151', 'height': '24', 'type': 'image', 'name': 'X-ray values', 'alt': 'X-ray values', 'border': '0'}
+INPUT: {'src': '/cuu/Images/frequent.gif', 'width': '145', 'height': '44', 'type': 'image', 'name': 'Frequently used constants', 'alt': 'Frequently used constants', 'border': '0'}
+INPUT: {'src': '/cuu/Images/all.gif', 'width': '145', 'height': '27', 'type': 'image', 'name': 'All values', 'alt': 'All values', 'border': '0'}
+INPUT: {'src': '/cuu/Images/all_ascii.gif', 'width': '145', 'height': '27', 'type': 'image', 'name': 'All Ascii values', 'alt': 'All Ascii values', 'border': '0'}
+TEXT: Find the
+LINK: https://physics.nist.gov/cuu/Correlations/index.html
+TEXT: correlation coefficient
+TEXT: between any pair of constants
+TEXT: See also
+LINK: https://physics.nist.gov/cuu/Constants/article2022.html
+TEXT: Detailed articles
+TEXT: on the 2022 adjustment of the values of the constants
+LINK: https://physics.nist.gov/cuu/pdf/wall_2022.pdf
+TEXT: Wall Chart
+TEXT: and
+LINK: https://physics.nist.gov/cuu/pdf/wallet_2022.pdf
+TEXT: Wallet Card
+TEXT: of the 2022 constants
+LINK: https://physics.nist.gov/cuu/Constants/background.html
+TEXT: Background information
+TEXT: related to the constants
+LINK: https://physics.nist.gov/cuu/Constants/links.html
+TEXT: Links
+TEXT: to selected scientific data
+TEXT: Previous Values (
+LINK: https://physics.nist.gov/cuu/Constants/archive2018.html
+TEXT: 2018
+TEXT: ) (
+LINK: https://physics.nist.gov/cuu/Constants/archive2014.html
+TEXT: 2014
+TEXT: ) (
+LINK: https://physics.nist.gov/cuu/Constants/archive2010.html
+TEXT: 2010
+TEXT: ) (
+LINK: https://physics.nist.gov/cuu/Constants/archive2006.html
+TEXT: 2006
+TEXT: ) (
+LINK: https://physics.nist.gov/cuu/Constants/archive2002.html
+TEXT: 2002
+TEXT: ) (
+LINK: https://physics.nist.gov/cuu/Constants/archive1998.html
+TEXT: 1998
+TEXT: ) (
+LINK: https://physics.nist.gov/cuu/Constants/archive1986.html
+TEXT: 1986
+TEXT: ) (
+LINK: https://physics.nist.gov/cuu/Constants/archive1973.html
+TEXT: 1973
+TEXT: ) (
+LINK: https://physics.nist.gov/cuu/Constants/archive1969.html
+TEXT: 1969
+TEXT: )
+TEXT: DEADLINE NOTICE
+TEXT: The 2026 CODATA adjustment of the fundamental constants is the next regularly scheduled adjustment. Data being used in this adjustment is required to have been discussed in a publication preprint or a publication prior to 31 December 2026.
+LINK: https://physics.nist.gov/cuu/Reference/contents.html
+TEXT: Detailed contents
+LINK: https://physics.nist.gov/cuu/Reference/about.html
+TEXT: About this reference
+LINK: https://physics.nist.gov/cdn-cgi/l/email-protection#ef9f8283c2988a8d828e9c9b8a9daf81869c9bc1888099
+TEXT: Feedback
+TEXT: Get the
+LINK: https://www.nist.gov/pml/free-downloadable-viewers
+TEXT: PDF Reader
+LINK: https://www.nist.gov/privacy-policy
+TEXT: Privacy Statement / Security Notice
+TEXT: -
+LINK: https://www.nist.gov/pml/database-disclaimer
+TEXT: NIST Disclaimer
+TEXT: NIST Standard Reference Database 121. Last Update to Data Content: May 2024.
+LINK: https://www.nist.gov/srd/standard-reference-data-contact-form?id=121
+TEXT: Rate our products and services
+TEXT: .
+TEXT: Online:
+TEXT: October 1994 -
+TEXT: Last update:
+TEXT: May 2024
+
+PASS: Canonical recipes unchanged.

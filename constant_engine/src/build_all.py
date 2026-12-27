@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import csv
+import hashlib
 import math
 import re
 import yaml
@@ -13,7 +14,13 @@ from collections.abc import Mapping
 
 import mpmath as mp
 
-from evaluator import evaluate_constant, Quantity, parse_dimension
+from evaluator import (
+    evaluate_constant,
+    evaluate_root_transform,
+    Quantity,
+    parse_dimension,
+    fraction,
+)
 
 
 # ------------------------------------------------------------
@@ -750,7 +757,7 @@ def verify_and_format(recipe: Dict[str, Any], computed: Quantity) -> List[str]:
         )
     else:
         lines.append("sigma:    (missing)")
-        lines.append("within 5σ: (missing)")
+        lines.append(f"within {SIGMA_LIMIT:g}σ: (missing)")
 
     return lines
 
@@ -939,6 +946,849 @@ def append_generated_symbols(rows: List[Tuple[str, Quantity, str]]) -> None:
             writer.writerow([token, sci_csv(q.value, sig=CSV_DIGITS), dim or "-"])
 
 
+
+# BEGIN LIVE REQUIRED INVERSION EXPORT
+
+import json
+
+
+def required_inversion_number(
+    recipe, symbols, reference_year=2022
+):
+    """
+    Calculate the required inversion value and its
+    reference-derived uncertainty.
+
+    Measured reference:
+        Propagate the CODATA 2022 standard uncertainty.
+
+    Exact reference:
+        Adopt the user-defined convention:
+        one last-digit unit = 0.5 sigma.
+
+    All other dependencies are held fixed.
+    """
+    eg = fraction(
+        recipe["external_geometry"]["numerator"],
+        recipe["external_geometry"]["denominator"],
+        symbols,
+    )
+
+    eb = fraction(
+        recipe["external_boundary"]["numerator"],
+        recipe["external_boundary"]["denominator"],
+        symbols,
+    )
+
+    cid = str(recipe["constant_id"])
+
+    def real_value(value):
+        return mp.mpf(str(as_display_real(cid, value)))
+
+    G = real_value(eg.value)
+    B = real_value(eb.value)
+    IB = real_value(symbols["IB"].value)
+
+    if IB == 0:
+        raise ZeroDivisionError(
+            f"{cid}: inversion boundary is zero"
+        )
+
+    reference_field = (
+        "codata_2018_value"
+        if reference_year == 2018
+        else "expected_value"
+    )
+
+    reference = str(recipe[reference_field]).strip()
+    match = _CODATA_RE.fullmatch(reference)
+
+    if not match:
+        raise ValueError(
+            f"{cid}: invalid reference value {reference!r}"
+        )
+
+    mantissa_text = match.group("mant")
+    exponent_text = (
+        match.group("exp")
+        or match.group("exp2")
+        or match.group("exp3")
+        or "0"
+    )
+
+    exponent = int(exponent_text)
+    C = mp.mpf(mantissa_text) * mp.power(10, exponent)
+
+    # Determine uncertainty of the reference constant.
+    uncertainty_digits = match.group("unc")
+    reference_uncertainty = None
+    uncertainty_method = None
+
+    if uncertainty_digits is not None:
+        decimals = (
+            len(mantissa_text.split(".", 1)[1])
+            if "." in mantissa_text else 0
+        )
+
+        reference_uncertainty = (
+            mp.mpf(uncertainty_digits)
+            * mp.power(10, exponent - decimals)
+        )
+
+        uncertainty_method = f"CODATA {reference_year} propagated"
+
+    elif (
+        reference_year == 2022
+        and expected_kind_of(recipe) == "exact"
+    ):
+        digits = "".join(
+            ch for ch in str(recipe.get("expected_digits", ""))
+            if ch.isdigit()
+        )
+
+        if digits and C != 0:
+            significant_digits = len(digits)
+            reference_exponent = int(
+                mp.floor(mp.log10(abs(C)))
+            )
+
+            last_digit_unit = mp.power(
+                10,
+                reference_exponent - significant_digits + 1
+            )
+
+            # 10 units = 5 sigma, so 2 units = 1 sigma.
+            reference_uncertainty = (
+                2 * last_digit_unit
+            )
+
+            uncertainty_method = "exact digit convention"
+
+    mode = str(
+        recipe.get("combine", "*") or "*"
+    ).strip().lower()
+
+    # Solve for I and calculate dI/dC.
+    if mode in {"*", "mul", "multiply"}:
+        I = (C / (G * B) - 1) / IB
+        derivative = 1 / (G * B * IB)
+
+    elif mode in {"inv", "invert", "inversion", "reciprocal"}:
+        I = (G * B / C - 1) / IB
+        derivative = -(G * B) / (C**2 * IB)
+
+    elif mode in {"+", "add", "plus"}:
+        I = ((C - G) / B - 1) / IB
+        derivative = 1 / (B * IB)
+
+    elif mode in {"-", "sub", "subtract"}:
+        I = (G * B - C - 1) / IB
+        derivative = -1 / IB
+
+    else:
+        raise ValueError(
+            f"{cid}: unsupported combine mode {mode!r}"
+        )
+
+    if not mp.isfinite(I):
+        raise ValueError(
+            f"{cid}: nonfinite required inversion number"
+        )
+
+    uncertainty = None
+
+    if reference_uncertainty is not None:
+        uncertainty = abs(derivative) * reference_uncertainty
+
+        if not mp.isfinite(uncertainty):
+            raise ValueError(
+                f"{cid}: nonfinite inversion uncertainty"
+            )
+
+    return I, uncertainty, uncertainty_method
+
+
+def format_inversion_with_uncertainty(value, uncertainty):
+    """
+    Round the uncertainty to two significant digits,
+    then round the central value to the same place.
+
+    Example: -5.1469(22)
+
+    Use scientific notation when the uncertainty's
+    decimal position cannot be represented unambiguously
+    using ordinary parenthetical notation.
+    """
+    if uncertainty is None or uncertainty <= 0:
+        return mp.nstr(
+            value, n=12, strip_zeros=False
+        )
+
+    from decimal import localcontext, ROUND_HALF_UP
+
+    with localcontext() as ctx:
+        ctx.prec = 200
+        ctx.rounding = ROUND_HALF_UP
+
+        central = Decimal(mp.nstr(value, 100))
+        err = Decimal(mp.nstr(uncertainty, 100))
+
+        # Two significant uncertainty digits.
+        place = err.adjusted() - 1
+
+        quantum = Decimal(1).scaleb(place)
+
+        digits = int(
+            (err / quantum).to_integral_value(
+                rounding=ROUND_HALF_UP
+            )
+        )
+
+        # Handle a rounded uncertainty of 100.
+        if digits >= 100:
+            place += 1
+            quantum = Decimal(1).scaleb(place)
+            digits = int(
+                (err / quantum).to_integral_value(
+                    rounding=ROUND_HALF_UP
+                )
+            )
+
+        rounded = central.quantize(
+            quantum,
+            rounding=ROUND_HALF_UP
+        )
+
+        if place < 0:
+            central_text = f"{rounded:.{-place}f}"
+            return f"{central_text}({digits})"
+
+        # Use scientific notation for large last-digit
+        # positions so the uncertainty stays unambiguous.
+        if rounded == 0:
+            scientific_exponent = 0
+        else:
+            scientific_exponent = rounded.adjusted()
+
+        scale = Decimal(1).scaleb(scientific_exponent)
+        scaled_central = central / scale
+        scaled_error = err / scale
+
+        scaled_place = scaled_error.adjusted() - 1
+        scaled_quantum = Decimal(1).scaleb(scaled_place)
+
+        scaled_digits = int(
+            (scaled_error / scaled_quantum).to_integral_value(
+                rounding=ROUND_HALF_UP
+            )
+        )
+
+        if scaled_digits >= 100:
+            scaled_place += 1
+            scaled_quantum = Decimal(1).scaleb(scaled_place)
+            scaled_digits = int(
+                (scaled_error / scaled_quantum).to_integral_value(
+                    rounding=ROUND_HALF_UP
+                )
+            )
+
+        scaled_central = scaled_central.quantize(
+            scaled_quantum,
+            rounding=ROUND_HALF_UP
+        )
+
+        decimals = max(0, -scaled_place)
+
+        return (
+            f"{scaled_central:.{decimals}f}"
+            f"({scaled_digits})"
+            f" × 10^{scientific_exponent}"
+        )
+
+
+def historical_reference_display(recipe):
+    raw = recipe.get("codata_2018_value")
+
+    if raw is None:
+        return None
+
+    text = str(raw).strip()
+    match = _CODATA_RE.fullmatch(text)
+
+    if not match:
+        raise ValueError(
+            f"{recipe['constant_id']}: invalid CODATA 2018 "
+            f"value {text!r}"
+        )
+
+    mantissa = match.group("mant")
+    uncertainty = match.group("unc")
+    exponent = (
+        match.group("exp")
+        or match.group("exp2")
+        or match.group("exp3")
+        or "0"
+    )
+
+    if uncertainty is not None:
+        mantissa += f"({uncertainty})"
+
+    dimension = recipe.get("dimension", "-")
+
+    return (
+        f"{mantissa} × 10^{int(exponent)} {dimension}"
+    )
+
+
+
+def missing_number_external_target(
+    recipe, symbols, computed
+):
+    """
+    Determine the required dimensionless external
+    geometric coefficient with every other part
+    of the equation held fixed.
+
+    Dimensional factors are preserved.
+    """
+
+    try:
+        from copy import deepcopy
+
+        cid = str(recipe["constant_id"])
+        original = recipe["external_geometry"]
+
+        fixed = {
+            "numerator": [],
+            "denominator": [],
+        }
+
+        variable = {
+            "numerator": [],
+            "denominator": [],
+        }
+
+        for side in ("numerator", "denominator"):
+            for factor in original.get(side, []):
+                quantity = fraction(
+                    [factor], [], symbols
+                )
+
+                destination = (
+                    fixed
+                    if quantity.units
+                    else variable
+                )
+
+                destination[side].append(factor)
+
+        def real(value):
+            return mp.mpf(
+                str(as_display_real(cid, value))
+            )
+
+        def probe(coefficient):
+            hypothetical = deepcopy(recipe)
+
+            hypothetical["external_geometry"] = {
+                "numerator": (
+                    fixed["numerator"]
+                    + [str(coefficient)]
+                ),
+                "denominator": fixed["denominator"],
+            }
+
+            value = evaluate_constant(
+                hypothetical, symbols
+            )
+
+            if value.units != computed.units:
+                raise ValueError(
+                    "Probe changed equation dimensions"
+                )
+
+            return real(value.value)
+
+        y1 = probe(1)
+        y2 = probe(2)
+        y3 = probe(3)
+
+        slope = y2 - y1
+        intercept = y1 - slope
+
+        if slope == 0:
+            raise ValueError(
+                "External geometry has zero sensitivity"
+            )
+
+        def close(a, b):
+            scale = max(
+                abs(a),
+                abs(b),
+                abs(slope),
+                mp.mpf("1e-150")
+            )
+
+            return (
+                abs(a - b)
+                <= scale * mp.mpf("1e-60")
+            )
+
+        if not close(y3, intercept + 3*slope):
+            raise ValueError(
+                "Nonlinear external geometry"
+            )
+
+        old_coefficient = real(
+            fraction(
+                variable["numerator"],
+                variable["denominator"],
+                symbols,
+            ).value
+        )
+
+        reconstructed = (
+            intercept + slope * old_coefficient
+        )
+
+        if not close(
+            reconstructed,
+            real(computed.value)
+        ):
+            raise ValueError(
+                "Original prediction did not reconstruct"
+            )
+
+        reference = str(
+            recipe["expected_value"]
+        ).strip()
+
+        match = _CODATA_RE.fullmatch(reference)
+
+        if not match:
+            raise ValueError(
+                "Unsupported reference format"
+            )
+
+        mantissa = match.group("mant")
+
+        exponent = int(
+            match.group("exp")
+            or match.group("exp2")
+            or match.group("exp3")
+            or "0"
+        )
+
+        center = (
+            mp.mpf(mantissa)
+            * mp.power(10, exponent)
+        )
+
+        uncertainty = match.group("unc")
+
+        if uncertainty is not None:
+            decimals = (
+                len(mantissa.split(".", 1)[1])
+                if "." in mantissa else 0
+            )
+
+            reference_sigma = (
+                mp.mpf(uncertainty)
+                * mp.power(10, exponent - decimals)
+            )
+
+            method = "CODATA 2022 propagated"
+
+        elif expected_kind_of(recipe) == "exact":
+            digits = "".join(
+                ch for ch in str(
+                    recipe.get("expected_digits", "")
+                )
+                if ch.isdigit()
+            )
+
+            if not digits or center == 0:
+                raise ValueError(
+                    "No exact digit convention available"
+                )
+
+            place = (
+                int(mp.floor(mp.log10(abs(center))))
+                - len(digits) + 1
+            )
+
+            reference_sigma = (
+                2 * mp.power(10, place)
+            )
+
+            method = "exact digit convention"
+
+        else:
+            raise ValueError(
+                "Reference uncertainty unavailable"
+            )
+
+        target = (center - intercept) / slope
+
+        sigma = abs(
+            reference_sigma / slope
+        )
+
+        if not (
+            mp.isfinite(target)
+            and mp.isfinite(sigma)
+            and sigma > 0
+        ):
+            raise ValueError(
+                "Invalid external geometry target"
+            )
+
+        return {
+            "center": mp.nstr(target, 80),
+            "sigma": mp.nstr(sigma, 80),
+            "current": mp.nstr(old_coefficient, 80),
+            "fixed_geometry": fixed,
+            "uncertainty_method": method,
+        }
+
+    except Exception as exc:
+        return {
+            "error": str(exc),
+        }
+
+
+def export_explorer_numerical_results(
+    recipes, built_records, symbols, source_sha256
+):
+    """
+    Export one record per recipe from the current
+    completed engine run.
+
+    Never publish a partial 288-record snapshot.
+    """
+    expected_ids = {
+        str(recipe["constant_id"])
+        for recipe in recipes
+    }
+
+    if (
+        len(recipes) != 288
+        or len(expected_ids) != 288
+        or set(built_records) != expected_ids
+    ):
+        raise RuntimeError(
+            "Explorer numerical export aborted: "
+            "the complete set of 288 unique constants "
+            "was not built."
+        )
+
+    output = (
+        ENGINE_ROOT.parent
+        / "src/app/288-symmetry-explorer/numerical-results.json"
+    )
+
+    if not output.parent.is_dir():
+        raise FileNotFoundError(
+            f"Explorer directory missing: {output.parent}"
+        )
+
+    records = {}
+
+    for recipe in recipes:
+        cid = recipe["constant_id"]
+        number = str(int(recipe["recipe_number"]))
+
+        _, computed, dimension = built_records[cid]
+
+        lines = verify_and_format(recipe, computed)
+
+        def report_field(prefix):
+            for line in lines:
+                if line.startswith(prefix):
+                    return line.split(":", 1)[1].strip()
+            return None
+
+        inversion, inversion_uncertainty, uncertainty_method = (
+            required_inversion_number(recipe, symbols)
+        )
+
+        (
+            inversion_2018,
+            inversion_uncertainty_2018,
+            uncertainty_method_2018
+        ) = required_inversion_number(
+            recipe, symbols, reference_year=2018
+        )
+
+        # Evaluate exactly the same root transform used
+        # by the physical-constant evaluator.
+        root_quantity = evaluate_root_transform(
+            recipe, symbols
+        )
+
+        if root_quantity.units:
+            raise ValueError(
+                f"{cid}: root transform must be dimensionless"
+            )
+
+        root_value = mp.mpc(root_quantity.value)
+
+        root_real = root_value.real
+        root_imag = root_value.imag
+        root_modulus = abs(root_value)
+
+        if not (
+            mp.isfinite(root_real)
+            and mp.isfinite(root_imag)
+        ):
+            raise ValueError(
+                f"{cid}: nonfinite root transform"
+            )
+
+        if root_modulus == 0:
+            raise ZeroDivisionError(
+                f"{cid}: zero root transform"
+            )
+
+        # Classify the root's axis without discarding its
+        # complex components from the numerical export.
+        root_axis_tolerance = root_modulus * mp.mpf("1e-60")
+
+        if abs(root_imag) <= root_axis_tolerance:
+            root_axis = "real"
+        elif abs(root_real) <= root_axis_tolerance:
+            root_axis = "imaginary"
+        else:
+            root_axis = "complex"
+
+        # Required internal inversion geometry:
+        # G = x / R
+        internal_value = mp.mpc(inversion) / root_value
+
+        internal_value_2018 = (
+            mp.mpc(inversion_2018) / root_value
+        )
+
+        internal_uncertainty_2018 = (
+            inversion_uncertainty_2018 / root_modulus
+            if inversion_uncertainty_2018 is not None
+            else None
+        )
+
+        internal_uncertainty = (
+            inversion_uncertainty / root_modulus
+            if inversion_uncertainty is not None
+            else None
+        )
+
+        # Verify that internal normalization reconstructs
+        # the original required inversion number.
+        reconstructed = internal_value * root_value
+
+        reconstruction_error = abs(
+            reconstructed - inversion
+        )
+
+        reconstruction_tolerance = (
+            max(mp.mpf("1"), abs(inversion))
+            * mp.mpf("1e-60")
+        )
+
+        if reconstruction_error > reconstruction_tolerance:
+            raise ValueError(
+                f"{cid}: internal geometry reconstruction failed"
+            )
+
+        inversion_display = format_inversion_with_uncertainty(
+            inversion, inversion_uncertainty
+        )
+
+        # Keep more than the book's four or five digits.
+        inversion_text = mp.nstr(
+            inversion, n=12, strip_zeros=False
+        )
+
+        sigma = report_field("sigma:")
+
+        if (
+            sigma is not None
+            and not re.fullmatch(
+                r"[+-]\d+(?:\.\d+)?", sigma
+            )
+        ):
+            sigma = None
+
+        records[cid] = {
+            "external_geometry_target":
+                missing_number_external_target(
+                    recipe, symbols, computed
+                ),
+            "constant_id": cid,
+            "recipe_number": int(number),
+            "dimension": dimension,
+            "computed": report_field("computed:"),
+            "computed_precise": mp.nstr(
+                as_display_real(cid, computed.value),
+                n=80,
+                strip_zeros=False
+            ),
+            "codata2022": report_field("expected:"),
+            "codata2018": historical_reference_display(recipe),
+            "sigma": sigma,
+            "inversion_calculated": inversion_text,
+
+            "inversion_calculated_2018": mp.nstr(
+                inversion_2018, 30
+            ),
+
+            "inversion_uncertainty_2018": (
+                mp.nstr(inversion_uncertainty_2018, 30)
+                if inversion_uncertainty_2018 is not None
+                else None
+            ),
+
+            "inversion_uncertainty_method_2018":
+                uncertainty_method_2018,
+
+            "inversion_display_2018":
+                format_inversion_with_uncertainty(
+                    inversion_2018,
+                    inversion_uncertainty_2018
+                ),
+
+            "internal_real_2018": mp.nstr(
+                internal_value_2018.real, 80
+            ),
+
+            "internal_imag_2018": mp.nstr(
+                internal_value_2018.imag, 80
+            ),
+
+            "internal_uncertainty_2018": (
+                mp.nstr(internal_uncertainty_2018, 80)
+                if internal_uncertainty_2018 is not None
+                else None
+            ),
+            "inversion_display": inversion_display,
+            "inversion_reference": recipe.get("inversion_number"),
+            "inversion_uncertainty": (
+                mp.nstr(inversion_uncertainty, 15)
+                if inversion_uncertainty is not None
+                else None
+            ),
+            "inversion_uncertainty_method": uncertainty_method,
+
+            "root_real": mp.nstr(root_real, 80),
+            "root_imag": mp.nstr(root_imag, 80),
+            "root_modulus": mp.nstr(root_modulus, 80),
+            "root_axis": root_axis,
+
+            "internal_real": mp.nstr(
+                internal_value.real, 80
+            ),
+            "internal_imag": mp.nstr(
+                internal_value.imag, 80
+            ),
+            "internal_uncertainty": (
+                mp.nstr(internal_uncertainty, 80)
+                if internal_uncertainty is not None
+                else None
+            ),
+        }
+
+    if set(records) != expected_ids:
+        raise ValueError(
+            "Explorer export has incorrect constant identities."
+        )
+
+    actual_numbers = {
+        record["recipe_number"]
+        for record in records.values()
+    }
+
+    if actual_numbers != set(range(1, 289)):
+        raise ValueError(
+            "Explorer export does not contain recipes 1–288."
+        )
+
+    missing_historical = [
+        cid for cid, record in records.items()
+        if not record.get("codata2018")
+    ]
+
+    if missing_historical:
+        raise ValueError(
+            "Missing CODATA 2018 references: "
+            + ", ".join(missing_historical)
+        )
+
+    current_sha256 = hashlib.sha256(
+        RECIPES_YAML.read_text(
+            encoding="utf-8"
+        ).encode("utf-8")
+    ).hexdigest()
+
+    if current_sha256 != source_sha256:
+        raise RuntimeError(
+            "Recipe source changed during numerical build. "
+            "Numerical export aborted."
+        )
+
+    payload = {
+        "schema": 2,
+        "source": str(
+            RECIPES_YAML.relative_to(
+                ENGINE_ROOT.parent
+            )
+        ),
+        "sha256": source_sha256,
+        "count": len(records),
+        "records": records,
+    }
+
+    import os
+    import tempfile
+
+    # Atomic replacement: an interrupted export cannot
+    # leave a partially written JSON file.
+    serialized = (
+        json.dumps(payload, indent=2, ensure_ascii=False)
+        + "\n"
+    )
+
+    temporary_name = None
+
+    try:
+        with tempfile.NamedTemporaryFile(
+            mode="w",
+            encoding="utf-8",
+            dir=output.parent,
+            prefix=".numerical-results-",
+            suffix=".tmp",
+            delete=False,
+        ) as temporary:
+            temporary.write(serialized)
+            temporary_name = temporary.name
+
+        os.replace(temporary_name, output)
+
+    finally:
+        if temporary_name and os.path.exists(temporary_name):
+            os.unlink(temporary_name)
+
+    print()
+    print("PASS: 288 unique numerical constant identities.")
+    print("PASS: Recipe positions verified.")
+    print("PASS: 288 CODATA 2018 references exported.")
+    print(f"PASS: Recipe source SHA-256: {source_sha256}")
+    print(
+        "SUCCESS: regenerated 288 Explorer numerical "
+        "records indexed by constant identity."
+    )
+
+# END LIVE REQUIRED INVERSION EXPORT
+
+
 # ------------------------------------------------------------
 # Build loop
 # ------------------------------------------------------------
@@ -948,7 +1798,23 @@ def main() -> None:
     base_symbols = load_symbols(SYMBOLS_CSV)
     symbols: Dict[str, Quantity] = dict(base_symbols)
 
+    source_sha256 = hashlib.sha256(
+        RECIPES_YAML.read_text(
+            encoding="utf-8"
+        ).encode("utf-8")
+    ).hexdigest()
+
     recipes = load_recipes(RECIPES_YAML)
+
+    if hashlib.sha256(
+        RECIPES_YAML.read_text(
+            encoding="utf-8"
+        ).encode("utf-8")
+    ).hexdigest() != source_sha256:
+        raise RuntimeError(
+            "Recipe source changed during loading."
+        )
+
     recipe_by_id: Dict[str, Dict[str, Any]] = {r["constant_id"]: r for r in recipes}
 
     unresolved = {r["constant_id"] for r in recipes}
@@ -1103,6 +1969,10 @@ def main() -> None:
 
         for line in verify_and_format(recipe, value):
             print(line)
+
+    export_explorer_numerical_results(
+        recipes, built_records, symbols, source_sha256
+    )
 
     print("\nBuild complete.")
 

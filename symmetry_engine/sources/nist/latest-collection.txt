@@ -1,0 +1,753 @@
+
+=== KNOWN EQUATION TESTS ===
+mvolsil : V_{\rm m}({\rm Si}) = N_{\rm A} a^3/8
+r : R = N_{\rm A}k
+PASS: Silicon relation extracted.
+PASS: Gas constant relation extracted.
+PASS: Original LaTeX preserved.
+
+=== DISCOVER NIST CONSTANTS ===
+Index: https://physics.nist.gov/cgi-bin/cuu/Category?view=html&All+values.x=1&All+values.y=1
+Index title: CODATA Values of the Fundamental Constants
+Discovered entries: 356
+
+=== DIRECT URL PREFLIGHT ===
+PASS: mal no-equation-link
+PASS: me no-equation-link
+PASS: na no-equation-link
+PASS: mvolsil equation-collected
+PASS: r equation-collected
+PASS: All five direct URL tests.
+
+=== COLLECT PHYSICAL RELATIONS ===
+[001/356] mal              | no-equation-link     | alpha particle mass
+[002/356] malc2            | no-equation-link     | alpha particle mass energy equivalent
+[003/356] malc2mev         | no-equation-link     | alpha particle mass energy equivalent in MeV
+[004/356] malu             | no-equation-link     | alpha particle mass in u
+[005/356] mmal             | equation-collected   | alpha particle molar mass
+    M({\rm \alpha}) = N_{\rm A} m_{\rm \alpha}
+[006/356] aral             | no-equation-link     | alpha particle relative atomic mass
+[007/356] ral              | no-equation-link     | alpha particle rms charge radius
+[008/356] malsme           | no-equation-link     | alpha particle-electron mass ratio
+[009/356] malsmp           | no-equation-link     | alpha particle-proton mass ratio
+[010/356] angstar          | no-equation-link     | Angstrom star
+[011/356] u                | equation-collected   | atomic mass constant
+    m_{\rm u} = {1\over{12}} m(^{12}{\rm C})
+[012/356] uj               | equation-collected   | atomic mass constant energy equivalent
+    (1\,{\rm u})\,c^2 = (m_{\rm u} \, c^2/{\rm J}) \,{\rm J}
+[013/356] muc2mev          | equation-collected   | atomic mass constant energy equivalent in MeV
+    m_{\rm u}c^2/{\rm MeV} = 10^{-6} (m_{\rm u}c^2/{\rm J})/(e/{\rm C})
+[014/356] uev              | equation-collected   | atomic mass unit-electron volt relationship
+    (1\,{\rm u})\,c^2 = [(m_{\rm u}\,c^2/{\rm J})/(e/{\rm C})]\, {\rm eV}
+[015/356] uhr              | equation-collected   | atomic mass unit-hartree relationship
+    (1\,{\rm u})\,c^2 = [m_{\rm u}\,c^2/(2\,hc\, R_\infty)]\, E_{\rm h}
+[016/356] uhz              | equation-collected   | atomic mass unit-hertz relationship
+    (1\,{\rm u})\,c^2/h = [m_{\rm u}\,c^2/({\rm Hz} \, h)]\, {\rm Hz}
+[017/356] uminv            | equation-collected   | atomic mass unit-inverse meter relationship
+    (1\,{\rm u})\,c/h = [m_{\rm u}\,c^2/({\rm m}^{-1}\,h c)]\,{\rm m}^{-1}
+[018/356] Ruj              | no-equation-link     | atomic mass unit-joule relationship
+[019/356] uk               | equation-collected   | atomic mass unit-kelvin relationship
+    (1\,{\rm u})\,c^2/k = [m_{\rm u}\,c^2/({\rm K} \, k)]\, {\rm K}
+[020/356] Rukg             | equation-collected   | atomic mass unit-kilogram relationship
+    1\,{\rm u} = (m_{\rm u}/{\rm kg})\, {\rm u}
+[021/356] auhypol          | no-equation-link     | atomic unit of 1st hyperpolarizability
+[022/356] au2hypol         | no-equation-link     | atomic unit of 2nd hyperpolarizability
+[023/356] Ahbar            | no-equation-link     | atomic unit of action
+[024/356] Ae               | no-equation-link     | atomic unit of charge
+[025/356] aucd             | no-equation-link     | atomic unit of charge density
+[026/356] aucur            | no-equation-link     | atomic unit of current
+[027/356] auedm            | no-equation-link     | atomic unit of electric dipole moment
+[028/356] auefld           | no-equation-link     | atomic unit of electric field
+[029/356] auefg            | no-equation-link     | atomic unit of electric field gradient
+[030/356] auepol           | no-equation-link     | atomic unit of electric polarizability
+[031/356] auep             | no-equation-link     | atomic unit of electric potential
+[032/356] aueqm            | no-equation-link     | atomic unit of electric quadrupole moment
+[033/356] Ahr              | equation-collected   | atomic unit of energy
+    E_{\rm h} = \alpha^2 m_{\rm e}c^2= e^2/4{\rm\pi} \epsilon_0 a_0 = 2hc\, R_\infty
+[034/356] auforce          | no-equation-link     | atomic unit of force
+[035/356] Abohrrada0       | equation-collected   | atomic unit of length
+    a_0 = \hbar/\alpha m_{\rm e}c = 4{\rm\pi} \epsilon_0 \hbar^2/m_{\rm e}e^2
+[036/356] aumdm            | equation-collected   | atomic unit of magnetic dipole moment
+    \hbar e/m_{\rm e} = 2\mu_{\rm B}
+[037/356] aumfd            | no-equation-link     | atomic unit of magnetic flux density
+[038/356] aumag            | no-equation-link     | atomic unit of magnetizability
+[039/356] Ame              | no-equation-link     | atomic unit of mass
+[040/356] aumom            | no-equation-link     | atomic unit of momentum
+[041/356] auperm           | no-equation-link     | atomic unit of permittivity
+[042/356] aut              | no-equation-link     | atomic unit of time
+[043/356] auvel            | equation-collected   | atomic unit of velocity
+    a_0 E_{\rm h}/\hbar = \alpha c
+[044/356] na               | no-equation-link     | Avogadro constant
+[045/356] mub              | equation-collected   | Bohr magneton
+    \mu_{\rm B} = e\hbar/2m_{\rm e}
+[046/356] mubev            | equation-collected   | Bohr magneton in eV/T
+    \mu_{\rm B}/({\rm eV}\, {\rm T^{-1}}) = [\mu_{\rm B}/({\rm J\, T}^{-1})]/(e/\rm C)
+[047/356] mubshhz          | no-equation-link     | Bohr magneton in Hz/T
+[048/356] mubshcminv       | no-equation-link     | Bohr magneton in inverse meter per tesla
+[049/356] mubskk           | equation-collected   | Bohr magneton in K/T
+    \mu_{\rm B}/k = e\hbar/2m_{\rm e}k
+[050/356] bohrrada0        | equation-collected   | Bohr radius
+    a_0 = \hbar/\alpha m_{\rm e}c = 4{\rm\pi} \epsilon_0 \hbar^2/m_{\rm e} e^2
+[051/356] k                | no-equation-link     | Boltzmann constant
+[052/356] kev              | equation-collected   | Boltzmann constant in eV/K
+    k/({\rm eV\, K}^{-1}) = [R/({\rm J\,K}^{-1}\, N_{\rm A})] / (e/{\rm C})
+[053/356] kshhz            | no-equation-link     | Boltzmann constant in Hz/K
+[054/356] kshcminv         | no-equation-link     | Boltzmann constant in inverse meter per kelvin
+[055/356] z0               | equation-collected   | characteristic impedance of vacuum
+    Z_0 = \sqrt{\mu_0/\epsilon_0} = \mu_0c
+[056/356] re               | equation-collected   | classical electron radius
+    r_{\rm e} =  \alpha^2 a_0 = \alpha \lbar_{\rm C}
+[057/356] ecomwl           | no-equation-link     | Compton wavelength
+[058/356] conqu2e2sh       | equation-collected   | conductance quantum
+    G_0 = 2e^2/2\rmpi\hbar
+[059/356] ampere90         | equation-collected   | conventional value of ampere-90
+    A_{90} = (K_{{\rm J}-90}R_{{\rm K}-90}/K_{\rm J}R_{\rm K})\,{\rm A}
+[060/356] charge90         | equation-collected   | conventional value of coulomb-90
+    C_{90} = (K_{{\rm J}-90}R_{{\rm K}-90}/K_{\rm J}R_{\rm K})\,{\rm C}
+[061/356] capacitance90    | equation-collected   | conventional value of farad-90
+    F_{90} = (R_{{\rm K}-90}/R_{{\rm K}})\,{\rm F}
+[062/356] inductance90     | equation-collected   | conventional value of henry-90
+    H_{90} = (R_{\rm K}/R_{{\rm K}-90})\,{\rm H}
+[063/356] kj90             | no-equation-link     | conventional value of Josephson constant
+[064/356] ohm90            | equation-collected   | conventional value of ohm-90
+    {\it \Omega}_{90} = (R_{\rm K}/R_{{\rm K}-90})\,{\rm \Omega}
+[065/356] volt90           | equation-collected   | conventional value of volt-90
+    V_{90} = (K_{{\rm J}-90}/K_{\rm J})\,{\rm V}
+[066/356] rk90             | no-equation-link     | conventional value of von Klitzing constant
+[067/356] power90          | equation-collected   | conventional value of watt-90
+    W_{90} = (K^2_{{\rm J}-90}R_{{\rm K}-90}/K^2_{\rm J}R_{\rm K})\,{\rm W}
+[068/356] xucukalph1       | no-equation-link     | Copper x unit
+[069/356] gdn              | no-equation-link     | deuteron g factor
+[070/356] mud              | no-equation-link     | deuteron magnetic moment
+[071/356] mudsmub          | equation-collected   | deuteron magnetic moment to Bohr magneton ratio
+    \mu_{\rm d}/\mu_{\rm B} = \mu_{\rm d}/(e\hbar/2m_{\rm e})
+[072/356] mudsmun          | equation-collected   | deuteron magnetic moment to nuclear magneton ratio
+    \mu_{\rm d}/\mu_{\rm N} = \mu_{\rm d}/(e\hbar/2m_{\rm p})
+[073/356] md               | no-equation-link     | deuteron mass
+[074/356] mdc2             | no-equation-link     | deuteron mass energy equivalent
+[075/356] mdc2mev          | equation-collected   | deuteron mass energy equivalent in MeV
+    m_{\rm d}c^2/{\rm MeV} = 10^{-6} (m_{\rm d}c^2/{\rm J})/(e/{\rm C})
+[076/356] mdu              | equation-collected   | deuteron mass in u
+    m_{\rm d}/{\rm u} = m_{\rm d}/m_{\rm u}
+[077/356] mmd              | equation-collected   | deuteron molar mass
+    M({\rm d}) = N_{\rm A} m_{\rm d}
+[078/356] ard              | no-equation-link     | deuteron relative atomic mass
+[079/356] rd               | no-equation-link     | deuteron rms charge radius
+[080/356] mudsmuem         | no-equation-link     | deuteron-electron magnetic moment ratio
+[081/356] mdsme            | no-equation-link     | deuteron-electron mass ratio
+[082/356] mudsmunn         | no-equation-link     | deuteron-neutron magnetic moment ratio
+[083/356] mudsmup          | no-equation-link     | deuteron-proton magnetic moment ratio
+[084/356] mdsmp            | no-equation-link     | deuteron-proton mass ratio
+[085/356] esme             | no-equation-link     | electron charge to mass quotient
+[086/356] gem              | equation-collected   | electron g factor
+    g_{\rm e} = -2(1+a_{\rm e}) = 2\mu_{\rm e}/\mu_{\rm B} = 2\mu_{\rm e}/(e\hbar/2m_{\rm e})
+[087/356] gammae           | equation-collected   | electron gyromagnetic ratio
+    \gamma_{\rm e} = 2|\mu_{\rm e}|/\hbar
+[088/356] gammaebar        | no-equation-link     | electron gyromagnetic ratio in MHz/T
+[089/356] muem             | no-equation-link     | electron magnetic moment
+[090/356] ae               | equation-collected   | electron magnetic moment anomaly
+    a_{\rm e} = |\mu_{\rm e}|/\mu_{\rm B} -1 = |\mu_{\rm e}|/(e\hbar/2m_{\rm e}) -1
+[091/356] muemsmub         | equation-collected   | electron magnetic moment to Bohr magneton ratio
+    \mu_{\rm e}/\mu_{\rm B} = \mu_{\rm e}/(e\hbar/2m_{\rm e})
+[092/356] muemsmun         | equation-collected   | electron magnetic moment to nuclear magneton ratio
+    \mu_{\rm e}/\mu_{\rm N} = \mu_{\rm e}/(e\hbar/2m_{\rm p})
+[093/356] me               | no-equation-link     | electron mass
+[094/356] mec2             | no-equation-link     | electron mass energy equivalent
+[095/356] mec2mev          | equation-collected   | electron mass energy equivalent in MeV
+    m_{\rm e}c^2/{\rm MeV} = 10^{-6}(m_{\rm e}c^2/{\rm J})/(e/{\rm C})
+[096/356] meu              | equation-collected   | electron mass in u
+    m_{\rm e}/{\rm u} = m_{\rm e}/m_{\rm u} = N_{\rm A} m_{\rm e}/(10^{-3}\,{\rm kg\,mol}^{-1})
+[097/356] mme              | equation-collected   | electron molar mass
+    M({\rm e}) = N_{\rm A} m_{\rm e}
+[098/356] are              | no-equation-link     | electron relative atomic mass
+[099/356] mesmalpha        | no-equation-link     | electron to alpha particle mass ratio
+[100/356] muemsmuhp        | no-equation-link     | electron to shielded helion magnetic moment ratio
+[101/356] muemsmupp        | no-equation-link     | electron to shielded proton magnetic moment ratio
+[102/356] evj              | equation-collected   | electron volt
+    1\,{\rm eV} = (e/{\rm C})\,{\rm J}
+[103/356] evu              | equation-collected   | electron volt-atomic mass unit relationship
+    (1\,{\rm eV})/c^2 = [(e/{\rm C})\, {\rm J}/(m_{\rm u} \, c^2)]\, {\rm u}
+[104/356] evhr             | equation-collected   | electron volt-hartree relationship
+    1\,{\rm eV} = [(e/{\rm C})\, {\rm J}/(2\,hc\, R_\infty)]\, E_{\rm h}
+[105/356] evhz             | equation-collected   | electron volt-hertz relationship
+    (1\,{\rm eV})/h = [(e/{\rm C})\, {\rm J}/({\rm Hz} \, h)]\, {\rm Hz}
+[106/356] evminv           | equation-collected   | electron volt-inverse meter relationship
+    (1\,{\rm eV})/h c = [(e/{\rm C})\, {\rm J}/({\rm m}^{-1} \, h c)]\,{\rm m}^{-1}
+[107/356] Revj             | equation-collected   | electron volt-joule relationship
+    1\,{\rm eV} = (e/{\rm C})\, {\rm J}
+[108/356] evk              | equation-collected   | electron volt-kelvin relationship
+    (1\,{\rm eV})/k = [(e/{\rm C})\, {\rm J}/({\rm K} \, k)]\, {\rm K}
+[109/356] evkg             | equation-collected   | electron volt-kilogram relationship
+    (1\,{\rm eV})/c^2 = [(e/{\rm C})\, {\rm J}/({\rm kg} \, c^2)]\, {\rm kg}
+[110/356] muemsmud         | no-equation-link     | electron-deuteron magnetic moment ratio
+[111/356] mesmd            | no-equation-link     | electron-deuteron mass ratio
+[112/356] mesmh            | no-equation-link     | electron-helion mass ratio
+[113/356] muemsmumum       | no-equation-link     | electron-muon magnetic moment ratio
+[114/356] mesmmu           | no-equation-link     | electron-muon mass ratio
+[115/356] muemsmunn        | no-equation-link     | electron-neutron magnetic moment ratio
+[116/356] mesmn            | no-equation-link     | electron-neutron mass ratio
+[117/356] muemsmup         | no-equation-link     | electron-proton magnetic moment ratio
+[118/356] mesmp            | no-equation-link     | electron-proton mass ratio
+[119/356] mesmtau          | no-equation-link     | electron-tau mass ratio
+[120/356] mesmt            | no-equation-link     | electron-triton mass ratio
+[121/356] e                | no-equation-link     | elementary charge
+[122/356] eshbar           | no-equation-link     | elementary charge over h-bar
+[123/356] f                | equation-collected   | Faraday constant
+    F = N_{\rm A}e
+[124/356] gf               | no-equation-link     | Fermi coupling constant
+[125/356] alph             | equation-collected   | fine-structure constant
+    \alpha = e^2/4{\rm\pi} \epsilon_0 \hbar c
+[126/356] c11strc          | equation-collected   | first radiation constant
+    c_1 = 2{\rmpi}h c^2= \rmpi\, {\rm sr}\,c_{\rm 1L}
+[127/356] c1l              | equation-collected   | first radiation constant for spectral radiance
+    c_{\rm 1L} = 2h c^2\, {\rm sr}^{-1}
+[128/356] hr               | equation-collected   | Hartree energy
+    E_{\rm h}  = \alpha^2 m _{\rm e} c^2= e^2/4{\rm\pi} \epsilon_0 a_0 = 2hcR_\infty
+[129/356] hrev             | equation-collected   | Hartree energy in eV
+    E_{\rm h}/{\rm eV}  = (2\,hc\,R_\infty/{\rm J})/(e/{\rm C}) = (\alpha^2 m _{\rm e} c^2/{\rm J})/(e/{\rm C})
+[130/356] hru              | equation-collected   | hartree-atomic mass unit relationship
+    (1\,E_{\rm h})/c^2 = [2\,hc\, R_\infty/(m_{\rm u}\,c^2)]\, {\rm u}
+[131/356] Rhrev            | equation-collected   | hartree-electron volt relationship
+    1\,E_{\rm h} = [(2\,hc\, R_\infty/{\rm J})/(e/{\rm C})]\, {\rm eV}
+[132/356] hrhz             | equation-collected   | hartree-hertz relationship
+    (1\,E_{\rm h})/h= [2\,hc\, R_\infty/({\rm Hz}\, h)]\, {\rm Hz}
+[133/356] hrminv           | equation-collected   | hartree-inverse meter relationship
+    (1\,E_{\rm h})/h c= [2\,hc\, R_\infty/({\rm m}^{-1}\,h c)]\,{\rm m}^{-1}
+[134/356] hrj              | equation-collected   | hartree-joule relationship
+    1\,E_{\rm h} = (2\,hc\, R_\infty/{\rm J}) \, {\rm J}
+[135/356] hrk              | equation-collected   | hartree-kelvin relationship
+    (1\,E_{\rm h})/k = [2\,hc\, R_\infty/({\rm K} \,k)]\, {\rm K}
+[136/356] hrkg             | equation-collected   | hartree-kilogram relationship
+    (1\,E_{\rm h})/c^2 = [2\,hc\, R_\infty/({\rm kg} \, c^2)]\, {\rm kg}
+[137/356] ghn              | no-equation-link     | helion g factor
+[138/356] muh              | no-equation-link     | helion magnetic moment
+[139/356] muhsmub          | no-equation-link     | helion magnetic moment to Bohr magneton ratio
+[140/356] muhsmun          | no-equation-link     | helion magnetic moment to nuclear magneton ratio
+[141/356] mh               | no-equation-link     | helion mass
+[142/356] mhc2             | no-equation-link     | helion mass energy equivalent
+[143/356] mhc2mev          | no-equation-link     | helion mass energy equivalent in MeV
+[144/356] mhu              | no-equation-link     | helion mass in u
+[145/356] mmh              | equation-collected   | helion molar mass
+    M({\rm h}) = N_{\rm A} m_{\rm h}
+[146/356] arh              | no-equation-link     | helion relative atomic mass
+[147/356] sigmah           | no-equation-link     | helion shielding shift
+[148/356] mhsme            | no-equation-link     | helion-electron mass ratio
+[149/356] mhsmp            | no-equation-link     | helion-proton mass ratio
+[150/356] hzu              | equation-collected   | hertz-atomic mass unit relationship
+    (1\,{\rm Hz})\,h/c^2 = [{\rm Hz}\,h/(m_{\rm u} \, c^2)]\, {\rm kg}
+[151/356] hzev             | equation-collected   | hertz-electron volt relationship
+    (1\,{\rm Hz})\,h = [({\rm Hz}\,h/{\rm J})/(e/{\rm C})]\, {\rm eV}
+[152/356] hzhr             | equation-collected   | hertz-hartree relationship
+    (1\,{\rm Hz})\,h = [{\rm Hz}\,h/(2\,hc\, R_\infty)]\, E_{\rm h}
+[153/356] hzminv           | equation-collected   | hertz-inverse meter relationship
+    (1\,{\rm Hz}) / c = [{\rm Hz}\,h/({\rm m}^{-1}\,h c )]\,{\rm m}^{-1}
+[154/356] hzj              | equation-collected   | hertz-joule relationship
+    (1\,{\rm Hz})\,h = ({\rm Hz}\,h/{\rm J})\, {\rm J}
+[155/356] hzk              | equation-collected   | hertz-kelvin relationship
+    (1\,{\rm Hz})\,h/k = [{\rm Hz}\,h /({\rm K}\,k)]\, {\rm K}
+[156/356] hzkg             | equation-collected   | hertz-kilogram relationship
+    (1\,{\rm Hz})\,h/c^2 = [{\rm Hz}\,h/({\rm kg}\,c^2)]\, {\rm kg}
+[157/356] nucs             | no-equation-link     | hyperfine transition frequency of Cs-133
+[158/356] alphinv          | equation-collected   | inverse fine-structure constant
+    \alpha^{-1} = 4{\rm\pi} \epsilon_0 \hbar c/e^2
+[159/356] minvu            | equation-collected   | inverse meter-atomic mass unit relationship
+    (1\,{\rm m}^{-1})\,h/c = [{\rm m}^{-1}\,h c /(m_{\rm u}\,c^2)]\, {\rm kg}
+[160/356] minvev           | equation-collected   | inverse meter-electron volt relationship
+    (1\,{\rm m}^{-1})\,h c = [({\rm m}^{-1}\,h c /{\rm J})/(e/{\rm C})]\, {\rm eV}
+[161/356] minvhr           | equation-collected   | inverse meter-hartree relationship
+    (1\,{\rm m}^{-1})\,h c = [{\rm m}^{-1}\,h c /(2\,hc\, R_\infty)]\, E_{\rm h}
+[162/356] minvhz           | equation-collected   | inverse meter-hertz relationship
+    (1\,{\rm m}^{-1})\,c = [{\rm m}^{-1}\,h c /({\rm Hz}\,h)]\, {\rm Hz}
+[163/356] minvj            | equation-collected   | inverse meter-joule relationship
+    (1\,{\rm m}^{-1})\,h c = ({\rm m}^{-1}\,h c /{\rm J})\, {\rm J}
+[164/356] minvk            | equation-collected   | inverse meter-kelvin relationship
+    (1\,{\rm m}^{-1})\,h c /k = [{\rm m}^{-1}\,h c /({\rm K}\,k)]\, {\rm K}
+[165/356] minvkg           | equation-collected   | inverse meter-kilogram relationship
+    (1\,{\rm m}^{-1})\,h/c = [{\rm m}^{-1}\,h c /({\rm kg}\,c^2)]\, {\rm kg}
+[166/356] invconqu         | equation-collected   | inverse of conductance quantum
+    G_0^{-1} = 2\pi\hbar/2e^2
+[167/356] kjos             | equation-collected   | Josephson constant
+    K_{\rm J} = 2e/h
+[168/356] ju               | equation-collected   | joule-atomic mass unit relationship
+    (1\,{\rm J})/c^2  = [{\rm J}/(m_{\rm u} \, c^2)] \, {\rm u}
+[169/356] jev              | equation-collected   | joule-electron volt relationship
+    1\,{\rm J} = [1/(e/{\rm C})] \, {\rm eV}
+[170/356] jhr              | equation-collected   | joule-hartree relationship
+    1\,{\rm J} = [{\rm J}/(2\,hc\,R_\infty)] \, E_{\rm h}
+[171/356] jhz              | equation-collected   | joule-hertz relationship
+    (1\,{\rm J})/h  = [{\rm J}/({\rm Hz} \, h)] \, {\rm Hz}
+[172/356] jminv            | equation-collected   | joule-inverse meter relationship
+    (1\,{\rm J})/h c = [{\rm J}/({\rm m}^{-1} \, h c)] \, {\rm m}^{-1}
+[173/356] jk               | equation-collected   | joule-kelvin relationship
+    (1\,{\rm J})/k = [{\rm J}/({\rm K} \, k)] \, {\rm K}
+[174/356] jkg              | equation-collected   | joule-kilogram relationship
+    (1\,{\rm J})/c^2 = [{\rm J}/({\rm kg} \, c^2)] \, {\rm kg}
+[175/356] ku               | equation-collected   | kelvin-atomic mass unit relationship
+    (1\,{\rm K})\,k/c^2 = [{\rm K}\, k/(m_{\rm u} \, c^2)]\, {\rm u}
+[176/356] Rkev             | equation-collected   | kelvin-electron volt relationship
+    (1\,{\rm K})\,k = [({\rm K}\, k/{\rm J})/(e/{\rm C})]\, {\rm eV}
+[177/356] khr              | equation-collected   | kelvin-hartree relationship
+    (1\,{\rm K})\,k = [{\rm K}\, k/(2\,hc\,R_\infty)]\, E_{\rm h}
+[178/356] khz              | equation-collected   | kelvin-hertz relationship
+    (1\,{\rm K})\,k/h = [{\rm K}\, k/({\rm Hz}\, h)]\, {\rm Hz}
+[179/356] kminv            | equation-collected   | kelvin-inverse meter relationship
+    (1\,{\rm K})\,k/h c = [{\rm K}\, k/({\rm m}^{-1}\,h c)]\,{\rm m}^{-1}
+[180/356] kj               | equation-collected   | kelvin-joule relationship
+    (1\,{\rm K})\,k = ({\rm K}\, k/{\rm J})\,{\rm J}
+[181/356] kkg              | equation-collected   | kelvin-kilogram relationship
+    (1\,{\rm K})\,k/c^2 = [{\rm K}\, k/({\rm kg}\, c^2)]\,{\rm kg}
+[182/356] kgu              | equation-collected   | kilogram-atomic mass unit relationship
+    1\,{\rm kg} = ({\rm kg}/m_{\rm u}) \, {\rm u}
+[183/356] kgev             | equation-collected   | kilogram-electron volt relationship
+    (1\,{\rm kg})c^2 = [({\rm kg}\,c^2/{\rm J})/(e/{\rm C})] \, {\rm eV}
+[184/356] kghr             | equation-collected   | kilogram-hartree relationship
+    (1\,{\rm kg})c^2 = [{\rm kg}\,c^2/(2\,hc\,R_\infty)] \, E_{\rm h}
+[185/356] kghz             | equation-collected   | kilogram-hertz relationship
+    (1\,{\rm kg})c^2/h = [{\rm kg}\,c^2/{\rm Hz} \, h)] \, {\rm Hz}
+[186/356] kgminv           | equation-collected   | kilogram-inverse meter relationship
+    (1\,{\rm kg})c/h = [{\rm kg}\,c^2/({\rm m}^{-1} \, h c)] \, {\rm m}^{-1}
+[187/356] kgj              | equation-collected   | kilogram-joule relationship
+    (1\,{\rm kg})c^2 = ({\rm kg}\,c^2/{\rm J}) \, {\rm J}
+[188/356] kgk              | equation-collected   | kilogram-kelvin relationship
+    (1\,{\rm kg})c^2/k = ({\rm kg}\,c^2/{\rm K}\,k)] \, {\rm K}
+[189/356] asil             | equation-collected   | lattice parameter of silicon
+    a = \sqrt{8}\, d_{220}
+[190/356] d220sil          | equation-collected   | lattice spacing of ideal Si (220)
+    d_{220} = a/\sqrt{8}
+[191/356] n0               | equation-collected   | Loschmidt constant (273.15 K, 100 kPa)
+    n_0 = N_{\rm A} /V_{\rm m}\quad (273.15\,{\rm K}, \, 101.325\,{\rm kPa})
+[192/356] n0std            | no-equation-link     | Loschmidt constant (273.15 K, 101.325 kPa)
+[193/356] kcd              | no-equation-link     | luminous efficacy
+[194/356] flxquhs2e        | equation-collected   | magnetic flux quantum
+    {\it\Phi}_0 = 2\rmpi \hbar/2e
+[195/356] r                | equation-collected   | molar gas constant
+    R = N_{\rm A}k
+[196/356] mu               | equation-collected   | molar mass constant
+    M_{\rm u} = {1\over{12}} M(^{12}{\rm C})
+[197/356] mm12c            | equation-collected   | molar mass of carbon-12
+    M(^{12}{\rm C}) = N_{\rm A} m(^{12}{\rm C})
+[198/356] nah              | no-equation-link     | molar Planck constant
+[199/356] mvol             | equation-collected   | molar volume of ideal gas (273.15 K, 100 kPa)
+    V_{\rm m} = RT/p \quad (273.15\,{\rm K}, \, 100\,{\rm kPa})
+[200/356] mvolstd          | equation-collected   | molar volume of ideal gas (273.15 K, 101.325 kPa)
+    V_{\rm m} = RT/p \quad (273.15\,{\rm K}, \, 101.325\,{\rm kPa})
+[201/356] mvolsil          | equation-collected   | molar volume of silicon
+    V_{\rm m}({\rm Si}) = N_{\rm A} a^3/8
+[202/356] xumokalph1       | no-equation-link     | Molybdenum x unit
+[203/356] mcomwl           | no-equation-link     | muon Compton wavelength
+[204/356] gmum             | no-equation-link     | muon g factor
+[205/356] mumum            | no-equation-link     | muon magnetic moment
+[206/356] am               | value-error          | muon magnetic moment anomaly
+[207/356] amu              | equation-collected   | muon magnetic moment anomaly
+    a_{\rm\mu} = |\mu_{\rm\mu}|/(e\hbar/2m_{\rm\mu}) -1
+[208/356] mumumsmub        | no-equation-link     | muon magnetic moment to Bohr magneton ratio
+[209/356] mumumsmun        | no-equation-link     | muon magnetic moment to nuclear magneton ratio
+[210/356] mmu              | no-equation-link     | muon mass
+[211/356] mmuc2            | no-equation-link     | muon mass energy equivalent
+[212/356] mmuc2mev         | equation-collected   | muon mass energy equivalent in MeV
+    m_{\rm\mu}c^2/{\rm MeV} = 10^{-6} (m_{\rm\mu}c^2/{\rm J})/(e/{\rm C})
+[213/356] mmuu             | equation-collected   | muon mass in u
+    m_{\rm\mu}/{\rm u} = m_{\rm\mu}/m_{\rm u}
+[214/356] mmmu             | equation-collected   | muon molar mass
+    M({\rm\mu}) = N_{\rm A}m_{\rm\mu}
+[215/356] mmusme           | no-equation-link     | muon-electron mass ratio
+[216/356] mmusmn           | no-equation-link     | muon-neutron mass ratio
+[217/356] mumumsmup        | no-equation-link     | muon-proton magnetic moment ratio
+[218/356] mmusmp           | no-equation-link     | muon-proton mass ratio
+[219/356] mmusmtau         | no-equation-link     | muon-tau mass ratio
+[220/356] Nhbar            | no-equation-link     | natural unit of action
+[221/356] Nhbarev          | equation-collected   | natural unit of action in eV s
+    \hbar/({\rm eV\,s}) = [\hbar/({\rm J\,s})]/(e/{\rm C})
+[222/356] Nmec2            | no-equation-link     | natural unit of energy
+[223/356] Nmec2mev         | equation-collected   | natural unit of energy in MeV
+    m_{\rm e}c^2/{\rm MeV} = 10^{-6} (m_{\rm e}c^2/{\rm J})/(e/{\rm C})
+[224/356] Necomwlbar       | equation-collected   | natural unit of length
+    \lbar_{\rm C} = \hbar/m_{\rm e}c
+[225/356] Nme              | no-equation-link     | natural unit of mass
+[226/356] mec              | no-equation-link     | natural unit of momentum
+[227/356] mecmevsc         | equation-collected   | natural unit of momentum in MeV/c
+    (m_{\rm e}c)/({\rm MeV}/c) = 10^{-6} (m_{\rm e}c^2/{\rm J})/(e/{\rm C})
+[228/356] nut              | no-equation-link     | natural unit of time
+[229/356] Nc               | no-equation-link     | natural unit of velocity
+[230/356] ncomwl           | no-equation-link     | neutron Compton wavelength
+[231/356] gnn              | equation-collected   | neutron g factor
+    g_{\rm n} = 2\mu_{\rm n}/(e \hbar /2m_{\rm p})
+[232/356] gamman           | equation-collected   | neutron gyromagnetic ratio
+    \gamma_{\rm n} = 2|\mu_{\rm n}|/\hbar
+[233/356] gammanbar        | no-equation-link     | neutron gyromagnetic ratio in MHz/T
+[234/356] munn             | no-equation-link     | neutron magnetic moment
+[235/356] munsmub          | equation-collected   | neutron magnetic moment to Bohr magneton ratio
+    \mu_{\rm n}/\mu_{\rm B} = \mu_{\rm n}/(e\hbar/2m_{\rm e})
+[236/356] munsmun          | equation-collected   | neutron magnetic moment to nuclear magneton ratio
+    \mu_{\rm n}/\mu_{\rm N} = \mu_{\rm n}/(e\hbar/2m_{\rm p})
+[237/356] mn               | no-equation-link     | neutron mass
+[238/356] mnc2             | no-equation-link     | neutron mass energy equivalent
+[239/356] mnc2mev          | equation-collected   | neutron mass energy equivalent in MeV
+    m_{\rm n}c^2/{\rm MeV} = 10^{-6} (m_{\rm n}c^2/{\rm J})/(e/{\rm C})
+[240/356] mnu              | equation-collected   | neutron mass in u
+    m_{\rm n}/{\rm u} = m_{\rm n}/m_{\rm u}
+[241/356] mmn              | equation-collected   | neutron molar mass
+    M({\rm n}) = N_{\rm A}m_{\rm n}
+[242/356] arn              | no-equation-link     | neutron relative atomic mass
+[243/356] munsmupp         | no-equation-link     | neutron to shielded proton magnetic moment ratio
+[244/356] munsmue          | no-equation-link     | neutron-electron magnetic moment ratio
+[245/356] mnsme            | no-equation-link     | neutron-electron mass ratio
+[246/356] mnsmmu           | no-equation-link     | neutron-muon mass ratio
+[247/356] munsmup          | no-equation-link     | neutron-proton magnetic moment ratio
+[248/356] mnmmp            | no-equation-link     | neutron-proton mass difference
+[249/356] mnmmpc2          | no-equation-link     | neutron-proton mass difference energy equivalent
+[250/356] mnmmpc2mev       | no-equation-link     | neutron-proton mass difference energy equivalent in MeV
+[251/356] mnmmpu           | no-equation-link     | neutron-proton mass difference in u
+[252/356] mnsmp            | no-equation-link     | neutron-proton mass ratio
+[253/356] mnsmtau          | no-equation-link     | neutron-tau mass ratio
+[254/356] bg               | no-equation-link     | Newtonian constant of gravitation
+[255/356] bgspu            | no-equation-link     | Newtonian constant of gravitation over h-bar c
+[256/356] mun              | equation-collected   | nuclear magneton
+    \mu_{\rm N} = e\hbar/2m_{\rm p}
+[257/356] munev            | equation-collected   | nuclear magneton in eV/T
+    \mu_{\rm N}/({\rm eV} \,{\rm T^{-1}}) = [\mu_{\rm N}/({\rm J\, T}^{-1})]/(e/\rm C)
+[258/356] munshcminv       | no-equation-link     | nuclear magneton in inverse meter per tesla
+[259/356] munskk           | equation-collected   | nuclear magneton in K/T
+    \mu_{\rm N}/k = e\hbar/2m_{\rm p}k
+[260/356] munshhz          | no-equation-link     | nuclear magneton in MHz/T
+[261/356] h                | no-equation-link     | Planck constant
+[262/356] hev              | equation-collected   | Planck constant in eV/Hz
+    h/({\rm eV \,s}) = [h/ ( {\rm J\,s} ) ]/(e/{\rm C})
+[263/356] plkl             | equation-collected   | Planck length
+    l_{\rm P} = \hbar/m_{\rm P} c = (\hbar G/c^3)^{1/2}
+[264/356] plkm             | equation-collected   | Planck mass
+    m_{\rm P} = (\hbar c/G)^{1/2}
+[265/356] plkmc2gev        | no-equation-link     | Planck mass energy equivalent in GeV
+[266/356] plktmp           | equation-collected   | Planck temperature
+    T_{\rm p} = m_{\rm p}c^2/k = (\hbar c^5/G)^{1/2}/k
+[267/356] plkt             | equation-collected   | Planck time
+    t_{\rm P} = l_{\rm P}/c = (\hbar G/c^5)^{1/2}
+[268/356] esmp             | no-equation-link     | proton charge to mass quotient
+[269/356] pcomwl           | no-equation-link     | proton Compton wavelength
+[270/356] gp               | equation-collected   | proton g factor
+    g_{\rm p} = 2\mu_{\rm p}/\mu_{\rm N}
+[271/356] gammap           | equation-collected   | proton gyromagnetic ratio
+    \gamma_{\rm p} = 2\mu_{\rm p}/\hbar
+[272/356] gammapbar        | equation-collected   | proton gyromagnetic ratio in MHz/T
+    \gamma_{\rm p} = 2\mu_{\rm p}/\hbar
+[273/356] mup              | no-equation-link     | proton magnetic moment
+[274/356] mupsmub          | equation-collected   | proton magnetic moment to Bohr magneton ratio
+    \mu_{\rm p}/\mu_{\rm B} = \mu_{\rm p}/(e\hbar/2m_{\rm e})
+[275/356] mupsmun          | equation-collected   | proton magnetic moment to nuclear magneton ratio
+    \mu_{\rm p}/\mu_{\rm N} = \mu_{\rm p}/(e\hbar/2m_{\rm p})
+[276/356] sigmapp          | equation-collected   | proton magnetic shielding correction
+    \sigma_{\rm p}^\prime = 1-\mu_{\rm p}^\prime/\mu_{\rm p}
+[277/356] mp               | no-equation-link     | proton mass
+[278/356] mpc2             | no-equation-link     | proton mass energy equivalent
+[279/356] mpc2mev          | equation-collected   | proton mass energy equivalent in MeV
+    m_{\rm p} c^2/{\rm MeV} = 10^{-6} (m_{\rm p} c^2/{\rm J})/(e/{\rm C})
+[280/356] mpu              | equation-collected   | proton mass in u
+    m_{\rm p}/{\rm u} = m_{\rm p}/m_{\rm u}
+[281/356] mmp              | equation-collected   | proton molar mass
+    M({\rm p}) = N_{\rm A} m_{\rm p}
+[282/356] arp              | no-equation-link     | proton relative atomic mass
+[283/356] rp               | no-equation-link     | proton rms charge radius
+[284/356] mpsme            | no-equation-link     | proton-electron mass ratio
+[285/356] mpsmmu           | no-equation-link     | proton-muon mass ratio
+[286/356] mupsmunn         | no-equation-link     | proton-neutron magnetic moment ratio
+[287/356] mpsmn            | no-equation-link     | proton-neutron mass ratio
+[288/356] mpsmtau          | no-equation-link     | proton-tau mass ratio
+[289/356] qucirchs2me      | no-equation-link     | quantum of circulation
+[290/356] hsme             | no-equation-link     | quantum of circulation times 2
+[291/356] ecomwlbar        | equation-collected   | reduced Compton wavelength
+    \lbar_{\rm C} = \hbar/m_{\rm e}c = \alpha a_0
+[292/356] mcomwlbar        | equation-collected   | reduced muon Compton wavelength
+    \lbar_{\rm C,\mu} = \hbar/m_{\rm\mu}c
+[293/356] ncomwlbar        | equation-collected   | reduced neutron Compton wavelength
+    \lbar_{\rm C,n} = \hbar/m_{\rm n}c
+[294/356] hbar             | no-equation-link     | reduced Planck constant
+[295/356] hbarev           | equation-collected   | reduced Planck constant in eV s
+    \hbar/({\rm eV\,s}) = [\hbar/({\rm J\,s})]/(e/{\rm C})
+[296/356] hbcmevf          | no-equation-link     | reduced Planck constant times c in MeV fm
+[297/356] pcomwlbar        | equation-collected   | reduced proton Compton wavelength
+    \lbar_{\rm C,p} = \hbar/m_{\rm p} c
+[298/356] tcomwlbar        | equation-collected   | reduced tau Compton wavelength
+    \lbar_{\rm C,\tau} = \hbar/m_{\rm\tau} c
+[299/356] ryd              | equation-collected   | Rydberg constant
+    R_\infty = \alpha^2 m_{\rm e} c/2h
+[300/356] rydchz           | equation-collected   | Rydberg constant times c in Hz
+    cR_\infty = \alpha^2 m_{\rm e} c^2/2h
+[301/356] rydhcev          | equation-collected   | Rydberg constant times hc in eV
+    hcR_\infty/{\rm eV} = ({1\over2}\alpha^2 m_{\rm e} c^2/{\rm J})/(e/{\rm C})
+[302/356] rydhcj           | equation-collected   | Rydberg constant times hc in J
+    hcR_\infty = \alpha^2 m_{\rm e} c^2/2
+[303/356] s0sr             | equation-collected   | Sackur-Tetrode constant (1 K, 100 kPa)
+    S_0/R = {5\over2} + \ln [(m_{\rm u} k T_1/2\rmpi\hbar^2)^{3/2} k T_1/p_0] \quad (1\,{\rm K},\, 100\,{\rm kPa})
+[304/356] s0srstd          | equation-collected   | Sackur-Tetrode constant (1 K, 101.325 kPa)
+    S_0/R = {5\over2} + \ln [(m_{\rm u} k T_1/2\rmpi\hbar^2)^{3/2} k T_1/p_0] \quad (1\,{\rm K},\, 101.325\,{\rm kPa})
+[305/356] c22ndrc          | equation-collected   | second radiation constant
+    c_2 = h c/k
+[306/356] gammahp          | equation-collected   | shielded helion gyromagnetic ratio
+    \gamma_{\rm h}^\prime(^3{\rm He}) = 2|\mu_{\rm h}^\prime(^3{\rm He})|/\hbar
+[307/356] gammahpbar       | equation-collected   | shielded helion gyromagnetic ratio in MHz/T
+    \gamma_{\rm h}^\prime(^3{\rm He}) = 2|\mu_{\rm h}^\prime(^3{\rm He})|/\hbar
+[308/356] muhp             | no-equation-link     | shielded helion magnetic moment
+[309/356] muhpsmub         | equation-collected   | shielded helion magnetic moment to Bohr magneton ratio
+    \mu_{\rm h}^\prime(^3{\rm He})/\mu_{\rm B} = \mu_{\rm h}^\prime(^3{\rm He})/(e\hbar/2m_{\rm e})
+[310/356] muhpsmun         | equation-collected   | shielded helion magnetic moment to nuclear magneton ratio
+    \mu_{\rm h}^\prime(^3{\rm He})/\mu_{\rm N} = \mu_{\rm h}^\prime(^3{\rm He})/(e\hbar/2m_{\rm p})
+[311/356] muhpsmup         | no-equation-link     | shielded helion to proton magnetic moment ratio
+[312/356] muhpsmupp        | no-equation-link     | shielded helion to shielded proton magnetic moment ratio
+[313/356] gammapp          | equation-collected   | shielded proton gyromagnetic ratio
+    \gamma_{\rm p}^\prime = 2\mu_{\rm p}^\prime/\hbar
+[314/356] gammappbar       | equation-collected   | shielded proton gyromagnetic ratio in MHz/T
+    \gamma_{\rm p}^\prime = 2\mu_{\rm p}^\prime/\hbar
+[315/356] mupp             | no-equation-link     | shielded proton magnetic moment
+[316/356] muppsmub         | equation-collected   | shielded proton magnetic moment to Bohr magneton ratio
+    \mu_{\rm p}^\prime/\mu_{\rm B} =  \mu_{\rm p}^\prime/(e\hbar/2m_{\rm e})
+[317/356] muppsmun         | equation-collected   | shielded proton magnetic moment to nuclear magneton ratio
+    \mu_{\rm p}^\prime/\mu_{\rm N} =  \mu_{\rm p}^\prime/(e\hbar/2m_{\rm p})
+[318/356] sdp              | no-equation-link     | shielding difference of d and p in HD
+[319/356] stp              | no-equation-link     | shielding difference of t and p in HT
+[320/356] c                | no-equation-link     | speed of light in vacuum
+[321/356] gn               | no-equation-link     | standard acceleration of gravity
+[322/356] stdatm           | no-equation-link     | standard atmosphere
+[323/356] stdspr           | no-equation-link     | standard-state pressure
+[324/356] sigma            | equation-collected   | Stefan-Boltzmann constant
+    \sigma = ({\rm\pi}^2/60) k^4/\hbar^3 c^2
+[325/356] tcomwl           | no-equation-link     | tau Compton wavelength
+[326/356] mtauc2mev        | equation-collected   | tau energy equivalent
+    m_{\rm\tau}/{\rm MeV} = 10^{-6} (m_{\rm\tau} c^2/{\rm J})/(e/{\rm C})
+[327/356] mtau             | no-equation-link     | tau mass
+[328/356] mtauc2           | no-equation-link     | tau mass energy equivalent
+[329/356] mtauu            | equation-collected   | tau mass in u
+    m_{\rm\tau}/{\rm u} = m_{\rm\tau}/m_{\rm u}
+[330/356] mmtau            | equation-collected   | tau molar mass
+    M({\rm\tau}) = N_{\rm A} m_{\rm\tau}
+[331/356] mtausme          | no-equation-link     | tau-electron mass ratio
+[332/356] mtausmmu         | no-equation-link     | tau-muon mass ratio
+[333/356] mtausmn          | no-equation-link     | tau-neutron mass ratio
+[334/356] mtausmp          | no-equation-link     | tau-proton mass ratio
+[335/356] sigmae           | equation-collected   | Thomson cross section
+    \sigma_{\rm e} = (8{\rm\pi}/3)r_{\rm e}^2 = (8{\rm\pi}/3)\alpha^4 a_0^2
+[336/356] gtn              | no-equation-link     | triton g factor
+[337/356] mut              | no-equation-link     | triton magnetic moment
+[338/356] mutsmub          | no-equation-link     | triton magnetic moment to Bohr magneton ratio
+[339/356] mutsmun          | no-equation-link     | triton magnetic moment to nuclear magneton ratio
+[340/356] mt               | no-equation-link     | triton mass
+[341/356] mtc2             | no-equation-link     | triton mass energy equivalent
+[342/356] mtc2mev          | no-equation-link     | triton mass energy equivalent in MeV
+[343/356] mtu              | no-equation-link     | triton mass in u
+[344/356] mmt              | equation-collected   | triton molar mass
+    M({\rm t}) = N_{\rm A} m_{\rm t}
+[345/356] art              | no-equation-link     | triton relative atomic mass
+[346/356] mutsmup          | no-equation-link     | triton to proton magnetic moment ratio
+[347/356] mtsme            | no-equation-link     | triton-electron mass ratio
+[348/356] mtsmp            | no-equation-link     | triton-proton mass ratio
+[349/356] ukg              | equation-collected   | unified atomic mass unit
+    1\,{\rm u} = m_{\rm u} = {1\over{12}} m(^{12}{\rm C})
+[350/356] ep0              | equation-collected   | vacuum electric permittivity
+    \epsilon_0 = 1/\mu_0 c^2
+[351/356] mu0              | equation-collected   | vacuum magnetic permeability
+    \mu_0 = 4\rmpi\alpha \hbar/(e^2 c)
+[352/356] rk               | equation-collected   | von Klitzing constant
+    R_{\rm K} = \mu_0 c/2\alpha= 2\rmpi\hbar/e^2
+[353/356] rmwmz            | no-equation-link     | W to Z mass ratio
+[354/356] sin2th           | equation-collected   | weak mixing angle
+    \sin^2 \theta_{\rm W} = 1 - (m_{\rm W}/m_{\rm Z})^2
+[355/356] bpwien           | no-equation-link     | Wien frequency displacement law constant
+[356/356] bwien            | equation-collected   | Wien wavelength displacement law constant
+    b = (h c/k)/4.965\, 114\, 231\, ...
+
+=== COLLECTION SUMMARY ===
+Indexed constants: 356
+Processed constants: 356
+equation-collected: 177
+no-equation-link: 178
+value-error: 1
+Collected equation expressions: 177
+
+=== UNRESOLVED RETRIEVALS ===
+am [{'error': 'NIST returned an invalid or blocked page'}]
+
+=== RELATION CATALOGUE ===
+mmal | alpha particle molar mass | M({\rm \alpha}) = N_{\rm A} m_{\rm \alpha}
+u | atomic mass constant | m_{\rm u} = {1\over{12}} m(^{12}{\rm C})
+uj | atomic mass constant energy equivalent | (1\,{\rm u})\,c^2 = (m_{\rm u} \, c^2/{\rm J}) \,{\rm J}
+muc2mev | atomic mass constant energy equivalent in MeV | m_{\rm u}c^2/{\rm MeV} = 10^{-6} (m_{\rm u}c^2/{\rm J})/(e/{\rm C})
+uev | atomic mass unit-electron volt relationship | (1\,{\rm u})\,c^2 = [(m_{\rm u}\,c^2/{\rm J})/(e/{\rm C})]\, {\rm eV}
+uhr | atomic mass unit-hartree relationship | (1\,{\rm u})\,c^2 = [m_{\rm u}\,c^2/(2\,hc\, R_\infty)]\, E_{\rm h}
+uhz | atomic mass unit-hertz relationship | (1\,{\rm u})\,c^2/h = [m_{\rm u}\,c^2/({\rm Hz} \, h)]\, {\rm Hz}
+uminv | atomic mass unit-inverse meter relationship | (1\,{\rm u})\,c/h = [m_{\rm u}\,c^2/({\rm m}^{-1}\,h c)]\,{\rm m}^{-1}
+uk | atomic mass unit-kelvin relationship | (1\,{\rm u})\,c^2/k = [m_{\rm u}\,c^2/({\rm K} \, k)]\, {\rm K}
+Rukg | atomic mass unit-kilogram relationship | 1\,{\rm u} = (m_{\rm u}/{\rm kg})\, {\rm u}
+Ahr | atomic unit of energy | E_{\rm h} = \alpha^2 m_{\rm e}c^2= e^2/4{\rm\pi} \epsilon_0 a_0 = 2hc\, R_\infty
+Abohrrada0 | atomic unit of length | a_0 = \hbar/\alpha m_{\rm e}c = 4{\rm\pi} \epsilon_0 \hbar^2/m_{\rm e}e^2
+aumdm | atomic unit of magnetic dipole moment | \hbar e/m_{\rm e} = 2\mu_{\rm B}
+auvel | atomic unit of velocity | a_0 E_{\rm h}/\hbar = \alpha c
+mub | Bohr magneton | \mu_{\rm B} = e\hbar/2m_{\rm e}
+mubev | Bohr magneton in eV/T | \mu_{\rm B}/({\rm eV}\, {\rm T^{-1}}) = [\mu_{\rm B}/({\rm J\, T}^{-1})]/(e/\rm C)
+mubskk | Bohr magneton in K/T | \mu_{\rm B}/k = e\hbar/2m_{\rm e}k
+bohrrada0 | Bohr radius | a_0 = \hbar/\alpha m_{\rm e}c = 4{\rm\pi} \epsilon_0 \hbar^2/m_{\rm e} e^2
+kev | Boltzmann constant in eV/K | k/({\rm eV\, K}^{-1}) = [R/({\rm J\,K}^{-1}\, N_{\rm A})] / (e/{\rm C})
+z0 | characteristic impedance of vacuum | Z_0 = \sqrt{\mu_0/\epsilon_0} = \mu_0c
+re | classical electron radius | r_{\rm e} =  \alpha^2 a_0 = \alpha \lbar_{\rm C}
+conqu2e2sh | conductance quantum | G_0 = 2e^2/2\rmpi\hbar
+ampere90 | conventional value of ampere-90 | A_{90} = (K_{{\rm J}-90}R_{{\rm K}-90}/K_{\rm J}R_{\rm K})\,{\rm A}
+charge90 | conventional value of coulomb-90 | C_{90} = (K_{{\rm J}-90}R_{{\rm K}-90}/K_{\rm J}R_{\rm K})\,{\rm C}
+capacitance90 | conventional value of farad-90 | F_{90} = (R_{{\rm K}-90}/R_{{\rm K}})\,{\rm F}
+inductance90 | conventional value of henry-90 | H_{90} = (R_{\rm K}/R_{{\rm K}-90})\,{\rm H}
+ohm90 | conventional value of ohm-90 | {\it \Omega}_{90} = (R_{\rm K}/R_{{\rm K}-90})\,{\rm \Omega}
+volt90 | conventional value of volt-90 | V_{90} = (K_{{\rm J}-90}/K_{\rm J})\,{\rm V}
+power90 | conventional value of watt-90 | W_{90} = (K^2_{{\rm J}-90}R_{{\rm K}-90}/K^2_{\rm J}R_{\rm K})\,{\rm W}
+mudsmub | deuteron magnetic moment to Bohr magneton ratio | \mu_{\rm d}/\mu_{\rm B} = \mu_{\rm d}/(e\hbar/2m_{\rm e})
+mudsmun | deuteron magnetic moment to nuclear magneton ratio | \mu_{\rm d}/\mu_{\rm N} = \mu_{\rm d}/(e\hbar/2m_{\rm p})
+mdc2mev | deuteron mass energy equivalent in MeV | m_{\rm d}c^2/{\rm MeV} = 10^{-6} (m_{\rm d}c^2/{\rm J})/(e/{\rm C})
+mdu | deuteron mass in u | m_{\rm d}/{\rm u} = m_{\rm d}/m_{\rm u}
+mmd | deuteron molar mass | M({\rm d}) = N_{\rm A} m_{\rm d}
+gem | electron g factor | g_{\rm e} = -2(1+a_{\rm e}) = 2\mu_{\rm e}/\mu_{\rm B} = 2\mu_{\rm e}/(e\hbar/2m_{\rm e})
+gammae | electron gyromagnetic ratio | \gamma_{\rm e} = 2|\mu_{\rm e}|/\hbar
+ae | electron magnetic moment anomaly | a_{\rm e} = |\mu_{\rm e}|/\mu_{\rm B} -1 = |\mu_{\rm e}|/(e\hbar/2m_{\rm e}) -1
+muemsmub | electron magnetic moment to Bohr magneton ratio | \mu_{\rm e}/\mu_{\rm B} = \mu_{\rm e}/(e\hbar/2m_{\rm e})
+muemsmun | electron magnetic moment to nuclear magneton ratio | \mu_{\rm e}/\mu_{\rm N} = \mu_{\rm e}/(e\hbar/2m_{\rm p})
+mec2mev | electron mass energy equivalent in MeV | m_{\rm e}c^2/{\rm MeV} = 10^{-6}(m_{\rm e}c^2/{\rm J})/(e/{\rm C})
+meu | electron mass in u | m_{\rm e}/{\rm u} = m_{\rm e}/m_{\rm u} = N_{\rm A} m_{\rm e}/(10^{-3}\,{\rm kg\,mol}^{-1})
+mme | electron molar mass | M({\rm e}) = N_{\rm A} m_{\rm e}
+evj | electron volt | 1\,{\rm eV} = (e/{\rm C})\,{\rm J}
+evu | electron volt-atomic mass unit relationship | (1\,{\rm eV})/c^2 = [(e/{\rm C})\, {\rm J}/(m_{\rm u} \, c^2)]\, {\rm u}
+evhr | electron volt-hartree relationship | 1\,{\rm eV} = [(e/{\rm C})\, {\rm J}/(2\,hc\, R_\infty)]\, E_{\rm h}
+evhz | electron volt-hertz relationship | (1\,{\rm eV})/h = [(e/{\rm C})\, {\rm J}/({\rm Hz} \, h)]\, {\rm Hz}
+evminv | electron volt-inverse meter relationship | (1\,{\rm eV})/h c = [(e/{\rm C})\, {\rm J}/({\rm m}^{-1} \, h c)]\,{\rm m}^{-1}
+Revj | electron volt-joule relationship | 1\,{\rm eV} = (e/{\rm C})\, {\rm J}
+evk | electron volt-kelvin relationship | (1\,{\rm eV})/k = [(e/{\rm C})\, {\rm J}/({\rm K} \, k)]\, {\rm K}
+evkg | electron volt-kilogram relationship | (1\,{\rm eV})/c^2 = [(e/{\rm C})\, {\rm J}/({\rm kg} \, c^2)]\, {\rm kg}
+f | Faraday constant | F = N_{\rm A}e
+alph | fine-structure constant | \alpha = e^2/4{\rm\pi} \epsilon_0 \hbar c
+c11strc | first radiation constant | c_1 = 2{\rmpi}h c^2= \rmpi\, {\rm sr}\,c_{\rm 1L}
+c1l | first radiation constant for spectral radiance | c_{\rm 1L} = 2h c^2\, {\rm sr}^{-1}
+hr | Hartree energy | E_{\rm h}  = \alpha^2 m _{\rm e} c^2= e^2/4{\rm\pi} \epsilon_0 a_0 = 2hcR_\infty
+hrev | Hartree energy in eV | E_{\rm h}/{\rm eV}  = (2\,hc\,R_\infty/{\rm J})/(e/{\rm C}) = (\alpha^2 m _{\rm e} c^2/{\rm J})/(e/{\rm C})
+hru | hartree-atomic mass unit relationship | (1\,E_{\rm h})/c^2 = [2\,hc\, R_\infty/(m_{\rm u}\,c^2)]\, {\rm u}
+Rhrev | hartree-electron volt relationship | 1\,E_{\rm h} = [(2\,hc\, R_\infty/{\rm J})/(e/{\rm C})]\, {\rm eV}
+hrhz | hartree-hertz relationship | (1\,E_{\rm h})/h= [2\,hc\, R_\infty/({\rm Hz}\, h)]\, {\rm Hz}
+hrminv | hartree-inverse meter relationship | (1\,E_{\rm h})/h c= [2\,hc\, R_\infty/({\rm m}^{-1}\,h c)]\,{\rm m}^{-1}
+hrj | hartree-joule relationship | 1\,E_{\rm h} = (2\,hc\, R_\infty/{\rm J}) \, {\rm J}
+hrk | hartree-kelvin relationship | (1\,E_{\rm h})/k = [2\,hc\, R_\infty/({\rm K} \,k)]\, {\rm K}
+hrkg | hartree-kilogram relationship | (1\,E_{\rm h})/c^2 = [2\,hc\, R_\infty/({\rm kg} \, c^2)]\, {\rm kg}
+mmh | helion molar mass | M({\rm h}) = N_{\rm A} m_{\rm h}
+hzu | hertz-atomic mass unit relationship | (1\,{\rm Hz})\,h/c^2 = [{\rm Hz}\,h/(m_{\rm u} \, c^2)]\, {\rm kg}
+hzev | hertz-electron volt relationship | (1\,{\rm Hz})\,h = [({\rm Hz}\,h/{\rm J})/(e/{\rm C})]\, {\rm eV}
+hzhr | hertz-hartree relationship | (1\,{\rm Hz})\,h = [{\rm Hz}\,h/(2\,hc\, R_\infty)]\, E_{\rm h}
+hzminv | hertz-inverse meter relationship | (1\,{\rm Hz}) / c = [{\rm Hz}\,h/({\rm m}^{-1}\,h c )]\,{\rm m}^{-1}
+hzj | hertz-joule relationship | (1\,{\rm Hz})\,h = ({\rm Hz}\,h/{\rm J})\, {\rm J}
+hzk | hertz-kelvin relationship | (1\,{\rm Hz})\,h/k = [{\rm Hz}\,h /({\rm K}\,k)]\, {\rm K}
+hzkg | hertz-kilogram relationship | (1\,{\rm Hz})\,h/c^2 = [{\rm Hz}\,h/({\rm kg}\,c^2)]\, {\rm kg}
+alphinv | inverse fine-structure constant | \alpha^{-1} = 4{\rm\pi} \epsilon_0 \hbar c/e^2
+minvu | inverse meter-atomic mass unit relationship | (1\,{\rm m}^{-1})\,h/c = [{\rm m}^{-1}\,h c /(m_{\rm u}\,c^2)]\, {\rm kg}
+minvev | inverse meter-electron volt relationship | (1\,{\rm m}^{-1})\,h c = [({\rm m}^{-1}\,h c /{\rm J})/(e/{\rm C})]\, {\rm eV}
+minvhr | inverse meter-hartree relationship | (1\,{\rm m}^{-1})\,h c = [{\rm m}^{-1}\,h c /(2\,hc\, R_\infty)]\, E_{\rm h}
+minvhz | inverse meter-hertz relationship | (1\,{\rm m}^{-1})\,c = [{\rm m}^{-1}\,h c /({\rm Hz}\,h)]\, {\rm Hz}
+minvj | inverse meter-joule relationship | (1\,{\rm m}^{-1})\,h c = ({\rm m}^{-1}\,h c /{\rm J})\, {\rm J}
+minvk | inverse meter-kelvin relationship | (1\,{\rm m}^{-1})\,h c /k = [{\rm m}^{-1}\,h c /({\rm K}\,k)]\, {\rm K}
+minvkg | inverse meter-kilogram relationship | (1\,{\rm m}^{-1})\,h/c = [{\rm m}^{-1}\,h c /({\rm kg}\,c^2)]\, {\rm kg}
+invconqu | inverse of conductance quantum | G_0^{-1} = 2\pi\hbar/2e^2
+kjos | Josephson constant | K_{\rm J} = 2e/h
+ju | joule-atomic mass unit relationship | (1\,{\rm J})/c^2  = [{\rm J}/(m_{\rm u} \, c^2)] \, {\rm u}
+jev | joule-electron volt relationship | 1\,{\rm J} = [1/(e/{\rm C})] \, {\rm eV}
+jhr | joule-hartree relationship | 1\,{\rm J} = [{\rm J}/(2\,hc\,R_\infty)] \, E_{\rm h}
+jhz | joule-hertz relationship | (1\,{\rm J})/h  = [{\rm J}/({\rm Hz} \, h)] \, {\rm Hz}
+jminv | joule-inverse meter relationship | (1\,{\rm J})/h c = [{\rm J}/({\rm m}^{-1} \, h c)] \, {\rm m}^{-1}
+jk | joule-kelvin relationship | (1\,{\rm J})/k = [{\rm J}/({\rm K} \, k)] \, {\rm K}
+jkg | joule-kilogram relationship | (1\,{\rm J})/c^2 = [{\rm J}/({\rm kg} \, c^2)] \, {\rm kg}
+ku | kelvin-atomic mass unit relationship | (1\,{\rm K})\,k/c^2 = [{\rm K}\, k/(m_{\rm u} \, c^2)]\, {\rm u}
+Rkev | kelvin-electron volt relationship | (1\,{\rm K})\,k = [({\rm K}\, k/{\rm J})/(e/{\rm C})]\, {\rm eV}
+khr | kelvin-hartree relationship | (1\,{\rm K})\,k = [{\rm K}\, k/(2\,hc\,R_\infty)]\, E_{\rm h}
+khz | kelvin-hertz relationship | (1\,{\rm K})\,k/h = [{\rm K}\, k/({\rm Hz}\, h)]\, {\rm Hz}
+kminv | kelvin-inverse meter relationship | (1\,{\rm K})\,k/h c = [{\rm K}\, k/({\rm m}^{-1}\,h c)]\,{\rm m}^{-1}
+kj | kelvin-joule relationship | (1\,{\rm K})\,k = ({\rm K}\, k/{\rm J})\,{\rm J}
+kkg | kelvin-kilogram relationship | (1\,{\rm K})\,k/c^2 = [{\rm K}\, k/({\rm kg}\, c^2)]\,{\rm kg}
+kgu | kilogram-atomic mass unit relationship | 1\,{\rm kg} = ({\rm kg}/m_{\rm u}) \, {\rm u}
+kgev | kilogram-electron volt relationship | (1\,{\rm kg})c^2 = [({\rm kg}\,c^2/{\rm J})/(e/{\rm C})] \, {\rm eV}
+kghr | kilogram-hartree relationship | (1\,{\rm kg})c^2 = [{\rm kg}\,c^2/(2\,hc\,R_\infty)] \, E_{\rm h}
+kghz | kilogram-hertz relationship | (1\,{\rm kg})c^2/h = [{\rm kg}\,c^2/{\rm Hz} \, h)] \, {\rm Hz}
+kgminv | kilogram-inverse meter relationship | (1\,{\rm kg})c/h = [{\rm kg}\,c^2/({\rm m}^{-1} \, h c)] \, {\rm m}^{-1}
+kgj | kilogram-joule relationship | (1\,{\rm kg})c^2 = ({\rm kg}\,c^2/{\rm J}) \, {\rm J}
+kgk | kilogram-kelvin relationship | (1\,{\rm kg})c^2/k = ({\rm kg}\,c^2/{\rm K}\,k)] \, {\rm K}
+asil | lattice parameter of silicon | a = \sqrt{8}\, d_{220}
+d220sil | lattice spacing of ideal Si (220) | d_{220} = a/\sqrt{8}
+n0 | Loschmidt constant (273.15 K, 100 kPa) | n_0 = N_{\rm A} /V_{\rm m}\quad (273.15\,{\rm K}, \, 101.325\,{\rm kPa})
+flxquhs2e | magnetic flux quantum | {\it\Phi}_0 = 2\rmpi \hbar/2e
+r | molar gas constant | R = N_{\rm A}k
+mu | molar mass constant | M_{\rm u} = {1\over{12}} M(^{12}{\rm C})
+mm12c | molar mass of carbon-12 | M(^{12}{\rm C}) = N_{\rm A} m(^{12}{\rm C})
+mvol | molar volume of ideal gas (273.15 K, 100 kPa) | V_{\rm m} = RT/p \quad (273.15\,{\rm K}, \, 100\,{\rm kPa})
+mvolstd | molar volume of ideal gas (273.15 K, 101.325 kPa) | V_{\rm m} = RT/p \quad (273.15\,{\rm K}, \, 101.325\,{\rm kPa})
+mvolsil | molar volume of silicon | V_{\rm m}({\rm Si}) = N_{\rm A} a^3/8
+amu | muon magnetic moment anomaly | a_{\rm\mu} = |\mu_{\rm\mu}|/(e\hbar/2m_{\rm\mu}) -1
+mmuc2mev | muon mass energy equivalent in MeV | m_{\rm\mu}c^2/{\rm MeV} = 10^{-6} (m_{\rm\mu}c^2/{\rm J})/(e/{\rm C})
+mmuu | muon mass in u | m_{\rm\mu}/{\rm u} = m_{\rm\mu}/m_{\rm u}
+mmmu | muon molar mass | M({\rm\mu}) = N_{\rm A}m_{\rm\mu}
+Nhbarev | natural unit of action in eV s | \hbar/({\rm eV\,s}) = [\hbar/({\rm J\,s})]/(e/{\rm C})
+Nmec2mev | natural unit of energy in MeV | m_{\rm e}c^2/{\rm MeV} = 10^{-6} (m_{\rm e}c^2/{\rm J})/(e/{\rm C})
+Necomwlbar | natural unit of length | \lbar_{\rm C} = \hbar/m_{\rm e}c
+mecmevsc | natural unit of momentum in MeV/c | (m_{\rm e}c)/({\rm MeV}/c) = 10^{-6} (m_{\rm e}c^2/{\rm J})/(e/{\rm C})
+gnn | neutron g factor | g_{\rm n} = 2\mu_{\rm n}/(e \hbar /2m_{\rm p})
+gamman | neutron gyromagnetic ratio | \gamma_{\rm n} = 2|\mu_{\rm n}|/\hbar
+munsmub | neutron magnetic moment to Bohr magneton ratio | \mu_{\rm n}/\mu_{\rm B} = \mu_{\rm n}/(e\hbar/2m_{\rm e})
+munsmun | neutron magnetic moment to nuclear magneton ratio | \mu_{\rm n}/\mu_{\rm N} = \mu_{\rm n}/(e\hbar/2m_{\rm p})
+mnc2mev | neutron mass energy equivalent in MeV | m_{\rm n}c^2/{\rm MeV} = 10^{-6} (m_{\rm n}c^2/{\rm J})/(e/{\rm C})
+mnu | neutron mass in u | m_{\rm n}/{\rm u} = m_{\rm n}/m_{\rm u}
+mmn | neutron molar mass | M({\rm n}) = N_{\rm A}m_{\rm n}
+mun | nuclear magneton | \mu_{\rm N} = e\hbar/2m_{\rm p}
+munev | nuclear magneton in eV/T | \mu_{\rm N}/({\rm eV} \,{\rm T^{-1}}) = [\mu_{\rm N}/({\rm J\, T}^{-1})]/(e/\rm C)
+munskk | nuclear magneton in K/T | \mu_{\rm N}/k = e\hbar/2m_{\rm p}k
+hev | Planck constant in eV/Hz | h/({\rm eV \,s}) = [h/ ( {\rm J\,s} ) ]/(e/{\rm C})
+plkl | Planck length | l_{\rm P} = \hbar/m_{\rm P} c = (\hbar G/c^3)^{1/2}
+plkm | Planck mass | m_{\rm P} = (\hbar c/G)^{1/2}
+plktmp | Planck temperature | T_{\rm p} = m_{\rm p}c^2/k = (\hbar c^5/G)^{1/2}/k
+plkt | Planck time | t_{\rm P} = l_{\rm P}/c = (\hbar G/c^5)^{1/2}
+gp | proton g factor | g_{\rm p} = 2\mu_{\rm p}/\mu_{\rm N}
+gammap | proton gyromagnetic ratio | \gamma_{\rm p} = 2\mu_{\rm p}/\hbar
+gammapbar | proton gyromagnetic ratio in MHz/T | \gamma_{\rm p} = 2\mu_{\rm p}/\hbar
+mupsmub | proton magnetic moment to Bohr magneton ratio | \mu_{\rm p}/\mu_{\rm B} = \mu_{\rm p}/(e\hbar/2m_{\rm e})
+mupsmun | proton magnetic moment to nuclear magneton ratio | \mu_{\rm p}/\mu_{\rm N} = \mu_{\rm p}/(e\hbar/2m_{\rm p})
+sigmapp | proton magnetic shielding correction | \sigma_{\rm p}^\prime = 1-\mu_{\rm p}^\prime/\mu_{\rm p}
+mpc2mev | proton mass energy equivalent in MeV | m_{\rm p} c^2/{\rm MeV} = 10^{-6} (m_{\rm p} c^2/{\rm J})/(e/{\rm C})
+mpu | proton mass in u | m_{\rm p}/{\rm u} = m_{\rm p}/m_{\rm u}
+mmp | proton molar mass | M({\rm p}) = N_{\rm A} m_{\rm p}
+ecomwlbar | reduced Compton wavelength | \lbar_{\rm C} = \hbar/m_{\rm e}c = \alpha a_0
+mcomwlbar | reduced muon Compton wavelength | \lbar_{\rm C,\mu} = \hbar/m_{\rm\mu}c
+ncomwlbar | reduced neutron Compton wavelength | \lbar_{\rm C,n} = \hbar/m_{\rm n}c
+hbarev | reduced Planck constant in eV s | \hbar/({\rm eV\,s}) = [\hbar/({\rm J\,s})]/(e/{\rm C})
+pcomwlbar | reduced proton Compton wavelength | \lbar_{\rm C,p} = \hbar/m_{\rm p} c
+tcomwlbar | reduced tau Compton wavelength | \lbar_{\rm C,\tau} = \hbar/m_{\rm\tau} c
+ryd | Rydberg constant | R_\infty = \alpha^2 m_{\rm e} c/2h
+rydchz | Rydberg constant times c in Hz | cR_\infty = \alpha^2 m_{\rm e} c^2/2h
+rydhcev | Rydberg constant times hc in eV | hcR_\infty/{\rm eV} = ({1\over2}\alpha^2 m_{\rm e} c^2/{\rm J})/(e/{\rm C})
+rydhcj | Rydberg constant times hc in J | hcR_\infty = \alpha^2 m_{\rm e} c^2/2
+s0sr | Sackur-Tetrode constant (1 K, 100 kPa) | S_0/R = {5\over2} + \ln [(m_{\rm u} k T_1/2\rmpi\hbar^2)^{3/2} k T_1/p_0] \quad (1\,{\rm K},\, 100\,{\rm kPa})
+s0srstd | Sackur-Tetrode constant (1 K, 101.325 kPa) | S_0/R = {5\over2} + \ln [(m_{\rm u} k T_1/2\rmpi\hbar^2)^{3/2} k T_1/p_0] \quad (1\,{\rm K},\, 101.325\,{\rm kPa})
+c22ndrc | second radiation constant | c_2 = h c/k
+gammahp | shielded helion gyromagnetic ratio | \gamma_{\rm h}^\prime(^3{\rm He}) = 2|\mu_{\rm h}^\prime(^3{\rm He})|/\hbar
+gammahpbar | shielded helion gyromagnetic ratio in MHz/T | \gamma_{\rm h}^\prime(^3{\rm He}) = 2|\mu_{\rm h}^\prime(^3{\rm He})|/\hbar
+muhpsmub | shielded helion magnetic moment to Bohr magneton ratio | \mu_{\rm h}^\prime(^3{\rm He})/\mu_{\rm B} = \mu_{\rm h}^\prime(^3{\rm He})/(e\hbar/2m_{\rm e})
+muhpsmun | shielded helion magnetic moment to nuclear magneton ratio | \mu_{\rm h}^\prime(^3{\rm He})/\mu_{\rm N} = \mu_{\rm h}^\prime(^3{\rm He})/(e\hbar/2m_{\rm p})
+gammapp | shielded proton gyromagnetic ratio | \gamma_{\rm p}^\prime = 2\mu_{\rm p}^\prime/\hbar
+gammappbar | shielded proton gyromagnetic ratio in MHz/T | \gamma_{\rm p}^\prime = 2\mu_{\rm p}^\prime/\hbar
+muppsmub | shielded proton magnetic moment to Bohr magneton ratio | \mu_{\rm p}^\prime/\mu_{\rm B} =  \mu_{\rm p}^\prime/(e\hbar/2m_{\rm e})
+muppsmun | shielded proton magnetic moment to nuclear magneton ratio | \mu_{\rm p}^\prime/\mu_{\rm N} =  \mu_{\rm p}^\prime/(e\hbar/2m_{\rm p})
+sigma | Stefan-Boltzmann constant | \sigma = ({\rm\pi}^2/60) k^4/\hbar^3 c^2
+mtauc2mev | tau energy equivalent | m_{\rm\tau}/{\rm MeV} = 10^{-6} (m_{\rm\tau} c^2/{\rm J})/(e/{\rm C})
+mtauu | tau mass in u | m_{\rm\tau}/{\rm u} = m_{\rm\tau}/m_{\rm u}
+mmtau | tau molar mass | M({\rm\tau}) = N_{\rm A} m_{\rm\tau}
+sigmae | Thomson cross section | \sigma_{\rm e} = (8{\rm\pi}/3)r_{\rm e}^2 = (8{\rm\pi}/3)\alpha^4 a_0^2
+mmt | triton molar mass | M({\rm t}) = N_{\rm A} m_{\rm t}
+ukg | unified atomic mass unit | 1\,{\rm u} = m_{\rm u} = {1\over{12}} m(^{12}{\rm C})
+ep0 | vacuum electric permittivity | \epsilon_0 = 1/\mu_0 c^2
+mu0 | vacuum magnetic permeability | \mu_0 = 4\rmpi\alpha \hbar/(e^2 c)
+rk | von Klitzing constant | R_{\rm K} = \mu_0 c/2\alpha= 2\rmpi\hbar/e^2
+sin2th | weak mixing angle | \sin^2 \theta_{\rm W} = 1 - (m_{\rm W}/m_{\rm Z})^2
+bwien | Wien wavelength displacement law constant | b = (h c/k)/4.965\, 114\, 231\, ...
+
+PASS: Unique NIST constant identifiers.
+PASS: Original source metadata retained.
+PASS: External-only interpretation recorded.
+PASS: No numerical filtering applied.
+PASS: No canonical recipes modified.
+SAVED: /Users/thadroberts/physics-monastery-site/symmetry_engine/sources/nist/relation-catalogue.json
+WARNING: Collection contains unresolved retrievals.

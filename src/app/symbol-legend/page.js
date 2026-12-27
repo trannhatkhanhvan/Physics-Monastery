@@ -11,7 +11,7 @@ export default function SymbolLegend() {
 
   const rows = [
 
-// 1
+    // 1
     {
       left: (
           <>
@@ -42,7 +42,7 @@ export default function SymbolLegend() {
       ),
     },
 
-// 2
+    // 2
     {
       left: (
           <>
@@ -73,8 +73,7 @@ export default function SymbolLegend() {
       ),
     },
 
-
-// 3
+    // 3
     {
       left: (
           <>
@@ -105,8 +104,7 @@ export default function SymbolLegend() {
       ),
     },
 
-
-// 4
+    // 4
     {
       left: (
           <>
@@ -137,9 +135,7 @@ export default function SymbolLegend() {
       ),
     },
 
-
-
-// 5
+    // 5
     {
       left: (
           <>
@@ -170,14 +166,13 @@ export default function SymbolLegend() {
       ),
     },
 
-
-// Spacer row
+    // Spacer row
     {
       left: <div style={{height: '0.75rem'}}></div>,
       right: '',
     },
 
-// 6
+    // 6
     {
       left: (
           <>
@@ -208,71 +203,13 @@ export default function SymbolLegend() {
       ),
     },
 
-// 7
-    {
-      left: (
-          <>
-            <img
-                src="/equations/red-5.svg"
-                alt="5"
-                style={{
-                  height: '14px',           // Set preferred height
-                  width: 'auto',            // Maintain aspect ratio
-                  verticalAlign: '-0.25em',
-                  display: 'inline',
-                }}
-            />
-          </>
-      ),
-      right: (
-          <a
-              href="https://en.wikipedia.org/wiki/5"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="legend-link"
-          >
-            number of dimensions
-          </a>
-      ),
-    },
-
-
-// 8
-    {
-      left: (
-          <>
-            <img
-                src="/equations/blue-7.svg"
-                alt="7"
-                style={{
-                  height: '14px',           // Set preferred height
-                  width: 'auto',            // Maintain aspect ratio
-                  verticalAlign: '-0.25em',
-                  display: 'inline',
-                }}
-            />
-          </>
-      ),
-      right: (
-          <a
-              href="https://en.wikipedia.org/wiki/7"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="legend-link"
-          >
-            break in scale symmetry
-          </a>
-      ),
-    },
-
-// Spacer row
+    // Spacer row
     {
       left: <div style={{height: '0.75rem'}}></div>,
       right: '',
     },
 
-
-// 9
+    // 7
     {
       left: (
           <>
@@ -301,8 +238,7 @@ export default function SymbolLegend() {
       ),
     },
 
-
-// 10
+    // 8
     {
       left: (
           <>
@@ -331,8 +267,7 @@ export default function SymbolLegend() {
       ),
     },
 
-
-// 11
+    // 9
     {
       left: (
           <>
@@ -372,8 +307,7 @@ export default function SymbolLegend() {
       ),
     },
 
-
-// 12
+    // 10
     {
       left: (
           <>
@@ -413,8 +347,7 @@ export default function SymbolLegend() {
       ),
     },
 
-
-// 13
+    // 11
     {
       left: (
           <>
@@ -443,8 +376,7 @@ export default function SymbolLegend() {
       ),
     },
 
-
-// 14
+    // 12
     {
       left: (
           <>
@@ -473,15 +405,13 @@ export default function SymbolLegend() {
       ),
     },
 
-
-// Spacer row
+    // Spacer row
     {
       left: <div style={{height: '0.75rem'}}></div>,
       right: '',
     },
 
-
-// 15
+    // 13
     {
       left: (
           <>
@@ -510,8 +440,7 @@ export default function SymbolLegend() {
       ),
     },
 
-
-// 16
+    // 14
     {
       left: (
           <>
@@ -540,8 +469,127 @@ export default function SymbolLegend() {
       ),
     },
 
+    // 15
+    {
+      left: (
+        <>
+          <img
+            src="/equations/v_5_2.svg"
+            alt="V_5_2"
+            style={{
+              height: '1.10em',
+              width: 'auto',
+              verticalAlign: '-0.30em',
+              display: 'inline',
+            }}
+          />
+          {' = 2.82812208833078 ...'}
+        </>
+      ),
+      right: <span>volume of the 5<sub>2</sub> knot complement</span>,
+    },
 
-// 17
+    // 16
+    {
+      left: (
+        <>
+          <img
+            src="/equations/v_6_1.svg"
+            alt="V_6_1"
+            style={{
+              height: '1.10em',
+              width: 'auto',
+              verticalAlign: '-0.30em',
+              display: 'inline',
+            }}
+          />
+          {' = 3.16396322888314 ...'}
+        </>
+      ),
+      right: <span>volume of the 6<sub>1</sub> knot complement</span>,
+    },
+
+    // 17
+    {
+      left: (
+        <>
+          <img
+            src="/equations/v_7_2.svg"
+            alt="V_7_2"
+            style={{
+              height: '1.10em',
+              width: 'auto',
+              verticalAlign: '-0.30em',
+              display: 'inline',
+            }}
+          />
+          {' = 3.33174423164111 ...'}
+        </>
+      ),
+      right: <span>volume of the 7<sub>2</sub> knot complement</span>,
+    },
+
+    // 18
+    {
+      left: (
+        <>
+          <img
+            src="/equations/v_8_1.svg"
+            alt="V_8_1"
+            style={{
+              height: '1.10em',
+              width: 'auto',
+              verticalAlign: '-0.30em',
+              display: 'inline',
+            }}
+          />
+          {' = 3.42720524627401 ...'}
+        </>
+      ),
+      right: <span>volume of the 8<sub>1</sub> knot complement</span>,
+    },
+
+    // 19
+    {
+      left: (
+        <>
+          <img
+            src="/equations/v_k4_3.svg"
+            alt="V_K4_3"
+            style={{
+              height: '1.10em',
+              width: 'auto',
+              verticalAlign: '-0.30em',
+              display: 'inline',
+            }}
+          />
+          {' = 3.4742477613127 ...'}
+        </>
+      ),
+      right: <span>volume of the K4<sub>3</sub> knot complement</span>,
+    },
+
+    // 20
+    {
+      left: (
+        <>
+          <img
+            src="/equations/v_k5_1.svg"
+            alt="V_K5_1"
+            style={{
+              height: '1.10em',
+              width: 'auto',
+              verticalAlign: '-0.30em',
+              display: 'inline',
+            }}
+          />
+          {' = 3.4179148372375 ...'}
+        </>
+      ),
+      right: <span>volume of the K5<sub>1</sub> knot complement</span>,
+    },
+
+    // 21
     {
       left: (
           <>
@@ -570,8 +618,7 @@ export default function SymbolLegend() {
       ),
     },
 
-
-// 18
+    // 22
     {
       left: (
           <>
@@ -600,8 +647,7 @@ export default function SymbolLegend() {
       ),
     },
 
-
-// 19
+    // 23
     {
       left: (
           <>
@@ -630,8 +676,7 @@ export default function SymbolLegend() {
       ),
     },
 
-
-// 20
+    // 24
     {
       left: (
           <>
@@ -671,8 +716,7 @@ export default function SymbolLegend() {
       ),
     },
 
-
-// 21
+    // 25
     {
       left: (
           <>
@@ -701,13 +745,280 @@ export default function SymbolLegend() {
       ),
     },
 
-      // Spacer row
+    // Spacer row
     {
       left: <div style={{height: '0.75rem'}}></div>,
       right: '',
     },
 
-// 22
+    // 26
+    {
+      left: (
+          <>
+            <img
+                src="/equations/pi.svg"
+                alt="pi"
+                style={{
+                             // Set preferred height
+                  width: '0.596788em',            // Maintain aspect ratio
+                  verticalAlign: '-0.0em',
+                  display: 'inline',
+                }}
+            />
+            {' = 3.14159265358979 ...'}
+          </>
+      ),
+      right: (
+          <a
+              href="https://en.wikipedia.org/wiki/Pi"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="legend-link"
+          >
+            Archimedes&apos; constant
+          </a>
+      ),
+    },
+
+    // 27
+    {
+      left: (
+          <>
+            <img
+                src="/equations/universal_parabolic_constant.svg"
+                alt="P_up"
+                style={{
+                             // Set preferred height
+                  width: '1.352363em',            // Maintain aspect ratio
+                  verticalAlign: '-0.2em',
+                  display: 'inline',
+                }}
+            />
+            {' = 2.29558714939263 ...'}
+          </>
+      ),
+      right: (
+          <a
+              href="https://en.wikipedia.org/wiki/Universal_parabolic_constant"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="legend-link"
+          >
+            universal parabolic constant
+          </a>
+      ),
+    },
+
+    // 28
+    {
+      left: (
+          <>
+            <img
+                src="/equations/s_symbol.svg"
+                alt="s"
+                style={{
+                             // Set preferred height
+                  width: '0.458115em',            // Maintain aspect ratio
+                  verticalAlign: '-0.0em',
+                  display: 'inline',
+                }}
+            />
+            {' = 5.24411510858423 ...'}
+          </>
+      ),
+      right: (
+          <a
+              href="https://mathworld.wolfram.com/LemniscateConstant.html"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="legend-link"
+          >
+            arc length of the unit lemniscate
+          </a>
+      ),
+    },
+
+    // 29
+    {
+      left: (
+          <>
+            <img
+                src="/equations/l_constant.svg"
+                alt="L"
+                style={{
+                             // Set preferred height
+                  width: '0.523825em',            // Maintain aspect ratio
+                  verticalAlign: '-0.0em',
+                  display: 'inline',
+                }}
+            />
+            {' = 2.622057554292119 ...'}
+          </>
+      ),
+      right: (
+          <a
+              href="https://mathworld.wolfram.com/LemniscateConstant.html"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="legend-link"
+          >
+            lemniscate constant
+          </a>
+      ),
+    },
+
+    // 30
+    {
+      left: (
+          <>
+            <img
+                src="/equations/l_1_constant.svg"
+                alt="L_1"
+                style={{
+                             // Set preferred height
+                  width: '0.932322em',            // Maintain aspect ratio
+                  verticalAlign: '-0.2em',
+                  display: 'inline',
+                }}
+            />
+            {' = 1.31102877714605 ...'}
+          </>
+      ),
+      right: (
+          <a
+              href="https://mathworld.wolfram.com/LemniscateConstant.html"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="legend-link"
+          >
+            1<sup>st</sup> lemniscate constant
+          </a>
+      ),
+    },
+
+    // 31
+    {
+      left: (
+          <>
+            <img
+                src="/equations/l_2.svg"
+                alt="L_2"
+                style={{
+                             // Set preferred height
+                  width: '0.954772em',            // Maintain aspect ratio
+                  verticalAlign: '-0.2em',
+                  display: 'inline',
+                }}
+            />
+            {' = 0.599070117367796 ...'}
+          </>
+      ),
+      right: (
+          <a
+              href="https://mathworld.wolfram.com/LemniscateConstant.html"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="legend-link"
+          >
+            2<sup>nd</sup> lemniscate constant
+          </a>
+      ),
+    },
+
+    // 32
+    {
+      left: (
+          <>
+            <img
+                src="/equations/c_u.svg"
+                alt="C_U"
+                style={{
+                             // Set preferred height
+                  width: '1.043523em',            // Maintain aspect ratio
+                  verticalAlign: '-0.2em',
+                  display: 'inline',
+                }}
+            />
+            {' = 0.847213084793979 ...'}
+          </>
+      ),
+      right: (
+          <a
+              href="https://mathworld.wolfram.com/UbiquitousConstant.html"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="legend-link"
+          >
+            ubiquitous constant
+          </a>
+      ),
+    },
+
+    // 33
+    {
+      left: (
+          <>
+            <img
+                src="/equations/g_ga.svg"
+                alt="G_Ga"
+                style={{
+                             // Set preferred height
+                  width: '1.498358em',            // Maintain aspect ratio
+                  verticalAlign: '-0.2em',
+                  display: 'inline',
+                }}
+            />
+            {' = 0.834626841674073 ...'}
+          </>
+      ),
+      right: (
+          <a
+              href="https://mathworld.wolfram.com/GausssConstant.html"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="legend-link"
+          >
+            Gauss&apos;s constant
+          </a>
+      ),
+    },
+
+    // 34
+    {
+      left: (
+          <>
+            <img
+                src="/equations/w_we.svg"
+                alt="W_We"
+                style={{
+                             // Set preferred height
+                  width: '1.8396em',            // Maintain aspect ratio
+                  verticalAlign: '-0.25em',
+                  display: 'inline',
+                }}
+            />
+            {' = 0.47494937998792 ...'}
+          </>
+      ),
+      right: (
+          <a
+              href="https://mathworld.wolfram.com/WeierstrassConstant.html"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="legend-link"
+          >
+            Weierstrass constant
+          </a>
+      ),
+    },
+
+    // Spacer row
+    {
+      left: <div style={{height: '0.75rem'}}></div>,
+      right: '',
+    },
+
+    // 35
     {
       left: (
           <>
@@ -757,8 +1068,7 @@ export default function SymbolLegend() {
       ),
     },
 
-
-// 23
+    // 36
     {
       left: (
           <>
@@ -787,8 +1097,7 @@ export default function SymbolLegend() {
       ),
     },
 
-
-// 24
+    // 37
     {
       left: (
           <>
@@ -817,7 +1126,7 @@ export default function SymbolLegend() {
       ),
     },
 
-// 25
+    // 38
     {
       left: (
           <>
@@ -846,412 +1155,33 @@ export default function SymbolLegend() {
       ),
     },
 
-
-// 26
+    // 39
     {
       left: (
-          <>
-            <img
-                src="/equations/pi.svg"
-                alt="pi"
-                style={{
-                             // Set preferred height
-                  width: '0.596788em',            // Maintain aspect ratio
-                  verticalAlign: '-0.0em',
-                  display: 'inline',
-                }}
-            />
-            {' = 3.14159265358979 ...'}
-          </>
+        <>
+          <img
+            src="/equations/c_cf.svg"
+            alt="C_CF"
+            style={{
+              height: '0.90em',
+              width: 'auto',
+              verticalAlign: '-0.20em',
+              display: 'inline',
+            }}
+          />
+          {' = 0.697774657964007 ...'}
+        </>
       ),
-      right: (
-          <a
-              href="https://en.wikipedia.org/wiki/Pi"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="legend-link"
-          >
-            Archimedes&apos; constant
-          </a>
-      ),
+      right: <span>continued fraction constant</span>,
     },
 
-
-// 27
-    {
-      left: (
-          <>
-            <img
-                src="/equations/universal_parabolic_constant.svg"
-                alt="P_up"
-                style={{
-                             // Set preferred height
-                  width: '1.352363em',            // Maintain aspect ratio
-                  verticalAlign: '-0.2em',
-                  display: 'inline',
-                }}
-            />
-            {' = 2.29558714939263 ...'}
-          </>
-      ),
-      right: (
-          <a
-              href="https://en.wikipedia.org/wiki/Universal_parabolic_constant"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="legend-link"
-          >
-            universal parabolic constant
-          </a>
-      ),
-    },
-
-
-// 28
-    {
-      left: (
-          <>
-            <img
-                src="/equations/s_symbol.svg"
-                alt="s"
-                style={{
-                             // Set preferred height
-                  width: '0.458115em',            // Maintain aspect ratio
-                  verticalAlign: '-0.0em',
-                  display: 'inline',
-                }}
-            />
-            {' = 5.24411510858423 ...'}
-          </>
-      ),
-      right: (
-          <a
-              href="https://mathworld.wolfram.com/LemniscateConstant.html"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="legend-link"
-          >
-            arc length of the unit lemniscate
-          </a>
-      ),
-    },
-
-
-// 29
-    {
-      left: (
-          <>
-            <img
-                src="/equations/l_constant.svg"
-                alt="L"
-                style={{
-                             // Set preferred height
-                  width: '0.523825em',            // Maintain aspect ratio
-                  verticalAlign: '-0.0em',
-                  display: 'inline',
-                }}
-            />
-            {' = 2.622057554292119 ...'}
-          </>
-      ),
-      right: (
-          <a
-              href="https://mathworld.wolfram.com/LemniscateConstant.html"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="legend-link"
-          >
-            lemniscate constant
-          </a>
-      ),
-    },
-
-
-// 30
-    {
-      left: (
-          <>
-            <img
-                src="/equations/l_1_constant.svg"
-                alt="L_1"
-                style={{
-                             // Set preferred height
-                  width: '0.932322em',            // Maintain aspect ratio
-                  verticalAlign: '-0.2em',
-                  display: 'inline',
-                }}
-            />
-            {' = 1.31102877714605 ...'}
-          </>
-      ),
-      right: (
-          <a
-              href="https://mathworld.wolfram.com/LemniscateConstant.html"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="legend-link"
-          >
-            1<sup>st</sup> lemniscate constant
-          </a>
-      ),
-    },
-
-
-// 31
-    {
-      left: (
-          <>
-            <img
-                src="/equations/l_2.svg"
-                alt="L_2"
-                style={{
-                             // Set preferred height
-                  width: '0.954772em',            // Maintain aspect ratio
-                  verticalAlign: '-0.2em',
-                  display: 'inline',
-                }}
-            />
-            {' = 0.599070117367796 ...'}
-          </>
-      ),
-      right: (
-          <a
-              href="https://mathworld.wolfram.com/LemniscateConstant.html"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="legend-link"
-          >
-            2<sup>nd</sup> lemniscate constant
-          </a>
-      ),
-    },
-
-
-// 32
-    {
-      left: (
-          <>
-            <img
-                src="/equations/c_u.svg"
-                alt="C_U"
-                style={{
-                             // Set preferred height
-                  width: '1.043523em',            // Maintain aspect ratio
-                  verticalAlign: '-0.2em',
-                  display: 'inline',
-                }}
-            />
-            {' = 0.847213084793979 ...'}
-          </>
-      ),
-      right: (
-          <a
-              href="https://mathworld.wolfram.com/UbiquitousConstant.html"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="legend-link"
-          >
-            ubiquitous constant
-          </a>
-      ),
-    },
-
-
-// 33
-    {
-      left: (
-          <>
-            <img
-                src="/equations/g_ga.svg"
-                alt="G_Ga"
-                style={{
-                             // Set preferred height
-                  width: '1.498358em',            // Maintain aspect ratio
-                  verticalAlign: '-0.2em',
-                  display: 'inline',
-                }}
-            />
-            {' = 0.834626841674073 ...'}
-          </>
-      ),
-      right: (
-          <a
-              href="https://mathworld.wolfram.com/GausssConstant.html"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="legend-link"
-          >
-            Gauss&apos;s constant
-          </a>
-      ),
-    },
-
-
-// 34
-    {
-      left: (
-          <>
-            <img
-                src="/equations/w_we.svg"
-                alt="W_We"
-                style={{
-                             // Set preferred height
-                  width: '1.8396em',            // Maintain aspect ratio
-                  verticalAlign: '-0.25em',
-                  display: 'inline',
-                }}
-            />
-            {' = 0.47494937998792 ...'}
-          </>
-      ),
-      right: (
-          <a
-              href="https://mathworld.wolfram.com/WeierstrassConstant.html"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="legend-link"
-          >
-            Weierstrass constant
-          </a>
-      ),
-    },
-
-// Spacer row
+    // Spacer row
     {
       left: <div style={{height: '0.75rem'}}></div>,
       right: '',
     },
 
-
-
-// 35
-    {
-      left: (
-          <>
-            <img
-                src="/equations/c_r1.svg"
-                alt="C_R1"
-                style={{
-                             // Set preferred height
-                  width: '1.312256em',            // Maintain aspect ratio
-                  verticalAlign: '-0.2em',
-                  display: 'inline',
-                }}
-            />
-            {' = 0.998136044598509 ...'}
-          </>
-      ),
-      right: (
-          <a
-              href="https://mathworld.wolfram.com/RamanujanContinuedFractions.html"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="legend-link"
-          >
-            Ramanujan&apos;s 1<sup>st</sup> continued fraction constant
-          </a>
-      ),
-    },
-
-
-// 36
-    {
-      left: (
-          <>
-            <img
-                src="/equations/liouville_s_constant.svg"
-                alt="L_Li"
-                style={{
-                             // Set preferred height
-                  width: '1.226807em',            // Maintain aspect ratio
-                  verticalAlign: '-0.2em',
-                  display: 'inline',
-                }}
-            />
-            {' = 0.110001000000000 ...'}
-          </>
-      ),
-      right: (
-          <a
-              href="https://mathworld.wolfram.com/LiouvillesConstant.html"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="legend-link"
-          >
-            Liouville's constant
-          </a>
-      ),
-    },
-
-
-// 37
-    {
-      left: (
-          <>
-            <img
-                src="/equations/madelung_constant.svg"
-                alt="M"
-                style={{
-                             // Set preferred height
-                  width: '0.848238em',            // Maintain aspect ratio
-                  verticalAlign: '-0.0em',
-                  display: 'inline',
-                }}
-            />
-            {' = − 1.74756459463318 ...'}
-          </>
-      ),
-      right: (
-          <a
-              href="https://en.wikipedia.org/wiki/Madelung_constant"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="legend-link"
-          >
-            Madelung constant
-          </a>
-      ),
-    },
-
-
-// 38
-    {
-      left: (
-          <>
-            <img
-                src="/equations/prime_constant.svg"
-                alt="P*"
-                style={{
-                             // Set preferred height
-                  width: '0.688477em',            // Maintain aspect ratio
-                  verticalAlign: '-0.0em',
-                  display: 'inline',
-                }}
-            />
-            {' = 0.41468250985111 ...'}
-          </>
-      ),
-      right: (
-          <a
-              href="https://mathworld.wolfram.com/PrimeConstant.html"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="legend-link"
-          >
-            prime constant
-          </a>
-      ),
-    },
-
-
-// Spacer row
-    {
-      left: <div style={{height: '0.75rem'}}></div>,
-      right: '',
-    },
-
-
-// 39
+    // 40
     {
       left: (
           <>
@@ -1280,8 +1210,7 @@ export default function SymbolLegend() {
       ),
     },
 
-
-// 40
+    // 41
     {
       left: (
           <>
@@ -1310,8 +1239,7 @@ export default function SymbolLegend() {
       ),
     },
 
-
-// 41
+    // 42
     {
       left: (
           <>
@@ -1340,8 +1268,7 @@ export default function SymbolLegend() {
       ),
     },
 
-
-// 42
+    // 43
     {
       left: (
           <>
@@ -1365,13 +1292,12 @@ export default function SymbolLegend() {
               rel="noopener noreferrer"
               className="legend-link"
           >
-            Sierpi&#324;ski&apos;s constant
+            Sierpi&#324;ski constant
           </a>
       ),
     },
 
-
-// 43
+    // 44
     {
       left: (
           <>
@@ -1400,42 +1326,7 @@ export default function SymbolLegend() {
       ),
     },
 
-
-
-
-// 44
-    {
-      left: (
-          <>
-            <img
-                src="/equations/l_ll.svg"
-                alt="L_LL"
-                style={{
-                             // Set preferred height
-                  width: '1.317627em',            // Maintain aspect ratio
-                  verticalAlign: '-0.2em',
-                  display: 'inline',
-                }}
-            />
-            {' = 0.662743419349181 ...'}
-          </>
-      ),
-      right: (
-          <a
-              href="https://mathworld.wolfram.com/LaplaceLimit.html"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="legend-link"
-          >
-            Laplace limit
-          </a>
-      ),
-    },
-
-
-
-
-// 45
+    // 45
     {
       left: (
           <>
@@ -1464,47 +1355,42 @@ export default function SymbolLegend() {
       ),
     },
 
-
-
-// 46
+    // 46
     {
       left: (
           <>
             <img
-                src="/equations/j_0-1.svg"
-                alt="j_0,1"
+                src="/equations/l_ll.svg"
+                alt="L_LL"
                 style={{
                              // Set preferred height
-                  width: '1.409834em',            // Maintain aspect ratio
+                  width: '1.317627em',            // Maintain aspect ratio
                   verticalAlign: '-0.2em',
                   display: 'inline',
                 }}
             />
-            {' = 2.404825557695772 ...'}
+            {' = 0.662743419349181 ...'}
           </>
       ),
       right: (
           <a
-              href="https://mathworld.wolfram.com/BesselFunctionZeros.html"
+              href="https://mathworld.wolfram.com/LaplaceLimit.html"
               target="_blank"
               rel="noopener noreferrer"
               className="legend-link"
           >
-            1<sup>st</sup> root of the Bessel function
+            Laplace limit
           </a>
       ),
     },
 
-
-
-
-// Spacer row
+    // Spacer row
     {
       left: <div style={{height: '0.75rem'}}></div>,
       right: '',
     },
 
-// 47
+    // 47
     {
       left: (
           <>
@@ -1533,8 +1419,7 @@ export default function SymbolLegend() {
       ),
     },
 
-
-// 48
+    // 48
     {
       left: (
           <>
@@ -1563,8 +1448,7 @@ export default function SymbolLegend() {
       ),
     },
 
-
-// 49
+    // 49
     {
       left: (
           <>
@@ -1593,8 +1477,7 @@ export default function SymbolLegend() {
       ),
     },
 
-
-// 50
+    // 50
     {
       left: (
           <>
@@ -1623,78 +1506,42 @@ export default function SymbolLegend() {
       ),
     },
 
-
-
-
-// 51
+    // 51
     {
       left: (
           <>
             <img
-                src="/equations/c_q.svg"
-                alt="C_Q"
+                src="/equations/liouville_s_constant.svg"
+                alt="L_Li"
                 style={{
                              // Set preferred height
-                  width: '0.978516em',            // Maintain aspect ratio
+                  width: '1.226807em',            // Maintain aspect ratio
                   verticalAlign: '-0.2em',
                   display: 'inline',
                 }}
             />
-            {' = 0.605443657196732 ...'}
+            {' = 0.110001000000000 ...'}
           </>
       ),
       right: (
           <a
-              href="https://mathworld.wolfram.com/QRSConstant.html"
+              href="https://mathworld.wolfram.com/LiouvillesConstant.html"
               target="_blank"
               rel="noopener noreferrer"
               className="legend-link"
           >
-            QRS constant
+            Liouville's constant
           </a>
       ),
     },
 
-
-
-// 52
-    {
-      left: (
-          <>
-            <img
-                src="/equations/khinchin_mean_of_order_-6.svg"
-                alt="K_-6"
-                style={{
-                             // Set preferred height
-                  width: '1.471436em',            // Maintain aspect ratio
-                  verticalAlign: '-0.25em',
-                  display: 'inline',
-                }}
-            />
-            {' = 1.15655237442151 ...'}
-          </>
-      ),
-      right: (
-          <a
-              href="https://mathworld.wolfram.com/KhinchinsConstant.html"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="legend-link"
-          >
-            Khinchin mean of order -6
-          </a>
-      ),
-    },
-
-
-// Spacer row
+    // Spacer row
     {
       left: <div style={{height: '0.75rem'}}></div>,
       right: '',
     },
 
-
-// 53
+    // 52
     {
       left: (
           <>
@@ -1725,8 +1572,7 @@ export default function SymbolLegend() {
       ),
     },
 
-
-// 54
+    // 53
     {
       left: (
           <>
@@ -1757,8 +1603,7 @@ export default function SymbolLegend() {
       ),
     },
 
-
-// 55
+    // 54
     {
       left: (
           <>
@@ -1789,8 +1634,7 @@ export default function SymbolLegend() {
       ),
     },
 
-
-// 56
+    // 55
     {
       left: (
           <>
@@ -1830,8 +1674,7 @@ export default function SymbolLegend() {
       ),
     },
 
-
-// 57
+    // 56
     {
       left: (
           <>
@@ -1862,8 +1705,7 @@ export default function SymbolLegend() {
       ),
     },
 
-
-// 58
+    // 57
     {
       left: (
           <>
@@ -1901,8 +1743,7 @@ export default function SymbolLegend() {
       ),
     },
 
-
-// 59
+    // 58
     {
       left: (
           <>
@@ -1931,15 +1772,13 @@ export default function SymbolLegend() {
       ),
     },
 
-
     // Spacer row
     {
       left: <div style={{height: '0.75rem'}}></div>,
       right: '',
     },
 
-
-// 60
+    // 59
     {
       left: (
           <>
@@ -1967,9 +1806,7 @@ export default function SymbolLegend() {
       ),
     },
 
-
-
-// 61
+    // 60
     {
       left: (
           <>
@@ -1997,8 +1834,7 @@ export default function SymbolLegend() {
       ),
     },
 
-
-// 62
+    // 61
     {
       left: (
           <>
@@ -2026,8 +1862,7 @@ export default function SymbolLegend() {
       ),
     },
 
-
-// 63
+    // 62
     {
       left: (
           <>
@@ -2055,8 +1890,7 @@ export default function SymbolLegend() {
       ),
     },
 
-
-// 64
+    // 63
     {
       left: (
           <>
@@ -2084,60 +1918,38 @@ export default function SymbolLegend() {
       ),
     },
 
-
-
-
- // Spacer row
+    // Spacer row
     {
       left: <div style={{height: '6.4rem'}}></div>,
       right: '',
     },
+  ];
 
-
-    // Paste more here...
+  const footerUnits = [
+    '',
+    '',
+    <>lm = lumen = cd · sr</>,
+    <>N = newton = m kg/s<sup>2</sup></>,
+    <>𝒩 = noether = m kg/s</>,
   ];
 
   const groups = [
-    {
-      title: 'framework',
-      rows: rows.slice(0, 17),
-    },
-    {
-      title: 'hyperbolic',
-      rows: rows.slice(17, 25),
-    },
-    {
-      title: 'circular',
-      rows: rows.slice(25, 30),
-    },
-    {
-      title: '',
-      rows: rows.slice(30, 31),
-    },
-    {
-      title: 'lemniscatic',
-      rows: rows.slice(31, 38),
-    },
-    {
-      title: '',
-      rows: rows.slice(38, 39),
-    },
-    {
-      title: 'classical',
-      rows: rows.slice(39, 60),
-    },
-    {
-      title: 'physical',
-      rows: rows.slice(60, 68),
-    },
-    {
-      title: 'functions',
-      rows: rows.slice(68, 73),
-    },
-    {
-      title: '',
-      rows: rows.slice(73, 74),
-    },
+    { title: 'framework', rows: rows.slice(0, 15) },
+    { title: 'hyperbolic', rows: rows.slice(15, 29) },
+    { title: '', rows: rows.slice(29, 31) },
+    { title: 'lemniscatic', rows: rows.slice(31, 38) },
+    { title: '', rows: rows.slice(38, 39) },
+    { title: 'unitary', rows: rows.slice(39, 45) },
+    { title: 'analytic', rows: rows.slice(45, 52) },
+    { title: '', rows: rows.slice(52, 53) },
+    { title: 'constructive', rows: rows.slice(53, 58) },
+    { title: '', rows: rows.slice(58, 59) },
+    { title: 'physical', rows: rows.slice(59, 67) },
+    { title: 'functions', rows: rows.slice(67, 72).map((row, index) => ({
+        left: <>{row.left}{' = '}{row.right}</>,
+        right: footerUnits[index],
+      })) },
+    { title: '', rows: rows.slice(72, 73) },
   ];
 
   const extractSearchText = (node) => {
@@ -2266,10 +2078,7 @@ export default function SymbolLegend() {
                             ? '43%'
                             : group.title === 'hyperbolic'
                               ? '47%'
-                              : group.title === 'circular' ||
-                                  group.title === 'lemniscatic'
-                                ? 'calc(50% + 14px)'
-                                : '50%',
+                              : '50%',
                         transform: 'translate(-50%, -50%) rotate(90deg)',
                         transformOrigin: 'center center',
                         pointerEvents: 'none',

@@ -46,7 +46,7 @@
   "x_infinity": "/equations/1st_foias_constant.svg",
   "φ": "/equations/golden_ratio.svg",
   "P*": "/equations/prime_constant.svg",
-  "C_CF": "/equations/C_CF.svg",
+  "C_CF": "/equations/c_cf.svg",
   "zeta_2": "/equations/zeta_2.svg",
   "zeta_3": "/equations/zeta_3.svg",
   "e_pi": "/equations/e_pi.svg",
@@ -60,5 +60,17 @@
   "V_10_1": "/equations/v_10_1.svg",
   "V_11a247": "/equations/v_11a247.svg",
   "V_12a803": "/equations/v_12a803.svg",
-  "V_13a3143": "/equations/v_13a3143.svg"
+  "V_13a3143": "/equations/v_13a3143.svg",
+  "V_6_2": "/equations/v_6_2.svg",
+  "V_6_3": "/equations/v_6_3.svg",
+  "V_7_3": "/equations/v_7_3.svg",
+  "V_7_4": "/equations/v_7_4.svg",
+  "V_7_5": "/equations/v_7_5.svg",
+  "V_7_6": "/equations/v_7_6.svg",
+  "V_7_7": "/equations/v_7_7.svg",
+  "V_8_3": "/equations/v_8_3.svg",
+  "V_8_18": "/equations/v_8_18.svg",
+  "V_10_123": "/equations/v_10_123.svg",
+  "V_K4_3": "/equations/v_k4_3.svg",
+  "V_K5_1": "/equations/v_k5_1.svg"
 }

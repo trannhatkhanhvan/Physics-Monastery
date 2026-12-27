@@ -1125,6 +1125,28 @@ def eval_quantity_expression(expr: str, symbols: Dict[str, Quantity]) -> Quantit
 # ============================================================
 # Main evaluator
 # ============================================================
+
+def evaluate_root_transform(
+    recipe: dict,
+    symbols: Dict[str, Quantity]
+) -> Quantity:
+    """Evaluate the recipe's complete root transform."""
+    rt = recipe["root_transform"]
+    R_id = rt["id"]
+    R_power = exponent_to_mpf(rt.get("power", mp.mpf("1")), symbols)
+
+    if isinstance(R_id, str) and any(op in R_id for op in "+-*/()^ "):
+        R_base = eval_quantity_expression(R_id, symbols)
+    else:
+        if R_id not in symbols:
+            raise KeyError(f"Root token '{R_id}' not found in symbols table.")
+        R_base = symbols[R_id]
+
+    R = q_pow(R_base, R_power)
+
+    return R
+
+
 def evaluate_constant(recipe: dict, symbols: Dict[str, Quantity], inversion_boundary_token: str = "IB") -> Quantity:
     """
     Evaluate:
@@ -1150,18 +1172,7 @@ def evaluate_constant(recipe: dict, symbols: Dict[str, Quantity], inversion_boun
         symbols,
     )
 
-    rt = recipe["root_transform"]
-    R_id = rt["id"]
-    R_power = exponent_to_mpf(rt.get("power", mp.mpf("1")), symbols)
-
-    if isinstance(R_id, str) and any(op in R_id for op in "+-*/()^ "):
-        R_base = eval_quantity_expression(R_id, symbols)
-    else:
-        if R_id not in symbols:
-            raise KeyError(f"Root token '{R_id}' not found in symbols table.")
-        R_base = symbols[R_id]
-
-    R = q_pow(R_base, R_power)
+    R = evaluate_root_transform(recipe, symbols)
 
     if inversion_boundary_token not in symbols:
         raise KeyError(f"Inversion boundary token '{inversion_boundary_token}' not found in symbols table.")

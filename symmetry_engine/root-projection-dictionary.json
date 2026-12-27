@@ -1,0 +1,554 @@
+[
+  {
+    "id": "zhe_r^2",
+    "label": "жᵣ²",
+    "group": "Polar powers",
+    "value": "20.054834563623974649314931290254828410924537377013691426206057943",
+    "kind": "real"
+  },
+  {
+    "id": "zhe_r^3",
+    "label": "жᵣ³",
+    "group": "Polar powers",
+    "value": "89.810812550544356821495583147403832023204950235907564441262448312",
+    "kind": "real"
+  },
+  {
+    "id": "zhe_r^4",
+    "label": "жᵣ⁴",
+    "group": "Polar powers",
+    "value": "402.19638937432681769642312098653312726977848702074438400803419397",
+    "kind": "real"
+  },
+  {
+    "id": "zhe_theta^2",
+    "label": "жθ²",
+    "group": "Polar powers",
+    "value": "4.0126725136066445176011331655808939412527727054412398678974002906",
+    "kind": "real"
+  },
+  {
+    "id": "zhe_theta^3",
+    "label": "жθ³",
+    "group": "Polar powers",
+    "value": "8.0380476360521891740700421080196547192284624070210158960963169051",
+    "kind": "real"
+  },
+  {
+    "id": "zhe_theta^4",
+    "label": "жθ⁴",
+    "group": "Polar powers",
+    "value": "16.101540701454266731248441073093773159200841581921753306916311377",
+    "kind": "real"
+  },
+  {
+    "id": "zhe_1^2+zhe_2^2",
+    "label": "ж₁² + ж₂²",
+    "group": "Quadrances",
+    "value": "13.458348975295412481192610873991945157715244676363190617775077253",
+    "kind": "real"
+  },
+  {
+    "id": "zhe_1^2+zhe_3^2+zhe_4^2",
+    "label": "ж₁² + ж₃² + ж₄²",
+    "group": "Quadrances",
+    "value": "-26.017422237081630214880847865547525387443709047025081046528964836",
+    "kind": "real"
+  },
+  {
+    "id": "zhe_1^2-zhe_2^2",
+    "label": "ж₁² − ж₂²",
+    "group": "Quadrances",
+    "value": "-13.44375427014950204086793779086708254359481822268612490748329568",
+    "kind": "real"
+  },
+  {
+    "id": "zhe_1^2-zhe_3^2-zhe_4^2",
+    "label": "ж₁² − ж₃² − ж₄²",
+    "group": "Quadrances",
+    "value": "26.032016942227540655205520948672388001564135500702146756820746408",
+    "kind": "real"
+  },
+  {
+    "id": "zhe_2^2+zhe_3^2+zhe_4^2",
+    "label": "ж₂² + ж₃² + ж₄²",
+    "group": "Quadrances",
+    "value": "-12.573667966932128174012910074680442843848890824338956139045669155",
+    "kind": "real"
+  },
+  {
+    "id": "zhe_2^2-zhe_3^2-zhe_4^2",
+    "label": "ж₂² − ж₃² − ж₄²",
+    "group": "Quadrances",
+    "value": "39.475771212377042696073458739539470545158953723388271664304042088",
+    "kind": "real"
+  },
+  {
+    "id": "zhe_3^2+zhe_4^2",
+    "label": "ж₃² + ж₄²",
+    "group": "Quadrances",
+    "value": "-26.024719589654585435043184407109956694503922273863613901674855622",
+    "kind": "real"
+  },
+  {
+    "id": "zhe_3^2-zhe_4^2",
+    "label": "ж₃² − ж₄²",
+    "group": "Quadrances",
+    "value": null,
+    "kind": "imaginary",
+    "imagValue": "-30.52047718790052170170166490978164944377316395013229328050530244991135"
+  },
+  {
+    "id": "zhe_1+zhe_2",
+    "label": "ж₁ + ж₂",
+    "group": "Root sums and differences",
+    "value": "3.7529920780083407822725769959313489380443474685821720935267744399",
+    "kind": "real"
+  },
+  {
+    "id": "zhe_1+zhe_3+zhe_4",
+    "label": "ж₁ + ж₃ + ж₄",
+    "group": "Root sums and differences",
+    "value": "-3.6675675348550103094433204925375412578343250898264958379953041419",
+    "kind": "real"
+  },
+  {
+    "id": "zhe_1-zhe_2",
+    "label": "ж₁ − ж₂",
+    "group": "Root sums and differences",
+    "value": "-3.5821429917016798366140639891437335776243027110708195824638338439",
+    "kind": "real"
+  },
+  {
+    "id": "zhe_3+zhe_4",
+    "label": "ж₃ + ж₄",
+    "group": "Root sums",
+    "value": "-3.7529920780083407822725769959313489380443474685821720935267744399",
+    "kind": "real"
+  },
+  {
+    "id": "zhe_3-zhe_4",
+    "label": "ж₃ − ж₄",
+    "group": "Root sums",
+    "value": null,
+    "imagValue": "8.1323052523194513159902103146196396807430652333211733098014835902",
+    "kind": "imaginary"
+  },
+  {
+    "id": "zhe_1-zhe_3-zhe_4",
+    "label": "ж₁ − ж₃ − ж₄",
+    "group": "Root sums and differences",
+    "value": "3.8384166211616712551018334993251566182543698473378483490582447379",
+    "kind": "real"
+  },
+  {
+    "id": "zhe_2+zhe_3+zhe_4",
+    "label": "ж₂ + ж₃ + ж₄",
+    "group": "Root sums and differences",
+    "value": "-0.085424543153330472829256503393807680210022378755676255531470298013",
+    "kind": "real"
+  },
+  {
+    "id": "zhe_2-zhe_3-zhe_4",
+    "label": "ж₂ − ж₃ − ж₄",
+    "group": "Root sums and differences",
+    "value": "7.4205596128633510917158974884688901958786725584086679315220785817",
+    "kind": "real"
+  },
+  {
+    "id": "zhe_1*zhe_3*zhe_4",
+    "label": "ж₁ · ж₃ · ж₄",
+    "group": "Root products",
+    "value": "1.7131750806131997244142933184140080630770718305152679769121226618",
+    "kind": "real"
+  },
+  {
+    "id": "zhe_1^2*zhe_3^2*zhe_4^2",
+    "label": "ж₁² · ж₃² · ж₄²",
+    "group": "Root products",
+    "value": "2.9349688568340433742348837198565327463500818365252420619693114236",
+    "kind": "real"
+  },
+  {
+    "id": "zhe_1^3*zhe_3^3*zhe_4^3",
+    "label": "ж₁³ · ж₃³ · ж₄³",
+    "group": "Root products",
+    "value": "5.0281155079038928985534857535803160609161160777245276267300174023",
+    "kind": "real"
+  },
+  {
+    "id": "zhe_1^4*zhe_3^4*zhe_4^4",
+    "label": "ж₁⁴ · ж₃⁴ · ж₄⁴",
+    "group": "Root products",
+    "value": "8.614042190585731392560701443225815093832072823773996455255190904",
+    "kind": "real"
+  },
+  {
+    "id": "zhe_1^6*zhe_3^6*zhe_4^6",
+    "label": "ж₁⁶ · ж₃⁶ · ж₄⁶",
+    "group": "Root products",
+    "value": "25.281945560823622849584941545016957999624157752768625014464916934",
+    "kind": "real"
+  },
+  {
+    "id": "zhe_1^8*zhe_3^8*zhe_4^8",
+    "label": "ж₁⁸ · ж₃⁸ · ж₄⁸",
+    "group": "Root products",
+    "value": "74.201722861191025955393750000113220368805085557208534186562990322",
+    "kind": "real"
+  },
+  {
+    "id": "zhe_2*zhe_3*zhe_4",
+    "label": "ж₂ · ж₃ · ж₄",
+    "group": "Root products",
+    "value": "73.552460162435437113945211202802952048961745995893434028131887534",
+    "kind": "real"
+  },
+  {
+    "id": "zhe_2^2*zhe_3^2*zhe_4^2",
+    "label": "ж₂² · ж₃² · ж₄²",
+    "group": "Root products",
+    "value": "5409.9643959466520081972124087698814014790511657638885218982137053",
+    "kind": "real"
+  },
+  {
+    "id": "zhe_1*zhe_2",
+    "label": "ж₁ · ж₂",
+    "group": "Root products",
+    "value": "0.3133002811489756911970336497038774848149539019002891664810915058357334",
+    "kind": "real"
+  },
+  {
+    "id": "zhe_3*zhe_4",
+    "label": "ж₃ · ж₄",
+    "group": "Root products",
+    "value": "20.054834563623974649314931290254828410924537377013691426206057943",
+    "kind": "real"
+  },
+  {
+    "id": "zhe_1^5*zhe_3^5*zhe_4^5",
+    "label": "ж₁⁵ · ж₃⁵ · ж₄⁵",
+    "group": "Root products",
+    "value": "14.757362424262213922668957112206892954342749358005654792838919133",
+    "kind": "real"
+  },
+  {
+    "id": "zhe_1^7*zhe_3^7*zhe_4^7",
+    "label": "ж₁⁷ · ж₃⁷ · ж₄⁷",
+    "group": "Root products",
+    "value": "43.312399124222536991781722064581249127915011608201488779103084176",
+    "kind": "real"
+  },
+  {
+    "id": "Re(zhe_1*zhe_2*zhe_3)",
+    "label": "Re(ж₁ · ж₂ · ж₃)",
+    "group": "Root products",
+    "kind": "real",
+    "value": "-0.58790673659494583815402119483084392424178054286595145744335618301",
+    "column": 4,
+    "projection": "Re",
+    "parentExpression": "zhe_1*zhe_2*zhe_3",
+    "matrixPower": 1,
+    "rootPartCount": 3,
+    "searchActive": false
+  },
+  {
+    "id": "Im(zhe_1*zhe_2*zhe_3)",
+    "label": "Im(ж₁ · ж₂ · ж₃)",
+    "group": "Root products",
+    "kind": "real",
+    "value": "1.273926760970487897527555040865223112084399244979574010688105698",
+    "column": 4,
+    "projection": "Im",
+    "parentExpression": "zhe_1*zhe_2*zhe_3",
+    "matrixPower": 1,
+    "rootPartCount": 3,
+    "searchActive": false
+  },
+  {
+    "id": "Re(zhe_1^2*zhe_2^2*zhe_3^2)",
+    "label": "Re(ж₁² · ж₂² · ж₃²)",
+    "group": "Root products",
+    "kind": "real",
+    "value": "-1.2772550613830395788090368849172228963766334619771757422233468975",
+    "column": 4,
+    "projection": "Re",
+    "parentExpression": "zhe_1^2*zhe_2^2*zhe_3^2",
+    "matrixPower": 2,
+    "rootPartCount": 3,
+    "searchActive": false
+  },
+  {
+    "id": "Im(zhe_1^2*zhe_2^2*zhe_3^2)",
+    "label": "Im(ж₁² · ж₂² · ж₃²)",
+    "group": "Root products",
+    "kind": "real",
+    "value": "-1.4979002494062583134307033829009415032741406364456370182204627328",
+    "column": 4,
+    "projection": "Im",
+    "parentExpression": "zhe_1^2*zhe_2^2*zhe_3^2",
+    "matrixPower": 2,
+    "rootPartCount": 3,
+    "searchActive": false
+  },
+  {
+    "id": "Re(zhe_1^3*zhe_2^3*zhe_3^3)",
+    "label": "Re(ж₁³ · ж₂³ · ж₃³)",
+    "group": "Root products",
+    "kind": "real",
+    "value": "2.6591220679200806682715543158026727770912491261719365675044547548",
+    "column": 4,
+    "projection": "Re",
+    "parentExpression": "zhe_1^3*zhe_2^3*zhe_3^3",
+    "matrixPower": 3,
+    "rootPartCount": 3,
+    "searchActive": false
+  },
+  {
+    "id": "Im(zhe_1^3*zhe_2^3*zhe_3^3)",
+    "label": "Im(ж₁³ · ж₂³ · ж₃³)",
+    "group": "Root products",
+    "kind": "real",
+    "value": "-0.74650375590766852633598182702756287564048608864109832521513040581",
+    "column": 4,
+    "projection": "Im",
+    "parentExpression": "zhe_1^3*zhe_2^3*zhe_3^3",
+    "matrixPower": 3,
+    "rootPartCount": 3,
+    "searchActive": false
+  },
+  {
+    "id": "Re(zhe_1^4*zhe_2^4*zhe_3^4)",
+    "label": "Re(ж₁⁴ · ж₂⁴ · ж₃⁴)",
+    "group": "Root products",
+    "kind": "real",
+    "value": "-0.61232466534273865651636635368988546929544040531061590975422142114",
+    "column": 4,
+    "projection": "Re",
+    "parentExpression": "zhe_1^4*zhe_2^4*zhe_3^4",
+    "matrixPower": 4,
+    "rootPartCount": 3,
+    "searchActive": false
+  },
+  {
+    "id": "Im(zhe_1^4*zhe_2^4*zhe_3^4)",
+    "label": "Im(ж₁⁴ · ж₂⁴ · ж₃⁴)",
+    "group": "Root products",
+    "kind": "real",
+    "value": "3.8264013500021215130664293104638144679843094995450789577638678937",
+    "column": 4,
+    "projection": "Im",
+    "parentExpression": "zhe_1^4*zhe_2^4*zhe_3^4",
+    "matrixPower": 4,
+    "rootPartCount": 3,
+    "searchActive": false
+  },
+  {
+    "id": "Re(zhe_1^5*zhe_2^5*zhe_3^5)",
+    "label": "Re(ж₁⁵ · ж₂⁵ · ж₃⁵)",
+    "group": "Root products",
+    "kind": "real",
+    "value": "-4.5145652822430630374288928721949612458466188361875985388651789841",
+    "column": 4,
+    "projection": "Re",
+    "parentExpression": "zhe_1^5*zhe_2^5*zhe_3^5",
+    "matrixPower": 5,
+    "rootPartCount": 3,
+    "searchActive": false
+  },
+  {
+    "id": "Im(zhe_1^5*zhe_2^5*zhe_3^5)",
+    "label": "Im(ж₁⁵ · ж₂⁵ · ж₃⁵)",
+    "group": "Root products",
+    "kind": "real",
+    "value": "-3.0296239081646554334083418630483436446458712063889137802340579778",
+    "column": 4,
+    "projection": "Im",
+    "parentExpression": "zhe_1^5*zhe_2^5*zhe_3^5",
+    "matrixPower": 5,
+    "rootPartCount": 3,
+    "searchActive": false
+  },
+  {
+    "id": "Re(zhe_1^6*zhe_2^6*zhe_3^6)",
+    "label": "Re(ж₁⁶ · ж₂⁶ · ж₃⁶)",
+    "group": "Root products",
+    "kind": "real",
+    "value": "6.5136623145153101544544262905303726890816637523963411475984096474",
+    "column": 4,
+    "projection": "Re",
+    "parentExpression": "zhe_1^6*zhe_2^6*zhe_3^6",
+    "matrixPower": 6,
+    "rootPartCount": 3,
+    "searchActive": false
+  },
+  {
+    "id": "Im(zhe_1^6*zhe_2^6*zhe_3^6)",
+    "label": "Im(ж₁⁶ · ж₂⁶ · ж₃⁶)",
+    "group": "Root products",
+    "kind": "real",
+    "value": "-3.9700892222386133350082657061467751689453141877490476841188977346",
+    "column": 4,
+    "projection": "Im",
+    "parentExpression": "zhe_1^6*zhe_2^6*zhe_3^6",
+    "matrixPower": 6,
+    "rootPartCount": 3,
+    "searchActive": false
+  },
+  {
+    "id": "Re(zhe_1^7*zhe_2^7*zhe_3^7)",
+    "label": "Re(ж₁⁷ · ж₂⁷ · ж₃⁷)",
+    "group": "Root products",
+    "kind": "real",
+    "value": "1.2281769490421024749525021365192895792339424803143662405563857484",
+    "column": 4,
+    "projection": "Re",
+    "parentExpression": "zhe_1^7*zhe_2^7*zhe_3^7",
+    "matrixPower": 7,
+    "rootPartCount": 3,
+    "searchActive": false
+  },
+  {
+    "id": "Im(zhe_1^7*zhe_2^7*zhe_3^7)",
+    "label": "Im(ж₁⁷ · ж₂⁷ · ж₃⁷)",
+    "group": "Root products",
+    "kind": "real",
+    "value": "10.63197093302309031909944012303998611413770843929575408679576303",
+    "column": 4,
+    "projection": "Im",
+    "parentExpression": "zhe_1^7*zhe_2^7*zhe_3^7",
+    "matrixPower": 7,
+    "rootPartCount": 3,
+    "searchActive": false
+  },
+  {
+    "id": "Re(zhe_1^8*zhe_2^8*zhe_3^8)",
+    "label": "Re(ж₁⁸ · ж₂⁸ · ж₃⁸)",
+    "group": "Root products",
+    "kind": "real",
+    "value": "-14.266405795510961129737522031542803619034645337167701327186823049",
+    "column": 4,
+    "projection": "Re",
+    "parentExpression": "zhe_1^8*zhe_2^8*zhe_3^8",
+    "matrixPower": 8,
+    "rootPartCount": 3,
+    "searchActive": false
+  },
+  {
+    "id": "Im(zhe_1^8*zhe_2^8*zhe_3^8)",
+    "label": "Im(ж₁⁸ · ж₂⁸ · ж₃⁸)",
+    "group": "Root products",
+    "kind": "real",
+    "value": "-4.6859998522141049255396641753353226566837886269891957751500791939",
+    "column": 4,
+    "projection": "Im",
+    "parentExpression": "zhe_1^8*zhe_2^8*zhe_3^8",
+    "matrixPower": 8,
+    "rootPartCount": 3,
+    "searchActive": false
+  },
+  {
+    "id": "Re(zhe_1+zhe_3-zhe_4)",
+    "label": "Re(ж₁ + ж₃ − ж₄)",
+    "group": "Root sums and differences",
+    "kind": "real",
+    "value": "0.085424543153330472829256503393807680210022378755676255531470298013",
+    "column": 6,
+    "projection": "Re",
+    "parentExpression": "zhe_1+zhe_3-zhe_4",
+    "matrixPower": 1,
+    "rootPartCount": 3,
+    "searchActive": false
+  },
+  {
+    "id": "Im(zhe_1+zhe_3-zhe_4)",
+    "label": "Im(ж₁ + ж₃ − ж₄)",
+    "group": "Root sums and differences",
+    "kind": "real",
+    "value": "8.1323052523194513159902103146196396807430652333211733098014835902",
+    "column": 6,
+    "projection": "Im",
+    "parentExpression": "zhe_1+zhe_3-zhe_4",
+    "matrixPower": 1,
+    "rootPartCount": 3,
+    "searchActive": false
+  },
+  {
+    "id": "Re(zhe_2+zhe_3-zhe_4)",
+    "label": "Re(ж₂ + ж₃ − ж₄)",
+    "group": "Root sums and differences",
+    "kind": "real",
+    "value": "3.6675675348550103094433204925375412578343250898264958379953041419",
+    "column": 6,
+    "projection": "Re",
+    "parentExpression": "zhe_2+zhe_3-zhe_4",
+    "matrixPower": 1,
+    "rootPartCount": 3,
+    "searchActive": false
+  },
+  {
+    "id": "Im(zhe_2+zhe_3-zhe_4)",
+    "label": "Im(ж₂ + ж₃ − ж₄)",
+    "group": "Root sums and differences",
+    "kind": "real",
+    "value": "8.1323052523194513159902103146196396807430652333211733098014835902",
+    "column": 6,
+    "projection": "Im",
+    "parentExpression": "zhe_2+zhe_3-zhe_4",
+    "matrixPower": 1,
+    "rootPartCount": 3,
+    "searchActive": false
+  },
+  {
+    "id": "Re(zhe_1^2+zhe_3^2-zhe_4^2)",
+    "label": "Re(ж₁² + ж₃² − ж₄²)",
+    "group": "Quadrances",
+    "kind": "real",
+    "value": "0.0072973525729552201623365415624313070602132268385328551458907862411",
+    "column": 8,
+    "projection": "Re",
+    "parentExpression": "zhe_1^2+zhe_3^2-zhe_4^2",
+    "matrixPower": 2,
+    "rootPartCount": 3,
+    "searchActive": false
+  },
+  {
+    "id": "Im(zhe_1^2+zhe_3^2-zhe_4^2)",
+    "label": "Im(ж₁² + ж₃² − ж₄²)",
+    "group": "Quadrances",
+    "kind": "real",
+    "value": "-30.52047718790052170170166490978164944377316395013229328050530245",
+    "column": 8,
+    "projection": "Im",
+    "parentExpression": "zhe_1^2+zhe_3^2-zhe_4^2",
+    "matrixPower": 2,
+    "rootPartCount": 3,
+    "searchActive": false
+  },
+  {
+    "id": "Re(zhe_2^2+zhe_3^2-zhe_4^2)",
+    "label": "Re(ж₂² + ж₃² − ж₄²)",
+    "group": "Quadrances",
+    "kind": "real",
+    "value": "13.451051622722457261030274332429513850655031449524657762629186466",
+    "column": 8,
+    "projection": "Re",
+    "parentExpression": "zhe_2^2+zhe_3^2-zhe_4^2",
+    "matrixPower": 2,
+    "rootPartCount": 3,
+    "searchActive": false
+  },
+  {
+    "id": "Im(zhe_2^2+zhe_3^2-zhe_4^2)",
+    "label": "Im(ж₂² + ж₃² − ж₄²)",
+    "group": "Quadrances",
+    "kind": "real",
+    "value": "-30.52047718790052170170166490978164944377316395013229328050530245",
+    "column": 8,
+    "projection": "Im",
+    "parentExpression": "zhe_2^2+zhe_3^2-zhe_4^2",
+    "matrixPower": 2,
+    "rootPartCount": 3,
+    "searchActive": false
+  }
+]

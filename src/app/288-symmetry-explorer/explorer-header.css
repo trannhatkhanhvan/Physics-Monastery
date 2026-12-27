@@ -1,0 +1,127 @@
+
+[data-symmetry-page="outer"] {
+  box-sizing: border-box;
+  min-width: 0;
+  padding-top: 12px !important;
+  padding-inline: clamp(12px, 2vw, 28px) !important;
+}
+
+[data-symmetry-page="inner"] {
+  box-sizing: border-box;
+  min-width: 0;
+  padding-top: 0 !important;
+  padding-inline: 0 !important;
+}
+
+.pm-explorer-header-frame {
+  width: 100%;
+  min-width: 0;
+  container-type: inline-size;
+  font-family: "Times New Roman", Times, serif;
+}
+
+.pm-explorer-header {
+  display: grid;
+  grid-template-columns: minmax(250px, 1fr) max-content;
+  grid-template-areas:
+    "identity navigation"
+    "description controls";
+  align-items: start;
+  gap: 7px 18px;
+  margin: 0 0 14px;
+}
+
+.pm-explorer-identity {
+  grid-area: identity;
+  min-width: 0;
+}
+
+.pm-explorer-eyebrow {
+  color: #a8bbd2;
+  font-size: 12px;
+  line-height: 1.4;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+  margin: 0 0 5px;
+}
+
+.pm-explorer-title {
+  color: #eff4fb;
+  font-size: 30px;
+  font-weight: 400;
+  line-height: 1.15;
+  letter-spacing: 0;
+  margin: 0;
+  padding: 0;
+}
+
+.pm-explorer-navigation {
+  grid-area: navigation;
+  display: grid;
+  grid-template-columns:
+    90px 96px 104px 77px 75px 69px;
+  gap: 8px;
+  justify-self: end;
+}
+
+.pm-explorer-navigation a:focus-visible,
+.pm-explorer-engine-tabs a:focus-visible {
+  outline: 2px solid #a6c8ed;
+  outline-offset: 2px;
+}
+
+.pm-explorer-description {
+  grid-area: description;
+  color: #b1c0d2;
+  font-size: 14px;
+  line-height: 1.45;
+  min-width: 0;
+}
+
+.pm-explorer-description-wide {
+  grid-column: 1 / -1;
+}
+
+.pm-explorer-controls {
+  grid-area: controls;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 7px;
+  min-width: 0;
+  max-width: 100%;
+  color: #c4d4e6;
+  font-size: 14px;
+}
+
+.pm-explorer-controls-row,
+.pm-explorer-engine-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 10px;
+}
+
+@container (max-width: 850px) {
+  .pm-explorer-header {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+      "identity"
+      "navigation"
+      "description"
+      "controls";
+  }
+
+  .pm-explorer-navigation {
+    width: 100%;
+    max-width: 100%;
+    justify-self: stretch;
+    overflow-x: auto;
+    padding-bottom: 3px;
+  }
+
+  .pm-explorer-title {
+    font-size: 28px;
+  }
+}

@@ -68,8 +68,14 @@
   min-height: 0;
   overflow-y: auto;
   overscroll-behavior: contain;
-  scrollbar-width: thin;
+  scrollbar-width: none !important;
   align-content: start;
+}
+
+.constantList::-webkit-scrollbar {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
 }
 
 .constantList > label {
@@ -186,7 +192,7 @@
   grid-template-columns:
     minmax(0, 1fr)
     minmax(0, 1fr) !important;
-  gap: 20px !important;
+  gap: 9px !important;
   align-items: start !important;
 }
 
@@ -660,8 +666,9 @@
   .constantList {
     grid-template-columns: max-content max-content;
     column-gap: 12px;
-    width: max-content;
-    max-width: none;
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
   }
 
   /* Number entry stays below the LEFT column. */
@@ -702,7 +709,7 @@
     height: calc(100dvh - 110px) !important;
     min-height: 0;
     box-sizing: border-box;
-    grid-template-columns: max-content minmax(0, 1fr) !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
     grid-template-areas:
       "input input"
       "constants search"

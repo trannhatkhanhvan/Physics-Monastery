@@ -1,0 +1,162 @@
+[
+  {
+    "nist_id": "mal",
+    "method": "index-original",
+    "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mal|search_for=all!",
+    "final_url": "https://physics.nist.gov/cgi-bin/cuu/Value?mal|search_for=all!",
+    "title": "Search Results",
+    "valid": false
+  },
+  {
+    "nist_id": "mal",
+    "method": "direct",
+    "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mal",
+    "final_url": "https://physics.nist.gov/cgi-bin/cuu/Value?mal",
+    "title": "CODATA Value: alpha particle mass",
+    "valid": true
+  },
+  {
+    "nist_id": "mal",
+    "method": "search-context",
+    "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mal|search_for=alpha%20particle%20mass",
+    "final_url": "https://physics.nist.gov/cgi-bin/cuu/Value?mal|search_for=alpha%20particle%20mass",
+    "title": "",
+    "valid": false
+  },
+  {
+    "nist_id": "mal",
+    "method": "encoded-separator",
+    "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mal%7Csearch_for=alpha%20particle%20mass",
+    "final_url": "https://physics.nist.gov/cgi-bin/cuu/Value?mal%7Csearch_for=alpha%20particle%20mass",
+    "title": "",
+    "valid": false
+  },
+  {
+    "nist_id": "me",
+    "method": "index-original",
+    "url": "https://physics.nist.gov/cgi-bin/cuu/Value?me|search_for=all!",
+    "final_url": "https://physics.nist.gov/cgi-bin/cuu/Value?me|search_for=all!",
+    "title": "Search Results",
+    "valid": false
+  },
+  {
+    "nist_id": "me",
+    "method": "direct",
+    "url": "https://physics.nist.gov/cgi-bin/cuu/Value?me",
+    "final_url": "https://physics.nist.gov/cgi-bin/cuu/Value?me",
+    "title": "CODATA Value: electron mass",
+    "valid": true
+  },
+  {
+    "nist_id": "me",
+    "method": "search-context",
+    "url": "https://physics.nist.gov/cgi-bin/cuu/Value?me|search_for=electron%20mass",
+    "final_url": "https://physics.nist.gov/cgi-bin/cuu/Value?me|search_for=electron%20mass",
+    "title": "",
+    "valid": false
+  },
+  {
+    "nist_id": "me",
+    "method": "encoded-separator",
+    "url": "https://physics.nist.gov/cgi-bin/cuu/Value?me%7Csearch_for=electron%20mass",
+    "final_url": "https://physics.nist.gov/cgi-bin/cuu/Value?me%7Csearch_for=electron%20mass",
+    "title": "",
+    "valid": false
+  },
+  {
+    "nist_id": "na",
+    "method": "index-original",
+    "url": "https://physics.nist.gov/cgi-bin/cuu/Value?na|search_for=all!",
+    "final_url": "https://physics.nist.gov/cgi-bin/cuu/Value?na|search_for=all!",
+    "title": "Search Results",
+    "valid": false
+  },
+  {
+    "nist_id": "na",
+    "method": "direct",
+    "url": "https://physics.nist.gov/cgi-bin/cuu/Value?na",
+    "final_url": "https://physics.nist.gov/cgi-bin/cuu/Value?na",
+    "title": "CODATA Value: Avogadro constant",
+    "valid": true
+  },
+  {
+    "nist_id": "na",
+    "method": "search-context",
+    "url": "https://physics.nist.gov/cgi-bin/cuu/Value?na|search_for=Avogadro",
+    "final_url": "https://physics.nist.gov/cgi-bin/cuu/Value?na|search_for=Avogadro",
+    "title": "CODATA Value: Avogadro constant",
+    "valid": true
+  },
+  {
+    "nist_id": "na",
+    "method": "encoded-separator",
+    "url": "https://physics.nist.gov/cgi-bin/cuu/Value?na%7Csearch_for=Avogadro",
+    "final_url": "https://physics.nist.gov/cgi-bin/cuu/Value?na%7Csearch_for=Avogadro",
+    "title": "",
+    "valid": false
+  },
+  {
+    "nist_id": "mvolsil",
+    "method": "index-original",
+    "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mvolsil|search_for=all!",
+    "final_url": "https://physics.nist.gov/cgi-bin/cuu/Value?mvolsil|search_for=all!",
+    "title": "Search Results",
+    "valid": false
+  },
+  {
+    "nist_id": "mvolsil",
+    "method": "direct",
+    "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mvolsil",
+    "final_url": "https://physics.nist.gov/cgi-bin/cuu/Value?mvolsil",
+    "title": "CODATA Value: molar volume of silicon",
+    "valid": true
+  },
+  {
+    "nist_id": "mvolsil",
+    "method": "search-context",
+    "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mvolsil|search_for=molar",
+    "final_url": "https://physics.nist.gov/cgi-bin/cuu/Value?mvolsil|search_for=molar",
+    "title": "CODATA Value: molar volume of silicon",
+    "valid": true
+  },
+  {
+    "nist_id": "mvolsil",
+    "method": "encoded-separator",
+    "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mvolsil%7Csearch_for=molar",
+    "final_url": "https://physics.nist.gov/cgi-bin/cuu/Value?mvolsil%7Csearch_for=molar",
+    "title": "",
+    "valid": false
+  },
+  {
+    "nist_id": "r",
+    "method": "index-original",
+    "url": "https://physics.nist.gov/cgi-bin/cuu/Value?r|search_for=all!",
+    "final_url": "https://physics.nist.gov/cgi-bin/cuu/Value?r|search_for=all!",
+    "title": "Search Results",
+    "valid": false
+  },
+  {
+    "nist_id": "r",
+    "method": "direct",
+    "url": "https://physics.nist.gov/cgi-bin/cuu/Value?r",
+    "final_url": "https://physics.nist.gov/cgi-bin/cuu/Value?r",
+    "title": "CODATA Value: molar gas constant",
+    "valid": true
+  },
+  {
+    "nist_id": "r",
+    "method": "search-context",
+    "url": "https://physics.nist.gov/cgi-bin/cuu/Value?r|search_for=molar",
+    "final_url": "https://physics.nist.gov/cgi-bin/cuu/Value?r|search_for=molar",
+    "title": "CODATA Value: molar gas constant",
+    "valid": true
+  },
+  {
+    "nist_id": "r",
+    "method": "encoded-separator",
+    "url": "https://physics.nist.gov/cgi-bin/cuu/Value?r%7Csearch_for=molar",
+    "final_url": "https://physics.nist.gov/cgi-bin/cuu/Value?r%7Csearch_for=molar",
+    "title": "",
+    "valid": false
+  }
+]

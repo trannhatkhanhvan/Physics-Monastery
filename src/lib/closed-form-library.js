@@ -35,6 +35,7 @@ export const CLOSED_FORM_LIBRARY = [
   { token: 'L_LL', enabled: true },
   { token: 'M', enabled: true },
   { token: 'C_Q', enabled: true },
+  { token: 'C_QA', enabled: true },
   { token: 'P', enabled: true },
   { token: 'j_01', enabled: true },
   { token: 'L_Li', enabled: true },
@@ -46,13 +47,25 @@ export const CLOSED_FORM_LIBRARY = [
   { token: 'rho_prime', enabled: true },
   { token: 'V_5_2', enabled: true },
   { token: 'V_6_1', enabled: true },
+  { token: 'V_K4_3', enabled: true },
   { token: 'V_7_2', enabled: true },
+  { token: 'V_K5_1', enabled: true },
   { token: 'V_8_1', enabled: true },
   { token: 'V_9_2', enabled: true },
   { token: 'V_10_1', enabled: true },
   { token: 'V_11a247', enabled: true },
   { token: 'V_12a803', enabled: true },
   { token: 'V_13a3143', enabled: true },
+  { token: 'V_6_2', enabled: true },
+  { token: 'V_7_3', enabled: true },
+  { token: 'V_7_4', enabled: true },
+  { token: 'V_8_3', enabled: true },
+  { token: 'V_6_3', enabled: true },
+  { token: 'V_7_5', enabled: true },
+  { token: 'V_7_6', enabled: true },
+  { token: 'V_7_7', enabled: true },
+  { token: 'V_8_18', enabled: true },
+  { token: 'V_10_123', enabled: true },
 ];
 
 // Additional real constants used by the Closed-Form Explorer.
@@ -77,9 +90,21 @@ export const CLOSED_FORM_ADDITIONS = Object.freeze([
     dimension: '-'
   },
   {
+    token: 'V_K4_3',
+    name: 'volume of the K4_3 knot complement',
+    value: '3.4742477613127422960290085536119319187978177080562172942217022303841060424409535818156517674435851570',
+    dimension: '-'
+  },
+  {
     token: 'V_7_2',
     name: 'volume of the 7_2 knot complement',
     value: '3.3317442316411148239145691080297127955469579091860049212216044555987413728423665155788622603487862838',
+    dimension: '-'
+  },
+  {
+    token: 'V_K5_1',
+    name: 'volume of the K5_1 knot complement',
+    value: '3.4179148372375219972869820943562565646087855394166524390076420878685052819421596986100736203002598500',
     dimension: '-'
   },
   {
@@ -116,6 +141,66 @@ export const CLOSED_FORM_ADDITIONS = Object.freeze([
     token: 'V_13a3143',
     name: 'volume of the 13a_3143 knot complement',
     value: '3.5889139177918995891985106559984915798272624070554396199231128686480448577616088127261832281665406180',
+    dimension: '-'
+  },
+  {
+    token: 'V_6_2',
+    name: 'volume of the 6_2 knot complement',
+    value: '4.4008325161230461014412038656409280339834854185164654585217525133166001309724053166771224302401813167',
+    dimension: '-'
+  },
+  {
+    token: 'V_7_3',
+    name: 'volume of the 7_3 knot complement',
+    value: '4.5921256970270625501966139946554737323543603265432708944260657650413630918647970258358684220677452093',
+    dimension: '-'
+  },
+  {
+    token: 'V_7_4',
+    name: 'volume of the 7_4 knot complement',
+    value: '5.1379412018734177698413483394748450356496750927357123685977480606785803076235188862584433098691049695',
+    dimension: '-'
+  },
+  {
+    token: 'V_8_3',
+    name: 'volume of the 8_3 knot complement',
+    value: '5.2386841007984401554864731063661609234225336039122565670185838108722064264460368595551822337575804936',
+    dimension: '-'
+  },
+  {
+    token: 'V_6_3',
+    name: 'volume of the 6_3 knot complement',
+    value: '5.6930210912813007651124832774812229269443017330068800378508706999954760725909067076549195424070400361',
+    dimension: '-'
+  },
+  {
+    token: 'V_7_5',
+    name: 'volume of the 7_5 knot complement',
+    value: '6.4435373808505730861433217166220580738732173682263229369631879809753221475587604386071102177145755945',
+    dimension: '-'
+  },
+  {
+    token: 'V_7_6',
+    name: 'volume of the 7_6 knot complement',
+    value: '7.0849259535108303647286514658429465358032692646187144103923572884527302111307147374718184012111890528',
+    dimension: '-'
+  },
+  {
+    token: 'V_7_7',
+    name: 'volume of the 7_7 knot complement',
+    value: '7.6433751723599554782218444485807710336426049910086081239212503593448722049003801762287754925821387141',
+    dimension: '-'
+  },
+  {
+    token: 'V_8_18',
+    name: 'volume of the 8_18 knot complement',
+    value: '12.3509062091582001747363044384261520141992567041199962806124788095475542448218992834928260842866258658',
+    dimension: '-'
+  },
+  {
+    token: 'V_10_123',
+    name: 'volume of the 10_123 knot complement',
+    value: '17.0857094829828612769009748404836548250383596094306290144361762902918627388638612290454394520218170824',
     dimension: '-'
   }
 ]);

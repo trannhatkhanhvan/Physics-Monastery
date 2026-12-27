@@ -1,0 +1,850 @@
+PASS: Full trace
+PASS: Full determinant
+PASS: Second characteristic invariant
+PASS: Third characteristic invariant
+PASS: Quadrance closure
+PASS: Cubic trace closure
+PASS: Quartic trace closure
+PASS: Radial determinant
+PASS: Radial fourth power
+PASS: Complementary sector traces
+PASS: Oscillatory discriminant
+PASS: Circulatory discriminant
+PASS: Oscillatory quadratic trace
+PASS: Complementary linear trace
+PASS: Signed complementary trace
+PASS: Complementary quadratic trace
+PASS: Signed complementary quadratic trace
+PASS: Adjugate eigenvalue
+PASS: Cayley-Hamilton root 1
+PASS: Cayley-Hamilton root 2
+PASS: Cayley-Hamilton root 3
+PASS: Cayley-Hamilton root 4
+PASS: 22 exact algebra tests.
+
+=== EXACT BASELINE ROOT CLASSES ===
+Distinct algebraic classes: 29
+
+CLASS 01: 22 equations
+  Columns: [1]
+  Action: zhe_theta^2
+  Normal form: zhe_theta**2
+
+CLASS 02: 8 equations
+  Columns: [1]
+  Action: zhe_theta^3
+  Normal form: zhe_theta**3
+
+CLASS 03: 6 equations
+  Columns: [1]
+  Action: zhe_theta^4
+  Normal form: zhe_theta**4
+
+CLASS 04: 48 equations
+  Columns: [2, 3]
+  Action: zhe_3*zhe_4
+  Action: zhe_r^2
+  Normal form: 2*pi + zhe_1**2 + zhe_1*zhe_2 + zhe_2**2
+
+CLASS 05: 12 equations
+  Columns: [2]
+  Action: zhe_r^3
+  Normal form: 2*pi*zhe_r + zhe_1**2*zhe_r + zhe_1*zhe_2*zhe_r + zhe_2**2*zhe_r
+
+CLASS 06: 12 equations
+  Columns: [2]
+  Action: zhe_r^4
+  Normal form: 2*a*pi*zhe_1 + 2*a*pi*zhe_2 + 4*pi**2 + 2*pi*zhe_1**2 + 2*pi*zhe_2**2 + zhe_1**2*zhe_2**2
+
+CLASS 07: 3 equations
+  Columns: [4]
+  Action: zhe_1 * zhe_3 * zhe_4
+  Normal form: 2*pi*zhe_1 + zhe_1**3 + zhe_1**2*zhe_2 + zhe_1*zhe_2**2
+
+CLASS 08: 3 equations
+  Columns: [4]
+  Action: zhe_1^2 * zhe_3^2 * zhe_4^2
+  Normal form: 4*a*pi**2*zhe_1 + 2*a*pi*zhe_1**3 + 2*a*pi*zhe_1**2*zhe_2 + 2*a*pi*zhe_1*zhe_2**2 - 4*pi**2 - 2*pi*zhe_2**2
+
+CLASS 09: 3 equations
+  Columns: [4]
+  Action: zhe_1^3 * zhe_3^3 * zhe_4^3
+  Normal form: 8*a**2*pi**3*zhe_1 + 4*a**2*pi**2*zhe_1**3 + 4*a**2*pi**2*zhe_1**2*zhe_2 + 4*a**2*pi**2*zhe_1*zhe_2**2 - 8*a*pi**3 - 4*a*pi**2*zhe_2**2 - 8*pi**3*zhe_1 - 4*pi**2*zhe_1**3 - 4*pi**2*zhe_1**2*zhe_2 - 4*pi**2*zhe_1*zhe_2**2 - 4*pi**2*zhe_2
+
+CLASS 10: 3 equations
+  Columns: [4]
+  Action: zhe_1^4*zhe_3^4*zhe_4^4
+  Normal form: 16*a**3*pi**4*zhe_1 + 8*a**3*pi**3*zhe_1**3 + 8*a**3*pi**3*zhe_1**2*zhe_2 + 8*a**3*pi**3*zhe_1*zhe_2**2 - 16*a**2*pi**4 - 8*a**2*pi**3*zhe_2**2 - 32*a*pi**4*zhe_1 - 16*a*pi**3*zhe_1**3 - 16*a*pi**3*zhe_1**2*zhe_2 - 16*a*pi**3*zhe_1*zhe_2**2 - 8*a*pi**3*zhe_2 + 16*pi**4 + 8*pi**3*zhe_2**2 - 8*pi**3
+
+CLASS 11: 3 equations
+  Columns: [4]
+  Action: zhe_1^6 * zhe_3^6 * zhe_4^6
+  Normal form: 64*a**5*pi**6*zhe_1 + 32*a**5*pi**5*zhe_1**3 + 32*a**5*pi**5*zhe_1**2*zhe_2 + 32*a**5*pi**5*zhe_1*zhe_2**2 - 64*a**4*pi**6 - 32*a**4*pi**5*zhe_2**2 - 256*a**3*pi**6*zhe_1 - 128*a**3*pi**5*zhe_1**3 - 128*a**3*pi**5*zhe_1**2*zhe_2 - 128*a**3*pi**5*zhe_1*zhe_2**2 - 32*a**3*pi**5*zhe_2 + 192*a**2*pi**6 + 96*a**2*pi**5*zhe_2**2 - 32*a**2*pi**5 + 192*a*pi**6*zhe_1 + 96*a*pi**5*zhe_1**3 + 96*a*pi**5*zhe_1**2*zhe_2 + 96*a*pi**5*zhe_1*zhe_2**2 - 64*a*pi**5*zhe_1 + 64*a*pi**5*zhe_2 - 32*a*pi**4*zhe_1**3 - 32*a*pi**4*zhe_1**2*zhe_2 - 32*a*pi**4*zhe_1*zhe_2**2 - 64*pi**6 - 32*pi**5*zhe_2**2 + 64*pi**5 + 16*pi**4*zhe_2**2
+
+CLASS 12: 3 equations
+  Columns: [4]
+  Action: zhe_1^8 * zhe_3^8 * zhe_4^8
+  Action: zhe_1^8*zhe_3^8*zhe_4^8
+  Normal form: 256*a**7*pi**8*zhe_1 + 128*a**7*pi**7*zhe_1**3 + 128*a**7*pi**7*zhe_1**2*zhe_2 + 128*a**7*pi**7*zhe_1*zhe_2**2 - 256*a**6*pi**8 - 128*a**6*pi**7*zhe_2**2 - 1536*a**5*pi**8*zhe_1 - 768*a**5*pi**7*zhe_1**3 - 768*a**5*pi**7*zhe_1**2*zhe_2 - 768*a**5*pi**7*zhe_1*zhe_2**2 - 128*a**5*pi**7*zhe_2 + 1280*a**4*pi**8 + 640*a**4*pi**7*zhe_2**2 - 128*a**4*pi**7 + 2560*a**3*pi**8*zhe_1 + 1280*a**3*pi**7*zhe_1**3 + 1280*a**3*pi**7*zhe_1**2*zhe_2 + 1280*a**3*pi**7*zhe_1*zhe_2**2 - 512*a**3*pi**7*zhe_1 + 512*a**3*pi**7*zhe_2 - 256*a**3*pi**6*zhe_1**3 - 256*a**3*pi**6*zhe_1**2*zhe_2 - 256*a**3*pi**6*zhe_1*zhe_2**2 - 1536*a**2*pi**8 - 768*a**2*pi**7*zhe_2**2 + 768*a**2*pi**7 + 192*a**2*pi**6*zhe_2**2 - 1024*a*pi**8*zhe_1 - 512*a*pi**7*zhe_1**3 - 512*a*pi**7*zhe_1**2*zhe_2 - 512*a*pi**7*zhe_1*zhe_2**2 + 768*a*pi**7*zhe_1 - 384*a*pi**7*zhe_2 + 384*a*pi**6*zhe_1**3 + 384*a*pi**6*zhe_1**2*zhe_2 + 384*a*pi**6*zhe_1*zhe_2**2 + 128*a*pi**6*zhe_2 + 256*pi**8 + 128*pi**7*zhe_2**2 - 384*pi**7 - 128*pi**6*zhe_2**2 + 64*pi**6
+
+CLASS 13: 8 equations
+  Columns: [4]
+  Action: zhe_2 * zhe_3 * zhe_4
+  Action: zhe_2*zhe_3*zhe_4
+  Normal form: 2*a*pi - 2*pi*zhe_1 - zhe_1**3
+
+CLASS 14: 10 equations
+  Columns: [4]
+  Action: zhe_2^2 * zhe_3^2 * zhe_4^2
+  Action: zhe_2^2*zhe_3^2*zhe_4^2
+  Normal form: 4*a**2*pi**2 - 4*a*pi**2*zhe_1 - 2*a*pi*zhe_1**3 - 4*pi**2 - 2*pi*zhe_1**2
+
+CLASS 15: 27 equations
+  Columns: [5]
+  Action: zhe_1 - zhe_2
+  Normal form: zhe_1 - zhe_2
+
+CLASS 16: 1 equations
+  Columns: [5]
+  Action: zhe_3 - zhe_4
+  Normal form: zhe_1 + zhe_2 + 2*zhe_3
+
+CLASS 17: 8 equations
+  Columns: [5]
+  Action: zhe_1 + zhe_2
+  Normal form: zhe_1 + zhe_2
+
+CLASS 18: 6 equations
+  Columns: [6]
+  Action: zhe_1 - zhe_3 - zhe_4
+  Normal form: 2*zhe_1 + zhe_2
+
+CLASS 19: 12 equations
+  Columns: [6]
+  Action: zhe_1 + zhe_3 + zhe_4
+  Normal form: -zhe_2
+
+CLASS 20: 12 equations
+  Columns: [6]
+  Action: zhe_2 - zhe_3 - zhe_4
+  Normal form: zhe_1 + 2*zhe_2
+
+CLASS 21: 6 equations
+  Columns: [6]
+  Action: zhe_2 + zhe_3 + zhe_4
+  Normal form: -zhe_1
+
+CLASS 22: 7 equations
+  Columns: [7]
+  Action: zhe_1^2 + zhe_2^2
+  Normal form: zhe_1**2 + zhe_2**2
+
+CLASS 23: 11 equations
+  Columns: [7]
+  Action: zhe_1^2 - zhe_2^2
+  Normal form: zhe_1**2 - zhe_2**2
+
+CLASS 24: 4 equations
+  Columns: [7]
+  Action: zhe_3^2 + zhe_4^2
+  Normal form: -4*pi - zhe_1**2 - zhe_2**2
+
+CLASS 25: 14 equations
+  Columns: [7]
+  Action: zhe_3^2 - zhe_4^2
+  Normal form: -zhe_1**2 - 2*zhe_1*zhe_2 - 2*zhe_1*zhe_3 - zhe_2**2 - 2*zhe_2*zhe_3
+
+CLASS 26: 4 equations
+  Columns: [8]
+  Action: zhe_1^2 - zhe_3^2 - zhe_4^2
+  Normal form: 4*pi + 2*zhe_1**2 + zhe_2**2
+
+CLASS 27: 19 equations
+  Columns: [8]
+  Action: zhe_1^2 + zhe_3^2 + zhe_4^2
+  Normal form: -4*pi - zhe_2**2
+
+CLASS 28: 6 equations
+  Columns: [8]
+  Action: zhe_2^2 + zhe_3^2 + zhe_4^2
+  Normal form: -4*pi - zhe_1**2
+
+CLASS 29: 7 equations
+  Columns: [8]
+  Action: zhe_2^2 - zhe_3^2 - zhe_4^2
+  Normal form: 4*pi + zhe_1**2 + 2*zhe_2**2
+
+Generated matrix actions: 610
+Reduced 50/610 actions.
+Reduced 100/610 actions.
+Reduced 150/610 actions.
+Reduced 200/610 actions.
+Reduced 250/610 actions.
+Reduced 300/610 actions.
+Reduced 350/610 actions.
+Reduced 400/610 actions.
+Reduced 450/610 actions.
+Reduced 500/610 actions.
+Reduced 550/610 actions.
+Reduced 600/610 actions.
+
+=== ROOT VOCABULARY DISCOVERY ===
+Distinct nonzero classes: 570
+Identically zero actions: 3
+Baseline classes reproduced: 29
+New algebraic classes: 541
+Unmatched baseline classes: 0
+
+=== BASELINE ALTERNATIVE REPRESENTATIONS ===
+
+zhe_theta^2 | 22 equations
+   rotation-angle | theta^2 | zhe_theta**2
+
+zhe_theta^3 | 8 equations
+   rotation-angle | theta^3 | zhe_theta**3
+
+zhe_theta^4 | 6 equations
+   rotation-angle | theta^4 | zhe_theta**4
+
+zhe_r^2 | 48 equations
+   radial-dilation | r^2 | zhe_r**2
+   spectral-determinant | det(D(2, 3))^1 | zhe_3*zhe_4
+
+zhe_r^3 | 12 equations
+   radial-dilation | r^3 | zhe_r**3
+
+zhe_r^4 | 12 equations
+   radial-dilation | r^4 | zhe_r**4
+   spectral-determinant | det(D(2, 3))^2 | zhe_3**2*zhe_4**2
+
+zhe_1 * zhe_3 * zhe_4 | 3 equations
+   spectral-determinant | det(D(0, 2, 3))^1 | zhe_1*zhe_3*zhe_4
+
+zhe_1^2 * zhe_3^2 * zhe_4^2 | 3 equations
+   spectral-determinant | det(D(0, 2, 3))^2 | zhe_1**2*zhe_3**2*zhe_4**2
+
+zhe_1^3 * zhe_3^3 * zhe_4^3 | 3 equations
+   spectral-determinant | det(D(0, 2, 3))^3 | zhe_1**3*zhe_3**3*zhe_4**3
+
+zhe_1^4*zhe_3^4*zhe_4^4 | 3 equations
+   spectral-determinant | det(D(0, 2, 3))^4 | zhe_1**4*zhe_3**4*zhe_4**4
+
+zhe_1^6 * zhe_3^6 * zhe_4^6 | 3 equations
+   spectral-determinant | det(D(0, 2, 3))^6 | zhe_1**6*zhe_3**6*zhe_4**6
+
+zhe_1^8 * zhe_3^8 * zhe_4^8 | 3 equations
+   spectral-determinant | det(D(0, 2, 3))^8 | zhe_1**8*zhe_3**8*zhe_4**8
+
+zhe_2*zhe_3*zhe_4 | 8 equations
+   spectral-determinant | det(D(1, 2, 3))^1 | zhe_2*zhe_3*zhe_4
+
+zhe_2^2 * zhe_3^2 * zhe_4^2 | 10 equations
+   spectral-determinant | det(D(1, 2, 3))^2 | zhe_2**2*zhe_3**2*zhe_4**2
+
+zhe_1 - zhe_2 | 27 equations
+   spectral-trace | tr(W(1, -1, 0, 0) D^1) | zhe_1 - zhe_2
+
+zhe_3 - zhe_4 | 1 equations
+   spectral-trace | tr(W(0, 0, 1, -1) D^1) | zhe_3 - zhe_4
+
+zhe_1 + zhe_2 | 8 equations
+   spectral-trace | tr(W(1, 1, 0, 0) D^1) | zhe_1 + zhe_2
+   spectral-trace | tr(W(0, 0, -1, -1) D^1) | -zhe_3 - zhe_4
+
+zhe_1 - zhe_3 - zhe_4 | 6 equations
+   spectral-trace | tr(W(1, 0, -1, -1) D^1) | zhe_1 - zhe_3 - zhe_4
+
+zhe_1 + zhe_3 + zhe_4 | 12 equations
+   spectral-trace | tr(W(0, -1, 0, 0) D^1) | -zhe_2
+   spectral-trace | tr(W(1, 0, 1, 1) D^1) | zhe_1 + zhe_3 + zhe_4
+
+zhe_2 - zhe_3 - zhe_4 | 12 equations
+   spectral-trace | tr(W(0, 1, -1, -1) D^1) | zhe_2 - zhe_3 - zhe_4
+
+zhe_2 + zhe_3 + zhe_4 | 6 equations
+   spectral-trace | tr(W(-1, 0, 0, 0) D^1) | -zhe_1
+   spectral-trace | tr(W(0, 1, 1, 1) D^1) | zhe_2 + zhe_3 + zhe_4
+
+zhe_1^2 + zhe_2^2 | 7 equations
+   spectral-trace | tr(W(1, 1, 0, 0) D^2) | zhe_1**2 + zhe_2**2
+
+zhe_1^2 - zhe_2^2 | 11 equations
+   spectral-trace | tr(W(1, -1, 0, 0) D^2) | zhe_1**2 - zhe_2**2
+
+zhe_3^2 + zhe_4^2 | 4 equations
+   spectral-trace | tr(W(0, 0, 1, 1) D^2) | zhe_3**2 + zhe_4**2
+
+zhe_3^2 - zhe_4^2 | 14 equations
+   spectral-trace | tr(W(0, 0, 1, -1) D^2) | zhe_3**2 - zhe_4**2
+
+zhe_1^2 - zhe_3^2 - zhe_4^2 | 4 equations
+   spectral-trace | tr(W(1, 0, -1, -1) D^2) | zhe_1**2 - zhe_3**2 - zhe_4**2
+
+zhe_1^2 + zhe_3^2 + zhe_4^2 | 19 equations
+   spectral-trace | tr(W(1, 0, 1, 1) D^2) | zhe_1**2 + zhe_3**2 + zhe_4**2
+
+zhe_2^2 + zhe_3^2 + zhe_4^2 | 6 equations
+   spectral-trace | tr(W(0, 1, 1, 1) D^2) | zhe_2**2 + zhe_3**2 + zhe_4**2
+
+zhe_2^2 - zhe_3^2 - zhe_4^2 | 7 equations
+   spectral-trace | tr(W(0, 1, -1, -1) D^2) | zhe_2**2 - zhe_3**2 - zhe_4**2
+
+=== NEW ROOT ACTION CLASSES ===
+001 | spectral-determinant | zhe_1**8*zhe_2**8*zhe_4**8
+002 | spectral-determinant | zhe_2**8
+003 | spectral-determinant | zhe_1**5*zhe_4**5
+004 | spectral-determinant | zhe_1**6*zhe_3**6
+005 | spectral-determinant | zhe_1**7*zhe_4**7
+006 | spectral-determinant | zhe_1**5*zhe_2**5*zhe_4**5
+007 | adjugate-trace | -zhe_1*zhe_2*zhe_3 - zhe_1*zhe_2*zhe_4 - zhe_1*zhe_3*zhe_4 - zhe_2*zhe_3*zhe_4
+008 | spectral-trace | zhe_1**3 - zhe_2**3
+009 | spectral-trace | -zhe_1**3 - zhe_2**3
+010 | spectral-trace | -zhe_2**3
+011 | adjugate-trace | -zhe_1*zhe_2*zhe_3 - zhe_1*zhe_2*zhe_4 - zhe_2*zhe_3*zhe_4
+012 | adjugate-trace | zhe_1*zhe_2*zhe_3 - zhe_1*zhe_2*zhe_4 - zhe_2*zhe_3*zhe_4
+013 | adjugate-trace | -zhe_1*zhe_2*zhe_4 - zhe_2*zhe_3*zhe_4
+014 | adjugate-trace | zhe_1*zhe_2*zhe_3 - zhe_2*zhe_3*zhe_4
+015 | adjugate-trace | zhe_1*zhe_2*zhe_3 + zhe_1*zhe_2*zhe_4 - zhe_2*zhe_3*zhe_4
+016 | adjugate-trace | -zhe_1*zhe_2*zhe_3 + zhe_1*zhe_2*zhe_4 - zhe_2*zhe_3*zhe_4
+017 | adjugate-trace | zhe_1*zhe_2*zhe_4 - zhe_2*zhe_3*zhe_4
+018 | adjugate-trace | -zhe_1*zhe_2*zhe_3 - zhe_2*zhe_3*zhe_4
+019 | spectral-trace | zhe_1**3 - zhe_3**3
+020 | spectral-trace | -zhe_3**3
+021 | spectral-trace | -zhe_1**3 - zhe_3**3
+022 | adjugate-trace | zhe_1*zhe_2*zhe_3 - zhe_1*zhe_2*zhe_4 - zhe_1*zhe_3*zhe_4 - zhe_2*zhe_3*zhe_4
+023 | adjugate-trace | zhe_1*zhe_2*zhe_3 + zhe_1*zhe_2*zhe_4 + zhe_1*zhe_3*zhe_4 - zhe_2*zhe_3*zhe_4
+024 | adjugate-trace | -zhe_1*zhe_2*zhe_3 - zhe_1*zhe_2*zhe_4 + zhe_1*zhe_3*zhe_4 - zhe_2*zhe_3*zhe_4
+025 | adjugate-trace | zhe_1*zhe_2*zhe_3 - zhe_1*zhe_2*zhe_4 + zhe_1*zhe_3*zhe_4 - zhe_2*zhe_3*zhe_4
+026 | adjugate-trace | -zhe_1*zhe_2*zhe_4 + zhe_1*zhe_3*zhe_4 - zhe_2*zhe_3*zhe_4
+027 | adjugate-trace | zhe_1*zhe_3*zhe_4 - zhe_2*zhe_3*zhe_4
+028 | adjugate-trace | zhe_1*zhe_2*zhe_3 + zhe_1*zhe_3*zhe_4 - zhe_2*zhe_3*zhe_4
+029 | adjugate-trace | -zhe_1*zhe_2*zhe_3 + zhe_1*zhe_3*zhe_4 - zhe_2*zhe_3*zhe_4
+030 | adjugate-trace | -zhe_1*zhe_2*zhe_3 + zhe_1*zhe_2*zhe_4 + zhe_1*zhe_3*zhe_4 - zhe_2*zhe_3*zhe_4
+031 | adjugate-trace | zhe_1*zhe_2*zhe_4 + zhe_1*zhe_3*zhe_4 - zhe_2*zhe_3*zhe_4
+032 | spectral-trace | zhe_1**3 - zhe_2**3 - zhe_3**3 + zhe_4**3
+033 | spectral-trace | -zhe_2**3 - zhe_3**3 + zhe_4**3
+034 | spectral-trace | -zhe_1**3 - zhe_2**3 - zhe_3**3 + zhe_4**3
+035 | adjugate-trace | -zhe_1*zhe_2*zhe_4 - zhe_1*zhe_3*zhe_4 - zhe_2*zhe_3*zhe_4
+036 | spectral-trace | zhe_1**3 - zhe_4**3
+037 | spectral-trace | -zhe_4**3
+038 | spectral-trace | -zhe_1**3 - zhe_4**3
+039 | adjugate-trace | zhe_1*zhe_2*zhe_3 + zhe_1*zhe_2*zhe_4 - zhe_1*zhe_3*zhe_4 - zhe_2*zhe_3*zhe_4
+040 | adjugate-trace | -zhe_1*zhe_2*zhe_3 + zhe_1*zhe_2*zhe_4 - zhe_1*zhe_3*zhe_4 - zhe_2*zhe_3*zhe_4
+041 | adjugate-trace | zhe_1*zhe_2*zhe_4 - zhe_1*zhe_3*zhe_4 - zhe_2*zhe_3*zhe_4
+042 | spectral-trace | zhe_1**3 + zhe_2**3 - zhe_3**3 - zhe_4**3
+043 | spectral-trace | -zhe_1**3 + zhe_2**3 - zhe_3**3 - zhe_4**3
+044 | spectral-trace | zhe_2**3 - zhe_3**3 - zhe_4**3
+045 | spectral-trace | -zhe_1**3 - zhe_2**3 + zhe_3**3 - zhe_4**3
+046 | spectral-trace | zhe_1**3 - zhe_2**3 + zhe_3**3 - zhe_4**3
+047 | spectral-trace | -zhe_2**3 + zhe_3**3 - zhe_4**3
+048 | adjugate-trace | -zhe_1*zhe_3*zhe_4 - zhe_2*zhe_3*zhe_4
+049 | adjugate-trace | zhe_1*zhe_2*zhe_3 - zhe_1*zhe_3*zhe_4 - zhe_2*zhe_3*zhe_4
+050 | adjugate-trace | -zhe_1*zhe_2*zhe_3 - zhe_1*zhe_3*zhe_4 - zhe_2*zhe_3*zhe_4
+051 | spectral-trace | -zhe_1**4 + zhe_2**4 + zhe_3**4
+052 | spectral-trace | -zhe_1**4 + zhe_2**4
+053 | spectral-trace | -zhe_1**4 + zhe_2**4 - zhe_3**4
+054 | spectral-trace | -zhe_1**4 + zhe_3**4
+055 | spectral-determinant | zhe_1**2*zhe_3**2
+056 | spectral-trace | -zhe_1**4
+057 | spectral-trace | zhe_2**4 + zhe_3**4 + zhe_4**4
+058 | spectral-trace | -zhe_1**4 - zhe_2**4 + zhe_3**4
+059 | spectral-trace | -zhe_1**4 - zhe_2**4
+060 | spectral-trace | zhe_3**4 + zhe_4**4
+061 | spectral-determinant | zhe_4**4
+062 | spectral-trace | -zhe_1**4 - zhe_2**4 - zhe_3**4
+063 | spectral-trace | -zhe_3**4 + zhe_4**4
+064 | spectral-trace | zhe_2**4 + zhe_4**4
+065 | spectral-trace | -zhe_1**4 - zhe_3**4
+066 | spectral-trace | -zhe_2**4 + zhe_3**4 + zhe_4**4
+067 | spectral-trace | -zhe_2**4 + zhe_4**4
+068 | spectral-trace | -zhe_2**4 - zhe_3**4 + zhe_4**4
+069 | spectral-trace | zhe_2**4 - zhe_3**4 + zhe_4**4
+070 | adjugate-trace | zhe_1**2*zhe_2**2*zhe_3**2 + zhe_1**2*zhe_2**2*zhe_4**2
+071 | spectral-determinant | zhe_1**3*zhe_2**3
+072 | spectral-determinant | zhe_1**2*zhe_2**2*zhe_4**2
+073 | adjugate-trace | -zhe_1**2*zhe_2**2*zhe_3**2 + zhe_1**2*zhe_2**2*zhe_4**2
+074 | spectral-trace | -zhe_2**4 + zhe_3**4
+075 | spectral-trace | -zhe_2**4
+076 | spectral-trace | zhe_1**4 + zhe_3**4 + zhe_4**4
+077 | spectral-determinant | zhe_2**2*zhe_3**2
+078 | spectral-trace | zhe_1**4 + zhe_4**4
+079 | spectral-trace | -zhe_2**4 - zhe_3**4
+080 | spectral-trace | zhe_1**4 - zhe_3**4 + zhe_4**4
+081 | spectral-trace | zhe_1**4 + zhe_2**4 + zhe_4**4
+082 | spectral-trace | -zhe_3**4
+083 | spectral-discriminant | -4*zhe_1*zhe_4 + (zhe_1 + zhe_4)**2
+084 | spectral-discriminant | -4*zhe_2*zhe_4 + (zhe_2 + zhe_4)**2
+085 | spectral-trace | zhe_1**2 + zhe_2**2 + zhe_4**2
+086 | spectral-trace | zhe_1**2 + zhe_4**2
+087 | spectral-trace | zhe_1**2 - zhe_2**2 + zhe_4**2
+088 | spectral-trace | zhe_2**2 + zhe_4**2
+089 | spectral-determinant | zhe_4**2
+090 | spectral-trace | -zhe_2**2 + zhe_4**2
+091 | spectral-trace | -zhe_1**2 - zhe_2**2 + zhe_3**2
+092 | spectral-trace | -zhe_1**2 + zhe_3**2
+093 | spectral-trace | -zhe_1**2 + zhe_2**2 + zhe_3**2
+094 | spectral-trace | -zhe_1**2 + zhe_2**2 + zhe_4**2
+095 | spectral-trace | -zhe_1**2 + zhe_4**2
+096 | spectral-trace | -zhe_1**2 - zhe_2**2 + zhe_4**2
+097 | spectral-trace | -zhe_2**2 + zhe_3**2
+098 | spectral-discriminant | -4*zhe_2*zhe_3 + (zhe_2 + zhe_3)**2
+099 | spectral-determinant | zhe_3**2
+100 | spectral-trace | zhe_2**2 + zhe_3**2
+101 | spectral-discriminant | -4*zhe_1*zhe_3 + (zhe_1 + zhe_3)**2
+102 | spectral-trace | zhe_1**2 - zhe_2**2 + zhe_3**2
+103 | spectral-trace | zhe_1**2 + zhe_3**2
+104 | spectral-trace | zhe_1**2 + zhe_2**2 + zhe_3**2
+105 | spectral-trace | zhe_1**3 + zhe_2**3 - zhe_3**3
+106 | spectral-trace | -zhe_1**3 + zhe_2**3 - zhe_3**3
+107 | spectral-trace | zhe_2**3 - zhe_3**3
+108 | spectral-trace | zhe_3**3 - zhe_4**3
+109 | spectral-trace | zhe_1**3 + zhe_3**3 - zhe_4**3
+110 | spectral-trace | -zhe_1**3 + zhe_3**3 - zhe_4**3
+111 | adjugate-trace | -zhe_1*zhe_2*zhe_3 - zhe_1*zhe_2*zhe_4 - zhe_1*zhe_3*zhe_4
+112 | adjugate-trace | zhe_1*zhe_2*zhe_3 - zhe_1*zhe_2*zhe_4 - zhe_1*zhe_3*zhe_4
+113 | adjugate-trace | -zhe_1*zhe_2*zhe_4 - zhe_1*zhe_3*zhe_4
+114 | adjugate-trace | zhe_1*zhe_2*zhe_3 + zhe_1*zhe_2*zhe_4 - zhe_1*zhe_3*zhe_4
+115 | adjugate-trace | -zhe_1*zhe_2*zhe_3 + zhe_1*zhe_2*zhe_4 - zhe_1*zhe_3*zhe_4
+116 | adjugate-trace | zhe_1*zhe_2*zhe_4 - zhe_1*zhe_3*zhe_4
+117 | adjugate-trace | zhe_1*zhe_2*zhe_3 - zhe_1*zhe_3*zhe_4
+118 | adjugate-trace | -zhe_1*zhe_2*zhe_3 - zhe_1*zhe_3*zhe_4
+119 | spectral-determinant | zhe_1**2*zhe_4**2
+120 | spectral-trace | -zhe_1 + zhe_2 + zhe_3 + zhe_4
+121 | spectral-trace | -zhe_1 - zhe_2 + zhe_3 + zhe_4
+122 | spectral-trace | -zhe_1 - zhe_2 - zhe_3 + zhe_4
+123 | spectral-trace | -zhe_1 - zhe_2 + zhe_4
+124 | spectral-trace | -zhe_1 + zhe_2 - zhe_3 + zhe_4
+125 | spectral-trace | -zhe_1 + zhe_3 + zhe_4
+126 | spectral-trace | -zhe_1 - zhe_3 + zhe_4
+127 | spectral-trace | -zhe_1 + zhe_4
+128 | spectral-trace | -zhe_1 + zhe_2 + zhe_4
+129 | spectral-trace | -zhe_1**2 - zhe_2**2 + zhe_3**2 - zhe_4**2
+130 | spectral-trace | -zhe_1**2 + zhe_2**2 + zhe_3**2 - zhe_4**2
+131 | spectral-trace | -zhe_1**2 + zhe_3**2 - zhe_4**2
+132 | spectral-trace | zhe_1**2 - zhe_2**2 + zhe_3**2 - zhe_4**2
+133 | spectral-trace | zhe_1**2 + zhe_2**2 + zhe_3**2 - zhe_4**2
+134 | spectral-trace | zhe_1**2 + zhe_3**2 - zhe_4**2
+135 | spectral-trace | zhe_1 - zhe_2 + zhe_3 + zhe_4
+136 | spectral-trace | zhe_1 - zhe_2 - zhe_3 + zhe_4
+137 | spectral-trace | zhe_1 - zhe_2 + zhe_4
+138 | spectral-trace | zhe_1 + zhe_2 - zhe_3 + zhe_4
+139 | spectral-determinant | zhe_4**8
+140 | spectral-determinant | zhe_3**8
+141 | spectral-determinant | zhe_1**8*zhe_3**8
+142 | spectral-determinant | zhe_1**6*zhe_2**6*zhe_4**6
+143 | spectral-determinant | zhe_2**8*zhe_3**8
+144 | adjugate-trace | -zhe_1**2*zhe_2**2*zhe_4**2 - zhe_1**2*zhe_3**2*zhe_4**2 - zhe_2**2*zhe_3**2*zhe_4**2
+145 | adjugate-trace | -zhe_1**2*zhe_2**2*zhe_4**2 - zhe_2**2*zhe_3**2*zhe_4**2
+146 | adjugate-trace | zhe_1**2*zhe_2**2*zhe_3**2 - zhe_1**2*zhe_2**2*zhe_4**2 - zhe_2**2*zhe_3**2*zhe_4**2
+147 | adjugate-trace | -zhe_1**2*zhe_2**2*zhe_3**2 - zhe_1**2*zhe_2**2*zhe_4**2 - zhe_2**2*zhe_3**2*zhe_4**2
+148 | adjugate-trace | zhe_1**2*zhe_2**2*zhe_3**2 - zhe_2**2*zhe_3**2*zhe_4**2
+149 | adjugate-trace | zhe_1**2*zhe_2**2*zhe_3**2 + zhe_1**2*zhe_2**2*zhe_4**2 - zhe_2**2*zhe_3**2*zhe_4**2
+150 | adjugate-trace | zhe_1**2*zhe_2**2*zhe_4**2 - zhe_2**2*zhe_3**2*zhe_4**2
+151 | adjugate-trace | -zhe_1**2*zhe_2**2*zhe_3**2 + zhe_1**2*zhe_2**2*zhe_4**2 - zhe_2**2*zhe_3**2*zhe_4**2
+152 | adjugate-trace | -zhe_1**2*zhe_2**2*zhe_3**2 - zhe_2**2*zhe_3**2*zhe_4**2
+153 | adjugate-trace | zhe_1**2*zhe_2**2*zhe_3**2 - zhe_1**2*zhe_2**2*zhe_4**2 - zhe_1**2*zhe_3**2*zhe_4**2 - zhe_2**2*zhe_3**2*zhe_4**2
+154 | adjugate-trace | zhe_1**2*zhe_2**2*zhe_3**2 + zhe_1**2*zhe_3**2*zhe_4**2 - zhe_2**2*zhe_3**2*zhe_4**2
+155 | adjugate-trace | zhe_1**2*zhe_3**2*zhe_4**2 - zhe_2**2*zhe_3**2*zhe_4**2
+156 | adjugate-trace | -zhe_1**2*zhe_2**2*zhe_3**2 + zhe_1**2*zhe_3**2*zhe_4**2 - zhe_2**2*zhe_3**2*zhe_4**2
+157 | adjugate-trace | -zhe_1**2*zhe_2**2*zhe_4**2 + zhe_1**2*zhe_3**2*zhe_4**2 - zhe_2**2*zhe_3**2*zhe_4**2
+158 | adjugate-trace | zhe_1**2*zhe_2**2*zhe_3**2 - zhe_1**2*zhe_2**2*zhe_4**2 + zhe_1**2*zhe_3**2*zhe_4**2 - zhe_2**2*zhe_3**2*zhe_4**2
+159 | adjugate-trace | -zhe_1**2*zhe_2**2*zhe_3**2 - zhe_1**2*zhe_2**2*zhe_4**2 + zhe_1**2*zhe_3**2*zhe_4**2 - zhe_2**2*zhe_3**2*zhe_4**2
+160 | adjugate-trace | zhe_1**2*zhe_2**2*zhe_3**2 + zhe_1**2*zhe_2**2*zhe_4**2 + zhe_1**2*zhe_3**2*zhe_4**2 - zhe_2**2*zhe_3**2*zhe_4**2
+161 | adjugate-trace | zhe_1**2*zhe_2**2*zhe_4**2 + zhe_1**2*zhe_3**2*zhe_4**2 - zhe_2**2*zhe_3**2*zhe_4**2
+162 | adjugate-trace | -zhe_1**2*zhe_2**2*zhe_3**2 + zhe_1**2*zhe_2**2*zhe_4**2 + zhe_1**2*zhe_3**2*zhe_4**2 - zhe_2**2*zhe_3**2*zhe_4**2
+163 | adjugate-trace | -zhe_1**2*zhe_2**2*zhe_3**2 - zhe_1**2*zhe_2**2*zhe_4**2 - zhe_1**2*zhe_3**2*zhe_4**2 - zhe_2**2*zhe_3**2*zhe_4**2
+164 | adjugate-trace | zhe_1**2*zhe_2**2*zhe_3**2 - zhe_1**2*zhe_3**2*zhe_4**2 - zhe_2**2*zhe_3**2*zhe_4**2
+165 | adjugate-trace | -zhe_1**2*zhe_3**2*zhe_4**2 - zhe_2**2*zhe_3**2*zhe_4**2
+166 | adjugate-trace | -zhe_1**2*zhe_2**2*zhe_3**2 - zhe_1**2*zhe_3**2*zhe_4**2 - zhe_2**2*zhe_3**2*zhe_4**2
+167 | adjugate-trace | zhe_1**2*zhe_2**2*zhe_3**2 + zhe_1**2*zhe_2**2*zhe_4**2 - zhe_1**2*zhe_3**2*zhe_4**2 - zhe_2**2*zhe_3**2*zhe_4**2
+168 | adjugate-trace | zhe_1**2*zhe_2**2*zhe_4**2 - zhe_1**2*zhe_3**2*zhe_4**2 - zhe_2**2*zhe_3**2*zhe_4**2
+169 | adjugate-trace | -zhe_1**2*zhe_2**2*zhe_3**2 + zhe_1**2*zhe_2**2*zhe_4**2 - zhe_1**2*zhe_3**2*zhe_4**2 - zhe_2**2*zhe_3**2*zhe_4**2
+170 | spectral-determinant | zhe_4**7
+171 | spectral-determinant | zhe_1**4*zhe_4**4
+172 | spectral-determinant | zhe_1**3*zhe_2**3*zhe_4**3
+173 | spectral-trace | zhe_1**3 - zhe_2**3 - zhe_3**3
+174 | spectral-trace | -zhe_2**3 - zhe_3**3
+175 | spectral-trace | -zhe_1**3 - zhe_2**3 - zhe_3**3
+176 | spectral-trace | zhe_1**3 - zhe_3**3 - zhe_4**3
+177 | spectral-trace | -zhe_3**3 - zhe_4**3
+178 | spectral-trace | -zhe_1**3 - zhe_3**3 - zhe_4**3
+179 | spectral-trace | zhe_1**3 - zhe_2**3 - zhe_4**3
+180 | spectral-trace | -zhe_1**3 - zhe_2**3 - zhe_4**3
+181 | spectral-trace | -zhe_2**3 - zhe_4**3
+182 | spectral-determinant | zhe_2**5
+183 | spectral-determinant | zhe_1**6
+184 | adjugate-trace | -zhe_1**2*zhe_2**2*zhe_4**2 - zhe_1**2*zhe_3**2*zhe_4**2
+185 | adjugate-trace | zhe_1**2*zhe_2**2*zhe_3**2 - zhe_1**2*zhe_2**2*zhe_4**2 - zhe_1**2*zhe_3**2*zhe_4**2
+186 | adjugate-trace | -zhe_1**2*zhe_2**2*zhe_3**2 - zhe_1**2*zhe_2**2*zhe_4**2 - zhe_1**2*zhe_3**2*zhe_4**2
+187 | adjugate-trace | zhe_1**2*zhe_2**2*zhe_3**2 - zhe_1**2*zhe_3**2*zhe_4**2
+188 | adjugate-trace | -zhe_1**2*zhe_2**2*zhe_3**2 - zhe_1**2*zhe_3**2*zhe_4**2
+189 | adjugate-trace | zhe_1**2*zhe_2**2*zhe_3**2 + zhe_1**2*zhe_2**2*zhe_4**2 - zhe_1**2*zhe_3**2*zhe_4**2
+190 | adjugate-trace | zhe_1**2*zhe_2**2*zhe_4**2 - zhe_1**2*zhe_3**2*zhe_4**2
+191 | adjugate-trace | -zhe_1**2*zhe_2**2*zhe_3**2 + zhe_1**2*zhe_2**2*zhe_4**2 - zhe_1**2*zhe_3**2*zhe_4**2
+192 | spectral-trace | -zhe_1**4 + zhe_2**4 + zhe_3**4 + zhe_4**4
+193 | spectral-trace | -zhe_1**4 + zhe_3**4 + zhe_4**4
+194 | spectral-trace | -zhe_1**4 + zhe_4**4
+195 | spectral-trace | -zhe_1**4 - zhe_3**4 + zhe_4**4
+196 | spectral-trace | -zhe_1**4 + zhe_2**4 + zhe_4**4
+197 | spectral-trace | -zhe_1**4 - zhe_2**4 + zhe_3**4 + zhe_4**4
+198 | spectral-trace | -zhe_1**4 - zhe_2**4 + zhe_4**4
+199 | spectral-trace | -zhe_1**4 - zhe_2**4 - zhe_3**4 + zhe_4**4
+200 | spectral-trace | -zhe_1**4 + zhe_2**4 - zhe_3**4 + zhe_4**4
+201 | spectral-trace | zhe_1**4 - zhe_2**4 + zhe_3**4 + zhe_4**4
+202 | spectral-trace | zhe_1**4 - zhe_2**4 + zhe_4**4
+203 | spectral-trace | zhe_1**4 - zhe_2**4 - zhe_3**4 + zhe_4**4
+204 | spectral-trace | zhe_1**4 + zhe_2**4 - zhe_3**4 + zhe_4**4
+205 | spectral-trace | zhe_1**2 + zhe_2**2 + zhe_3**2 + zhe_4**2
+206 | spectral-trace | -zhe_1**2 + zhe_2**2 + zhe_3**2 + zhe_4**2
+207 | spectral-trace | -zhe_1**2 - zhe_2**2 + zhe_3**2 + zhe_4**2
+208 | spectral-trace | -zhe_1**2 + zhe_3**2 + zhe_4**2
+209 | spectral-trace | zhe_1**2 - zhe_2**2 + zhe_3**2 + zhe_4**2
+210 | spectral-trace | -zhe_2**2 + zhe_3**2 + zhe_4**2
+211 | spectral-trace | -zhe_1**3 + zhe_2**3 - zhe_4**3
+212 | spectral-trace | zhe_1**3 + zhe_2**3 - zhe_4**3
+213 | spectral-trace | zhe_2**3 - zhe_4**3
+214 | spectral-trace | -zhe_1**3 - zhe_2**3 - zhe_3**3 - zhe_4**3
+215 | spectral-trace | zhe_1**3 - zhe_2**3 - zhe_3**3 - zhe_4**3
+216 | spectral-trace | -zhe_2**3 - zhe_3**3 - zhe_4**3
+217 | spectral-determinant | zhe_1**7*zhe_2**7*zhe_4**7
+218 | spectral-determinant | zhe_1**5*zhe_3**5
+219 | spectral-determinant | zhe_1**6*zhe_2**6
+220 | spectral-determinant | zhe_1**4*zhe_2**4*zhe_4**4
+221 | spectral-determinant | zhe_2**5*zhe_3**5
+222 | spectral-determinant | zhe_4**5
+223 | spectral-determinant | zhe_3**5
+224 | spectral-discriminant | -4*zhe_3*zhe_4 + (zhe_3 + zhe_4)**2
+225 | spectral-trace | -zhe_1**4 - zhe_2**4 - zhe_3**4 - zhe_4**4
+226 | spectral-determinant | zhe_1**8*zhe_4**8
+227 | spectral-trace | -zhe_1 + zhe_2
+228 | spectral-trace | -zhe_1 + zhe_2 + zhe_3
+229 | spectral-trace | -zhe_1 + zhe_2 - zhe_3
+230 | spectral-trace | -zhe_1 + zhe_3
+231 | spectral-trace | -zhe_2 + zhe_3 + zhe_4
+232 | spectral-trace | -zhe_2 - zhe_3 + zhe_4
+233 | spectral-trace | -zhe_2 + zhe_4
+234 | spectral-trace | zhe_2 - zhe_3 + zhe_4
+235 | spectral-trace | zhe_3 + zhe_4
+236 | spectral-trace | -zhe_1 - zhe_2 + zhe_3
+237 | spectral-trace | -zhe_3 + zhe_4
+238 | spectral-determinant | zhe_4
+239 | spectral-trace | zhe_2 + zhe_4
+240 | spectral-trace | -zhe_1**2
+241 | spectral-trace | -zhe_1**2 + zhe_2**2
+242 | spectral-trace | -zhe_2**2 + zhe_3**2 - zhe_4**2
+243 | spectral-trace | zhe_2**2 + zhe_3**2 - zhe_4**2
+244 | spectral-determinant | zhe_1*zhe_4
+245 | spectral-trace | -zhe_1**2 - zhe_2**2
+246 | adjugate-trace | zhe_1*zhe_2*zhe_3 + zhe_1*zhe_2*zhe_4
+247 | adjugate-trace | -zhe_1*zhe_2*zhe_3 + zhe_1*zhe_2*zhe_4
+248 | spectral-determinant | zhe_1*zhe_2*zhe_4
+249 | spectral-trace | -zhe_1**3
+250 | spectral-determinant | zhe_2*zhe_4
+251 | spectral-trace | -zhe_2 + zhe_3
+252 | spectral-trace | zhe_1 - zhe_3 + zhe_4
+253 | spectral-trace | zhe_1 + zhe_4
+254 | spectral-trace | -zhe_2**2
+255 | spectral-trace | -zhe_3
+256 | spectral-determinant | zhe_1**7*zhe_3**7*zhe_4**7
+257 | spectral-determinant | zhe_2**7*zhe_3**7*zhe_4**7
+258 | spectral-determinant | zhe_1**8*zhe_2**8*zhe_3**8
+259 | spectral-determinant | zhe_1**7*zhe_2**7*zhe_3**7*zhe_4**7
+260 | radial-dilation | zhe_r**8
+261 | spectral-determinant | zhe_1**6*zhe_4**6
+262 | spectral-determinant | zhe_3**6*zhe_4**6
+263 | spectral-determinant | zhe_2**6*zhe_4**6
+264 | spectral-determinant | zhe_2**6*zhe_3**6
+265 | spectral-determinant | zhe_2**4*zhe_3**4*zhe_4**4
+266 | spectral-determinant | zhe_1**7*zhe_2**7
+267 | spectral-determinant | zhe_1**5*zhe_2**5*zhe_3**5
+268 | spectral-determinant | zhe_1**7*zhe_3**7
+269 | spectral-determinant | zhe_1**4*zhe_2**4*zhe_3**4*zhe_4**4
+270 | characteristic-invariant | zhe_1*zhe_2*zhe_3 + zhe_1*zhe_2*zhe_4 + zhe_1*zhe_3*zhe_4 + zhe_2*zhe_3*zhe_4
+271 | spectral-trace | zhe_1**3 + zhe_4**3
+272 | spectral-trace | -zhe_1**3 + zhe_4**3
+273 | spectral-determinant | zhe_4**3
+274 | adjugate-trace | -zhe_1*zhe_2*zhe_3 - zhe_1*zhe_2*zhe_4 + zhe_1*zhe_3*zhe_4 + zhe_2*zhe_3*zhe_4
+275 | adjugate-trace | zhe_1*zhe_2*zhe_3 - zhe_1*zhe_2*zhe_4 + zhe_1*zhe_3*zhe_4 + zhe_2*zhe_3*zhe_4
+276 | adjugate-trace | -zhe_1*zhe_2*zhe_4 + zhe_1*zhe_3*zhe_4 + zhe_2*zhe_3*zhe_4
+277 | spectral-trace | -zhe_1**3 - zhe_2**3 + zhe_3**3 + zhe_4**3
+278 | spectral-trace | zhe_1**3 - zhe_2**3 + zhe_3**3 + zhe_4**3
+279 | spectral-trace | -zhe_2**3 + zhe_3**3 + zhe_4**3
+280 | spectral-trace | zhe_1**3 + zhe_2**3 - zhe_3**3 + zhe_4**3
+281 | spectral-trace | -zhe_1**3 + zhe_2**3 - zhe_3**3 + zhe_4**3
+282 | spectral-trace | zhe_2**3 - zhe_3**3 + zhe_4**3
+283 | adjugate-trace | zhe_1*zhe_3*zhe_4 + zhe_2*zhe_3*zhe_4
+284 | adjugate-trace | zhe_1*zhe_2*zhe_3 + zhe_1*zhe_3*zhe_4 + zhe_2*zhe_3*zhe_4
+285 | adjugate-trace | -zhe_1*zhe_2*zhe_3 + zhe_1*zhe_3*zhe_4 + zhe_2*zhe_3*zhe_4
+286 | spectral-trace | -zhe_1**3 + zhe_2**3
+287 | spectral-trace | zhe_1**3 + zhe_2**3
+288 | spectral-determinant | zhe_2**3
+289 | adjugate-trace | -zhe_1*zhe_2*zhe_3 - zhe_1*zhe_2*zhe_4 + zhe_2*zhe_3*zhe_4
+290 | adjugate-trace | zhe_1*zhe_2*zhe_3 - zhe_1*zhe_2*zhe_4 + zhe_2*zhe_3*zhe_4
+291 | adjugate-trace | -zhe_1*zhe_2*zhe_4 + zhe_2*zhe_3*zhe_4
+292 | adjugate-trace | zhe_1*zhe_2*zhe_3 + zhe_2*zhe_3*zhe_4
+293 | adjugate-trace | zhe_1*zhe_2*zhe_3 + zhe_1*zhe_2*zhe_4 + zhe_2*zhe_3*zhe_4
+294 | adjugate-trace | -zhe_1*zhe_2*zhe_3 + zhe_1*zhe_2*zhe_4 + zhe_2*zhe_3*zhe_4
+295 | adjugate-trace | zhe_1*zhe_2*zhe_4 + zhe_2*zhe_3*zhe_4
+296 | adjugate-trace | -zhe_1*zhe_2*zhe_3 + zhe_2*zhe_3*zhe_4
+297 | spectral-determinant | zhe_3**3
+298 | spectral-trace | zhe_1**3 + zhe_3**3
+299 | spectral-trace | -zhe_1**3 + zhe_3**3
+300 | adjugate-trace | -zhe_1*zhe_2*zhe_3 + zhe_1*zhe_2*zhe_4 + zhe_1*zhe_3*zhe_4 + zhe_2*zhe_3*zhe_4
+301 | adjugate-trace | -zhe_1*zhe_2*zhe_3 - zhe_1*zhe_2*zhe_4 - zhe_1*zhe_3*zhe_4 + zhe_2*zhe_3*zhe_4
+302 | adjugate-trace | zhe_1*zhe_2*zhe_3 - zhe_1*zhe_2*zhe_4 - zhe_1*zhe_3*zhe_4 + zhe_2*zhe_3*zhe_4
+303 | adjugate-trace | -zhe_1*zhe_2*zhe_4 - zhe_1*zhe_3*zhe_4 + zhe_2*zhe_3*zhe_4
+304 | adjugate-trace | zhe_1*zhe_2*zhe_3 + zhe_1*zhe_2*zhe_4 - zhe_1*zhe_3*zhe_4 + zhe_2*zhe_3*zhe_4
+305 | adjugate-trace | -zhe_1*zhe_2*zhe_3 + zhe_1*zhe_2*zhe_4 - zhe_1*zhe_3*zhe_4 + zhe_2*zhe_3*zhe_4
+306 | adjugate-trace | zhe_1*zhe_2*zhe_4 - zhe_1*zhe_3*zhe_4 + zhe_2*zhe_3*zhe_4
+307 | adjugate-trace | -zhe_1*zhe_3*zhe_4 + zhe_2*zhe_3*zhe_4
+308 | adjugate-trace | zhe_1*zhe_2*zhe_3 - zhe_1*zhe_3*zhe_4 + zhe_2*zhe_3*zhe_4
+309 | adjugate-trace | -zhe_1*zhe_2*zhe_3 - zhe_1*zhe_3*zhe_4 + zhe_2*zhe_3*zhe_4
+310 | spectral-trace | zhe_1**3 + zhe_2**3 + zhe_3**3 - zhe_4**3
+311 | spectral-trace | -zhe_1**3 + zhe_2**3 + zhe_3**3 - zhe_4**3
+312 | spectral-trace | zhe_2**3 + zhe_3**3 - zhe_4**3
+313 | adjugate-trace | zhe_1*zhe_2*zhe_4 + zhe_1*zhe_3*zhe_4 + zhe_2*zhe_3*zhe_4
+314 | spectral-trace | zhe_1**4 + zhe_2**4 + zhe_3**4
+315 | spectral-trace | -zhe_4**4
+316 | spectral-trace | zhe_3**4 - zhe_4**4
+317 | spectral-trace | zhe_1**4 + zhe_2**4 - zhe_3**4
+318 | spectral-trace | zhe_1**4 + zhe_2**4
+319 | spectral-trace | -zhe_3**4 - zhe_4**4
+320 | spectral-trace | zhe_1**4 + zhe_3**4
+321 | spectral-trace | -zhe_2**4 - zhe_4**4
+322 | spectral-trace | zhe_2**4 - zhe_4**4
+323 | spectral-trace | zhe_2**4 + zhe_3**4 - zhe_4**4
+324 | spectral-trace | zhe_2**4 - zhe_3**4 - zhe_4**4
+325 | spectral-trace | -zhe_2**4 + zhe_3**4 - zhe_4**4
+326 | spectral-trace | zhe_1**4 - zhe_2**4 + zhe_3**4
+327 | spectral-trace | zhe_1**4 - zhe_2**4 - zhe_3**4
+328 | spectral-trace | zhe_1**4 - zhe_2**4
+329 | spectral-trace | zhe_1**4 - zhe_3**4
+330 | spectral-determinant | zhe_1**4
+331 | spectral-trace | -zhe_2**4 - zhe_3**4 - zhe_4**4
+332 | spectral-determinant | zhe_1**5
+333 | adjugate-trace | zhe_1**2*zhe_2**2*zhe_3**2 - zhe_1**2*zhe_2**2*zhe_4**2
+334 | adjugate-trace | -zhe_1**2*zhe_2**2*zhe_3**2 - zhe_1**2*zhe_2**2*zhe_4**2
+335 | spectral-determinant | zhe_1**3*zhe_3**3
+336 | spectral-determinant | zhe_1**2*zhe_2**2*zhe_3**2
+337 | radial-dilation | zhe_r**5
+338 | spectral-trace | zhe_2**4 + zhe_3**4
+339 | spectral-trace | -zhe_1**4 - zhe_4**4
+340 | spectral-trace | -zhe_1**4 + zhe_3**4 - zhe_4**4
+341 | spectral-trace | zhe_2**4 - zhe_3**4
+342 | spectral-determinant | zhe_2**4
+343 | spectral-trace | -zhe_1**4 - zhe_3**4 - zhe_4**4
+344 | spectral-determinant | zhe_3**4
+345 | spectral-determinant | zhe_2**2*zhe_4**2
+346 | spectral-trace | -zhe_1**4 - zhe_2**4 - zhe_4**4
+347 | spectral-determinant | zhe_1*zhe_2*zhe_3*zhe_4
+348 | spectral-trace | zhe_1**2 + zhe_2**2 - zhe_3**2
+349 | spectral-trace | zhe_1**2 - zhe_3**2
+350 | spectral-trace | zhe_1**2 - zhe_2**2 - zhe_3**2
+351 | spectral-trace | zhe_2**2 - zhe_3**2
+352 | spectral-trace | -zhe_3**2
+353 | spectral-trace | -zhe_2**2 - zhe_3**2
+354 | spectral-trace | zhe_1**2 + zhe_2**2 - zhe_4**2
+355 | spectral-trace | zhe_1**2 - zhe_2**2 - zhe_4**2
+356 | spectral-trace | zhe_1**2 - zhe_4**2
+357 | spectral-trace | -zhe_1**2 + zhe_2**2 - zhe_3**2
+358 | spectral-trace | -zhe_1**2 - zhe_3**2
+359 | spectral-trace | -zhe_1**2 - zhe_2**2 - zhe_3**2
+360 | spectral-trace | -zhe_1**2 + zhe_2**2 - zhe_4**2
+361 | spectral-trace | -zhe_1**2 - zhe_2**2 - zhe_4**2
+362 | spectral-trace | -zhe_1**2 - zhe_4**2
+363 | spectral-trace | zhe_2**2 - zhe_4**2
+364 | spectral-trace | -zhe_2**2 - zhe_4**2
+365 | spectral-trace | -zhe_4**2
+366 | spectral-trace | zhe_1**3 - zhe_3**3 + zhe_4**3
+367 | spectral-trace | -zhe_3**3 + zhe_4**3
+368 | spectral-trace | -zhe_1**3 - zhe_3**3 + zhe_4**3
+369 | spectral-trace | -zhe_1**3 - zhe_2**3 + zhe_3**3
+370 | spectral-trace | zhe_1**3 - zhe_2**3 + zhe_3**3
+371 | spectral-trace | -zhe_2**3 + zhe_3**3
+372 | adjugate-trace | zhe_1*zhe_2*zhe_3 + zhe_1*zhe_2*zhe_4 + zhe_1*zhe_3*zhe_4
+373 | adjugate-trace | -zhe_1*zhe_2*zhe_3 - zhe_1*zhe_2*zhe_4 + zhe_1*zhe_3*zhe_4
+374 | adjugate-trace | zhe_1*zhe_2*zhe_3 - zhe_1*zhe_2*zhe_4 + zhe_1*zhe_3*zhe_4
+375 | adjugate-trace | -zhe_1*zhe_2*zhe_4 + zhe_1*zhe_3*zhe_4
+376 | adjugate-trace | zhe_1*zhe_2*zhe_3 + zhe_1*zhe_3*zhe_4
+377 | adjugate-trace | -zhe_1*zhe_2*zhe_3 + zhe_1*zhe_3*zhe_4
+378 | adjugate-trace | -zhe_1*zhe_2*zhe_3 + zhe_1*zhe_2*zhe_4 + zhe_1*zhe_3*zhe_4
+379 | adjugate-trace | zhe_1*zhe_2*zhe_4 + zhe_1*zhe_3*zhe_4
+380 | spectral-trace | zhe_1 - zhe_2 - zhe_3 - zhe_4
+381 | spectral-trace | zhe_1 + zhe_2 - zhe_3 - zhe_4
+382 | spectral-trace | zhe_1 + zhe_2 + zhe_3 - zhe_4
+383 | spectral-trace | zhe_1 + zhe_2 - zhe_4
+384 | spectral-trace | zhe_1 - zhe_2 + zhe_3 - zhe_4
+385 | spectral-trace | zhe_1 + zhe_3 - zhe_4
+386 | spectral-trace | zhe_1 - zhe_4
+387 | spectral-trace | zhe_1 - zhe_2 - zhe_4
+388 | spectral-trace | zhe_1**2 + zhe_2**2 - zhe_3**2 + zhe_4**2
+389 | spectral-trace | zhe_1**2 - zhe_2**2 - zhe_3**2 + zhe_4**2
+390 | spectral-trace | zhe_1**2 - zhe_3**2 + zhe_4**2
+391 | spectral-trace | -zhe_1**2 + zhe_2**2 - zhe_3**2 + zhe_4**2
+392 | spectral-trace | -zhe_1**2 - zhe_2**2 - zhe_3**2 + zhe_4**2
+393 | spectral-trace | -zhe_1**2 - zhe_3**2 + zhe_4**2
+394 | spectral-trace | -zhe_1 + zhe_2 - zhe_3 - zhe_4
+395 | spectral-trace | -zhe_1 + zhe_2 + zhe_3 - zhe_4
+396 | spectral-trace | -zhe_1 + zhe_2 - zhe_4
+397 | spectral-trace | -zhe_1 - zhe_2 + zhe_3 - zhe_4
+398 | spectral-determinant | zhe_2**8*zhe_3**8*zhe_4**8
+399 | spectral-determinant | zhe_1**8*zhe_2**8*zhe_3**8*zhe_4**8
+400 | spectral-determinant | zhe_1**5*zhe_3**5*zhe_4**5
+401 | spectral-determinant | zhe_2**5*zhe_3**5*zhe_4**5
+402 | spectral-determinant | zhe_3**8*zhe_4**8
+403 | spectral-determinant | zhe_1**6*zhe_2**6*zhe_3**6
+404 | spectral-determinant | zhe_2**8*zhe_4**8
+405 | spectral-determinant | zhe_1**5*zhe_2**5*zhe_3**5*zhe_4**5
+406 | adjugate-trace | zhe_1**2*zhe_2**2*zhe_3**2 + zhe_1**2*zhe_3**2*zhe_4**2 + zhe_2**2*zhe_3**2*zhe_4**2
+407 | adjugate-trace | -zhe_1**2*zhe_2**2*zhe_3**2 + zhe_1**2*zhe_3**2*zhe_4**2 + zhe_2**2*zhe_3**2*zhe_4**2
+408 | adjugate-trace | zhe_1**2*zhe_3**2*zhe_4**2 + zhe_2**2*zhe_3**2*zhe_4**2
+409 | radial-dilation | zhe_r**6
+410 | adjugate-trace | -zhe_1**2*zhe_2**2*zhe_4**2 + zhe_1**2*zhe_3**2*zhe_4**2 + zhe_2**2*zhe_3**2*zhe_4**2
+411 | adjugate-trace | zhe_1**2*zhe_2**2*zhe_3**2 - zhe_1**2*zhe_2**2*zhe_4**2 + zhe_1**2*zhe_3**2*zhe_4**2 + zhe_2**2*zhe_3**2*zhe_4**2
+412 | adjugate-trace | -zhe_1**2*zhe_2**2*zhe_3**2 - zhe_1**2*zhe_2**2*zhe_4**2 + zhe_1**2*zhe_3**2*zhe_4**2 + zhe_2**2*zhe_3**2*zhe_4**2
+413 | spectral-determinant | zhe_4**6
+414 | adjugate-trace | zhe_1**2*zhe_2**2*zhe_4**2 + zhe_1**2*zhe_3**2*zhe_4**2 + zhe_2**2*zhe_3**2*zhe_4**2
+415 | spectral-determinant | zhe_2**3*zhe_4**3
+416 | adjugate-trace | -zhe_1**2*zhe_2**2*zhe_4**2 + zhe_2**2*zhe_3**2*zhe_4**2
+417 | adjugate-trace | zhe_1**2*zhe_2**2*zhe_3**2 - zhe_1**2*zhe_2**2*zhe_4**2 + zhe_2**2*zhe_3**2*zhe_4**2
+418 | adjugate-trace | -zhe_1**2*zhe_2**2*zhe_3**2 - zhe_1**2*zhe_2**2*zhe_4**2 + zhe_2**2*zhe_3**2*zhe_4**2
+419 | adjugate-trace | zhe_1**2*zhe_2**2*zhe_3**2 + zhe_2**2*zhe_3**2*zhe_4**2
+420 | adjugate-trace | zhe_1**2*zhe_2**2*zhe_4**2 + zhe_2**2*zhe_3**2*zhe_4**2
+421 | adjugate-trace | -zhe_1**2*zhe_2**2*zhe_3**2 + zhe_1**2*zhe_2**2*zhe_4**2 + zhe_2**2*zhe_3**2*zhe_4**2
+422 | adjugate-trace | zhe_1**2*zhe_2**2*zhe_3**2 + zhe_1**2*zhe_2**2*zhe_4**2 + zhe_2**2*zhe_3**2*zhe_4**2
+423 | adjugate-trace | -zhe_1**2*zhe_2**2*zhe_3**2 + zhe_2**2*zhe_3**2*zhe_4**2
+424 | spectral-determinant | zhe_2**3*zhe_3**3
+425 | spectral-determinant | zhe_2**6
+426 | adjugate-trace | -zhe_1**2*zhe_2**2*zhe_3**2 + zhe_1**2*zhe_2**2*zhe_4**2 + zhe_1**2*zhe_3**2*zhe_4**2 + zhe_2**2*zhe_3**2*zhe_4**2
+427 | adjugate-trace | -zhe_1**2*zhe_2**2*zhe_4**2 - zhe_1**2*zhe_3**2*zhe_4**2 + zhe_2**2*zhe_3**2*zhe_4**2
+428 | adjugate-trace | zhe_1**2*zhe_2**2*zhe_3**2 - zhe_1**2*zhe_2**2*zhe_4**2 - zhe_1**2*zhe_3**2*zhe_4**2 + zhe_2**2*zhe_3**2*zhe_4**2
+429 | adjugate-trace | zhe_1**2*zhe_2**2*zhe_3**2 - zhe_1**2*zhe_3**2*zhe_4**2 + zhe_2**2*zhe_3**2*zhe_4**2
+430 | adjugate-trace | -zhe_1**2*zhe_2**2*zhe_3**2 - zhe_1**2*zhe_3**2*zhe_4**2 + zhe_2**2*zhe_3**2*zhe_4**2
+431 | adjugate-trace | -zhe_1**2*zhe_3**2*zhe_4**2 + zhe_2**2*zhe_3**2*zhe_4**2
+432 | adjugate-trace | zhe_1**2*zhe_2**2*zhe_3**2 + zhe_1**2*zhe_2**2*zhe_4**2 - zhe_1**2*zhe_3**2*zhe_4**2 + zhe_2**2*zhe_3**2*zhe_4**2
+433 | adjugate-trace | zhe_1**2*zhe_2**2*zhe_4**2 - zhe_1**2*zhe_3**2*zhe_4**2 + zhe_2**2*zhe_3**2*zhe_4**2
+434 | adjugate-trace | -zhe_1**2*zhe_2**2*zhe_3**2 + zhe_1**2*zhe_2**2*zhe_4**2 - zhe_1**2*zhe_3**2*zhe_4**2 + zhe_2**2*zhe_3**2*zhe_4**2
+435 | adjugate-trace | -zhe_1**2*zhe_2**2*zhe_3**2 - zhe_1**2*zhe_2**2*zhe_4**2 - zhe_1**2*zhe_3**2*zhe_4**2 + zhe_2**2*zhe_3**2*zhe_4**2
+436 | spectral-determinant | zhe_3**6
+437 | adjugate-trace | zhe_1**2*zhe_2**2*zhe_3**2 + zhe_1**2*zhe_2**2*zhe_4**2 + zhe_1**2*zhe_3**2*zhe_4**2 + zhe_2**2*zhe_3**2*zhe_4**2
+438 | spectral-determinant | zhe_1**7
+439 | spectral-determinant | zhe_1**8
+440 | spectral-determinant | zhe_1**4*zhe_2**4
+441 | spectral-determinant | zhe_1**3*zhe_2**3*zhe_3**3
+442 | spectral-determinant | zhe_1**4*zhe_3**4
+443 | spectral-determinant | zhe_2**7
+444 | spectral-determinant | zhe_3**7
+445 | radial-dilation | zhe_r**7
+446 | spectral-trace | zhe_3**3 + zhe_4**3
+447 | spectral-trace | zhe_1**3 + zhe_3**3 + zhe_4**3
+448 | spectral-trace | -zhe_1**3 + zhe_3**3 + zhe_4**3
+449 | spectral-trace | -zhe_1**3 + zhe_2**3 + zhe_4**3
+450 | spectral-trace | zhe_1**3 + zhe_2**3 + zhe_4**3
+451 | spectral-trace | zhe_2**3 + zhe_4**3
+452 | spectral-trace | zhe_1**3 + zhe_2**3 + zhe_3**3
+453 | spectral-trace | -zhe_1**3 + zhe_2**3 + zhe_3**3
+454 | spectral-trace | zhe_2**3 + zhe_3**3
+455 | adjugate-trace | zhe_1**2*zhe_2**2*zhe_3**2 + zhe_1**2*zhe_3**2*zhe_4**2
+456 | adjugate-trace | -zhe_1**2*zhe_2**2*zhe_3**2 + zhe_1**2*zhe_3**2*zhe_4**2
+457 | adjugate-trace | -zhe_1**2*zhe_2**2*zhe_4**2 + zhe_1**2*zhe_3**2*zhe_4**2
+458 | adjugate-trace | zhe_1**2*zhe_2**2*zhe_3**2 - zhe_1**2*zhe_2**2*zhe_4**2 + zhe_1**2*zhe_3**2*zhe_4**2
+459 | adjugate-trace | -zhe_1**2*zhe_2**2*zhe_3**2 - zhe_1**2*zhe_2**2*zhe_4**2 + zhe_1**2*zhe_3**2*zhe_4**2
+460 | adjugate-trace | zhe_1**2*zhe_2**2*zhe_4**2 + zhe_1**2*zhe_3**2*zhe_4**2
+461 | spectral-determinant | zhe_1**3*zhe_4**3
+462 | adjugate-trace | -zhe_1**2*zhe_2**2*zhe_3**2 + zhe_1**2*zhe_2**2*zhe_4**2 + zhe_1**2*zhe_3**2*zhe_4**2
+463 | adjugate-trace | zhe_1**2*zhe_2**2*zhe_3**2 + zhe_1**2*zhe_2**2*zhe_4**2 + zhe_1**2*zhe_3**2*zhe_4**2
+464 | spectral-trace | zhe_1**4 - zhe_4**4
+465 | spectral-trace | zhe_1**4 + zhe_3**4 - zhe_4**4
+466 | spectral-trace | zhe_1**4 - zhe_3**4 - zhe_4**4
+467 | spectral-trace | zhe_1**4 - zhe_2**4 - zhe_4**4
+468 | spectral-trace | zhe_1**4 + zhe_2**4 - zhe_4**4
+469 | spectral-trace | zhe_1**4 + zhe_2**4 + zhe_3**4 - zhe_4**4
+470 | spectral-trace | zhe_1**4 + zhe_2**4 - zhe_3**4 - zhe_4**4
+471 | spectral-trace | zhe_1**4 - zhe_2**4 + zhe_3**4 - zhe_4**4
+472 | spectral-trace | zhe_1**4 - zhe_2**4 - zhe_3**4 - zhe_4**4
+473 | spectral-trace | -zhe_1**4 + zhe_2**4 - zhe_4**4
+474 | spectral-trace | -zhe_1**4 + zhe_2**4 + zhe_3**4 - zhe_4**4
+475 | spectral-trace | -zhe_1**4 + zhe_2**4 - zhe_3**4 - zhe_4**4
+476 | spectral-trace | -zhe_1**4 - zhe_2**4 + zhe_3**4 - zhe_4**4
+477 | spectral-trace | -zhe_1**2 - zhe_2**2 - zhe_3**2 - zhe_4**2
+478 | spectral-trace | zhe_1**2 - zhe_2**2 - zhe_3**2 - zhe_4**2
+479 | spectral-trace | zhe_1**2 + zhe_2**2 - zhe_3**2 - zhe_4**2
+480 | spectral-trace | -zhe_1**2 + zhe_2**2 - zhe_3**2 - zhe_4**2
+481 | spectral-trace | -zhe_2**2 - zhe_3**2 - zhe_4**2
+482 | spectral-trace | -zhe_3**2 - zhe_4**2
+483 | spectral-trace | -zhe_1**2 - zhe_3**2 - zhe_4**2
+484 | spectral-determinant | zhe_1**2*zhe_2**2*zhe_3**2*zhe_4**2
+485 | spectral-trace | zhe_1**3 - zhe_2**3 + zhe_4**3
+486 | spectral-trace | -zhe_1**3 - zhe_2**3 + zhe_4**3
+487 | spectral-trace | -zhe_2**3 + zhe_4**3
+488 | spectral-trace | zhe_1**3 + zhe_2**3 + zhe_3**3 + zhe_4**3
+489 | spectral-trace | -zhe_1**3 + zhe_2**3 + zhe_3**3 + zhe_4**3
+490 | spectral-trace | zhe_2**3 + zhe_3**3 + zhe_4**3
+491 | spectral-determinant | zhe_2**7*zhe_3**7
+492 | spectral-determinant | zhe_2**7*zhe_4**7
+493 | spectral-determinant | zhe_1**8*zhe_2**8
+494 | spectral-determinant | zhe_2**6*zhe_3**6*zhe_4**6
+495 | spectral-determinant | zhe_1**7*zhe_2**7*zhe_3**7
+496 | spectral-determinant | zhe_1**6*zhe_2**6*zhe_3**6*zhe_4**6
+497 | spectral-determinant | zhe_2**4*zhe_3**4
+498 | spectral-determinant | zhe_2**4*zhe_4**4
+499 | spectral-determinant | zhe_1**5*zhe_2**5
+500 | spectral-determinant | zhe_2**3*zhe_3**3*zhe_4**3
+501 | spectral-determinant | zhe_3**5*zhe_4**5
+502 | spectral-determinant | zhe_1**4*zhe_2**4*zhe_3**4
+503 | spectral-determinant | zhe_2**5*zhe_4**5
+504 | spectral-trace | zhe_1**4 + zhe_2**4 + zhe_3**4 + zhe_4**4
+505 | spectral-determinant | zhe_1**3*zhe_2**3*zhe_3**3*zhe_4**3
+506 | spectral-determinant | zhe_3**7*zhe_4**7
+507 | spectral-determinant | zhe_1
+508 | spectral-trace | zhe_2 + zhe_3 - zhe_4
+509 | spectral-trace | zhe_2 - zhe_4
+510 | spectral-trace | -zhe_2 + zhe_3 - zhe_4
+511 | spectral-trace | -zhe_4
+512 | spectral-trace | zhe_1 + zhe_2 - zhe_3
+513 | spectral-trace | zhe_1 + zhe_3
+514 | spectral-trace | zhe_1 - zhe_2 + zhe_3
+515 | spectral-trace | zhe_1 - zhe_2 - zhe_3
+516 | spectral-trace | zhe_1 - zhe_3
+517 | spectral-determinant | zhe_1**2
+518 | spectral-trace | zhe_2**2 - zhe_3**2 + zhe_4**2
+519 | spectral-trace | -zhe_2**2 - zhe_3**2 + zhe_4**2
+520 | spectral-trace | -zhe_3**2 + zhe_4**2
+521 | spectral-discriminant | -4*zhe_1*zhe_2 + (zhe_1 + zhe_2)**2
+522 | adjugate-trace | -zhe_1*zhe_2*zhe_3 - zhe_1*zhe_2*zhe_4
+523 | adjugate-trace | zhe_1*zhe_2*zhe_3 - zhe_1*zhe_2*zhe_4
+524 | spectral-determinant | zhe_1**2*zhe_2**2
+525 | spectral-determinant | zhe_1**3
+526 | spectral-determinant | zhe_1*zhe_2
+527 | spectral-determinant | zhe_1*zhe_2*zhe_3
+528 | spectral-determinant | zhe_1*zhe_3
+529 | spectral-determinant | zhe_2
+530 | spectral-trace | -zhe_1 + zhe_3 - zhe_4
+531 | spectral-trace | zhe_2 + zhe_3
+532 | spectral-trace | zhe_2 - zhe_3
+533 | spectral-determinant | zhe_2**2
+534 | spectral-determinant | zhe_2*zhe_3
+535 | spectral-determinant | zhe_3
+536 | radial-dilation | zhe_r
+537 | rotation-angle | zhe_theta
+538 | rotation-angle | zhe_theta**5
+539 | rotation-angle | zhe_theta**6
+540 | rotation-angle | zhe_theta**7
+541 | rotation-angle | zhe_theta**8
+
+=== NEW CLASS FAMILY SUMMARY ===
+ 273  spectral-trace
+ 143  adjugate-trace
+ 108  spectral-determinant
+   6  spectral-discriminant
+   5  radial-dilation
+   5  rotation-angle
+   1  characteristic-invariant
+
+New classes are symbolic candidates, not validated constant solutions.
+
+Normal-form cache: CacheInfo(hits=313, misses=607, maxsize=2048, currsize=607)
+
+PASS: Canonical recipes unchanged.
+PASS: Numerical snapshot unchanged.
+PASS: Root-system discovery complete.

@@ -1,0 +1,69 @@
+{
+  "policy": "Reference-value formula audit only; not an external closure test.",
+  "counts": {
+    "consistent": 277,
+    "review": 6
+  },
+  "review": [
+    {
+      "id": 7,
+      "display": "M_τ ≈ N_A * m_τ",
+      "source_id": "mmtau",
+      "status": "review",
+      "reference_left": "0.00190754",
+      "reference_right": "0.00190753717429304",
+      "relative_discrepancy": "1.481335625989494e-6",
+      "relative_error_order": 5.8293465322947915
+    },
+    {
+      "id": 59,
+      "display": "a_μ ≈ abs(μ_μ)/(eV*ℏ/(2*m_μ)) - 1",
+      "source_id": "amu",
+      "status": "review",
+      "reference_left": "0.00116592062",
+      "reference_right": "0.00116592233800088798372938635849",
+      "relative_discrepancy": "-1.473512284642771e-6",
+      "relative_error_order": 5.831646239094458
+    },
+    {
+      "id": 62,
+      "display": "σ_+' ≈ 1-μ_+'/μ_+",
+      "source_id": "sigmapp",
+      "status": "review",
+      "reference_left": "0.0000256715",
+      "reference_right": "0.0000256715408693659430506183869809",
+      "relative_discrepancy": "-1.592010629631522e-6",
+      "relative_error_order": 5.798054036865371
+    },
+    {
+      "id": 93,
+      "display": "E_τ ≈ m_τ*c^2",
+      "source_id": "mtauc2",
+      "status": "review",
+      "reference_left": "2.84684e-10",
+      "reference_right": "2.8468429788560193474056e-10",
+      "relative_discrepancy": "-1.046371732291478e-6",
+      "relative_error_order": 5.9803140013168745
+    },
+    {
+      "id": 103,
+      "display": "E_τ ̇ ≈ E_τ/(10^6*eV)",
+      "source_id": "mtauc2mev",
+      "status": "review",
+      "reference_left": "1776.86",
+      "reference_right": "1776.85776935378774223217138742",
+      "relative_discrepancy": "1.255386587720905e-6",
+      "relative_error_order": 5.901222515568944
+    },
+    {
+      "id": 114,
+      "display": "m_τ/A_mass ≈ m_τ/A_mass",
+      "source_id": "mtauu",
+      "status": "review",
+      "reference_left": "1.90754",
+      "reference_right": "1.90753717228715380124728176697",
+      "relative_discrepancy": "1.482387182548598e-6",
+      "relative_error_order": 5.8290383487974164
+    }
+  ]
+}

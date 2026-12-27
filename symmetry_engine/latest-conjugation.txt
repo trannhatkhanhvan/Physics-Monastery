@@ -1,0 +1,217 @@
+PASS: zhe_1 | even
+PASS: zhe_2 | even
+PASS: zhe_3 | mixed
+PASS: zhe_4 | mixed
+PASS: zhe_r | even
+PASS: zhe_theta | even
+PASS: zhe_3 + zhe_4 | even
+PASS: zhe_3 - zhe_4 | odd
+PASS: zhe_3*zhe_4 | even
+PASS: zhe_3**2 + zhe_4**2 | even
+PASS: zhe_3**2 - zhe_4**2 | odd
+PASS: (zhe_3 - zhe_4)**2 | even
+PASS: (zhe_3 - zhe_4)**3 | odd
+PASS: (zhe_3 - zhe_4)**4 | even
+PASS: zhe_1*zhe_3*zhe_4 | even
+PASS: zhe_2*zhe_3*zhe_4 | even
+PASS: zhe_1*zhe_2*zhe_3 | mixed
+PASS: zhe_1*zhe_2*zhe_4 | mixed
+PASS: zhe_1 + zhe_3 + zhe_4 | even
+PASS: zhe_1 - zhe_3 - zhe_4 | even
+PASS: I*(zhe_3 - zhe_4) | even
+PASS: pi | even
+PASS: a | even
+PASS: zhe_1 + zhe_2 + zhe_3 + zhe_4 | zero
+PASS: Conjugation is an involution.
+PASS: Even and odd projection identities.
+PASS: Z2 multiplication table.
+PASS: 24 exact classification tests.
+
+=== BASELINE CONJUGATION AUDIT ===
+even    : 273
+odd     : 15
+mixed   : 0
+zero    : 0
+PASS: All baseline root actions have definite conjugation parity.
+
+=== EXACT COLUMN VOCABULARY ===
+
+COLUMN 1
+  ADMITTED | even | zhe_theta
+  ADMITTED | even | zhe_theta**2
+  ADMITTED | even | zhe_theta**3
+  ADMITTED | even | zhe_theta**4
+  ADMITTED | even | zhe_theta**5
+  ADMITTED | even | zhe_theta**6
+  ADMITTED | even | zhe_theta**7
+  ADMITTED | even | zhe_theta**8
+  Counts: {'even': 8}
+
+COLUMN 2
+  ADMITTED | even | zhe_r
+  ADMITTED | even | zhe_r**2
+  ADMITTED | even | zhe_r**3
+  ADMITTED | even | zhe_r**4
+  ADMITTED | even | zhe_r**5
+  ADMITTED | even | zhe_r**6
+  ADMITTED | even | zhe_r**7
+  ADMITTED | even | zhe_r**8
+  Counts: {'even': 8}
+
+COLUMN 3
+  ADMITTED | even | zhe_1*zhe_2
+  EXCLUDED | mixed | zhe_1*zhe_3
+  EXCLUDED | mixed | zhe_1*zhe_4
+  EXCLUDED | mixed | zhe_2*zhe_3
+  EXCLUDED | mixed | zhe_2*zhe_4
+  ADMITTED | even | zhe_3*zhe_4
+  Counts: {'even': 2, 'mixed': 4}
+
+COLUMN 4
+  EXCLUDED | mixed | zhe_1*zhe_2*zhe_3
+  EXCLUDED | mixed | zhe_1**2*zhe_2**2*zhe_3**2
+  EXCLUDED | mixed | zhe_1**3*zhe_2**3*zhe_3**3
+  EXCLUDED | mixed | zhe_1**4*zhe_2**4*zhe_3**4
+  EXCLUDED | mixed | zhe_1**5*zhe_2**5*zhe_3**5
+  EXCLUDED | mixed | zhe_1**6*zhe_2**6*zhe_3**6
+  EXCLUDED | mixed | zhe_1**7*zhe_2**7*zhe_3**7
+  EXCLUDED | mixed | zhe_1**8*zhe_2**8*zhe_3**8
+  EXCLUDED | mixed | zhe_1*zhe_2*zhe_4
+  EXCLUDED | mixed | zhe_1**2*zhe_2**2*zhe_4**2
+  EXCLUDED | mixed | zhe_1**3*zhe_2**3*zhe_4**3
+  EXCLUDED | mixed | zhe_1**4*zhe_2**4*zhe_4**4
+  EXCLUDED | mixed | zhe_1**5*zhe_2**5*zhe_4**5
+  EXCLUDED | mixed | zhe_1**6*zhe_2**6*zhe_4**6
+  EXCLUDED | mixed | zhe_1**7*zhe_2**7*zhe_4**7
+  EXCLUDED | mixed | zhe_1**8*zhe_2**8*zhe_4**8
+  ADMITTED | even | zhe_1*zhe_3*zhe_4
+  ADMITTED | even | zhe_1**2*zhe_3**2*zhe_4**2
+  ADMITTED | even | zhe_1**3*zhe_3**3*zhe_4**3
+  ADMITTED | even | zhe_1**4*zhe_3**4*zhe_4**4
+  ADMITTED | even | zhe_1**5*zhe_3**5*zhe_4**5
+  ADMITTED | even | zhe_1**6*zhe_3**6*zhe_4**6
+  ADMITTED | even | zhe_1**7*zhe_3**7*zhe_4**7
+  ADMITTED | even | zhe_1**8*zhe_3**8*zhe_4**8
+  ADMITTED | even | zhe_2*zhe_3*zhe_4
+  ADMITTED | even | zhe_2**2*zhe_3**2*zhe_4**2
+  Counts: {'mixed': 16, 'even': 10}
+
+COLUMN 5
+  ADMITTED | even | zhe_1 - zhe_2
+  ADMITTED | even | zhe_1 + zhe_2
+  EXCLUDED | mixed | zhe_1 - zhe_3
+  EXCLUDED | mixed | zhe_1 + zhe_3
+  EXCLUDED | mixed | zhe_1 - zhe_4
+  EXCLUDED | mixed | zhe_1 + zhe_4
+  EXCLUDED | mixed | zhe_2 - zhe_3
+  EXCLUDED | mixed | zhe_2 + zhe_3
+  EXCLUDED | mixed | zhe_2 - zhe_4
+  EXCLUDED | mixed | zhe_2 + zhe_4
+  ADMITTED | odd  | zhe_3 - zhe_4
+  ADMITTED | even | zhe_3 + zhe_4
+  Counts: {'even': 3, 'mixed': 8, 'odd': 1}
+
+COLUMN 6
+  EXCLUDED | mixed | zhe_1 - zhe_2 - zhe_3
+  EXCLUDED | mixed | zhe_1 - zhe_2 + zhe_3
+  EXCLUDED | mixed | zhe_1 + zhe_2 - zhe_3
+  EXCLUDED | mixed | zhe_1 + zhe_2 + zhe_3
+  EXCLUDED | mixed | zhe_1 - zhe_2 - zhe_4
+  EXCLUDED | mixed | zhe_1 - zhe_2 + zhe_4
+  EXCLUDED | mixed | zhe_1 + zhe_2 - zhe_4
+  EXCLUDED | mixed | zhe_1 + zhe_2 + zhe_4
+  ADMITTED | even | zhe_1 - zhe_3 - zhe_4
+  EXCLUDED | mixed | zhe_1 - zhe_3 + zhe_4
+  EXCLUDED | mixed | zhe_1 + zhe_3 - zhe_4
+  ADMITTED | even | zhe_1 + zhe_3 + zhe_4
+  ADMITTED | even | zhe_2 - zhe_3 - zhe_4
+  EXCLUDED | mixed | zhe_2 - zhe_3 + zhe_4
+  EXCLUDED | mixed | zhe_2 + zhe_3 - zhe_4
+  ADMITTED | even | zhe_2 + zhe_3 + zhe_4
+  Counts: {'mixed': 12, 'even': 4}
+
+COLUMN 7
+  ADMITTED | even | zhe_1**2 - zhe_2**2
+  ADMITTED | even | zhe_1**2 + zhe_2**2
+  EXCLUDED | mixed | zhe_1**2 - zhe_3**2
+  EXCLUDED | mixed | zhe_1**2 + zhe_3**2
+  EXCLUDED | mixed | zhe_1**2 - zhe_4**2
+  EXCLUDED | mixed | zhe_1**2 + zhe_4**2
+  EXCLUDED | mixed | zhe_2**2 - zhe_3**2
+  EXCLUDED | mixed | zhe_2**2 + zhe_3**2
+  EXCLUDED | mixed | zhe_2**2 - zhe_4**2
+  EXCLUDED | mixed | zhe_2**2 + zhe_4**2
+  ADMITTED | odd  | zhe_3**2 - zhe_4**2
+  ADMITTED | even | zhe_3**2 + zhe_4**2
+  Counts: {'even': 3, 'mixed': 8, 'odd': 1}
+
+COLUMN 8
+  EXCLUDED | mixed | zhe_1**2 - zhe_2**2 - zhe_3**2
+  EXCLUDED | mixed | zhe_1**2 - zhe_2**2 + zhe_3**2
+  EXCLUDED | mixed | zhe_1**2 + zhe_2**2 - zhe_3**2
+  EXCLUDED | mixed | zhe_1**2 + zhe_2**2 + zhe_3**2
+  EXCLUDED | mixed | zhe_1**2 - zhe_2**2 - zhe_4**2
+  EXCLUDED | mixed | zhe_1**2 - zhe_2**2 + zhe_4**2
+  EXCLUDED | mixed | zhe_1**2 + zhe_2**2 - zhe_4**2
+  EXCLUDED | mixed | zhe_1**2 + zhe_2**2 + zhe_4**2
+  ADMITTED | even | zhe_1**2 - zhe_3**2 - zhe_4**2
+  EXCLUDED | mixed | zhe_1**2 - zhe_3**2 + zhe_4**2
+  EXCLUDED | mixed | zhe_1**2 + zhe_3**2 - zhe_4**2
+  ADMITTED | even | zhe_1**2 + zhe_3**2 + zhe_4**2
+  ADMITTED | even | zhe_2**2 - zhe_3**2 - zhe_4**2
+  EXCLUDED | mixed | zhe_2**2 - zhe_3**2 + zhe_4**2
+  EXCLUDED | mixed | zhe_2**2 + zhe_3**2 - zhe_4**2
+  ADMITTED | even | zhe_2**2 + zhe_3**2 + zhe_4**2
+  Counts: {'mixed': 12, 'even': 4}
+
+PASS: All 288 baseline actions are reproduced by the restricted grammar.
+Total expression templates: 104
+Axis-admissible templates: 44
+Excluded templates: 60
+
+=== EIGHT RELATIVE SIGNATURE CLASSES ===
+
+MATRIX POWER 1
+  000 | (1, 1, 1, 1) | zero  | zhe_1 + zhe_2 + zhe_3 + zhe_4
+  001 | (1, 1, 1, -1) | mixed | zhe_1 + zhe_2 + zhe_3 - zhe_4
+  010 | (1, 1, -1, 1) | mixed | zhe_1 + zhe_2 - zhe_3 + zhe_4
+  011 | (1, 1, -1, -1) | even  | zhe_1 + zhe_2 - zhe_3 - zhe_4
+  100 | (1, -1, 1, 1) | even  | zhe_1 - zhe_2 + zhe_3 + zhe_4
+  101 | (1, -1, 1, -1) | mixed | zhe_1 - zhe_2 + zhe_3 - zhe_4
+  110 | (1, -1, -1, 1) | mixed | zhe_1 - zhe_2 - zhe_3 + zhe_4
+  111 | (1, -1, -1, -1) | even  | zhe_1 - zhe_2 - zhe_3 - zhe_4
+
+MATRIX POWER 2
+  000 | (1, 1, 1, 1) | even  | zhe_1**2 + zhe_2**2 + zhe_3**2 + zhe_4**2
+  001 | (1, 1, 1, -1) | mixed | zhe_1**2 + zhe_2**2 + zhe_3**2 - zhe_4**2
+  010 | (1, 1, -1, 1) | mixed | zhe_1**2 + zhe_2**2 - zhe_3**2 + zhe_4**2
+  011 | (1, 1, -1, -1) | even  | zhe_1**2 + zhe_2**2 - zhe_3**2 - zhe_4**2
+  100 | (1, -1, 1, 1) | even  | zhe_1**2 - zhe_2**2 + zhe_3**2 + zhe_4**2
+  101 | (1, -1, 1, -1) | mixed | zhe_1**2 - zhe_2**2 + zhe_3**2 - zhe_4**2
+  110 | (1, -1, -1, 1) | mixed | zhe_1**2 - zhe_2**2 - zhe_3**2 + zhe_4**2
+  111 | (1, -1, -1, -1) | even  | zhe_1**2 - zhe_2**2 - zhe_3**2 - zhe_4**2
+
+MATRIX POWER 3
+  000 | (1, 1, 1, 1) | even  | zhe_1**3 + zhe_2**3 + zhe_3**3 + zhe_4**3
+  001 | (1, 1, 1, -1) | mixed | zhe_1**3 + zhe_2**3 + zhe_3**3 - zhe_4**3
+  010 | (1, 1, -1, 1) | mixed | zhe_1**3 + zhe_2**3 - zhe_3**3 + zhe_4**3
+  011 | (1, 1, -1, -1) | even  | zhe_1**3 + zhe_2**3 - zhe_3**3 - zhe_4**3
+  100 | (1, -1, 1, 1) | even  | zhe_1**3 - zhe_2**3 + zhe_3**3 + zhe_4**3
+  101 | (1, -1, 1, -1) | mixed | zhe_1**3 - zhe_2**3 + zhe_3**3 - zhe_4**3
+  110 | (1, -1, -1, 1) | mixed | zhe_1**3 - zhe_2**3 - zhe_3**3 + zhe_4**3
+  111 | (1, -1, -1, -1) | even  | zhe_1**3 - zhe_2**3 - zhe_3**3 - zhe_4**3
+
+MATRIX POWER 4
+  000 | (1, 1, 1, 1) | even  | zhe_1**4 + zhe_2**4 + zhe_3**4 + zhe_4**4
+  001 | (1, 1, 1, -1) | mixed | zhe_1**4 + zhe_2**4 + zhe_3**4 - zhe_4**4
+  010 | (1, 1, -1, 1) | mixed | zhe_1**4 + zhe_2**4 - zhe_3**4 + zhe_4**4
+  011 | (1, 1, -1, -1) | even  | zhe_1**4 + zhe_2**4 - zhe_3**4 - zhe_4**4
+  100 | (1, -1, 1, 1) | even  | zhe_1**4 - zhe_2**4 + zhe_3**4 + zhe_4**4
+  101 | (1, -1, 1, -1) | mixed | zhe_1**4 - zhe_2**4 + zhe_3**4 - zhe_4**4
+  110 | (1, -1, -1, 1) | mixed | zhe_1**4 - zhe_2**4 - zhe_3**4 + zhe_4**4
+  111 | (1, -1, -1, -1) | even  | zhe_1**4 - zhe_2**4 - zhe_3**4 - zhe_4**4
+
+SAVED: /Users/thadroberts/physics-monastery-site/symmetry_engine/latest-conjugation.json
+PASS: Canonical recipes unchanged.
+PASS: Numerical snapshot unchanged.
+PASS: Exact conjugation analysis complete.

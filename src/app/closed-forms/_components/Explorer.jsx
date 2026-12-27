@@ -63,6 +63,7 @@ const CONSTANT_DISPLAY_ORDER = [
   "zeta_3",
   "x_infinity",
   "C_Q",
+  "C_QA",
   "C_CF",
   "D_Do",
   "omega_2",
@@ -77,17 +78,29 @@ const CONSTANT_DISPLAY_ORDER = [
   "rho_prime",
   "V_5_2",
   "V_6_1",
+  "V_K4_3",
   "V_7_2",
+  "V_K5_1",
   "V_8_1",
   "V_9_2",
   "V_10_1",
   "V_11a247",
   "V_12a803",
   "V_13a3143",
+  "V_6_2",
+  "V_7_3",
+  "V_7_4",
+  "V_8_3",
+  "V_6_3",
+  "V_7_5",
+  "V_7_6",
+  "V_7_7",
+  "V_8_18",
+  "V_10_123",
 ];
 
 const CONSTANT_ORDER_STORAGE_KEY =
-  'closed-form-constant-order-v2';
+  'closed-form-constant-order-v4';
 
 const panel = {
   background: 'rgba(17, 25, 38, 0.80)',
@@ -714,14 +727,53 @@ const NEW_KNOT_VOLUME_PARTS = Object.freeze({
   V_11a247: ['11a', '247'],
   V_12a803: ['12a', '803'],
   V_13a3143: ['13a', '3143'],
+  V_6_2: ['6', '2'],
+  V_6_3: ['6', '3'],
+  V_7_3: ['7', '3'],
+  V_7_4: ['7', '4'],
+  V_7_5: ['7', '5'],
+  V_7_6: ['7', '6'],
+  V_7_7: ['7', '7'],
+  V_8_3: ['8', '3'],
+  V_8_18: ['8', '18'],
+  V_10_123: ['10', '123'],
+  V_K4_3: ['K4', '3'],
+  V_K5_1: ['K5', '1'],
 });
 
 function CompositeConstantSymbol({ token }) {
+  if (token === 'C_QA') {
+    return (
+      <span
+        style={{
+          display: 'inline-block',
+          fontFamily: '"Times New Roman", "Cambria Math", serif',
+          fontWeight: 400,
+          fontStyle: 'normal',
+          fontSize: '0.92em',
+          lineHeight: 1,
+          whiteSpace: 'nowrap'
+        }}
+      >
+        C<sub style={{
+          fontSize: '0.58em',
+          verticalAlign: '-0.28em',
+          lineHeight: 0,
+          fontWeight: 400
+        }}>QA</sub>
+      </span>
+    );
+  }
+
   const knot = NEW_KNOT_VOLUME_PARTS[token];
 
   if (knot) {
     return (
-      <span style={{ fontStyle: 'italic' }}>
+      <span style={{
+        fontStyle: 'normal',
+        fontWeight: 400,
+        whiteSpace: 'nowrap'
+      }}>
         V<sub>{knot[0]}<sub>{knot[1]}</sub></sub>
       </span>
     );
@@ -750,6 +802,150 @@ function CompositeConstantSymbol({ token }) {
   if (token === 'zeta_2') return <span>ζ(2)</span>;
   if (token === 'zeta_3') return <span>ζ(3)</span>;
   return <span>{token}</span>;
+}
+
+// Display-only grammar for multiplicative closed forms.
+function parseCandidateDisplay(source) {
+  const text = String(source).trim()
+    .replace(/\s*([*/^()+-])\s*/g, '$1');
+
+  let pos = 0;
+
+  const atom = (token, exponent = null) => ({
+    negative: false,
+    top: [{ token, exponent }],
+    bottom: []
+  });
+
+  function factor() {
+    let negative = false;
+
+    while (text[pos] === '+' || text[pos] === '-') {
+      if (text[pos++] === '-') negative = !negative;
+    }
+
+    let result;
+
+    if (text.startsWith('sqrt(', pos)) {
+      pos += 5;
+
+      const radicand = product();
+
+      if (!radicand || text[pos++] !== ')') {
+        return null;
+      }
+
+      result = {
+        negative: false,
+        top: [{ radical: radicand }],
+        bottom: []
+      };
+
+    } else if (text[pos] === '(') {
+      pos++;
+
+      result = product();
+
+      if (!result || text[pos++] !== ')') {
+        return null;
+      }
+
+    } else {
+      const match =
+        /^(?:\d+(?:\.\d*)?(?:[eE][+-]?\d+)?|[\p{L}_][\p{L}\p{N}_]*)/u
+          .exec(text.slice(pos));
+
+      if (!match) return null;
+
+      pos += match[0].length;
+
+      const legacy =
+        /^sqrt_([1-9]\d*|[\p{L}_][\p{L}\p{N}_]*)$/u
+          .exec(match[0]);
+
+      result = legacy
+        ? {
+            negative: false,
+            top: [{ radical: atom(legacy[1]) }],
+            bottom: []
+          }
+        : atom(match[0]);
+    }
+
+    if (text[pos] === '^') {
+      pos++;
+
+      const power =
+        /^(?:\(([+-]?(?:\d+\/[1-9]\d*|\d+(?:\.\d+)?))\)|([+-]?\d+(?:\.\d+)?))/
+          .exec(text.slice(pos));
+
+      if (!power) return null;
+
+      pos += power[0].length;
+
+      const exponent = (power[1] || power[2])
+        .replace(/^\+/, '');
+
+      if (
+        result.negative ||
+        result.bottom.length ||
+        result.top.length !== 1 ||
+        result.top[0].exponent
+      ) {
+        result = {
+          negative: false,
+          top: [{ group: result, exponent }],
+          bottom: []
+        };
+      } else {
+        result.top[0].exponent = exponent;
+      }
+    }
+
+    if (negative) {
+      result.negative = !result.negative;
+    }
+
+    return result;
+  }
+
+  function product() {
+    const result = factor();
+
+    if (!result) return null;
+
+    while (text[pos] === '*' || text[pos] === '/') {
+      const operator = text[pos++];
+      const next = factor();
+
+      if (!next) return null;
+
+      result.negative =
+        result.negative !== next.negative;
+
+      if (operator === '/') {
+        result.top.push(...next.bottom);
+        result.bottom.push(...next.top);
+      } else {
+        result.top.push(...next.top);
+        result.bottom.push(...next.bottom);
+      }
+    }
+
+    return result;
+  }
+
+  const result = product();
+
+  if (!result || pos !== text.length) {
+    return null;
+  }
+
+  if (!result.top.length) {
+    result.top.push({ token: '1' });
+  }
+
+  return result;
 }
 
 function CandidateMath({ expression, hasRoot }) {
@@ -781,41 +977,9 @@ function CandidateMath({ expression, hasRoot }) {
     }
   }
 
-  const negative = formula.startsWith('-');
-  const unsigned = negative ? formula.slice(1) : formula;
+  const parsed = parseCandidateDisplay(formula);
 
-  // Generated candidates use numerator/(denominator).
-  const slash = unsigned.indexOf('/(');
-
-  let numerator = unsigned;
-  let denominator = '';
-
-  if (slash >= 0 && unsigned.endsWith(')')) {
-    numerator = unsigned.slice(0, slash);
-    denominator = unsigned.slice(slash + 2, -1);
-  }
-
-  const atomPattern =
-    /^(?:[A-Za-z_][A-Za-z_0-9]*|\d+(?:\.\d+)?(?:[eE][+-]?\d+)?)(?:\^(?:[1-5]|0\.5|0\.3333333333333333))?$/;
-
-  const top = numerator.split('*');
-  const bottom = denominator ? denominator.split('*') : [];
-
-  // The generator records the required imaginary unit
-  // in the numerator for consistent search bookkeeping.
-  // Display it to the RIGHT of the complete closed form.
-  const imaginaryIndex = top.indexOf('i');
-  const trailingImaginary = imaginaryIndex !== -1;
-
-  if (trailingImaginary) {
-    top.splice(imaginaryIndex, 1);
-  }
-
-  const valid = [...top, ...bottom].every(
-    atom => atomPattern.test(atom)
-  );
-
-  if (!valid) {
+  if (!parsed) {
     return (
       <span title={expression}>
         {formula}
@@ -824,13 +988,10 @@ function CandidateMath({ expression, hasRoot }) {
   }
 
   function renderAtom(atom, key) {
-    const match = /^(.+?)(?:\^([1-5]|0\.5|0\.3333333333333333))?$/.exec(atom);
-    const token = match[1];
-    const exponent = match[2];
+    const { token, exponent, radical, group } = atom;
 
     const svg = symbolSvgs[token];
     const width = Number(symbolFontWidths[token]);
-    const radical = /^sqrt_([1-9][0-9]*)$/.exec(token);
 
     return (
       <span
@@ -856,8 +1017,22 @@ function CandidateMath({ expression, hasRoot }) {
               padding: '0 1px',
               lineHeight: 1.05
             }}>
-              {radical[1]}
+              {radical.top.length === 1 &&
+               !radical.bottom.length &&
+               !radical.negative &&
+               !radical.top[0].exponent &&
+               /^\d+$/.test(radical.top[0].token || '')
+                ? radical.top[0].token
+                : renderFormula(radical, true)}
             </span>
+          </span>
+        ) : group ? (
+          <span style={{
+            display: 'inline-flex',
+            alignItems: 'center',
+            whiteSpace: 'nowrap'
+          }}>
+            ({renderFormula(group, true)})
           </span>
         ) : svg ? (
           <img
@@ -882,9 +1057,9 @@ function CandidateMath({ expression, hasRoot }) {
             lineHeight: 1,
             marginLeft: '1px'
           }}>
-            {exponent === '0.5'
+            {(exponent === '0.5' || exponent === '1/2')
               ? '½'
-              : exponent === '0.3333333333333333'
+              : (exponent === '0.3333333333333333' || exponent === '1/3')
                 ? '⅓'
                 : exponent}
           </sup>
@@ -899,15 +1074,29 @@ function CandidateMath({ expression, hasRoot }) {
     );
   }
 
-  return (
+  function renderFormula(parts, nested = false) {
+    const { negative, bottom } = parts;
+    const top = [...parts.top];
+
+    const imaginaryIndex = nested ? -1 : top.findIndex(
+      factor => factor.token === 'i' && !factor.exponent
+    );
+
+    const trailingImaginary = imaginaryIndex !== -1;
+
+    if (trailingImaginary) {
+      top.splice(imaginaryIndex, 1);
+    }
+
+    return (
     <span
-      title={expression}
-      aria-label={formula}
+      title={nested ? undefined : expression}
+      aria-label={nested ? undefined : formula}
       style={{
         display: 'inline-flex',
         alignItems: 'center',
         gap: '0.18em',
-        fontSize: 20,
+        fontSize: nested ? 'inherit' : 20,
         fontWeight: 500,
         lineHeight: 1.25,
         verticalAlign: 'middle'
@@ -973,6 +1162,9 @@ function CandidateMath({ expression, hasRoot }) {
       )}
     </span>
   );
+  }
+
+  return renderFormula(parsed);
 }
 
 function formatRunClock(ms) {
@@ -1129,7 +1321,11 @@ export default function Explorer({ initialConstants = [] }) {
   const [overConstant, setOverConstant] = useState(null);
   const [constantOrderMessage, setConstantOrderMessage] =
     useState('');
-  const [chosen, setChosen] = useState([]);
+  const [chosen, setChosen] = useState(() =>
+    constants
+      .filter(c => !EXCLUDED_CONSTANTS.has(c.token))
+      .map(c => c.token)
+  );
   const [checkedNumbers, setCheckedNumbers] = useState([]);
   const [additionalNumbers, setAdditionalNumbers] = useState([]);
   const [numberDraft, setNumberDraft] = useState('');
@@ -1137,7 +1333,6 @@ export default function Explorer({ initialConstants = [] }) {
   const [responses, setResponses] = useState([]);
   const [progress, setProgress] = useState(0);
   const [usage, setUsage] = useState(null);
-  const [running, setRunning] = useState(false);
   const [fullRunning, setFullRunning] = useState(false);
   const [fullRunClock, setFullRunClock] = useState(null);
   const [fullClockNow, setFullClockNow] = useState(
@@ -1154,7 +1349,6 @@ export default function Explorer({ initialConstants = [] }) {
 
     return () => clearInterval(timer);
   }, [fullRunning]);
-  const [fullSelectionMode, setFullSelectionMode] = useState(false);
   const [computationLimitMinutes, setComputationLimitMinutes] = useState(1);
   const [fullSearchDepth, setFullSearchDepth] = useState(4);
   const [fullSaved, setFullSaved] = useState(null);
@@ -1188,8 +1382,6 @@ export default function Explorer({ initialConstants = [] }) {
   const [message, setMessage] = useState('');
   const [showCount, setShowCount] = useState(200);
 
-  const cancel = useRef(false);
-  const abort = useRef(null);
 
   useEffect(() => {
     if (!settingsOpen) return;
@@ -1440,13 +1632,6 @@ export default function Explorer({ initialConstants = [] }) {
       (1 + 2 * (chosen.length + checkedNumbers.length))
     : 0;
 
-  const minimumQuickDepth = Math.min(5, Math.max(4, complexity));
-
-  const quickLimit = useMemo(
-    () => maxQuickFactors(minimumQuickDepth),
-    [minimumQuickDepth]
-  );
-
   const selectedFactorCount =
     chosen.length + checkedNumbers.length;
 
@@ -1471,18 +1656,6 @@ export default function Explorer({ initialConstants = [] }) {
   const estimateRate = measuredFullRate || 500000;
   const proposedFullDuration =
     1000 * proposedFullPositions / estimateRate;
-
-  const quickSearchDepth = Math.min(5, Math.max(4, complexity));
-
-  const quickMonomialCount = quickSearchDepth
-    ? countSearchMonomials(
-        selectedFactorCount, quickSearchDepth
-      )
-    : Infinity;
-
-  const quickAllowed =
-    selectedFactorCount <= quickLimit &&
-    quickMonomialCount <= QUICK_MONOMIAL_LIMIT;
 
   const selected = useMemo(
     () => new Set(chosen),
@@ -1545,10 +1718,6 @@ export default function Explorer({ initialConstants = [] }) {
   );
 
   function addCustomNumber() {
-    if (!fullSelectionMode && selectedFactorCount >= quickLimit) {
-      setNumberError(`Quick selection limit: ${quickLimit}. Open Full Run to lift it.`);
-      return;
-    }
     const value = numberDraft.trim();
 
     const valid =
@@ -1599,158 +1768,10 @@ export default function Explorer({ initialConstants = [] }) {
     sigma
   ]);
 
-  async function runSelectedQuick() {
-    if (!parsed.value || !validRoot || !quickAllowed ||
-        running || fullRunning) return;
-
-    cancel.current = false;
-    setRunning(true);
-    setResponses([]);
-    setProgress(0);
-    setMessage('');
-    abort.current = new AbortController();
-    const results = [];
-
-    try {
-      for (const id of customRootIds) {
-        if (cancel.current) return;
-
-        const response = await localClosedFormRequest({
-            center: parsed.value.center,
-            oneSigma: parsed.value.oneSigma,
-            sigma,
-            complexity,
-            tokens: chosen,
-            numbers: checkedNumbers,
-            rootAction: id
-          }, constants, abort.current.signal);
-
-        const data = await response.json();
-        if (!response.ok) {
-          throw Error(data.error || `HTTP ${response.status}`);
-        }
-        if (cancel.current) return;
-
-        results.push(data);
-        setProgress(results.length / customRootIds.length);
-      }
-
-      const data = {
-        ...results[0],
-        // Match All-mode policy: keep the best verified
-        // candidate from each selected root action.
-        candidates: results.flatMap((r, i) =>
-          r.candidates.length ? [{
-            ...r.candidates[0],
-            rootActionId: customRootIds[i]
-          }] : []
-        ),
-        totalMatches: results.reduce(
-          (n, r) => n + r.totalMatches, 0
-        ),
-        inspected: results.reduce(
-          (n, r) => n + r.inspected, 0
-        ),
-        monomials: results.reduce(
-          (n, r) => n + r.monomials, 0
-        ),
-        incomplete: results.some(r => r.incomplete),
-        coverage:
-          `${results[0].coverage}; ${customRootIds.length} selected roots`
-      };
-
-      setResponses([{
-        ...data,
-        query: 'Selected root actions'
-      }]);
-      setMessage(
-        `Search complete: ${data.totalMatches} matches; ` +
-        `${data.candidates.length} roots with candidates.`
-      );
-      setProgress(1);
-    } catch (error) {
-      if (!cancel.current) {
-        setMessage(`Search failed: ${error.message}`);
-      }
-    } finally {
-      setRunning(false);
-      abort.current = null;
-    }
-  }
-
-  async function run() {
-    if (customRootsSelected) return runSelectedQuick();
-    if (
-      !parsed.value ||
-      !validRoot ||
-      !quickAllowed ||
-      running || fullRunning
-    ) return;
-
-    cancel.current = false;
-    setRunning(true);
-    setResponses([]);
-    setProgress(0);
-    setMessage('');
-
-    abort.current = new AbortController();
-
-    try {
-      const request = await localClosedFormRequest({
-          center: parsed.value.center,
-          oneSigma: parsed.value.oneSigma,
-          sigma,
-          complexity,
-          tokens: chosen,
-          numbers: checkedNumbers,
-          rootAction
-        }, constants, abort.current.signal);
-
-      const data = await request.json();
-
-      if (!request.ok) {
-        throw Error(data.error || `HTTP ${request.status}`);
-      }
-
-      if (!cancel.current) {
-        setResponses([{
-          ...data,
-          query: 'Local multiplicative search',
-          pods: [{
-            title: 'Search coverage',
-            text: data.coverage + '\n' +
-              `Search depth: ${data.searchDepth}\n` +
-              `Max reported adjusted complexity: ${data.reportComplexity}\n` +
-              `Monomials checked: ${data.monomials}\n` +
-              `Candidate matches: ${data.totalMatches}\n` +
-              `Search complete: ${!data.incomplete}\n` +
-              `Completed monomial complexity: ${data.highestCompletedMonomialComplexity}`
-          }]
-        }]);
-
-        setProgress(1);
-
-        setMessage(data.incomplete
-          ? `Partial search: work limit reached. ${data.candidates.length} best candidates returned.`
-          : `Search complete: ${data.totalMatches} matches; ${data.candidates.length} best candidates returned.`
-        );
-      }
-    } catch (error) {
-      if (!cancel.current) {
-        setMessage(`Search failed: ${error.message}`);
-      }
-    } finally {
-      setRunning(false);
-      abort.current = null;
-    }
-  }
-
-
   const DEFAULT_FULL_RUN_TIME_LIMIT_MS = 120000;
 
   async function runFull(resume = false) {
     if (
-      running ||
       fullRunning ||
       !parsed.value ||
       !validRoot ||
@@ -2345,7 +2366,6 @@ export default function Explorer({ initialConstants = [] }) {
   // Partial checkpoints retain their existing Resume behavior.
   useEffect(() => {
     if (
-      running ||
       fullRunning ||
       !fullSaved ||
       !Array.isArray(fullSaved.candidates) ||
@@ -2384,7 +2404,6 @@ export default function Explorer({ initialConstants = [] }) {
     currentFullSignature,
     fullSearchDepth,
     proposedFullPositions,
-    running,
     fullRunning
   ]);
 
@@ -2450,8 +2469,6 @@ export default function Explorer({ initialConstants = [] }) {
   const fourFullRunButtons =
     Boolean(fullSaved?.inputs) &&
     fullSaved.signature !== currentFullSignature &&
-    fullSelectionMode &&
-    !running &&
     !fullRunning &&
     !fullCanResume;
 
@@ -2473,13 +2490,64 @@ export default function Explorer({ initialConstants = [] }) {
         )
       : null;
 
-  const polarRootActions = rootActions.filter(option =>
-    /zhe_(r|theta)/.test(option.id)
-  );
+  function polarPower(option) {
+    const match = option.id.match(
+      /^zhe_(?:theta|r)(?:\^(\d+))?$/
+    );
 
-  const cartesianRootActions = rootActions.filter(option =>
-    !/zhe_(r|theta)/.test(option.id)
-  );
+    return match
+      ? Number(match[1] || 1)
+      : Infinity;
+  }
+
+  const polarRootActions = rootActions
+    .filter(option =>
+      /zhe_(r|theta)/.test(option.id)
+    )
+    .sort((a, b) =>
+      polarPower(a) - polarPower(b)
+    );
+
+  // Sort triple products by their natural spectral
+  // family and power without changing dictionary indices.
+  const tripleProductRank = option => {
+    const match = /^zhe_([1-4])(?:\^(\d+))?\*zhe_([1-4])(?:\^(\d+))?\*zhe_([1-4])(?:\^(\d+))?$/.exec(option.id);
+
+    if (!match) return null;
+
+    const family = match[1] + match[3] + match[5];
+
+    const familyOrder = [
+      '134', '234', '123', '124'
+    ].indexOf(family);
+
+    if (familyOrder < 0) return null;
+
+    const powers = [
+      Number(match[2] || 1),
+      Number(match[4] || 1),
+      Number(match[6] || 1)
+    ];
+
+    if (!powers.every(n => n === powers[0])) {
+      return null;
+    }
+
+    return familyOrder * 100 + powers[0];
+  };
+
+  const cartesianRootActions = rootActions
+    .filter(option => !/zhe_(r|theta)/.test(option.id))
+    .sort((a, b) => {
+      const rankA = tripleProductRank(a);
+      const rankB = tripleProductRank(b);
+
+      if (rankA === null && rankB === null) return 0;
+      if (rankA === null) return -1;
+      if (rankB === null) return 1;
+
+      return rankA - rankB;
+    });
 
   function rootPartCount(option) {
     const names = option.id.match(/zhe_[1-4]/g) || [];
@@ -2531,7 +2599,7 @@ export default function Explorer({ initialConstants = [] }) {
   ];
 
   function cycleRoot(direction) {
-    if (!rootAction || running || fullRunning) return;
+    if (!rootAction || fullRunning) return;
 
     const current = orderedRootActions.findIndex(
       option => option.id === rootAction
@@ -2552,7 +2620,12 @@ export default function Explorer({ initialConstants = [] }) {
   }
 
   function renderRootLabel(option) {
-    const label = option.label;
+    // Product operators are displayed as one mathematical space.
+    // Preserve the stored root-action expression.
+    const label = String(option.label).replace(
+      /\s*[·⋅×]\s*/g,
+      '\u00a0'
+    );
 
     const subDigits = '₀₁₂₃₄₅₆₇₈₉';
     const supDigits = '⁰¹²³⁴⁵⁶⁷⁸⁹';
@@ -2609,7 +2682,7 @@ export default function Explorer({ initialConstants = [] }) {
   }
 
   function chooseRootOption(option, event) {
-    if (running || fullRunning) return;
+    if (fullRunning) return;
 
     if (customRootsSelected || event.metaKey ||
         event.shiftKey || event.ctrlKey) {
@@ -2648,7 +2721,7 @@ export default function Explorer({ initialConstants = [] }) {
         type="button"
         key={option.id}
         className={styles.rootPickerChoice}
-        disabled={!usable || running || fullRunning}
+        disabled={!usable || fullRunning}
         aria-pressed={
           rootAction === option.id || customRootIds.includes(option.id)
         }
@@ -2705,7 +2778,7 @@ export default function Explorer({ initialConstants = [] }) {
                 cursor: 'text'
               }}
               onClick={event => {
-                if (running) return;
+                if (fullRunning) return;
 
                 // Preserve direct editing of the uncertainty field.
                 if (
@@ -2727,7 +2800,7 @@ export default function Explorer({ initialConstants = [] }) {
                 inputMode="decimal"
                 autoComplete="off"
                 value={numberText.replace(/^-/, '−')}
-                disabled={running}
+                disabled={fullRunning}
                 placeholder=" "
                 onChange={event => {
                   const next = event.target.value.replace(/−/g, '-');
@@ -2787,7 +2860,7 @@ export default function Explorer({ initialConstants = [] }) {
                 inputMode="numeric"
                 autoComplete="off"
                 value={uncertaintyText}
-                disabled={running}
+                disabled={fullRunning}
                 placeholder="  "
                 maxLength={3}
                 onChange={event => {
@@ -2846,7 +2919,7 @@ export default function Explorer({ initialConstants = [] }) {
                 id="root-action"
                 type="button"
                 className={styles.rootPickerButton}
-                disabled={running || fullRunning}
+                disabled={fullRunning}
                 aria-haspopup="true"
                 aria-expanded={rootMenuOpen}
                 onClick={() => setRootMenuOpen(open => !open)}
@@ -2903,7 +2976,7 @@ export default function Explorer({ initialConstants = [] }) {
                     <button
                       key={direction}
                       type="button"
-                      disabled={running || fullRunning}
+                      disabled={fullRunning}
                       aria-label={label}
                       title={label}
                       onClick={() => cycleRoot(direction)}
@@ -2917,12 +2990,12 @@ export default function Explorer({ initialConstants = [] }) {
                         width: 26,
                         height: 28,
                         padding: 0,
-                        cursor: running
+                        cursor: fullRunning
                           ? 'not-allowed' : 'pointer',
                         transform: direction === 1
                           ? `translateX(-${rootChevronTuck}px)`
                           : 'none',
-                        opacity: running ? 0.4 : 1
+                        opacity: fullRunning ? 0.4 : 1
                       }}
                     >
                       <span
@@ -3115,7 +3188,7 @@ export default function Explorer({ initialConstants = [] }) {
                       className={styles.rootPickerChoice}
                       aria-pressed={rootAction === value}
                       disabled={
-                        running || fullRunning ||
+                        fullRunning ||
                         (value === 'CUSTOM' &&
                          customRootsSelected &&
                          customRootIds.length === 0)
@@ -3334,13 +3407,11 @@ export default function Explorer({ initialConstants = [] }) {
           </h2>
 
           <div className={styles.constantsActions}>
-{(fullSelectionMode) && (
               <button
                 type="button"
                 style={{ ...button, height: 32, boxSizing: 'border-box' }}
-                disabled={running || fullRunning}
+                disabled={fullRunning}
                 className={
-                  fullSelectionMode &&
                   visibleConstants.length > 0 &&
                   visibleConstants.every(c =>
                     chosen.includes(c.token)
@@ -3352,21 +3423,18 @@ export default function Explorer({ initialConstants = [] }) {
                     : undefined
                 }
                 onClick={() => {
-                  setFullSelectionMode(true);
                   setChosen(visibleConstants.map(c => c.token));
                   setCheckedNumbers([...additionalNumbers]);
                 }}
               >
                 Select all
               </button>
-            )}
 
             <button
               type="button"
               style={{ ...button, height: 32, boxSizing: 'border-box' }}
-              disabled={running || fullRunning}
+              disabled={fullRunning}
               onClick={() => {
-                setFullSelectionMode(false);
                 setChosen([]);
                 setCheckedNumbers([]);
               }}
@@ -3377,7 +3445,7 @@ export default function Explorer({ initialConstants = [] }) {
           </div>
         </div>
 
-        
+
 
         {(reorderingConstants || constantOrderMessage) && (
           <div style={{
@@ -3436,7 +3504,6 @@ export default function Explorer({ initialConstants = [] }) {
               }
               draggable={
                 reorderingConstants &&
-                !running &&
                 !fullRunning
               }
               onDragStart={event => {
@@ -3500,10 +3567,7 @@ export default function Explorer({ initialConstants = [] }) {
                 checked={selected.has(c.token) || (c.token === 'F*' && selected.has('F'))}
                 disabled={
                   reorderingConstants ||
-                  running ||
-                  fullRunning ||
-                  (!fullSelectionMode && !selected.has(c.token) &&
-                   selectedFactorCount >= quickLimit)
+                  fullRunning
                 }
                 onChange={event =>
                   setChosen(previous =>
@@ -3561,10 +3625,7 @@ export default function Explorer({ initialConstants = [] }) {
               <input
                 type="checkbox"
                 checked={checkedNumbers.includes(number)}
-                disabled={running || fullRunning || (
-                  !fullSelectionMode && !checkedNumbers.includes(number) &&
-                  selectedFactorCount >= quickLimit
-                )}
+                disabled={fullRunning}
                 aria-label={`Include ${number} and its reciprocal`}
                 onChange={event =>
                   setCheckedNumbers(previous =>
@@ -3581,7 +3642,7 @@ export default function Explorer({ initialConstants = [] }) {
 
               <button
                 type="button"
-                disabled={running}
+                disabled={fullRunning}
                 className={styles.removeNumber}
                 aria-label={`Remove ${number}`}
                 onClick={() => {
@@ -3602,7 +3663,7 @@ export default function Explorer({ initialConstants = [] }) {
             <input
               type="checkbox"
               checked={false}
-              disabled={running}
+              disabled={fullRunning}
               aria-label="Add entered number and reciprocal"
               onChange={addCustomNumber}
             />
@@ -3610,7 +3671,7 @@ export default function Explorer({ initialConstants = [] }) {
             <input
               type="text"
               aria-label="New numerical constant"
-              disabled={running}
+              disabled={fullRunning}
               placeholder="Enter number; check box or press Enter"
               value={numberDraft}
               onChange={event => {
@@ -3646,40 +3707,11 @@ export default function Explorer({ initialConstants = [] }) {
         }}>
           <div style={{
             display: 'grid',
-            gridTemplateColumns: 'repeat(2, minmax(0, 1fr))',
+            gridTemplateColumns: 'minmax(0, 1fr)',
             gap: 10,
             width: '100%'
           }}>
-          <button
-            type="button"
-            style={{
-              ...button,
-              width: '100%',
-              height: 32,
-              boxSizing: 'border-box',
-              display: 'flex',
-              alignItems: 'center',
-              justifyContent: 'center',
-              padding: 0,
-              lineHeight: 1,
-              background: '#235d8e',
-              opacity:
-                running ||
-                !parsed.value ||
-                !validRoot ||
-                !quickAllowed
-                  ? 0.5 : 1
-            }}
-            disabled={
-              running ||
-              !parsed.value ||
-              !validRoot ||
-              !quickAllowed || fullSelectionMode || fullRunning
-            }
-            onClick={run}
-          >
-            Search closed forms
-          </button>
+
 
           <button
             type="button"
@@ -3694,28 +3726,26 @@ export default function Explorer({ initialConstants = [] }) {
               padding: 0,
               lineHeight: 1,
               opacity:
-                running || fullRunning ||
+                fullRunning ||
                 !parsed.value || !validRoot
                   ? 0.45 : 1,
               cursor:
-                running || fullRunning ||
+                fullRunning ||
                 !parsed.value || !validRoot
                   ? 'not-allowed' : 'pointer'
             }}
             disabled={
-              running || fullRunning ||
+              fullRunning ||
               !parsed.value || !validRoot
             }
             className={
-              fullSelectionMode && !fullCanResume
+              !fullCanResume
                 ? styles.fullRunReady
                 : undefined
             }
-            onClick={() => fullSelectionMode || fullCanResume
-              ? runFull(false) : setFullSelectionMode(true)}
+            onClick={() => runFull(false)}
           >
-            {fullSelectionMode || fullCanResume
-              ? 'Start Full Run' : 'Full Run'}
+            Search Closed Forms
           </button>
           </div>
 
@@ -3813,24 +3843,20 @@ export default function Explorer({ initialConstants = [] }) {
             </div>
           )}
 
-          {(fullSaved || fullRunning ||
-            fullSelectionMode) && (
+          {(fullSaved || fullRunning) && (
             <div style={{
               display: 'grid',
-              gridTemplateColumns: fourFullRunButtons
-                ? 'minmax(0, 1.1fr) minmax(0, 1.15fr) minmax(0, 0.7fr) minmax(0, 0.65fr)'
-                : fullRunning
-                  ? 'minmax(0, 1.7fr) minmax(0, 1fr) minmax(0, 1fr)'
-                  : 'minmax(0, 1.2fr) minmax(0, 1fr) minmax(0, 1fr)',
+              gridTemplateColumns:
+                fullRunning || fullCanResume || fourFullRunButtons
+                  ? 'repeat(2, minmax(0, 1fr))'
+                  : 'minmax(0, 1fr)',
               gap: 6,
               width: '100%'
             }}>
-              <div style={fourFullRunButtons
-                ? { display: 'contents' }
-                : { minWidth: 0 }}>
+              <div style={{ display: 'contents' }}>
           {fullSaved?.inputs &&
             fullSaved.signature !== currentFullSignature &&
-            !fullRunning && !running && (
+            !fullRunning && (
             <button
               type="button"
               style={{
@@ -3871,33 +3897,6 @@ export default function Explorer({ initialConstants = [] }) {
             </button>
           )}
 
-          {fullSelectionMode &&
-            !running &&
-            !fullRunning &&
-            !fullCanResume && (
-            <button
-              type="button"
-              style={{
-                ...button,
-                width: '100%',
-                height: 32,
-                  whiteSpace: 'nowrap',
-                  whiteSpace: 'nowrap',
-                  whiteSpace: 'nowrap',
-                boxSizing: 'border-box',
-                display: 'flex',
-                alignItems: 'center',
-                justifyContent: 'center',
-                textAlign: 'center',
-                padding: '0 6px',
-                lineHeight: 1
-              }}
-              onClick={() => setFullSelectionMode(false)}
-            >
-              Quick Selection
-            </button>
-          )}
-
           {fullCanResume && !fullRunning && (
             <button
               type="button"
@@ -3914,11 +3913,11 @@ export default function Explorer({ initialConstants = [] }) {
                 lineHeight: 1
               }}
               className={
-                fullCanResume && !running && !fullRunning
+                fullCanResume && !fullRunning
                   ? styles.resumeReady
                   : undefined
               }
-              disabled={running}
+              disabled={fullRunning}
               onClick={() => runFull(true)}
             >
               Resume
@@ -3954,27 +3953,7 @@ export default function Explorer({ initialConstants = [] }) {
 
               </div>
 
-              <button
-                type="button"
-                style={{
-                  ...button,
-                  width: '100%',
-                  height: 32,
-                  display: 'flex',
-                  alignItems: 'center',
-                  justifyContent: 'center',
-                  textAlign: 'center',
-                  boxSizing: 'border-box',
-                  padding: '0 8px',
-                  opacity: fullRunning || running ? 0.45 : 1
-                }}
-                disabled={fullRunning || running}
-                onClick={() => {
-                  setFullSelectionMode(false);
-                }}
-              >
-                Cancel
-              </button>
+
 
               <button
                 type="button"
@@ -3989,9 +3968,9 @@ export default function Explorer({ initialConstants = [] }) {
                   boxSizing: 'border-box',
                   padding: '0 8px',
                   opacity:
-                    fullRunning || running || !fullSaved ? 0.45 : 1
+                    fullRunning || !fullSaved ? 0.45 : 1
                 }}
-                disabled={fullRunning || running || !fullSaved}
+                disabled={fullRunning || !fullSaved}
                 onClick={async () => {
                   try {
                     await deleteFullCheckpoint(checkpointStorageKey);
@@ -4026,7 +4005,7 @@ export default function Explorer({ initialConstants = [] }) {
             </div>
           )}
 
-          {(fullSelectionMode) && (
+          {(
             <div style={{
               width: '100%',
               padding: '10px 0 4px',
@@ -4066,30 +4045,12 @@ export default function Explorer({ initialConstants = [] }) {
 
           <p style={{
             margin: '8px 0 4px', fontSize: 13, lineHeight: 1.45,
-            color: fullSelectionMode || quickAllowed ? '#a9c4e9' : '#ffc2c2'
+            color: '#a9c4e9'
           }}>
-            {fullSelectionMode ? (
-              <>Full Run selection: {selectedFactorCount} factors.
-                {' '}Limit lifted; select additional constants if needed.</>
-            ) : (
-              <>Quick search: {selectedFactorCount} of {quickLimit} allowed
-                {' '}at complexity {complexity}. Search depth: {quickSearchDepth}.
-                {!quickAllowed && ''}</>
-            )}
+            Selected factors: {selectedFactorCount}.
           </p>
 
-          {running && (
-            <button
-              type="button"
-              style={button}
-              onClick={() => {
-                cancel.current = true;
-                abort.current?.abort();
-              }}
-            >
-              Stop
-            </button>
-          )}
+
 
 
         </div>
@@ -4428,3 +4389,6 @@ export default function Explorer({ initialConstants = [] }) {
     </div>
   );
 }
+
+
+export { CandidateMath };

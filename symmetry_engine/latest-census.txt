@@ -1,0 +1,185 @@
+PASS: Matrix root algebra self-tests.
+
+=== BASELINE IDENTITY ===
+{
+  "recipe_sha256": "2d6e3cc8e1c4fbf932b6279fe9c03fe61653be962facf81f15a7c2484d34114b",
+  "numerical_sha256": "d40df5d0d53380f95df388e53016268e3f2b36ab95a665cfba154619408ecd86"
+}
+
+=== STRUCTURAL CENSUS ===
+Equations: 288
+Structural slots: 1152
+Distinct root expressions: 30
+Distinct after radial identity reduction: 29
+
+=== MATRIX ROOT FAMILIES ===
+144  spectral trace
+ 36  rotation-angle power
+ 36  radial-dilation power
+ 36  spectral determinant power
+ 36  adjugate eigenvalue power
+
+=== EIGHT-COLUMN ROOT DICTIONARY ===
+
+COLUMN 1
+  22 equations | zhe_theta^2
+     Matrix: {"family": "rotation-angle power", "degree": 2, "sector": "circulatory"}
+     Members: #1 Delta_nu_Cs, #2 eV⋮Hz, #3 J⋮Hz, #4 Hz⋮J, #5 Hz⋮eV, #6 ℏ̇, #7 ℏ, #8 h, #9 q_c, #10 2q_c, #11 μ_B/e, #12 μ_N/e, #13 G_0^-1, #14 G_0, #15 eV, #16 J⋮eV, #17 -e/m_e, #18 e/m_+, #19 μ_B/h, #20 μ_N/h, #21 A_90, #22 C_90
+   8 equations | zhe_theta^3
+     Matrix: {"family": "rotation-angle power", "degree": 3, "sector": "circulatory"}
+     Members: #23 F_90, #24 H_90, #25 Ω_90, #26 ℏc ̇, #27 1/m⋮eV, #28 eV⋮1/m, #29 1/m⋮J, #30 J⋮1/m
+   6 equations | zhe_theta^4
+     Matrix: {"family": "rotation-angle power", "degree": 4, "sector": "circulatory"}
+     Members: #31 κ, #32 A_perm, #33 ε_0, #34 σ_+', #35 σ_he, #36 μ_0
+
+COLUMN 2
+  12 equations | zhe_r^2
+     Matrix: {"family": "radial-dilation power", "degree": 2, "sector": "circulatory"}
+     Members: #37 μ_n/μ_+, #38 μ_+/μ_n, #39 μ_e/μ_n, #40 μ_n/μ_e, #41 A_mdm, #42 μ_B, #43 μ_N, #44 μ_tri, #45 μ_tri/μ_+, #46 μ_tri/μ_N, #47 μ_tri/μ_B, #48 g_tri
+  12 equations | zhe_r^3
+     Matrix: {"family": "radial-dilation power", "degree": 3, "sector": "circulatory"}
+     Members: #49 μ_e/μ_μ, #50 G, #51 G/ℏc, #52 m_n, #53 m_+, #54 m_α, #55 m_μ, #56 μ_de/μ_e, #57 μ_e/μ_de, #58 μ_de, #59 μ_de/μ_n, #60 μ_de/μ_+
+  12 equations | zhe_r^4
+     Matrix: {"family": "radial-dilation power", "degree": 4, "sector": "circulatory"}
+     Members: #61 g_he, #62 μ_he/μ_N, #63 μ_he/μ_B, #64 μ_he'/μ_B, #65 μ_he'/μ_N, #66 m_e, #67 m_∆, #68 m_tri, #69 K_cd, #70 m_de, #71 m_τ, #72 m_he
+
+COLUMN 3
+  36 equations | zhe_3*zhe_4
+     Matrix: {"family": "spectral determinant power", "degree": 1, "selected": [3, 4], "omitted": [1, 2]}
+     Members: #73 E_p ̇, #74 R_K, #75 Z_0, #76 Z_p, #77 Hz⋮1/m, #78 A_vel, #79 A_mom, #80 N_mom, #81 N_mom ̇, #82 E_A_mass ̇, #83 E_e ̇, #84 E_μ ̇, #85 E_+ ̇, #86 E_n ̇, #87 E_∆ ̇, #88 E_τ ̇, #89 E_de ̇, #90 E_he ̇, #91 E_tri ̇, #92 E_α ̇, #93 kg⋮eV, #94 eV⋮kg, #95 J⋮kg, #96 J⋮A_mass, #97 kg⋮J, #98 A_mass⋮J, #99 E_e, #100 E_μ, #101 E_+, #102 E_n, #103 E_∆, #104 E_τ, #105 E_de, #106 E_he, #107 E_tri, #108 E_α
+
+COLUMN 4
+   3 equations | zhe_1 * zhe_3 * zhe_4
+     Matrix: {"family": "adjugate eigenvalue power", "degree": 1, "selected": [1, 3, 4], "omitted": [2]}
+     Members: #109 g_de, #110 μ_de/μ_N, #111 μ_de/μ_B
+   3 equations | zhe_1^2 * zhe_3^2 * zhe_4^2
+     Matrix: {"family": "adjugate eigenvalue power", "degree": 2, "selected": [1, 3, 4], "omitted": [2]}
+     Members: #112 a_e, #113 a_μ, #114 μ_μ
+   3 equations | zhe_1^3 * zhe_3^3 * zhe_4^3
+     Matrix: {"family": "adjugate eigenvalue power", "degree": 3, "selected": [1, 3, 4], "omitted": [2]}
+     Members: #115 μ_μ/μ_B, #116 μ_μ/μ_N, #117 g_μ
+   3 equations | zhe_1^4*zhe_3^4*zhe_4^4
+     Matrix: {"family": "adjugate eigenvalue power", "degree": 4, "selected": [1, 3, 4], "omitted": [2]}
+     Members: #118 R, #119 V_m_0, #120 V_m_1
+   3 equations | zhe_1^6 * zhe_3^6 * zhe_4^6
+     Matrix: {"family": "adjugate eigenvalue power", "degree": 6, "selected": [1, 3, 4], "omitted": [2]}
+     Members: #121 μ_e/μ_B, #122 μ_e/μ_N, #123 g_e
+   3 equations | zhe_1^8 * zhe_3^8 * zhe_4^8
+     Matrix: {"family": "adjugate eigenvalue power", "degree": 8, "selected": [1, 3, 4], "omitted": [2]}
+     Members: #124 μ_e, #125 γ_e, #126 γ_e ̇
+   8 equations | zhe_2*zhe_3*zhe_4
+     Matrix: {"family": "adjugate eigenvalue power", "degree": 1, "selected": [2, 3, 4], "omitted": [1]}
+     Members: #127 γ_+' ̇, #128 γ_+', #129 μ_+', #130 μ_+/μ_B, #131 μ_+/μ_N, #132 g_+, #133 μ_n/μ_+', #134 μ_e/μ_+
+  10 equations | zhe_2^2 * zhe_3^2 * zhe_4^2
+     Matrix: {"family": "adjugate eigenvalue power", "degree": 2, "selected": [2, 3, 4], "omitted": [1]}
+     Members: #135 μ_e/μ_+', #136 μ_μ/μ_+, #137 μ_+'/μ_N, #138 μ_+'/μ_B, #139 F, #140 M_p, #141 V_m(Si), #142 μ_+, #143 γ_+ ̇, #144 γ_+
+
+COLUMN 5
+  27 equations | zhe_1 - zhe_2
+     Matrix: {"family": "spectral trace", "degree": 1, "weights": [1, -1, 0, 0], "participation": 2, "signed": true, "complementary": true}
+     Members: #145 c, #146 1/m⋮Hz, #147 r_e, #148 a_0, #149 σ_e, #150 G_F/(ℏc)^3, #152 A_mass, #153 kg⋮A_mass, #154 A_r(e), #155 A_r(+), #156 A_r(n), #157 A_r(de), #158 A_r(he), #159 A_r(tri), #160 A_r(α), #161 m_e/A_mass, #162 m_∆/A_mass, #163 m_μ/A_mass, #164 m_+/A_mass, #165 m_n/A_mass, #166 m_τ/A_mass, #167 m_de/A_mass, #168 m_he/A_mass, #169 m_tri/A_mass, #170 m_α/A_mass, #171 eV⋮A_mass, #172 A_mass⋮eV
+   1 equations | zhe_3 - zhe_4
+     Matrix: {"family": "spectral trace", "degree": 1, "weights": [0, 0, 1, -1], "participation": 2, "signed": true, "complementary": true}
+     Members: #151 σ
+   8 equations | zhe_1 + zhe_2
+     Matrix: {"family": "spectral trace", "degree": 1, "weights": [1, 1, 0, 0], "participation": 2, "signed": false, "complementary": true}
+     Members: #173 A_e_pot, #174 R_∞hc ̇, #175 E_h⋮eV, #176 eV⋮E_h, #177 E_h⋮kg, #178 kg⋮E_h, #179 E_h⋮A_mass, #180 A_mass⋮E_h
+
+COLUMN 6
+   6 equations | zhe_1 - zhe_3 - zhe_4
+     Matrix: {"family": "spectral trace", "degree": 1, "weights": [1, 0, -1, -1], "participation": 3, "signed": true, "complementary": true}
+     Members: #181 K⋮kg, #182 kg⋮K, #183 K⋮A_mass, #184 A_mass⋮K, #185 ST_0, #186 ST_1
+  12 equations | zhe_1 + zhe_3 + zhe_4
+     Matrix: {"family": "spectral trace", "degree": 1, "weights": [1, 0, 1, 1], "participation": 3, "signed": false, "complementary": true}
+     Members: #187 A_ep, #188 A_ef, #189 A_force, #190 A_cd, #191 A_2^nd_hp, #192 A_1^st_hp, #193 A_eqm, #194 A_mag, #195 A_edm, #196 A_mfd, #197 A_current, #198 A_ef∇
+  12 equations | zhe_2 - zhe_3 - zhe_4
+     Matrix: {"family": "spectral trace", "degree": 1, "weights": [0, 1, -1, -1], "participation": 3, "signed": true, "complementary": true}
+     Members: #199 k_B, #200 k_B ⃛, #201 K⋮eV, #202 K⋮J, #203 eV⋮K, #204 J⋮K, #205 n_0, #206 n_1, #207 μ_B/k_B, #208 μ_N/k_B, #209 μ_B/hc, #210 μ_N/hc
+   6 equations | zhe_2 + zhe_3 + zhe_4
+     Matrix: {"family": "spectral trace", "degree": 1, "weights": [0, 1, 1, 1], "participation": 3, "signed": false, "complementary": true}
+     Members: #211 R_∞hc ̈, #212 E_h, #213 J⋮E_h, #214 R_∞, #215 E_h⋮1/m, #216 1/m⋮E_h
+
+COLUMN 7
+   7 equations | zhe_1^2 + zhe_2^2
+     Matrix: {"family": "spectral trace", "degree": 2, "weights": [1, 1, 0, 0], "participation": 2, "signed": false, "complementary": true}
+     Members: #217 γ_he', #218 γ_he ̇', #219 μ_he, #220 μ_he', #221 μ_e/μ_he', #222 μ_he'/μ_+', #223 μ_he'/μ_+
+  11 equations | zhe_1^2 - zhe_2^2
+     Matrix: {"family": "spectral trace", "degree": 2, "weights": [1, -1, 0, 0], "participation": 2, "signed": true, "complementary": true}
+     Members: #224 μ_n, #225 γ_n ̇, #226 γ_n, #227 μ_n/μ_B, #228 μ_n/μ_N, #229 g_n, #230 Hz⋮kg, #231 Hz⋮A_mass, #232 N_time, #233 A_mass⋮Hz, #234 kg⋮Hz
+   4 equations | zhe_3^2 + zhe_4^2
+     Matrix: {"family": "spectral trace", "degree": 2, "weights": [0, 0, 1, 1], "participation": 2, "signed": false, "complementary": true}
+     Members: #235 A_time, #236 Hz⋮E_h, #237 E_h⋮Hz, #238 R_∞_c ̇
+  14 equations | zhe_3^2 - zhe_4^2
+     Matrix: {"family": "spectral trace", "degree": 2, "weights": [0, 0, 1, -1], "participation": 2, "signed": true, "complementary": true}
+     Members: #239 kg⋮1/m, #240 A_mass⋮1/m, #241 1/m⋮kg, #242 1/m⋮A_mass, #243 λ_C, #244 λ_μ, #245 λ_+, #246 λ_n, #247 λ_τ, #248 λ_-, #249 λ_μ_-, #250 λ_+_-, #251 λ_n_-, #252 λ_τ_-
+
+COLUMN 8
+   4 equations | zhe_1^2 - zhe_3^2 - zhe_4^2
+     Matrix: {"family": "spectral trace", "degree": 2, "weights": [1, 0, -1, -1], "participation": 3, "signed": true, "complementary": true}
+     Members: #253 b', #254 k_B ̈, #255 K⋮Hz, #256 Hz⋮K
+  19 equations | zhe_1^2 + zhe_3^2 + zhe_4^2
+     Matrix: {"family": "spectral trace", "degree": 2, "weights": [1, 0, 1, 1], "participation": 3, "signed": false, "complementary": true}
+     Members: #257 b, #258 c_2, #259 1/m⋮K, #260 K⋮1/m, #261 k_B ̇, #262 E_h⋮K, #263 K⋮E_h, #264 M_e, #265 M_μ, #266 M_+, #267 M_A_mass, #268 M_n, #269 M_τ, #270 M_de, #271 M_he, #272 M_tri, #273 M_α, #274 M_12_C, #275 N_A
+   6 equations | zhe_2^2 + zhe_3^2 + zhe_4^2
+     Matrix: {"family": "spectral trace", "degree": 2, "weights": [0, 1, 1, 1], "participation": 3, "signed": false, "complementary": true}
+     Members: #276 a, #277 d_220, #278 σ_dp, #279 σ_tp, #280 V_90, #281 W_90
+   7 equations | zhe_2^2 - zhe_3^2 - zhe_4^2
+     Matrix: {"family": "spectral trace", "degree": 2, "weights": [0, 1, -1, -1], "participation": 3, "signed": true, "complementary": true}
+     Members: #282 c_1, #283 c_1L, #284 e/ℏ, #285 K_J, #286 Φ_0, #287 ℏ¨, #288 h˙
+
+=== CROSS-COLUMN EXACT RADIAL IDENTITIES ===
+Columns: [2, 3]
+Expressions: ['zhe_3*zhe_4', 'zhe_r^2']
+Equation count: 48
+
+=== NUMERICAL DOUBT ===
+#078 A_vel                    -5.178208 sigma  measured
+#075 Z_0                      -5.085300 sigma  measured
+#032 A_perm                   +4.984106 sigma  measured
+#195 A_edm                    -4.966733 sigma  measured
+#197 A_current                +4.929928 sigma  measured
+#031 κ                        -4.878465 sigma  measured
+#033 ε_0                      +4.826662 sigma  measured
+#067 m_∆                      -4.654937 sigma  measured
+#091 E_tri ̇                  +4.442480 sigma  measured
+#189 A_force                  +4.432478 sigma  measured
+#213 J⋮E_h                    +4.357250 sigma  measured
+#235 A_time                   +4.339479 sigma  measured
+#210 μ_N/hc                   +4.321675 sigma  measured
+#089 E_de ̇                   +4.293137 sigma  measured
+#147 r_e                      -4.272044 sigma  measured
+#149 σ_e                      -4.250675 sigma  measured
+#085 E_+ ̇                    +4.222225 sigma  measured
+#082 E_A_mass ̇               +4.216747 sigma  measured
+#188 A_ef                     +4.215688 sigma  measured
+#139 F                        -4.214294 sigma  effective
+#090 E_he ̇                   +4.176738 sigma  measured
+#209 μ_B/hc                   +4.165530 sigma  measured
+#081 N_mom ̇                  +4.137023 sigma  measured
+#083 E_e ̇                    +4.137023 sigma  measured
+#236 Hz⋮E_h                   +4.131418 sigma  measured
+#107 E_tri                    +4.005481 sigma  measured
+#222 μ_he'/μ_+'               +3.988270 sigma  measured
+#034 σ_+'                     -3.969050 sigma  measured
+#092 E_α ̇                    +3.917053 sigma  measured
+#211 R_∞hc ̈                  -3.838408 sigma  measured
+
+=== ACCEPTANCE SUMMARY ===
+measured   | Within 1 sigma: 69/218
+measured   | Within 2 sigma: 119/218
+measured   | Within 3 sigma: 166/218
+measured   | Within 4 sigma: 193/218
+measured   | Within 5 sigma: 216/218
+measured   | Within 5.5 sigma: 218/218
+effective  | Within 1 sigma: 53/70
+effective  | Within 2 sigma: 59/70
+effective  | Within 3 sigma: 68/70
+effective  | Within 4 sigma: 69/70
+effective  | Within 5 sigma: 70/70
+effective  | Within 5.5 sigma: 70/70
+
+Unclassified root actions: 0
+
+PASS: Canonical recipes unchanged.
+PASS: Numerical snapshot unchanged.
+PASS: Read-only census complete.
