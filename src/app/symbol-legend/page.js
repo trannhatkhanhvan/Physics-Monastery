@@ -1928,9 +1928,9 @@ export default function SymbolLegend() {
   const footerUnits = [
     '',
     '',
-    <>lm = lumen = cd · sr</>,
-    <>N = newton = m kg/s<sup>2</sup></>,
-    <>𝒩 = noether = m kg/s</>,
+    '',
+    '',
+    '',
   ];
 
   const groups = [
