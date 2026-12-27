@@ -532,8 +532,6 @@ export default function PlanckTimeSurface({
     const spanY = span;
     const verticalMin = -heightRange;
     const verticalMax = heightRange;
-    const normalization =
-      Math.PI * Math.exp(5.39125836832313 / 44);
 
     // Rectangular surface footprint matching the plot frame.
     const meshWidth = 3.4;
@@ -641,51 +639,57 @@ export default function PlanckTimeSurface({
       const w=inverted ? div(C(1),z) : z;
 
       switch (constantIndex) {
+        // G0(z) = -(4pi/4) sinh^2(z/4)
         case 0:
           return times(
-            sq(sinh(times(w,0.25))),
-            normalization
+            sq(sinh(times(w, 1/4))),
+            -(4 * Math.PI / 4)
           );
 
+        // G1(z) = -[sinh(sinh(z/7))]^-1
         case 1:
           return times(
-            div(C(1),sinh(sinh(times(w,1/7)))),
-            Math.exp(1.61625918175645/35)
+            div(C(1), sinh(sinh(times(w, 1/7)))),
+            -1
           );
 
+        // G2(z) = C2 Gamma^2(z/4)
         case 2: {
-          const coefficient =
-            5/Math.sqrt(7) *
-            Math.pow(3,-1/3) /
-            (Math.pow(2,5/4)*Math.sqrt(Math.PI)) *
-            Math.exp(
-              -4*Math.PI/32 +
-              1.87554596713962/18
+          const C2 =
+            -(5 / Math.sqrt(7)) *
+            Math.pow(3, -1/3) /
+            (
+              Math.pow(2, 5/4) *
+              Math.sqrt(Math.PI) *
+              Math.exp(Math.PI / 8)
             );
 
           return times(
-            exp(times(logGamma(times(w,0.25)),2)),
-            coefficient
+            exp(times(logGamma(times(w, 1/4)), 2)),
+            C2
           );
         }
 
+        // G3(z) = 2(5/sqrt(7))^2
+        //         cos^2(5iz/2) cos^2(7z/5)
         case 3:
           return times(
             mul(
-              sq(cos(mul(C(0,2.5),w))),
-              sq(cos(times(w,7/5)))
+              sq(cos(mul(C(0, 5/2), w))),
+              sq(cos(times(w, 7/5)))
             ),
-            50/7 * Math.exp(1.4167869859079/32)
+            2 * Math.pow(5 / Math.sqrt(7), 2)
           );
 
+        // G4(z) = -5(4pi/2) cos^2(7z/5)
         case 4:
           return times(
-            sq(cos(times(w,7/5))),
-            10*Math.PI*Math.exp(2.17642683817579/8)
+            sq(cos(times(w, 7/5))),
+            -5 * (4 * Math.PI / 2)
           );
 
         default:
-          return C(NaN,NaN);
+          return C(NaN, NaN);
       }
     }
 
